@@ -69,6 +69,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'El Hijo eterno de Dios asumió una naturaleza humana y nació de la Virgen María.' },
           scripture: { slug: 'john', chapter: 1, verse: 14, ref: 'John 1:14' } },
         { id: 'two-natures', weight: 'dogma', when: '451', where: 'Council of Chalcedon',
+          img: '/doctrine/transfiguration.jpg',
+          caption: 'The Transfiguration — Carl Bloch, 19th century',
           title: { en: 'True God and true man', es: 'Verdadero Dios y verdadero hombre' },
           ref: { en: '451', es: '451' },
           statement: { en: 'Christ is one Person in two natures, divine and human, without confusion, change, division or separation.',
