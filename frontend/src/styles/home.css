@@ -715,3 +715,14 @@
   font-size: 1.06rem;
   line-height: 1.55;
 }
+
+.doctrine-figure {
+  width: 100%;
+  margin: 0 0 18px;
+}
+
+.doctrine-figure .timeline-img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+}

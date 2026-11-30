@@ -140,6 +140,12 @@ function Learn() {
           <h1 className="struggle-category-title">{d.title}</h1>
         </div>
         <div className="page-content">
+          {d.img ? (
+            <figure className="timeline-figure doctrine-figure">
+              <img className="timeline-img" src={d.img} alt="" decoding="async" />
+              {d.caption ? <figcaption className="timeline-caption">{d.caption}</figcaption> : null}
+            </figure>
+          ) : null}
           <p className={`doctrine-weight ${d.weight}`}>{weightLabel}</p>
           <p className="doctrine-statement">{d.statement}</p>
           <div className="pope-card">

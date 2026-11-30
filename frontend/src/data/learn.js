@@ -939,6 +939,7 @@ export function getTopics(lang) {
         slug: i.slug, chapter: i.chapter, verse: i.verse,
         id: i.id, weight: i.weight, when: i.when, where: i.where,
         statement: pick(i.statement), scripture: i.scripture,
+        img: i.img || null, caption: i.caption || '',
       })),
     })),
   }))

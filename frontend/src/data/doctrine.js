@@ -24,6 +24,8 @@ export const DOCTRINE_TOPIC = {
       kind: { en: 'God the Father', es: 'Dios Padre' },
       items: [
         { id: 'trinity', weight: 'dogma', when: '325', where: 'Nicaea and Constantinople',
+          img: '/doctrine/trinity.jpg',
+          caption: 'The Holy Trinity — Cretan school, possibly Elias Moskos, 17th century',
           title: { en: 'The Holy Trinity', es: 'La Santísima Trinidad' },
           ref: { en: '325', es: '325' },
           statement: { en: 'One God in three divine Persons: Father, Son and Holy Spirit, equal in substance and distinct as Persons.',
