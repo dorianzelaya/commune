@@ -85,6 +85,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Cristo murió por todos y mereció nuestra salvación; su muerte es el único sacrificio que nos reconcilia con Dios.' },
           scripture: { slug: '1-corinthians', chapter: 15, verse: 3, ref: '1 Corinthians 15:3' } },
         { id: 'resurrection-christ', weight: 'dogma', when: '325', where: 'the Creed',
+          img: '/doctrine/resurrection.jpg',
+          caption: 'The Resurrection — Gebhard Fugel, 1932',
           title: { en: 'The Resurrection of Christ', es: 'La Resurrección de Cristo' },
           ref: { en: '325', es: '325' },
           statement: { en: 'Christ rose bodily from the dead on the third day, never to die again.',
