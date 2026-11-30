@@ -338,6 +338,8 @@ function Learn() {
               topicId={topic.id}
               searchable={topic.searchable}
               accordion={topic.accordion}
+              initialOpen={listState.current.openTopic === topic.id ? listState.current.open : null}
+              onOpenChange={v => { listState.current.openTopic = topic.id; listState.current.open = v }}
               allLabel={topic.id === 'popes' ? (lang === 'es' ? 'Todos' : 'All') : undefined}
               onPick={topic.id === 'popes'
                 ? (item => {
@@ -490,7 +492,7 @@ function Row({ name, value, onClick }) {
 export default Learn
 
 
-function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion }) {
+function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange }) {
   const navigate = useNavigate()
 
   // A unit is a kind for the miracles and a gospel for the parables. They
@@ -517,7 +519,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   }
 
   const [active, setActive] = useState(initialActive || 0)
-  const [openUnit, setOpenUnit] = useState(null)
+  const [openUnit, setOpenUnit] = useState(initialOpen || null)
   const [query, setQuery] = useState('')
   // One pill, moved with a transform between measured chip boxes. Letting
   // framer-motion animate layout here meant re-measuring a horizontal
@@ -616,7 +618,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
               <div className={`prayers-group ${isOpen ? 'is-open' : ''}`} key={unit.name}>
                 <button
                   className="prayers-row"
-                  onClick={() => setOpenUnit(isOpen ? null : unit.name)}
+                  onClick={() => { const v = isOpen ? null : unit.name; setOpenUnit(v); if (onOpenChange) onOpenChange(v) }}
                   aria-expanded={isOpen}
                 >
                   <span className="prayers-row-text">
