@@ -93,6 +93,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Cristo resucitó corporalmente al tercer día, para no morir jamás.' },
           scripture: { slug: '1-corinthians', chapter: 15, verse: 4, ref: '1 Corinthians 15:4' } },
         { id: 'second-coming', weight: 'dogma', when: '325', where: 'the Creed',
+          img: '/doctrine/secondcoming.jpg',
+          caption: 'The Last Judgment — Michelangelo, 1536-41, Sistine Chapel',
           title: { en: 'He will come again', es: 'Volverá de nuevo' },
           ref: { en: '325', es: '325' },
           statement: { en: 'Christ will return in glory to judge the living and the dead, and his kingdom will have no end.',
