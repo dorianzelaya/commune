@@ -48,6 +48,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Dios creó seres espirituales sin cuerpo. Algunos cayeron por su propia elección.' },
           scripture: { slug: 'colossians', chapter: 1, verse: 16, ref: 'Colossians 1:16' } },
         { id: 'original-sin', weight: 'dogma', when: '1546', where: 'Council of Trent',
+          img: '/doctrine/originalsin.jpg',
+          caption: 'The Garden of Eden with the Fall of Man — Jan Brueghel the Elder and Peter Paul Rubens, c. 1615',
           title: { en: 'Original sin', es: 'El pecado original' },
           ref: { en: '1546', es: '1546' },
           statement: { en: 'The sin of Adam is passed to every person by descent, not by imitation, and is removed by baptism.',
