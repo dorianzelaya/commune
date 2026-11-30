@@ -32,6 +32,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Un solo Dios en tres Personas divinas: Padre, Hijo y Espíritu Santo, iguales en sustancia y distintos como Personas.' },
           scripture: { slug: 'matthew', chapter: 28, verse: 19, ref: 'Matthew 28:19' } },
         { id: 'creation', weight: 'dogma', when: '1215', where: 'Fourth Lateran Council',
+          img: '/doctrine/creation.jpg',
+          caption: 'The Creation of Adam — Michelangelo, c. 1511, Sistine Chapel',
           title: { en: 'Creation out of nothing', es: 'La creación de la nada' },
           ref: { en: '1215', es: '1215' },
           statement: { en: 'God created everything, visible and invisible, out of nothing and at the beginning of time.',
