@@ -77,6 +77,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Cristo es una sola Persona en dos naturalezas, divina y humana, sin confusión, cambio, división ni separación.' },
           scripture: { slug: 'philippians', chapter: 2, verse: 6, ref: 'Philippians 2:6-7' } },
         { id: 'redemption', weight: 'dogma', when: '1547', where: 'Council of Trent',
+          img: '/doctrine/redemption.jpg',
+          caption: 'The Crucifixion — Matthias Grünewald, early 16th century',
           title: { en: 'The Redemption', es: 'La Redención' },
           ref: { en: '1547', es: '1547' },
           statement: { en: 'Christ died for all and merited our salvation; his death is the one sacrifice that reconciles us to God.',
