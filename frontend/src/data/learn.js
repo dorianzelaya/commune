@@ -1,3 +1,4 @@
+import { DOCTRINE_TOPIC } from './doctrine'
 import { POPES_TOPIC } from './popes'
 
 // Topics for the Learn section.
@@ -903,6 +904,7 @@ const TOPICS = [
     ],
   },
   POPES_TOPIC,
+  DOCTRINE_TOPIC,
 ]
 
 export function getTopics(lang) {
@@ -934,6 +936,8 @@ export function getTopics(lang) {
         title: pick(i.title), ref: pick(i.ref), num: i.num,
         saint: !!i.saint, born: i.born || '', place: i.place || '', key: i.key || '', feast: i.feast || '',
         slug: i.slug, chapter: i.chapter, verse: i.verse,
+        id: i.id, weight: i.weight, when: i.when, where: i.where,
+        statement: pick(i.statement), scripture: i.scripture,
       })),
     })),
   }))

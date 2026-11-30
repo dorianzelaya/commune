@@ -25,6 +25,7 @@ import { getTopics } from '../data/learn'
  */
 function Learn() {
   const { t, lang } = useLang()
+  const navigate = useNavigate()
   const location = useLocation()
   // The open topic is in the URL so the reader's back link can return
   // here rather than to the index.
@@ -103,6 +104,63 @@ function Learn() {
   }, [view])
 
   // ---------- Glossary ----------
+  // ---------- One teaching ----------
+  if (view && view.startsWith('doc:')) {
+    const id = view.slice(4)
+    const all = (topics.find(x => x.id === 'doctrine')?.parables || [])
+      .flatMap(g => g.items.map(i => ({ ...i, article: g.kind })))
+    const d = all.find(x => x.id === id)
+    const L = (en, es) => (lang === 'es' ? es : en)
+    if (!d) return null
+    const weightLabel = {
+      dogma: L('Dogma', 'Dogma'),
+      doctrine: L('Doctrine', 'Doctrina'),
+      belief: L('Belief', 'Creencia'),
+    }[d.weight] || d.weight
+    function openScripture() {
+      if (!d.scripture) return
+      navigate('/bible', {
+        state: {
+          preview: {
+            slug: d.scripture.slug,
+            chapter: d.scripture.chapter,
+            verse: d.scripture.verse,
+            land: true,
+            testament: 'NT',
+          },
+          returnTo: '/learn?topic=doctrine',
+        },
+      })
+    }
+    return (
+      <div className="page">
+        <div className="page-header">
+          <BackButton onClick={() => setView('topic:doctrine')} />
+          <p className="readings-eyebrow">{d.article}</p>
+          <h1 className="struggle-category-title">{d.title}</h1>
+        </div>
+        <div className="page-content">
+          <p className={`doctrine-weight ${d.weight}`}>{weightLabel}</p>
+          <p className="doctrine-statement">{d.statement}</p>
+          <div className="pope-card">
+            <div className="pope-field">
+              <span>{L('Defined', 'Definido')}</span><strong>{d.when}</strong>
+            </div>
+            <div className="pope-field">
+              <span>{L('By', 'Por')}</span><strong>{d.where}</strong>
+            </div>
+          </div>
+          {d.scripture ? (
+            <button type="button" className="parable-row" onClick={openScripture}>
+              <span className="parable-name">{L('In scripture', 'En la Escritura')}</span>
+              <span className="parable-ref">{d.scripture.ref}</span>
+            </button>
+          ) : null}
+        </div>
+      </div>
+    )
+  }
+
   // ---------- One pope ----------
   if (view && view.startsWith('pope:')) {
     const num = parseInt(view.slice(5), 10)
@@ -279,6 +337,8 @@ function Learn() {
                     popeFrom.current = 'topic:popes'
                     goFrom('topic:popes', 'pope:' + item.num)
                   })
+                : topic.id === 'doctrine'
+                ? (item => goFrom('topic:doctrine', 'doc:' + item.id))
                 : undefined}
               initialActive={topic.id === 'popes' ? listState.current.active : 0}
               onActiveChange={topic.id === 'popes'

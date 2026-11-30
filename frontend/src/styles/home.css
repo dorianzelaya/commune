@@ -690,3 +690,28 @@
   text-align: left;
 }
 
+
+.doctrine-weight {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(242, 202, 120, 0.3);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.doctrine-weight.dogma {
+  background: linear-gradient(145deg, #fae6bc 0%, #f2ca78 46%, #c9a052 100%);
+  border-color: transparent;
+  color: #2a2118;
+}
+
+.doctrine-statement {
+  margin: 0 2px 20px;
+  font-size: 1.06rem;
+  line-height: 1.55;
+}
