@@ -40,6 +40,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Dios creó todo, lo visible y lo invisible, de la nada y al comienzo del tiempo.' },
           scripture: { slug: 'genesis', chapter: 1, verse: 1, ref: 'Genesis 1:1' } },
         { id: 'angels', weight: 'dogma', when: '1215', where: 'Fourth Lateran Council',
+          img: '/doctrine/angels.jpg',
+          caption: 'Song of the Angels — William-Adolphe Bouguereau, 1881',
           title: { en: 'Angels', es: 'Los ángeles' },
           ref: { en: '1215', es: '1215' },
           statement: { en: 'God created spiritual beings without bodies. Some fell by their own choice.',
