@@ -61,6 +61,8 @@ export const DOCTRINE_TOPIC = {
       kind: { en: 'Jesus Christ', es: 'Jesucristo' },
       items: [
         { id: 'incarnation', weight: 'dogma', when: '431', where: 'Council of Ephesus',
+          img: '/doctrine/incarnation.jpg',
+          caption: 'The Incarnation of Jesus — Piero di Cosimo, c. 1505',
           title: { en: 'The Incarnation', es: 'La Encarnación' },
           ref: { en: '431', es: '431' },
           statement: { en: 'The eternal Son of God took a human nature and was born of the Virgin Mary.',
