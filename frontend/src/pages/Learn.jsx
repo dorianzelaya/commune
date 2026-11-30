@@ -601,41 +601,48 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
       ) : (
       <>
       {accordion ? (
-        <div className="parable-accordion">
+        <div className="prayers-panel">
           {units.map(unit => {
             const isOpen = openUnit === unit.name
+            const rows = unit.sub.flatMap(sg => sg.items)
+            const sub = rows.slice(0, 3).map(r => r.title).join(', ')
             return (
-              <div className={`parable-unit ${isOpen ? 'open' : ''}`} key={unit.name}>
+              <div className={`prayers-group ${isOpen ? 'is-open' : ''}`} key={unit.name}>
                 <button
-                  type="button"
-                  className="parable-unit-head"
+                  className="prayers-row"
                   onClick={() => setOpenUnit(isOpen ? null : unit.name)}
                   aria-expanded={isOpen}
                 >
-                  <span className="parable-unit-name">{unit.name}</span>
-                  <span className="parable-unit-count">{unit.count}</span>
-                  <span className="parable-unit-chevron" aria-hidden="true">
+                  <span className="prayers-row-text">
+                    <span className="prayers-row-name">{unit.name}</span>
+                    <span className="prayers-row-sub">{sub}</span>
+                  </span>
+                  <span className="prayers-row-chevron prayers-row-toggle" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                          strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <polyline points="6 9 12 15 18 9" />
+                      <polyline points="9 18 15 12 9 6" />
                     </svg>
                   </span>
                 </button>
-                {isOpen ? (
-                  <div className="parable-unit-body">
-                    {unit.sub.flatMap(sg => sg.items).map(item => (
+                {isOpen && (
+                  <div className="prayers-sublist">
+                    {rows.map(item => (
                       <button
-                        type="button"
-                        className="parable-row"
                         key={item.id || item.ref + item.title}
+                        className="prayers-subrow"
                         onClick={() => (onPick ? onPick(item) : item.slug && openVerse(item))}
                       >
-                        <span className="parable-name">{item.title}</span>
-                        <span className="parable-ref">{item.ref}</span>
+                        <span className="prayers-subrow-name">{item.title}</span>
+                        <span className="prayers-subrow-chevron" aria-hidden="true">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                               strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                            <polyline points="9 18 15 12 9 6" />
+                          </svg>
+                        </span>
                       </button>
                     ))}
                   </div>
-                ) : null}
+                )}
               </div>
             )
           })}
