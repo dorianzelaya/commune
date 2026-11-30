@@ -331,6 +331,7 @@ function Learn() {
               groups={topic.parables}
               topicId={topic.id}
               searchable={topic.searchable}
+              accordion={topic.accordion}
               allLabel={topic.id === 'popes' ? (lang === 'es' ? 'Todos' : 'All') : undefined}
               onPick={topic.id === 'popes'
                 ? (item => {
@@ -483,7 +484,7 @@ function Row({ name, value, onClick }) {
 export default Learn
 
 
-function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange }) {
+function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion }) {
   const navigate = useNavigate()
 
   // A unit is a kind for the miracles and a gospel for the parables. They
@@ -510,6 +511,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   }
 
   const [active, setActive] = useState(initialActive || 0)
+  const [openUnit, setOpenUnit] = useState(null)
   const [query, setQuery] = useState('')
   // One pill, moved with a transform between measured chip boxes. Letting
   // framer-motion animate layout here meant re-measuring a horizontal
@@ -598,6 +600,48 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
         </div>
       ) : (
       <>
+      {accordion ? (
+        <div className="parable-accordion">
+          {units.map(unit => {
+            const isOpen = openUnit === unit.name
+            return (
+              <div className={`parable-unit ${isOpen ? 'open' : ''}`} key={unit.name}>
+                <button
+                  type="button"
+                  className="parable-unit-head"
+                  onClick={() => setOpenUnit(isOpen ? null : unit.name)}
+                  aria-expanded={isOpen}
+                >
+                  <span className="parable-unit-name">{unit.name}</span>
+                  <span className="parable-unit-count">{unit.count}</span>
+                  <span className="parable-unit-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </span>
+                </button>
+                {isOpen ? (
+                  <div className="parable-unit-body">
+                    {unit.sub.flatMap(sg => sg.items).map(item => (
+                      <button
+                        type="button"
+                        className="parable-row"
+                        key={item.id || item.ref + item.title}
+                        onClick={() => (onPick ? onPick(item) : item.slug && openVerse(item))}
+                      >
+                        <span className="parable-name">{item.title}</span>
+                        <span className="parable-ref">{item.ref}</span>
+                      </button>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+            )
+          })}
+        </div>
+      ) : (
+      <>
       <div className="parable-chips">
         {pill && (
           <span
@@ -661,6 +705,8 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
           ))}
         </div>
       ))}
+      </>
+      )}
       </>
       )}
     </div>

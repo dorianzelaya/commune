@@ -16,8 +16,9 @@ export const DOCTRINE_TOPIC = {
   group: 'topics',
   searchable: true,
   title: { en: 'Doctrine and dogma', es: 'Doctrina y dogma' },
-  blurb: { en: 'What the Church teaches and when she defined it',
-           es: 'Lo que enseña la Iglesia y cuándo lo definió' },
+  accordion: true,
+  blurb: { en: 'The beliefs and teachings of the Church',
+           es: 'Las creencias y enseñanzas de la Iglesia' },
   parables: [
     {
       kind: { en: 'God the Father', es: 'Dios Padre' },
