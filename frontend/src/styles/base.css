@@ -258,3 +258,19 @@ button {
   width: 22px;
   height: 22px;
 }
+
+/* Keyboard focus has to be visible. The rules that strip the outline keep
+   their border colour change; this puts a ring back for anyone navigating
+   without a pointer. */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[role="button"]:focus-visible,
+.auth-form input:focus-visible,
+.parable-search:focus-visible,
+.journal-input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}

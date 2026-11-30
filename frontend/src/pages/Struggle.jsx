@@ -547,6 +547,7 @@ function Struggle() {
           <input
             ref={searchInputRef}
             className="bible-search-input"
+            aria-label={t('seek.searchPlaceholder')}
             type="search"
             value={query}
             onChange={e => setQuery(e.target.value)}
