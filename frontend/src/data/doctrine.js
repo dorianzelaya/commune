@@ -78,7 +78,7 @@ export const DOCTRINE_TOPIC = {
           scripture: { slug: 'philippians', chapter: 2, verse: 6, ref: 'Philippians 2:6-7' } },
         { id: 'redemption', weight: 'dogma', when: '1547', where: 'Council of Trent',
           img: '/doctrine/redemption.jpg',
-          caption: 'Crucifix with the Magdalene — Niccolò Betti, 16th century',
+          caption: 'The Crucifixion — Gebhard Fugel, 1933',
           title: { en: 'The Redemption', es: 'La Redención' },
           ref: { en: '1547', es: '1547' },
           statement: { en: 'Christ died for all and merited our salvation; his death is the one sacrifice that reconciles us to God.',
