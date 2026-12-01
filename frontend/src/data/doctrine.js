@@ -197,6 +197,8 @@ export const DOCTRINE_TOPIC = {
       kind: { en: 'The sacraments', es: 'Los sacramentos' },
       items: [
         { id: 'seven-sacraments', weight: 'dogma', when: '1547', where: 'Council of Trent',
+          img: '/doctrine/sacraments.jpg',
+          caption: 'The Seven Sacraments Altarpiece — Rogier van der Weyden, 1440-45',
           title: { en: 'Seven sacraments', es: 'Siete sacramentos' },
           ref: { en: '1547', es: '1547' },
           statement: { en: 'There are seven sacraments, no more and no fewer, all instituted by Christ.',
