@@ -168,6 +168,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'María es verdaderamente Madre de Dios, porque aquel a quien dio a luz es una Persona que es Dios.' },
           scripture: { slug: 'luke', chapter: 1, verse: 43, ref: 'Luke 1:43' } },
         { id: 'perpetual-virginity', weight: 'dogma', when: '649', where: 'the Lateran Council of 649',
+          img: '/doctrine/virginity.jpg',
+          caption: 'The Annunciation — Fra Angelico, 15th century',
           title: { en: 'Perpetual virginity', es: 'La virginidad perpetua' },
           ref: { en: '649', es: '649' },
           statement: { en: 'Mary was a virgin before, in and after the birth of Christ.',
