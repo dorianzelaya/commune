@@ -162,6 +162,8 @@ export const DOCTRINE_TOPIC = {
       kind: { en: 'The Virgin Mary', es: 'La Virgen María' },
       items: [
         { id: 'theotokos', weight: 'dogma', when: '431', where: 'Council of Ephesus',
+          img: '/doctrine/motherofgod.jpg',
+          caption: 'The Adoration of the Magi — Sandro Botticelli, c. 1478-82',
           title: { en: 'Mother of God', es: 'Madre de Dios' },
           ref: { en: '431', es: '431' },
           statement: { en: 'Mary is truly the Mother of God, because the one she bore is one Person who is God.',
@@ -213,6 +215,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'El bautismo quita el pecado original y todo pecado actual, y es necesario para la salvación.' },
           scripture: { slug: 'john', chapter: 3, verse: 5, ref: 'John 3:5' } },
         { id: 'real-presence', weight: 'dogma', when: '1551', where: 'Council of Trent',
+          img: '/doctrine/realpresence.jpg',
+          caption: 'The Triumph of Catholic Faith — Peter Paul Rubens, c. 1626',
           title: { en: 'The Real Presence', es: 'La presencia real' },
           ref: { en: '1551', es: '1551' },
           statement: { en: 'In the Eucharist the whole substance of bread and wine becomes the body and blood of Christ, the appearances alone remaining. The Church calls this transubstantiation.',
