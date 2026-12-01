@@ -127,6 +127,8 @@ export const DOCTRINE_TOPIC = {
       kind: { en: 'The Church', es: 'La Iglesia' },
       items: [
         { id: 'founded-on-peter', weight: 'dogma', when: '1870', where: 'First Vatican Council',
+          img: '/doctrine/peter.jpg',
+          caption: "Christ's Charge to Peter — Raphael, c. 1515-16",
           title: { en: 'Founded on Peter', es: 'Fundada sobre Pedro' },
           ref: { en: '1870', es: '1870' },
           statement: { en: 'Christ made Peter the rock of his Church and gave him the keys; the bishops of Rome succeed to that office.',
