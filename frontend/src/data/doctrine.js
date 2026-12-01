@@ -223,6 +223,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'En la Eucaristía toda la sustancia del pan y del vino se convierte en el cuerpo y la sangre de Cristo, permaneciendo solo las apariencias. La Iglesia lo llama transubstanciación.' },
           scripture: { slug: 'john', chapter: 6, verse: 54, ref: 'John 6:54' } },
         { id: 'mass-sacrifice', weight: 'dogma', when: '1562', where: 'Council of Trent',
+          img: '/doctrine/masssacrifice.jpg',
+          caption: 'The Last Supper — Leonardo da Vinci, 1495-98',
           title: { en: 'The Mass is a sacrifice', es: 'La Misa es sacrificio' },
           ref: { en: '1562', es: '1562' },
           statement: { en: 'The Mass is a true and proper sacrifice, the same sacrifice as the Cross offered in an unbloody manner.',
