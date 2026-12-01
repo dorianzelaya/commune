@@ -205,6 +205,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Hay siete sacramentos, ni más ni menos, todos instituidos por Cristo.' },
           scripture: { slug: 'john', chapter: 20, verse: 22, ref: 'John 20:22' } },
         { id: 'baptism', weight: 'dogma', when: '1547', where: 'Council of Trent',
+          img: '/doctrine/baptism.jpg',
+          caption: 'The Baptism of Christ — Pietro Perugino, 1482, Sistine Chapel',
           title: { en: 'Baptism', es: 'El bautismo' },
           ref: { en: '1547', es: '1547' },
           statement: { en: 'Baptism takes away original sin and every actual sin, and is necessary for salvation.',
