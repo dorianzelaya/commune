@@ -114,6 +114,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'El Espíritu Santo es Señor y dador de vida, adorado y glorificado con el Padre y el Hijo.' },
           scripture: { slug: 'john', chapter: 14, verse: 26, ref: 'John 14:26' } },
         { id: 'grace', weight: 'dogma', when: '1547', where: 'Council of Trent',
+          img: '/doctrine/grace.jpg',
+          caption: 'The Return of the Prodigal Son — Bartolomé Esteban Murillo, 1667-70',
           title: { en: 'Grace and justification', es: 'La gracia y la justificación' },
           ref: { en: '1547', es: '1547' },
           statement: { en: 'We are justified by grace, which we cannot earn, and which the will must freely accept and cooperate with.',
