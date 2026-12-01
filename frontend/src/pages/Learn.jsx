@@ -12,6 +12,7 @@ import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
 import { searchGlossary } from '../data/glossaryIndex'
 import { getTopics } from '../data/learn'
+import BIBLE_BOOKS from '../data/bible'
 
 /**
  * The Learn section: what the faith is, rather than what today asks of you.
@@ -126,7 +127,7 @@ function Learn() {
             chapter: d.scripture.chapter,
             verse: d.scripture.verse,
             land: true,
-            testament: 'NT',
+            testament: testamentFor(d.scripture.slug),
           },
           returnTo: '/learn?topic=doctrine',
         },
@@ -492,6 +493,12 @@ function Row({ name, value, onClick }) {
 export default Learn
 
 
+// Which half of the book list a slug lives in. Hardcoding 'NT' sent
+// Genesis, Malachi and 2 Machabees to the testament picker instead.
+function testamentFor(slug) {
+  return BIBLE_BOOKS.OT.some(b => b.slug === slug) ? 'OT' : 'NT'
+}
+
 function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange }) {
   const navigate = useNavigate()
 
@@ -554,7 +561,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
           verse: start,
           verseEnd: end,
           land: true,
-          testament: 'NT',
+          testament: testamentFor(item.slug),
         },
         returnTo: '/learn?topic=' + topicId,
       },

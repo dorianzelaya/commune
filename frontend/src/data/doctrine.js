@@ -229,7 +229,7 @@ export const DOCTRINE_TOPIC = {
           ref: { en: '1562', es: '1562' },
           statement: { en: 'The Mass is a true and proper sacrifice, the same sacrifice as the Cross offered in an unbloody manner.',
                        es: 'La Misa es un sacrificio verdadero y propio, el mismo sacrificio de la Cruz ofrecido de manera incruenta.' },
-          scripture: { slug: 'malachias', chapter: 1, verse: 11, ref: 'Malachias 1:11' } },
+          scripture: { slug: 'malachie', chapter: 1, verse: 11, ref: 'Malachi 1:11' } },
         { id: 'confession', weight: 'dogma', when: '1551', where: 'Council of Trent',
           title: { en: 'Confession', es: 'La confesión' },
           ref: { en: '1551', es: '1551' },
