@@ -106,6 +106,8 @@ export const DOCTRINE_TOPIC = {
       kind: { en: 'The Holy Spirit', es: 'El Espíritu Santo' },
       items: [
         { id: 'spirit-god', weight: 'dogma', when: '381', where: 'First Council of Constantinople',
+          img: '/doctrine/spirit.jpg',
+          caption: 'The Baptism of Christ — Nicolas Poussin, 1641-42',
           title: { en: 'The Spirit is God', es: 'El Espíritu es Dios' },
           ref: { en: '381', es: '381' },
           statement: { en: 'The Holy Spirit is Lord and giver of life, adored and glorified with the Father and the Son.',
