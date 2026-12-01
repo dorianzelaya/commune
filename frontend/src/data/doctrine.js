@@ -184,6 +184,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'María fue preservada del pecado original desde el primer instante de su concepción, por los méritos de Cristo.' },
           scripture: { slug: 'luke', chapter: 1, verse: 28, ref: 'Luke 1:28' } },
         { id: 'assumption', weight: 'dogma', when: '1950', where: 'Pius XII',
+          img: '/doctrine/assumption.jpg',
+          caption: 'The Assumption of the Virgin — Bernardo Daddi, 14th century',
           title: { en: 'The Assumption', es: 'La Asunción' },
           ref: { en: '1950', es: '1950' },
           statement: { en: 'Mary was taken body and soul into heaven at the end of her earthly life.',
