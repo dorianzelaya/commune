@@ -143,6 +143,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'El papa queda preservado del error solo cuando, como pastor de todos los cristianos, define una doctrina de fe o costumbres para toda la Iglesia. Se ha usado así dos veces.' },
           scripture: { slug: 'luke', chapter: 22, verse: 32, ref: 'Luke 22:32' } },
         { id: 'four-marks', weight: 'dogma', when: '381', where: 'the Creed',
+          img: '/doctrine/church.jpg',
+          caption: 'Disputation of the Holy Sacrament — Raphael, 1509-10, Stanza della Segnatura',
           title: { en: 'One, holy, catholic, apostolic', es: 'Una, santa, católica, apostólica' },
           ref: { en: '381', es: '381' },
           statement: { en: 'The Church has four marks by which she is known, professed in the Creed since Constantinople.',
