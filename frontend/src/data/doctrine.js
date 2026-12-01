@@ -135,6 +135,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Cristo hizo de Pedro la piedra de su Iglesia y le dio las llaves; los obispos de Roma suceden en ese oficio.' },
           scripture: { slug: 'matthew', chapter: 16, verse: 18, ref: 'Matthew 16:18' } },
         { id: 'infallibility', weight: 'dogma', when: '1870', where: 'First Vatican Council',
+          img: '/doctrine/infallibility.jpg',
+          caption: 'The Oecumenical Council of the Vatican, 1869 — lithograph, Library of Congress',
           title: { en: 'Papal infallibility', es: 'La infalibilidad papal' },
           ref: { en: '1870', es: '1870' },
           statement: { en: 'The pope is preserved from error only when, as pastor of all Christians, he defines a doctrine of faith or morals for the whole Church. It has been used in this form twice.',
