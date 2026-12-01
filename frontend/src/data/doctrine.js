@@ -176,6 +176,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'María fue virgen antes, en y después del parto de Cristo.' },
           scripture: { slug: 'luke', chapter: 1, verse: 34, ref: 'Luke 1:34' } },
         { id: 'immaculate-conception', weight: 'dogma', when: '1854', where: 'Pius IX',
+          img: '/doctrine/immaculate.jpg',
+          caption: 'Glorification of the Immaculate Conception — Francisco Antonio Vallejo, 18th century',
           title: { en: 'The Immaculate Conception', es: 'La Inmaculada Concepción' },
           ref: { en: '1854', es: '1854' },
           statement: { en: 'Mary was preserved from original sin from the first moment of her conception, by the merits of Christ.',
