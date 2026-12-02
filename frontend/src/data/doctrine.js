@@ -13,7 +13,7 @@
 export const DOCTRINE_TOPIC = {
   id: 'doctrine',
   kind: 'parables',
-  group: 'topics',
+  group: 'history',
   searchable: true,
   title: { en: 'Dogmas of the Catholic Church', es: 'Dogmas de la Iglesia católica' },
   accordion: true,

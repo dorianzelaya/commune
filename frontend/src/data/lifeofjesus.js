@@ -9,7 +9,7 @@
 // dressing a guess up as a fact.
 export const LIFE_TOPIC = {
   id: 'life-of-jesus',
-  group: 'history',
+  group: 'topics',
   kind: 'timeline',
   title: { en: 'The life of Jesus', es: 'La vida de Jesús' },
   blurb: { en: 'Major events in the life of Christ', es: 'Acontecimientos principales de la vida de Cristo' },
