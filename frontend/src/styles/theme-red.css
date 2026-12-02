@@ -1516,3 +1516,27 @@ button {
 .timeline-figure .timeline-caption {
   text-align: center;
 }
+
+/* ============================================================
+   Figure centring. A tall painting is narrower than the card, and the
+   figure shrinks to it, so both the picture and its caption sat against
+   the left rail. Centred three ways because the figure is a block in
+   some entries and a flex item in others.
+   ============================================================ */
+
+.timeline-figure {
+  margin-left: auto;
+  margin-right: auto;
+  align-self: center;
+  text-align: center;
+}
+
+.timeline-figure .timeline-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.timeline-figure .timeline-caption {
+  text-align: center;
+}
