@@ -15,9 +15,9 @@ export const DOCTRINE_TOPIC = {
   kind: 'parables',
   group: 'topics',
   searchable: true,
-  title: { en: 'Doctrine and dogma', es: 'Doctrina y dogma' },
+  title: { en: 'Dogmas of the Catholic Church', es: 'Dogmas de la Iglesia católica' },
   accordion: true,
-  blurb: { en: 'The beliefs and teachings of the Church',
+  blurb: { en: 'Truths revealed by God and definitively taught by the Church', es: 'Verdades reveladas por Dios y enseñadas definitivamente por la Iglesia' },
            es: 'Las creencias y enseñanzas de la Iglesia' },
   parables: [
     {

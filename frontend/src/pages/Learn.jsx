@@ -158,9 +158,14 @@ function Learn() {
             </div>
           </div>
           {d.scripture ? (
-            <button type="button" className="parable-row" onClick={openScripture}>
-              <span className="parable-name">{L('In scripture', 'En la Escritura')}</span>
-              <span className="parable-ref">{d.scripture.ref}</span>
+            <button type="button" className="doctrine-scripture" onClick={openScripture}>
+              <span className="doctrine-scripture-text">
+                <span className="doctrine-scripture-label">{L('Read the passage', 'Leer el pasaje')}</span>
+                <span className="doctrine-scripture-ref">{d.scripture.ref}</span>
+              </span>
+              <svg className="doctrine-scripture-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
             </button>
           ) : null}
         </div>

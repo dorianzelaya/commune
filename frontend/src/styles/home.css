@@ -726,3 +726,48 @@
   max-height: 340px;
   object-fit: contain;
 }
+
+.doctrine-scripture {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: rgba(212, 175, 55, 0.10);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  border-radius: 14px;
+  text-align: left;
+  transition: background 0.15s ease;
+}
+
+.doctrine-scripture:active {
+  background: rgba(212, 175, 55, 0.20);
+}
+
+.doctrine-scripture-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.doctrine-scripture-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.doctrine-scripture-ref {
+  font-size: 17px;
+  color: #fff;
+}
+
+.doctrine-scripture-chevron {
+  flex: none;
+  color: var(--gold);
+  opacity: 0.85;
+}
