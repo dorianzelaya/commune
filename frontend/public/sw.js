@@ -42,7 +42,7 @@
 // correctness no longer depends on remembering to bump the version below.
 // It only controls when old caches are discarded.
 
-const CACHE_NAME = 'catholic-companion-v20'
+const CACHE_NAME = 'catholic-companion-v21'
 
 // The shell. Enough to render offline; hashed assets join the cache as
 // they are requested, which happens on the first online load.
@@ -138,7 +138,8 @@ self.addEventListener('fetch', event => {
   {
     const url = new URL(event.request.url)
     if (url.origin === self.location.origin &&
-        (url.pathname.startsWith('/timeline/') || url.pathname.startsWith('/popes/') ||
+        (url.pathname.startsWith('/life/') ||
+         url.pathname.startsWith('/timeline/') || url.pathname.startsWith('/popes/') ||
          url.pathname.startsWith('/doctrine/'))) {
       event.respondWith(
         caches.match(event.request).then(hit => hit || fetch(event.request).then(res => {
