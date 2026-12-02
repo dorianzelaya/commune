@@ -211,14 +211,27 @@ function Bible() {
     return () => window.removeEventListener('bible:reset', reset)
   }, [])
 
-  // A book now opens inside the list, so returning from the reader lands
-  // on the list rather than on a chapter page. Without this it would land
-  // at the top of 46 books with no sign of where you had been.
+  // Returning from the reader lands on the list rather than on a chapter
+  // page, so the book you were in is scrolled back into view. Opening one
+  // by tapping it does not scroll at all: the row is already under your
+  // thumb, and moving it only hid the book's name under the header.
+  const prevChapter = useRef(chapter)
   useEffect(() => {
-    if (!book || chapter !== null) return
+    const cameFromReader = prevChapter.current !== null
+    prevChapter.current = chapter
+    if (!book || chapter !== null || !cameFromReader) return
     const el = document.querySelector(`[data-book="${book.slug}"]`)
-    if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'smooth' }))
+    if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'center' }))
   }, [book, chapter])
+
+  // Leaving the tab closes an open book. A book you were actually reading
+  // still comes back, because that is restored from the chapter, not from
+  // the open row.
+  useEffect(() => () => {
+    try {
+      if (!localStorage.getItem('bible_chapter')) localStorage.removeItem('bible_book')
+    } catch {}
+  }, [])
 
   useEffect(() => {
     if (book && chapter) {
