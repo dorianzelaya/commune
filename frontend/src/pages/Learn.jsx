@@ -120,12 +120,19 @@ function Learn() {
     }[d.weight] || d.weight
     function openScripture() {
       if (!d.scripture) return
+      // The reference carries the range, so "Philippians 2:6-7" lights up
+      // both verses instead of landing on 6 alone.
+      const m = /(\d+):(\d+)(?:-(\d+))?/.exec(d.scripture.ref) || []
+      const ch = m[1] ? parseInt(m[1], 10) : d.scripture.chapter
+      const start = m[2] ? parseInt(m[2], 10) : d.scripture.verse
+      const end = m[3] ? parseInt(m[3], 10) : start
       navigate('/bible', {
         state: {
           preview: {
             slug: d.scripture.slug,
-            chapter: d.scripture.chapter,
-            verse: d.scripture.verse,
+            chapter: ch,
+            verse: start,
+            verseEnd: end,
             land: true,
             testament: testamentFor(d.scripture.slug),
           },
