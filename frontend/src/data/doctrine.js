@@ -268,6 +268,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Los bienaventurados ven a Dios cara a cara, y esa visión es su felicidad.' },
           scripture: { slug: '1-corinthians', chapter: 13, verse: 12, ref: '1 Corinthians 13:12' } },
         { id: 'hell', weight: 'dogma', when: '1215', where: 'Fourth Lateran Council',
+          img: '/doctrine/hell-bosch.jpg',
+          caption: 'Hell — follower of Hieronymus Bosch, 16th century',
           title: { en: 'Hell', es: 'El infierno' },
           ref: { en: '1215', es: '1215' },
           statement: { en: 'Those who die in mortal sin are separated from God for ever, by their own final choice.',
