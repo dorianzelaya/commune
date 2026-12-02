@@ -151,6 +151,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'La Iglesia tiene cuatro notas por las que se la reconoce, profesadas en el Credo desde Constantinopla.' },
           scripture: { slug: 'ephesians', chapter: 4, verse: 4, ref: 'Ephesians 4:4-6' } },
         { id: 'apostolic-succession', weight: 'dogma', when: '1563', where: 'Council of Trent',
+          img: '/doctrine/succession-poussin.jpg',
+          caption: 'The Sacrament of Ordination — Nicolas Poussin, c. 1638',
           title: { en: 'Apostolic succession', es: 'La sucesión apostólica' },
           ref: { en: '1563', es: '1563' },
           statement: { en: 'Bishops succeed the apostles by ordination in an unbroken line, and that line is what makes their orders valid.',
