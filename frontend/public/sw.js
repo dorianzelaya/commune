@@ -42,7 +42,7 @@
 // correctness no longer depends on remembering to bump the version below.
 // It only controls when old caches are discarded.
 
-const CACHE_NAME = 'catholic-companion-v19'
+const CACHE_NAME = 'catholic-companion-v20'
 
 // The shell. Enough to render offline; hashed assets join the cache as
 // they are requested, which happens on the first online load.
