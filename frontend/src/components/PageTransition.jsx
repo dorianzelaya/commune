@@ -1,17 +1,10 @@
-import { motion } from 'framer-motion'
-import { useEffect, useRef } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 
-const variants = {
-  initial: { opacity: 0 },
-  animate: { opacity: 1 },
-  exit: { opacity: 0 }
-}
-
-const transition = {
-  duration: 0.08,
-  ease: 'easeOut'
-}
-
+// Tabs swap instantly. This used to cross-fade through AnimatePresence
+// with mode="wait", which runs the outgoing page's exit animation to
+// completion before the incoming page starts: two 80ms fades with an
+// empty frame of page background in between, which reads as a flicker
+// rather than as a transition. Native tab bars do not animate this.
 function PageTransition({ children }) {
   const ref = useRef(null)
 
@@ -19,7 +12,11 @@ function PageTransition({ children }) {
   // content passes underneath its frosted glass. Header heights differ per
   // page (back button, eyebrow, title, subtitle), so measure rather than
   // hardcode, and publish the value as --header-h for the CSS to pad with.
-  useEffect(() => {
+  //
+  // useLayoutEffect, not useEffect: on a fresh mount the first painted
+  // frame would otherwise have no --header-h and the content would sit
+  // under the header for a frame before jumping down.
+  useLayoutEffect(() => {
     const root = ref.current
     if (!root) return
 
@@ -39,17 +36,12 @@ function PageTransition({ children }) {
   })
 
   return (
-    <motion.div
+    <div
       ref={ref}
-      variants={variants}
-      initial="initial"
-      animate="animate"
-      exit="exit"
-      transition={transition}
       style={{ flex: 1, display: 'flex', flexDirection: 'column', overflow: 'hidden' }}
     >
       {children}
-    </motion.div>
+    </div>
   )
 }
 
