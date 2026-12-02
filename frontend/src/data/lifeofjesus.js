@@ -26,6 +26,7 @@ export const LIFE_TOPIC = {
     {
       year: 2, label: { en: "Luke 2:1-7", es: "Lucas 2:1-7" },
       img: "/life/02-nativity.jpg",
+      imgW: 640, imgH: 488,
       caption: "Birth in Bethlehem — Gebhard Fugel, 1931",
       title: { en: "Jesus Is Born in Bethlehem", es: "Jesús nace en Belén" },
       body: {
@@ -37,6 +38,7 @@ export const LIFE_TOPIC = {
     {
       year: 3, label: { en: "Luke 2:8-20", es: "Lucas 2:8-20" },
       img: "/life/03-shepherds.jpg",
+      imgW: 640, imgH: 494,
       caption: "The Shepherds in the Field — Gebhard Fugel, 1939",
       title: { en: "The Shepherds Visit Jesus", es: "Los pastores visitan a Jesús" },
       body: {
@@ -48,6 +50,7 @@ export const LIFE_TOPIC = {
     {
       year: 4, label: { en: "Luke 2:22-38", es: "Lucas 2:22-38" },
       img: "/life/05-presentation.jpg",
+      imgW: 640, imgH: 851,
       caption: "Simeon and Anna — Gebhard Fugel, 1939",
       title: { en: "The Presentation in the Temple", es: "La Presentación en el Templo" },
       body: {
@@ -59,6 +62,7 @@ export const LIFE_TOPIC = {
     {
       year: 5, label: { en: "Matthew 2:1-12", es: "Mateo 2:1-12" },
       img: "/life/04-magi.jpg",
+      imgW: 640, imgH: 886,
       caption: "The Holy Three Kings — Gebhard Fugel, 1931",
       title: { en: "The Magi Visit Jesus", es: "Los Magos visitan a Jesús" },
       body: {
@@ -79,6 +83,7 @@ export const LIFE_TOPIC = {
     {
       year: 7, label: { en: "Luke 2:41-52", es: "Lucas 2:41-52" },
       img: "/life/06-temple.jpg",
+      imgW: 640, imgH: 855,
       caption: "Jesus at age 12 in the temple — Gebhard Fugel, 1935",
       title: { en: "Jesus Is Found in the Temple", es: "Jesús es hallado en el Templo" },
       body: {
@@ -108,6 +113,7 @@ export const LIFE_TOPIC = {
     {
       year: 10, label: { en: "John 2:1-11", es: "Juan 2:1-11" },
       img: "/life/08-cana.jpg",
+      imgW: 640, imgH: 492,
       caption: "The wedding in Kfar Khaura — Gebhard Fugel, 1931",
       title: { en: "Jesus Turns Water into Wine", es: "Jesús convierte el agua en vino" },
       body: {
@@ -119,6 +125,7 @@ export const LIFE_TOPIC = {
     {
       year: 11, label: { en: "John 3:1-21", es: "Juan 3:1-21" },
       img: "/life/12-nicodemus.jpg",
+      imgW: 640, imgH: 489,
       caption: "Jesus and Nicodemus — Gebhard Fugel, 1937",
       title: { en: "Jesus Teaches Nicodemus About Being Born Again", es: "Jesús enseña a Nicodemo sobre nacer de nuevo" },
       body: {
@@ -130,6 +137,7 @@ export const LIFE_TOPIC = {
     {
       year: 12, label: { en: "Luke 4:16-30", es: "Lucas 4:16-30" },
       img: "/life/10-nazareth.jpg",
+      imgW: 640, imgH: 890,
       caption: "Jesus preaches in the synagogue — Gebhard Fugel, 1931",
       title: { en: "Jesus Is Rejected in Nazareth", es: "Jesús es rechazado en Nazaret" },
       body: {
@@ -141,6 +149,7 @@ export const LIFE_TOPIC = {
     {
       year: 13, label: { en: "Luke 5:1-11", es: "Lucas 5:1-11" },
       img: "/life/09-call.jpg",
+      imgW: 640, imgH: 488,
       caption: "Peter’s Fishing — Gebhard Fugel, 1931",
       title: { en: "The miraculous catch of fish", es: "La pesca milagrosa" },
       body: {
@@ -152,6 +161,7 @@ export const LIFE_TOPIC = {
     {
       year: 14, label: { en: "Matthew 5:1-12", es: "Mateo 5:1-12" },
       img: "/life/11-sermon.jpg",
+      imgW: 640, imgH: 848,
       caption: "The Sermon on the Mount — Gebhard Fugel, 1932",
       title: { en: "The Sermon on the Mount", es: "El Sermón de la Montaña" },
       body: {
@@ -163,6 +173,7 @@ export const LIFE_TOPIC = {
     {
       year: 15, label: { en: "Mark 4:35-41", es: "Marcos 4:35-41" },
       img: "/life/13-storm.jpg",
+      imgW: 640, imgH: 485,
       caption: "The storm on the lake — Gebhard Fugel, 1932",
       title: { en: "Jesus Calms the Storm", es: "Jesús calma la tempestad" },
       body: {
@@ -174,6 +185,7 @@ export const LIFE_TOPIC = {
     {
       year: 16, label: { en: "John 5:1-9", es: "Juan 5:1-9" },
       img: "/life/15-cripple.jpg",
+      imgW: 640, imgH: 489,
       caption: "Jesus heals the crippled man — Gebhard Fugel, 1932",
       title: { en: "Jesus Heals a Man at the Pool of Bethesda", es: "Jesús cura a un hombre en la piscina de Betesda" },
       body: {
@@ -185,6 +197,7 @@ export const LIFE_TOPIC = {
     {
       year: 17, label: { en: "Luke 7:11-17", es: "Lucas 7:11-17" },
       img: "/life/16-nain.jpg",
+      imgW: 640, imgH: 492,
       caption: "The widow’s son in Nain — Gebhard Fugel, 1932",
       title: { en: "Jesus Raises a Widow’s Son from the Dead", es: "Jesús resucita al hijo de una viuda" },
       body: {
@@ -196,6 +209,7 @@ export const LIFE_TOPIC = {
     {
       year: 18, label: { en: "John 6:1-15", es: "Juan 6:1-15" },
       img: "/life/17-feeding.jpg",
+      imgW: 640, imgH: 637,
       caption: "The feeding of the 5000 — Gebhard Fugel, 1911",
       title: { en: "The feeding of the five thousand", es: "La multiplicación de los panes" },
       body: {
@@ -207,6 +221,7 @@ export const LIFE_TOPIC = {
     {
       year: 19, label: { en: "Matthew 14:22-33", es: "Mateo 14:22-33" },
       img: "/life/18-water.jpg",
+      imgW: 640, imgH: 491,
       caption: "Jesus walks on the lake — Gebhard Fugel, 1931",
       title: { en: "Jesus Walks on Water", es: "Jesús camina sobre el agua" },
       body: {
@@ -218,6 +233,7 @@ export const LIFE_TOPIC = {
     {
       year: 20, label: { en: "Mark 7:31-37", es: "Marcos 7:31-37" },
       img: "/life/14-ephphatha.jpg",
+      imgW: 640, imgH: 846,
       caption: "Effata — Gebhard Fugel, 1932",
       title: { en: "Jesus Heals a Deaf Man", es: "Jesús cura a un sordo" },
       body: {
@@ -247,6 +263,7 @@ export const LIFE_TOPIC = {
     {
       year: 23, label: { en: "Mark 10:13-16", es: "Marcos 10:13-16" },
       img: "/life/21-children.jpg",
+      imgW: 640, imgH: 488,
       caption: "Unless you become like children. — Gebhard Fugel, 1932",
       title: { en: "Jesus Blesses the Children", es: "Jesús bendice a los niños" },
       body: {
@@ -258,6 +275,7 @@ export const LIFE_TOPIC = {
     {
       year: 24, label: { en: "John 11:1-53", es: "Juan 11:1-53" },
       img: "/life/20-lazarus.jpg",
+      imgW: 640, imgH: 507,
       caption: "The resurrection of Lazarus — Gebhard Fugel, 1911",
       title: { en: "Jesus Raises Lazarus from the Dead", es: "Jesús resucita a Lázaro" },
       body: {
@@ -269,6 +287,7 @@ export const LIFE_TOPIC = {
     {
       year: 25, label: { en: "Matthew 21:1-11", es: "Mateo 21:1-11" },
       img: "/life/22-entry-palms.jpg",
+      imgW: 640, imgH: 490,
       caption: "The Entry into Jerusalem — Gebhard Fugel, 1933",
       title: { en: "The entry into Jerusalem", es: "La entrada en Jerusalén" },
       body: {
@@ -280,6 +299,7 @@ export const LIFE_TOPIC = {
     {
       year: 26, label: { en: "Luke 22:14-20", es: "Lucas 22:14-20" },
       img: "/life/23-supper-lords.jpg",
+      imgW: 640, imgH: 489,
       caption: "The Lord’s Supper — Gebhard Fugel, 1937",
       title: { en: "The Last Supper", es: "La Última Cena" },
       body: {
@@ -291,6 +311,7 @@ export const LIFE_TOPIC = {
     {
       year: 27, label: { en: "Matthew 26:36-46", es: "Mateo 26:36-46" },
       img: "/life/24-gethsemane-prayer.jpg",
+      imgW: 640, imgH: 851,
       caption: "Not my will, but yours be done. — Gebhard Fugel, 1938",
       title: { en: "The agony in the garden", es: "La agonía en el huerto" },
       body: {
@@ -311,6 +332,7 @@ export const LIFE_TOPIC = {
     {
       year: 29, label: { en: "Matthew 26:57-68", es: "Mateo 26:57-68" },
       img: "/life/25-trial.jpg",
+      imgW: 640, imgH: 489,
       caption: "Jesus is questioned by the high priest — Gebhard Fugel, 1933",
       title: { en: "Jesus Is Questioned by the High Priest", es: "Jesús es interrogado por el sumo sacerdote" },
       body: {
@@ -322,6 +344,7 @@ export const LIFE_TOPIC = {
     {
       year: 30, label: { en: "Matthew 27:11-26", es: "Mateo 27:11-26" },
       img: "/life/26-pilate.jpg",
+      imgW: 640, imgH: 375,
       caption: "The Way of the Cross, first station — Gebhard Fugel",
       title: { en: "Pilate Condemns Jesus to Death", es: "Pilato condena a muerte a Jesús" },
       body: {
@@ -333,6 +356,7 @@ export const LIFE_TOPIC = {
     {
       year: 31, label: { en: "Matthew 27:27-31", es: "Mateo 27:27-31" },
       img: "/life/27-scourged.jpg",
+      imgW: 640, imgH: 709,
       caption: "Jesus mocked — Gebhard Fugel, 1911",
       title: { en: "Scourged and crowned with thorns", es: "Azotado y coronado de espinas" },
       body: {
@@ -344,6 +368,7 @@ export const LIFE_TOPIC = {
     {
       year: 32, label: { en: "Luke 23:26-32", es: "Lucas 23:26-32" },
       img: "/life/28-cross.jpg",
+      imgW: 640, imgH: 366,
       caption: "The Way of the Cross — Gebhard Fugel",
       title: { en: "He carries his cross", es: "Carga con su cruz" },
       body: {
@@ -355,6 +380,7 @@ export const LIFE_TOPIC = {
     {
       year: 33, label: { en: "John 19:17-30", es: "Juan 19:17-30" },
       img: "/life/29-crucifixion-station12.jpg",
+      imgW: 640, imgH: 366,
       caption: "The Way of the Cross, twelfth station \u2014 Gebhard Fugel",
       title: { en: "Jesus Is Crucified", es: "Jesús es crucificado" },
       body: {
@@ -375,6 +401,7 @@ export const LIFE_TOPIC = {
     {
       year: 35, label: { en: "Matthew 28:1-10", es: "Mateo 28:1-10" },
       img: "/life/30-resurrection.jpg",
+      imgW: 640, imgH: 804,
       caption: "The Resurrection — Gebhard Fugel, 1911",
       title: { en: "Jesus Rises from the Dead", es: "Jesús resucita de entre los muertos" },
       body: {
@@ -386,6 +413,7 @@ export const LIFE_TOPIC = {
     {
       year: 36, label: { en: "John 20:11-18", es: "Juan 20:11-18" },
       img: "/life/31-magdalene.jpg",
+      imgW: 640, imgH: 894,
       caption: "The Risen Jesus and Mary — Gebhard Fugel, 1931",
       title: { en: "Mary Magdalene at the tomb", es: "María Magdalena en el sepulcro" },
       body: {
@@ -397,6 +425,7 @@ export const LIFE_TOPIC = {
     {
       year: 37, label: { en: "Luke 24:13-35", es: "Lucas 24:13-35" },
       img: "/life/32-emmaus.jpg",
+      imgW: 640, imgH: 639,
       caption: "The journey to Emmaus — Gebhard Fugel, 1911",
       title: { en: "The road to Emmaus", es: "El camino de Emaús" },
       body: {
@@ -408,6 +437,7 @@ export const LIFE_TOPIC = {
     {
       year: 38, label: { en: "John 20:24-29", es: "Juan 20:24-29" },
       img: "/life/33-thomas.jpg",
+      imgW: 640, imgH: 487,
       caption: "Doubting Thomas — Gebhard Fugel, 1932",
       title: { en: "Jesus Appears to Thomas", es: "Jesús se aparece a Tomás" },
       body: {
@@ -428,6 +458,7 @@ export const LIFE_TOPIC = {
     {
       year: 40, label: { en: "Acts 1:6-11", es: "Hechos 1:6-11" },
       img: "/life/34-ascension.jpg",
+      imgW: 640, imgH: 973,
       caption: "Ascension — Gebhard Fugel, 1911",
       title: { en: "The Ascension", es: "La Ascensión" },
       body: {

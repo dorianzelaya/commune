@@ -31,6 +31,7 @@ const TOPICS = [
       {
         year: -4, label: 'c. 4 BC',
         img: '/timeline/bc0004-nativity.jpg',
+        imgW: 960, imgH: 649,
         caption: 'The Adoration of the Shepherds — Matthias Stom, c. 1650',
         title: { en: 'The birth of Christ', es: 'El nacimiento de Cristo' },
         body: {
@@ -41,6 +42,7 @@ const TOPICS = [
       {
         year: 29, label: 'c. 29–30',
         img: '/timeline/0029-keys.jpg',
+        imgW: 1280, imgH: 793,
         caption: 'The Delivery of the Keys — Pietro Perugino, 1481–1482',
         title: { en: 'Peter receives the keys', es: 'Pedro recibe las llaves' },
         body: {
@@ -51,6 +53,7 @@ const TOPICS = [
       {
         year: 30, label: 'c. 30–33',
         img: '/timeline/0030-crucifixion.jpg',
+        imgW: 960, imgH: 686,
         caption: 'The Crucifixion — Andrea Mantegna, 1457–1459',
         title: { en: 'The Passion and the Resurrection', es: 'La Pasión y la Resurrección' },
         body: {
@@ -61,6 +64,7 @@ const TOPICS = [
       {
         year: 33, label: 'c. 33',
         img: '/timeline/0033-pentecost.jpg',
+        imgW: 960, imgH: 565,
         caption: 'Pentecost — Jean II Restout, 1732',
         title: { en: 'Pentecost', es: 'Pentecostés' },
         body: {
@@ -71,6 +75,7 @@ const TOPICS = [
       {
         year: 49, label: 'c. 49',
         img: '/timeline/0049-jerusalem.jpg',
+        imgW: 960, imgH: 632,
         caption: 'Saint Peter Preaching in the Presence of Saint Mark — Fra Angelico, c. 1433',
         title: { en: 'The Council of Jerusalem', es: 'El Concilio de Jerusalén' },
         body: {
@@ -81,6 +86,7 @@ const TOPICS = [
       {
         year: 65, label: 'c. 64–67',
         img: '/timeline/0064-peter-paul.jpg',
+        imgW: 960, imgH: 1118,
         caption: 'The Martyrdom of Saint Peter — Leonello Spada, first half of the 17th century',
         title: { en: 'Peter and Paul die in Rome', es: 'Pedro y Pablo mueren en Roma' },
         body: {
@@ -91,6 +97,7 @@ const TOPICS = [
       {
         year: 313, label: '313',
         img: '/timeline/0313-edict.jpg',
+        imgW: 960, imgH: 791,
         caption: 'The Conversion of Constantine — Peter Paul Rubens, c. 1622',
         title: { en: 'The Edict of Milan', es: 'El Edicto de Milán' },
         body: {
@@ -101,6 +108,7 @@ const TOPICS = [
       {
         year: 325, label: '325',
         img: '/timeline/0325-nicaea.jpg',
+        imgW: 960, imgH: 640,
         caption: 'The First Council of Nicaea — Cesare Nebbia and Giovanni Guerra, late 16th century',
         title: { en: 'The First Council of Nicaea', es: 'El Primer Concilio de Nicea' },
         body: {
@@ -111,6 +119,7 @@ const TOPICS = [
       {
         year: 380, label: '380',
         img: '/timeline/0380-thessalonica.jpg',
+        imgW: 960, imgH: 409,
         caption: 'The Triumph of Christianity — Tommaso Laureti, 1585',
         title: { en: 'The Edict of Thessalonica', es: 'El Edicto de Tesalónica' },
         body: {
@@ -121,6 +130,7 @@ const TOPICS = [
       {
         year: 381, label: '381',
         img: '/timeline/0381-constantinople.jpg',
+        imgW: 960, imgH: 744,
         caption: 'The First Council of Constantinople — fresco, Stavropoleos Church, Bucharest',
         title: { en: 'The First Council of Constantinople', es: 'El Primer Concilio de Constantinopla' },
         body: {
@@ -131,6 +141,7 @@ const TOPICS = [
       {
         year: 431, label: '431',
         img: '/timeline/0431-ephesus.jpg',
+        imgW: 960, imgH: 638,
         caption: 'The Coronation of the Virgin — Jacopo Torriti, apse of Santa Maria Maggiore, 1296',
         title: { en: 'The Council of Ephesus', es: 'El Concilio de Éfeso' },
         body: {
@@ -141,6 +152,7 @@ const TOPICS = [
       {
         year: 451, label: '451',
         img: '/timeline/0451-chalcedon.jpg',
+        imgW: 960, imgH: 852,
         caption: 'The Fourth Ecumenical Council of Chalcedon — Vasily Surikov, 1876',
         title: { en: 'The Council of Chalcedon', es: 'El Concilio de Calcedonia' },
         body: {
@@ -151,6 +163,7 @@ const TOPICS = [
       {
         year: 590, label: '590',
         img: '/timeline/0590-gregory.jpg',
+        imgW: 960, imgH: 720,
         caption: 'Saint Gregory the Great — Francisco de Goya, c. 1797',
         title: { en: 'Gregory the Great', es: 'Gregorio Magno' },
         body: {
@@ -161,6 +174,7 @@ const TOPICS = [
       {
         year: 787, label: '787',
         img: '/timeline/0787-nicaea2.jpg',
+        imgW: 960, imgH: 669,
         caption: 'The Second Council of Nicaea — Menologion of Basil II, c. 985',
         title: { en: 'The Second Council of Nicaea', es: 'El Segundo Concilio de Nicea' },
         body: {
@@ -171,6 +185,7 @@ const TOPICS = [
       {
         year: 1054, label: '1054',
         img: '/timeline/1054-schism.jpg',
+        imgW: 1280, imgH: 1038,
         caption: 'The Entry of the Crusaders into Constantinople — Eugène Delacroix, 1840',
         title: { en: 'Rome and Constantinople divide', es: 'Roma y Constantinopla se separan' },
         body: {
@@ -181,6 +196,7 @@ const TOPICS = [
       {
         year: 1215, label: '1215',
         img: '/timeline/1215-lateran.jpg',
+        imgW: 450, imgH: 322,
         caption: 'The Fourth Lateran Council — attributed to Cesare Nebbia, late 16th century',
         title: { en: 'The Fourth Lateran Council', es: 'El Cuarto Concilio de Letrán' },
         body: {
@@ -191,6 +207,7 @@ const TOPICS = [
       {
         year: 1265, label: '1265–1273',
         img: '/timeline/1265-summa.jpg',
+        imgW: 960, imgH: 1008,
         caption: 'The Triumph of Saint Thomas Aquinas — Andrea di Bonaiuto, 1366–1367',
         title: { en: 'Aquinas writes the Summa', es: 'Tomás de Aquino escribe la Suma' },
         body: {
@@ -201,6 +218,7 @@ const TOPICS = [
       {
         year: 1309, label: '1309–1377',
         img: '/timeline/1309-avignon.jpg',
+        imgW: 846, imgH: 640,
         caption: 'The Return of Gregory XI to Rome — Giorgio Vasari, c. 1573',
         title: { en: 'The papacy at Avignon', es: 'El papado en Aviñón' },
         body: {
@@ -211,6 +229,7 @@ const TOPICS = [
       {
         year: 1378, label: '1378–1417',
         img: '/timeline/1378-western-schism.jpg',
+        imgW: 1280, imgH: 800,
         caption: 'Jan Hus at the Council of Constance — Václav Brožík, 1883',
         title: { en: 'The Western Schism', es: 'El Cisma de Occidente' },
         body: {
@@ -221,6 +240,7 @@ const TOPICS = [
       {
         year: 1517, label: '1517',
         img: '/timeline/1517-reformation.jpg',
+        imgW: 960, imgH: 540,
         caption: 'Luther Hammers His 95 Theses to the Door — Ferdinand Pauwels, 1872',
         title: { en: 'The Reformation begins', es: 'Comienza la Reforma' },
         body: {
@@ -231,6 +251,7 @@ const TOPICS = [
       {
         year: 1545, label: '1545–1563',
         img: '/timeline/1545-trent.jpg',
+        imgW: 960, imgH: 696,
         caption: 'The Council of Trent — Noël Robert Cochin, 17th century',
         title: { en: 'The Council of Trent', es: 'El Concilio de Trento' },
         body: {
@@ -241,6 +262,7 @@ const TOPICS = [
       {
         year: 1869, label: '1869–1870',
         img: '/timeline/1869-vatican1.jpg',
+        imgW: 960, imgH: 656,
         caption: 'The First Vatican Council in session — unknown artist, 1870',
         title: { en: 'The First Vatican Council', es: 'El Primer Concilio Vaticano' },
         body: {
@@ -251,6 +273,7 @@ const TOPICS = [
       {
         year: 1950, label: '1950',
         img: '/timeline/1950-assumption.jpg',
+        imgW: 1280, imgH: 777,
         caption: 'The Assumption of the Virgin — Francesco Botticini, c. 1476',
         title: { en: 'The Assumption defined', es: 'La Asunción definida' },
         body: {
@@ -261,6 +284,7 @@ const TOPICS = [
       {
         year: 1962, label: '1962–1965',
         img: '/timeline/1962-vatican2.jpg',
+        imgW: 1280, imgH: 868,
         caption: 'The Second Vatican Council in session — Catholic Press Photo, 1962',
         title: { en: 'The Second Vatican Council', es: 'El Concilio Vaticano II' },
         body: {
@@ -926,6 +950,8 @@ export function getTopics(lang) {
     events: (topic.events || []).map(e => ({
       year: e.year,
       img: e.img || null,
+      imgW: e.imgW || null,
+      imgH: e.imgH || null,
       caption: e.caption || '',
       label: typeof e.label === 'string' ? e.label : pick(e.label),
       title: pick(e.title),

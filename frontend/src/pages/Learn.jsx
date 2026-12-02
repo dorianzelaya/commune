@@ -447,7 +447,7 @@ function Learn() {
                   ) : null}
                   {event.img ? (
                     <figure className="timeline-figure">
-                      <img className="timeline-img" src={event.img} alt="" decoding="async" />
+                      <img className="timeline-img" width={event.imgW || undefined} height={event.imgH || undefined} src={event.img} alt="" decoding="async" />
                       {event.caption ? <figcaption className="timeline-caption">{event.caption}</figcaption> : null}
                     </figure>
                   ) : null}

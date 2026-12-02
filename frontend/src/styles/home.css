@@ -794,3 +794,12 @@
 .timeline-read:active {
   opacity: 0.7;
 }
+
+/* The width and height attributes give each painting an intrinsic size,
+   so the page has its full height before a single image has loaded.
+   Without it the entries were zero-height at first paint, the anchor
+   landed near the top, and the page slid downwards as they arrived. */
+.timeline-img {
+  height: auto;
+  max-width: 100%;
+}
