@@ -50,18 +50,20 @@ function Learn() {
   const scrollMem = useRef((() => {
     const q = new URLSearchParams(location.search)
     const t = q.get('topic')
-    const at = q.get('at')
-    return t && at ? { ['topic:' + t]: { anchor: Number(at) } } : {}
+    const y = q.get('y')
+    return t && y ? { ['topic:' + t]: [Number(y), 0] } : {}
   })())
 
-  // at-anchor: returning from the reader lands on the entry you left
-  // from. Before paint, otherwise the page draws at the top and then
-  // jumps, which reads as a flicker.
+  // Returning from the reader restores the exact offset the page was at,
+  // carried in the url as ?y=. Before paint, otherwise the page draws at
+  // the top and then jumps. An entry index was not enough: you tap Read
+  // the passage from the bottom of an entry, and landing with that entry
+  // centred is not where you were.
   useLayoutEffect(() => {
-    const at = new URLSearchParams(location.search).get('at')
-    if (!at) return
-    const el = document.querySelector('[data-entry="' + at + '"]')
-    if (el) el.scrollIntoView({ block: 'center' })
+    const y = new URLSearchParams(location.search).get('y')
+    if (!y) return
+    const el = document.querySelector('.page-content')
+    if (el) el.scrollTop = Number(y)
   }, [])
   // Fetch the timeline artwork once on arrival so opening the topic does
   // not stutter while each picture is requested.
@@ -442,7 +444,8 @@ function Learn() {
                               land: true,
                               testament: testamentFor(event.scripture.slug),
                             },
-                            returnTo: '/learn?topic=' + topic.id + '&at=' + ei,
+                            returnTo: '/learn?topic=' + topic.id + '&y=' +
+                              Math.round(document.querySelector('.page-content')?.scrollTop || 0),
                           },
                         })
                       }}
