@@ -284,6 +284,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'El purgatorio existe, y las almas que allí están son ayudadas por las oraciones de los vivos y sobre todo por la Misa.' },
           scripture: { slug: '2-machabees', chapter: 12, verse: 46, ref: '2 Machabees 12:46' } },
         { id: 'resurrection-body', weight: 'dogma', when: '1215', where: 'Fourth Lateran Council',
+          img: '/doctrine/resurrection-signorelli.jpg',
+          caption: 'The Resurrection of the Flesh — Luca Signorelli, 1499-1502, Orvieto Cathedral',
           title: { en: 'Resurrection of the body', es: 'La resurrección de la carne' },
           ref: { en: '1215', es: '1215' },
           statement: { en: 'At the end all the dead will rise in their own bodies, the just to glory and the wicked to judgment.',
