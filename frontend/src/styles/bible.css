@@ -631,8 +631,10 @@
 .bible-book-item {
   display: flex;
   flex-direction: column;
-  /* Cleared the overlaid header when the row is scrolled into view. */
-  scroll-margin-top: 108px;
+  /* The header is overlaid on the scrolling content and its height
+     differs per page, so the page publishes it as --header-h. A fixed
+     number here cut the book's name off under the header. */
+  scroll-margin-top: calc(var(--header-h, 120px) + 12px);
 }
 
 .bible-book-item.is-open .bible-book-btn {

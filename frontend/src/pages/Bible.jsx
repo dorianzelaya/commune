@@ -217,11 +217,10 @@ function Bible() {
   // thumb, and moving it only hid the book's name under the header.
   const prevChapter = useRef(chapter)
   useEffect(() => {
-    const cameFromReader = prevChapter.current !== null
     prevChapter.current = chapter
-    if (!book || chapter !== null || !cameFromReader) return
+    if (!book || chapter !== null) return
     const el = document.querySelector(`[data-book="${book.slug}"]`)
-    if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'center' }))
+    if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'smooth' }))
   }, [book, chapter])
 
   // Leaving the tab closes an open book. A book you were actually reading
