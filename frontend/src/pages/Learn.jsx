@@ -31,8 +31,13 @@ function Learn() {
   // The open topic is in the URL so the reader's back link can return
   // here rather than to the index.
   const initialView = (() => {
-    const q = new URLSearchParams(location.search).get('topic')
-    return q ? 'topic:' + q : null
+    const q = new URLSearchParams(location.search)
+    // ?doc= reopens one teaching, so the reader's back button returns to
+    // the dogma you were reading and not to the list it sits in.
+    const doc = q.get('doc')
+    if (doc) return 'doc:' + doc
+    const t = q.get('topic')
+    return t ? 'topic:' + t : null
   })()
   const [view, setView] = useState(initialView)
   // Coming back from a pope should land where you left, not at the top.
@@ -120,7 +125,12 @@ function Learn() {
     ? topics.find(x => x.id === view.slice(6))
     : null
 
+  // A new view starts at the top, unless something already knows where
+  // this one belongs: an in-page return, or ?at= coming back from the
+  // reader. Resetting those to zero first is what made the page flash at
+  // the top and then slide down to the saved position.
   useEffect(() => {
+    if (scrollMem.current[view]) return
     const el = document.querySelector('.page-content')
     if (el) el.scrollTop = 0
   }, [view])
@@ -134,11 +144,6 @@ function Learn() {
     const d = all.find(x => x.id === id)
     const L = (en, es) => (lang === 'es' ? es : en)
     if (!d) return null
-    const weightLabel = {
-      dogma: L('Dogma', 'Dogma'),
-      doctrine: L('Doctrine', 'Doctrina'),
-      belief: L('Belief', 'Creencia'),
-    }[d.weight] || d.weight
     function openScripture() {
       if (!d.scripture) return
       // The reference carries the range, so "Philippians 2:6-7" lights up
@@ -157,7 +162,7 @@ function Learn() {
             land: true,
             testament: testamentFor(d.scripture.slug),
           },
-          returnTo: '/learn?topic=doctrine',
+          returnTo: '/learn?topic=doctrine&doc=' + d.id,
         },
       })
     }
@@ -175,14 +180,13 @@ function Learn() {
               {d.caption ? <figcaption className="timeline-caption">{d.caption}</figcaption> : null}
             </figure>
           ) : null}
-          <p className={`doctrine-weight ${d.weight}`}>{weightLabel}</p>
           <p className="doctrine-statement">{d.statement}</p>
           <div className="pope-card">
             <div className="pope-field">
-              <span>{L('Defined', 'Definido')}</span><strong>{d.when}</strong>
+              <span>{L('Defined in', 'Definido en')}</span><strong>{d.when}</strong>
             </div>
             <div className="pope-field">
-              <span>{L('By', 'Por')}</span><strong>{d.where}</strong>
+              <span>{L('Defined by', 'Definido por')}</span><strong>{d.where}</strong>
             </div>
           </div>
           {d.scripture ? (
