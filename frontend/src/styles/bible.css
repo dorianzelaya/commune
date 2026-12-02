@@ -652,3 +652,10 @@
      is also scrolling to the row made the open read as a flicker: the
      grid appeared, shifted, and the page moved under it at once. */
 }
+
+/* A landed verse scrolls to a fixed offset under the header. When the
+   verse opens a section, its heading sits above it and was going under
+   the header, so the passage arrived with its title cut off. */
+.bible-verse.has-heading {
+  scroll-margin-top: 208px;
+}

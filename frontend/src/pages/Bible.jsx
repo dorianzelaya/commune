@@ -587,7 +587,7 @@ function Bible() {
                         {heading && <p className="bible-section-heading">{heading}</p>}
                         <div
                           data-verse={v.verse}
-                          className={`bible-verse ${isSelected ? 'selected' : ''} ${selStart ? 'selected-start' : ''} ${selEnd ? 'selected-end' : ''} ${saved ? 'saved' : ''} ${inLanded ? 'landed' : ''} ${bandStart ? 'landed-start' : ''} ${bandEnd ? 'landed-end' : ''}`}
+                          className={`bible-verse ${isSelected ? 'selected' : ''} ${selStart ? 'selected-start' : ''} ${selEnd ? 'selected-end' : ''} ${saved ? 'saved' : ''} ${inLanded ? 'landed' : ''} ${bandStart ? 'landed-start' : ''} ${bandEnd ? 'landed-end' : ''} ${heading ? 'has-heading' : ''}`}
                           onClick={() => handleVerseTap(v.verse)}
                         >
                           <span className="bible-verse-num">{v.verse}</span>

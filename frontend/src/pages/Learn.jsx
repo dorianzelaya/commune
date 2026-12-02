@@ -48,6 +48,16 @@ function Learn() {
     const at = q.get('at')
     return t && at ? { ['topic:' + t]: { anchor: Number(at) } } : {}
   })())
+
+  // at-anchor: returning from the reader lands on the entry you left
+  // from. Before paint, otherwise the page draws at the top and then
+  // jumps, which reads as a flicker.
+  useLayoutEffect(() => {
+    const at = new URLSearchParams(location.search).get('at')
+    if (!at) return
+    const el = document.querySelector('[data-entry="' + at + '"]')
+    if (el) el.scrollIntoView({ block: 'center' })
+  }, [])
   // Fetch the timeline artwork once on arrival so opening the topic does
   // not stutter while each picture is requested.
   const warmImages = useRef(false)
@@ -467,7 +477,7 @@ function Learn() {
       </div>
       <div className="page-content">
         <Section label={t('learn.topics')}>
-          {topics.filter(x => x.group === 'topics').map(x => (
+          {ordered(topics, 'topics', ['life-of-jesus', 'parables', 'teachings', 'miracles']).map(x => (
             <Row
               key={x.id}
               name={x.title}
@@ -478,7 +488,7 @@ function Learn() {
         </Section>
 
         <Section label={t('learn.history')}>
-          {topics.filter(x => x.group === 'history').map(x => (
+          {ordered(topics, 'history', ['doctrine', 'timeline', 'popes']).map(x => (
             <Row
               key={x.id}
               name={x.title}
@@ -507,6 +517,15 @@ function Learn() {
       </div>
     </div>
   )
+}
+
+// Section order is declared here rather than inherited from the order of
+// the data file, so moving a topic between sections does not depend on
+// where its object happens to sit in the array. Anything unlisted keeps
+// its existing place, after the listed ones.
+function ordered(topics, group, first) {
+  const rank = id => (first.indexOf(id) === -1 ? first.length : first.indexOf(id))
+  return topics.filter(x => x.group === group).sort((a, b) => rank(a.id) - rank(b.id))
 }
 
 function Section({ label, children }) {
