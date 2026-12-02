@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useLayoutEffect} from 'react'
 import { useLang } from '../i18n/LanguageContext'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -215,12 +215,26 @@ function Bible() {
   // page, so the book you were in is scrolled back into view. Opening one
   // by tapping it does not scroll at all: the row is already under your
   // thumb, and moving it only hid the book's name under the header.
+  // Two different arrivals at the same row. Tapping a book is a gesture,
+  // so the list glides to it. Coming back from the reader is not: the
+  // list should already be at the book you were reading, so that one is
+  // instant and runs in a layout effect, before the frame is painted.
+  // The second pass covers --header-h being republished by the page
+  // wrapper after this runs, which would otherwise leave the row a few
+  // pixels under the header.
   const prevChapter = useRef(chapter)
-  useEffect(() => {
+  useLayoutEffect(() => {
+    const cameFromReader = prevChapter.current !== null
     prevChapter.current = chapter
     if (!book || chapter !== null) return
     const el = document.querySelector(`[data-book="${book.slug}"]`)
-    if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'smooth' }))
+    if (!el) return
+    if (cameFromReader) {
+      el.scrollIntoView({ block: 'start' })
+      requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }))
+    } else {
+      requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'smooth' }))
+    }
   }, [book, chapter])
 
   // Leaving the tab closes an open book. A book you were actually reading
