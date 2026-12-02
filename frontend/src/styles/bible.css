@@ -622,3 +622,33 @@
   font-size: 12px;
   color: var(--brown-light);
 }
+
+/* ---------- Chapters open under the book ----------
+   The chapter grid used to be a page of its own. It is the same grid,
+   joined to the row that opened it, so choosing a chapter is two taps
+   from the testament instead of three. */
+
+.bible-book-item {
+  display: flex;
+  flex-direction: column;
+  /* Cleared the overlaid header when the row is scrolled into view. */
+  scroll-margin-top: 108px;
+}
+
+.bible-book-item.is-open .bible-book-btn {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.bible-chapter-inline {
+  padding: 12px;
+  background-color: rgba(0, 0, 0, 0.12);
+  border: 1px solid var(--cream-border);
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  animation: bible-chapter-reveal 0.18s ease;
+}
+
+@keyframes bible-chapter-reveal {
+  from { opacity: 0; transform: translateY(-4px); }
+}

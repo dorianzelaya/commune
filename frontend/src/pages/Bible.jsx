@@ -211,6 +211,15 @@ function Bible() {
     return () => window.removeEventListener('bible:reset', reset)
   }, [])
 
+  // A book now opens inside the list, so returning from the reader lands
+  // on the list rather than on a chapter page. Without this it would land
+  // at the top of 46 books with no sign of where you had been.
+  useEffect(() => {
+    if (!book || chapter !== null) return
+    const el = document.querySelector(`[data-book="${book.slug}"]`)
+    if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'smooth' }))
+  }, [book, chapter])
+
   useEffect(() => {
     if (book && chapter) {
       loadChapter(book.slug, chapter)
@@ -571,41 +580,6 @@ function Bible() {
     )
   }
 
-  // Chapter selection view
-  if (book !== null) {
-    const chapterNums = Array.from({ length: book.chapters }, (_, i) => i + 1)
-    const bookRead = readChapters[book.slug] || []
-    return (
-      <div className="page">
-        <div className="page-header">
-          <BackButton onClick={() => setBook(null)} />
-          <p className="readings-eyebrow">{testament === 'OT' ? t('bible.old') : t('bible.new')}</p>
-          <h1 className="bible-book-title">{bookLabel(book, lang)}</h1>
-          {bookRead.length > 0 && (
-            <p className="bible-book-progress">{t('bible.progressRead', { read: bookRead.length, total: book.chapters })}</p>
-          )}
-        </div>
-        <div className="page-content">
-          <div className="bible-chapter-grid">
-            {chapterNums.map(num => (
-              <button
-                key={num}
-                className={`bible-chapter-btn ${bookRead.includes(num) ? 'read' : ''}`}
-                onClick={() => {
-                  setDirection(1)
-                  setChapter(num)
-                  loadChapter(book.slug, num)
-                }}
-              >
-                {num}
-              </button>
-            ))}
-          </div>
-        </div>
-      </div>
-    )
-  }
-
   // Book list view
   if (testament !== null) {
     const books = BIBLE_BOOKS[testament]
@@ -638,13 +612,37 @@ function Bible() {
                 </div>
                 {g.books.map(b => {
                   const bookRead = readChapters[b.slug] || []
+                  const open = book?.slug === b.slug
                   return (
-                    <button key={b.slug} className="bible-book-btn" onClick={() => setBook(b)}>
-                      <span className="bible-book-name">{bookLabel(b, lang)}</span>
-                      <span className="bible-book-chapters">
-                        {bookRead.length > 0 ? `${bookRead.length}/${b.chapters}` : t('bible.chaptersShort', { n: b.chapters })}
-                      </span>
-                    </button>
+                    <div className={`bible-book-item ${open ? 'is-open' : ''}`} data-book={b.slug} key={b.slug}>
+                      <button
+                        className="bible-book-btn"
+                        aria-expanded={open}
+                        onClick={() => setBook(prev => (prev?.slug === b.slug ? null : b))}
+                      >
+                        <span className="bible-book-name">{bookLabel(b, lang)}</span>
+                        <span className="bible-book-chapters">
+                          {bookRead.length > 0 ? `${bookRead.length}/${b.chapters}` : t('bible.chaptersShort', { n: b.chapters })}
+                        </span>
+                      </button>
+                      {open && (
+                        <div className="bible-chapter-grid bible-chapter-inline">
+                          {Array.from({ length: b.chapters }, (_, i) => i + 1).map(num => (
+                            <button
+                              key={num}
+                              className={`bible-chapter-btn ${bookRead.includes(num) ? 'read' : ''}`}
+                              onClick={() => {
+                                setDirection(1)
+                                setChapter(num)
+                                loadChapter(b.slug, num)
+                              }}
+                            >
+                              {num}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+                    </div>
                   )
                 })}
               </div>
