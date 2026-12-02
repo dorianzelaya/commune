@@ -231,6 +231,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'La Misa es un sacrificio verdadero y propio, el mismo sacrificio de la Cruz ofrecido de manera incruenta.' },
           scripture: { slug: 'malachie', chapter: 1, verse: 11, ref: 'Malachi 1:11' } },
         { id: 'confession', weight: 'dogma', when: '1551', where: 'Council of Trent',
+          img: '/doctrine/confession.jpg',
+          caption: 'Feast at the House of Simon — Paolo Veronese, 1567-70',
           title: { en: 'Confession', es: 'La confesión' },
           ref: { en: '1551', es: '1551' },
           statement: { en: 'Christ gave the apostles and their successors the power to forgive sins, and grave sins are to be confessed in kind and number.',
