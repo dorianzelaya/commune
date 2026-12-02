@@ -256,7 +256,17 @@ function Bible() {
     else localStorage.removeItem('bible_chapter')
   }, [chapter])
 
+  // The views share a DOM node, so the scroll position survives a switch
+  // between them and has to be reset deliberately. Only two switches earn
+  // it: arriving at a book list, and opening a chapter to read. A book
+  // opening or closing is a disclosure inside the list, and coming back
+  // from the reader scrolls to the book you were in, so resetting on
+  // either one threw you to the top.
+  const prevTestament = useRef(testament)
   useEffect(() => {
+    const testamentChanged = prevTestament.current !== testament
+    prevTestament.current = testament
+    if (chapter === null && !testamentChanged) return
     const el = document.querySelector('.page-content')
     if (el) el.scrollTop = 0
   }, [testament, book, chapter])
