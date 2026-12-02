@@ -1430,9 +1430,9 @@ button {
    ============================================================ */
 
 .struggle-verse-slot {
-  /* Taller than before: the passage is set larger and the reference
-     capsule takes a row of its own under it. */
-  height: 270px;
+  /* Taller than before: the reference capsule takes a row of its own
+     under the passage. */
+  height: 250px;
 }
 
 .struggle-verse-slot .struggle-passage {
@@ -1452,8 +1452,8 @@ button {
 
 .struggle-verse-slot .struggle-text {
   text-align: center;
-  font-size: 19px;
-  line-height: 1.65;
+  font-size: 17px;
+  line-height: 1.7;
 }
 
 /* Capsule between two rules that fade out towards the card edges. */
