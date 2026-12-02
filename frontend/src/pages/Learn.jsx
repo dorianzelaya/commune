@@ -40,7 +40,14 @@ function Learn() {
   // Back from a pope returns to wherever he was opened from.
   const popeFrom = useRef('topic:popes')
   // Where each view was scrolled to, so leaving and coming back lands there.
-  const scrollMem = useRef({})
+  // Coming back from the reader carries ?at=<entry>, which seeds the
+  // same anchor the in-page navigation uses.
+  const scrollMem = useRef((() => {
+    const q = new URLSearchParams(location.search)
+    const t = q.get('topic')
+    const at = q.get('at')
+    return t && at ? { ['topic:' + t]: { anchor: Number(at) } } : {}
+  })())
   // Fetch the timeline artwork once on arrival so opening the topic does
   // not stutter while each picture is requested.
   const warmImages = useRef(false)
@@ -399,6 +406,35 @@ function Learn() {
                       </button>
                     ) : null
                   })()}
+                  {event.scripture ? (
+                    <button
+                      type="button"
+                      className="timeline-read"
+                      onClick={() => {
+                        // The entry index rides along in the URL so the
+                        // reader's back button returns to this entry and
+                        // not to the top of the timeline.
+                        navigate('/bible', {
+                          state: {
+                            preview: {
+                              slug: event.scripture.slug,
+                              chapter: event.scripture.chapter,
+                              verse: event.scripture.verse,
+                              verseEnd: event.scripture.verseEnd,
+                              land: true,
+                              testament: testamentFor(event.scripture.slug),
+                            },
+                            returnTo: '/learn?topic=' + topic.id + '&at=' + ei,
+                          },
+                        })
+                      }}
+                    >
+                      <span>{lang === 'es' ? 'Leer el pasaje' : 'Read the passage'}</span>
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M9 18l6-6-6-6" />
+                      </svg>
+                    </button>
+                  ) : null}
                   {event.img ? (
                     <figure className="timeline-figure">
                       <img className="timeline-img" src={event.img} alt="" decoding="async" />

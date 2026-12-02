@@ -771,3 +771,26 @@
   color: var(--gold);
   opacity: 0.85;
 }
+
+/* The passage link on a timeline entry. Set as a quiet gold action
+   rather than a card, so it reads as part of the entry. */
+.timeline-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 2px 0 14px;
+  padding: 7px 0;
+  background: none;
+  border: none;
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.timeline-read:active {
+  opacity: 0.7;
+}

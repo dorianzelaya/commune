@@ -930,6 +930,7 @@ export function getTopics(lang) {
       label: typeof e.label === 'string' ? e.label : pick(e.label),
       title: pick(e.title),
       body: pick(e.body),
+      scripture: e.scripture || null,
     })),
     parables: (topic.parables || []).map(g => ({
       section: pick(g.section),
