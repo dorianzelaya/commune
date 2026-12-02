@@ -15,6 +15,16 @@ import PERICOPES_ES from '../data/pericopes.es'
 import DAILY_VERSES from '../data/daily_verses'
 import DAILY_VERSES_ES from '../data/daily_verses.es'
 
+// A fresh launch starts at the testament picker. This runs once per page
+// load rather than once per mount, so switching tabs inside a session
+// still returns you to the book or the chapter you had open, while
+// closing the app and coming back does not.
+try {
+  localStorage.removeItem('bible_testament')
+  localStorage.removeItem('bible_book')
+  localStorage.removeItem('bible_chapter')
+} catch {}
+
 function getReadChapters() {
   try {
     return JSON.parse(localStorage.getItem('bible_read_chapters') || '{}')
