@@ -276,6 +276,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Quienes mueren en pecado mortal quedan separados de Dios para siempre, por su propia elección definitiva.' },
           scripture: { slug: 'matthew', chapter: 25, verse: 46, ref: 'Matthew 25:46' } },
         { id: 'purgatory', weight: 'dogma', when: '1563', where: 'Council of Trent',
+          img: '/doctrine/purgatory-lorenzo.jpg',
+          caption: 'Saint Lawrence Liberates Souls from Purgatory — Lorenzo di Niccolò, c. 1412',
           title: { en: 'Purgatory', es: 'El purgatorio' },
           ref: { en: '1563', es: '1563' },
           statement: { en: 'Purgatory exists, and the souls there are helped by the prayers of the living and above all by the Mass.',
