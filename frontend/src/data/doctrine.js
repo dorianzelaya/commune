@@ -260,6 +260,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Cada alma es juzgada inmediatamente al morir y va enseguida al cielo, al purgatorio o al infierno.' },
           scripture: { slug: 'hebrews', chapter: 9, verse: 27, ref: 'Hebrews 9:27' } },
         { id: 'heaven', weight: 'dogma', when: '1336', where: 'Benedict XII',
+          img: '/doctrine/heaven-tintoretto.jpg',
+          caption: 'Paradise — Jacopo Tintoretto, c. 1590',
           title: { en: 'Heaven', es: 'El cielo' },
           ref: { en: '1336', es: '1336' },
           statement: { en: 'The blessed see God face to face, and that vision is their happiness.',
