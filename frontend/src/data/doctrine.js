@@ -18,7 +18,6 @@ export const DOCTRINE_TOPIC = {
   title: { en: 'Dogmas of the Catholic Church', es: 'Dogmas de la Iglesia católica' },
   accordion: true,
   blurb: { en: 'Truths revealed by God and definitively taught by the Church', es: 'Verdades reveladas por Dios y enseñadas definitivamente por la Iglesia' },
-           es: 'Las creencias y enseñanzas de la Iglesia' },
   parables: [
     {
       kind: { en: 'God the Father', es: 'Dios Padre' },
