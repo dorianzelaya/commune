@@ -648,9 +648,7 @@
   border: 1px solid var(--cream-border);
   border-top: none;
   border-radius: 0 0 12px 12px;
-  animation: bible-chapter-reveal 0.18s ease;
-}
-
-@keyframes bible-chapter-reveal {
-  from { opacity: 0; transform: translateY(-4px); }
+  /* No reveal animation. Fading and sliding the panel in while the list
+     is also scrolling to the row made the open read as a flicker: the
+     grid appeared, shifted, and the page moved under it at once. */
 }
