@@ -232,6 +232,11 @@ function Bible() {
   // The second pass covers --header-h being republished by the page
   // wrapper after this runs, which would otherwise leave the row a few
   // pixels under the header.
+  // Cards on the Bible home open a chapter directly, skipping the
+  // testament and the book list. Back from the reader has to undo the
+  // whole jump, or it lands on a book list you were never on.
+  const fromHome = useRef(false)
+
   const prevChapter = useRef(chapter)
   useLayoutEffect(() => {
     const cameFromReader = prevChapter.current !== null
@@ -515,6 +520,13 @@ function Bible() {
           <BackButton
             onClick={() => {
               if (returnTo) { navigate(returnTo); return }
+              if (fromHome.current) {
+                fromHome.current = false
+                setChapter(null)
+                setBook(null)
+                setTestament(null)
+                return
+              }
               setChapter(null)
               setVerses([])
             }}
@@ -756,6 +768,7 @@ function Bible() {
               if (!b) return
               setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
               setBook(b)
+              fromHome.current = true
               setChapter(lastRead.chapter)
               loadChapter(b.slug, lastRead.chapter)
             }}
