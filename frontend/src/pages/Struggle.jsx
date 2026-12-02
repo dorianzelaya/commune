@@ -439,27 +439,32 @@ function Struggle() {
             <div className="struggle-section">
               <p className="struggle-section-label">{t('seek.scripture')}</p>
               <div className="struggle-verse-slot">
-                <AnimatePresence mode="wait">
-                  {current && (
-                    <motion.div
-                      key={verseIndex}
-                      className="struggle-passage"
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      exit={{ opacity: 0 }}
-                      transition={{ duration: 0.28, ease: 'easeInOut' }}
-                    >
-                      <p className="struggle-ref">{localizeRef(current.reference, lang)}</p>
-                      <p
-                        ref={verseTextRef}
-                        className={`struggle-text ${verseHasMore ? 'has-more' : ''}`}
-                        onScroll={e => measureVerseScroll(e.currentTarget)}
+                {/* The card is static. Only the words cross-fade, because the slot is a
+                    fixed height and fading the box itself just blinked an empty frame
+                    of the same size. */}
+                <div className="struggle-passage">
+                  <AnimatePresence mode="wait">
+                    {current && (
+                      <motion.div
+                        key={verseIndex}
+                        className="struggle-passage-inner"
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
+                        transition={{ duration: 0.22, ease: 'easeInOut' }}
                       >
-                        "{current.text}"
-                      </p>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                        <p
+                          ref={verseTextRef}
+                          className={`struggle-text ${verseHasMore ? 'has-more' : ''}`}
+                          onScroll={e => measureVerseScroll(e.currentTarget)}
+                        >
+                          “{current.text}”
+                        </p>
+                        <p className="struggle-ref"><span>{localizeRef(current.reference, lang)}</span></p>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
               </div>
               {hasMore && (
                 <button
