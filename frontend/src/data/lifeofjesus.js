@@ -151,9 +151,15 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 15, label: { en: "Luke 7:11", es: "Lucas 7:11" },
-      img: "/life/15-nain.jpg",
-      caption: "The widow’s son in Nain — Gebhard Fugel, 1932",
+      year: 15, label: { en: "John 5:8", es: "Juan 5:8" },
+      title: { en: "Rise, take up your bed", es: "Levántate, toma tu camilla" },
+      body: {
+        en: "A man has been sick for thirty-eight years with no one to carry him to the water. Jesus tells him to rise, take up his bed and walk, and he does.",
+        es: "Un hombre lleva treinta y ocho años enfermo y no tiene quien lo lleve al agua. Jesús le dice que se levante, tome su camilla y ande, y lo hace.",
+      },
+    },
+    {
+      year: 16, label: { en: "Luke 7:11", es: "Lucas 7:11" },
       title: { en: "The widow’s son at Nain", es: "El hijo de la viuda de Naín" },
       body: {
         en: "He meets a funeral leaving the town and sees the mother, a widow with no other son. He touches the bier and gives him back to her alive.",
@@ -161,9 +167,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 16, label: { en: "John 6:1", es: "Juan 6:1" },
-      img: "/life/16-feeding.jpg",
-      caption: "The feeding of the 5000 — Gebhard Fugel, 1911",
+      year: 17, label: { en: "John 6:1", es: "Juan 6:1" },
       title: { en: "The feeding of the five thousand", es: "La multiplicación de los panes" },
       body: {
         en: "Five loaves and two fish feed five thousand, with twelve baskets left over. The next day he tells them the bread he will give is his flesh.",
@@ -171,9 +175,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 17, label: { en: "Matthew 14:22", es: "Mateo 14:22" },
-      img: "/life/17-water.jpg",
-      caption: "Jesus walks on the lake — Gebhard Fugel, 1931",
+      year: 18, label: { en: "Matthew 14:22", es: "Mateo 14:22" },
       title: { en: "Walking on the water", es: "Caminando sobre el agua" },
       body: {
         en: "He comes to them in the fourth watch of the night, walking on the sea. Peter walks out to him, doubts, begins to sink, and is caught by the hand.",
@@ -181,7 +183,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 18, label: { en: "Matthew 17:1", es: "Mateo 17:1" },
+      year: 19, label: { en: "Matthew 17:1", es: "Mateo 17:1" },
       title: { en: "The Transfiguration", es: "La Transfiguración" },
       body: {
         en: "On a high mountain his face shines like the sun before Peter, James and John. Moses and Elijah stand with him, and the voice from the cloud says: hear him.",
@@ -189,9 +191,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 19, label: { en: "John 11:1", es: "Juan 11:1" },
-      img: "/life/19-lazarus.jpg",
-      caption: "The resurrection of Lazarus — Gebhard Fugel, 1911",
+      year: 20, label: { en: "John 11:1", es: "Juan 11:1" },
       title: { en: "The raising of Lazarus", es: "La resurrección de Lázaro" },
       body: {
         en: "He weeps at the tomb of his friend, dead four days, and calls him out by name. It is the sign that decides his enemies on his death.",
@@ -199,9 +199,15 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 20, label: { en: "Matthew 21:1", es: "Mateo 21:1" },
-      img: "/life/20-entry.jpg",
-      caption: "The Entry into Jerusalem — Gebhard Fugel, 1931",
+      year: 21, label: { en: "Mark 10:14", es: "Marcos 10:14" },
+      title: { en: "Let the children come to me", es: "Dejad que los niños vengan a mí" },
+      body: {
+        en: "They try to keep the children away from him and he stops them: let the little children come to me, for of such is the kingdom of God. Unless you receive it as they do, you will not enter it.",
+        es: "Quieren apartar de él a los niños y él lo impide: dejad que los niños vengan a mí, porque de los tales es el reino de Dios. Si no lo recibís como ellos, no entraréis en él.",
+      },
+    },
+    {
+      year: 22, label: { en: "Matthew 21:1", es: "Mateo 21:1" },
       title: { en: "The entry into Jerusalem", es: "La entrada en Jerusalén" },
       body: {
         en: "He comes into the city on a donkey while the crowd spreads cloaks and branches and cries Hosanna. Within the week the same city calls for his death.",
@@ -209,9 +215,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 21, label: { en: "Matthew 26:26", es: "Mateo 26:26" },
-      img: "/life/21-supper.jpg",
-      caption: "The Institution of the Lord’s Supper — Gebhard Fugel, 1931",
+      year: 23, label: { en: "Matthew 26:26", es: "Mateo 26:26" },
       title: { en: "The Last Supper", es: "La Última Cena" },
       body: {
         en: "On the night before he suffers he takes bread, blesses it and says: this is my body. He gives the chalice as his blood of the new covenant and tells them to do this in memory of him.",
@@ -219,9 +223,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 22, label: { en: "Matthew 26:36", es: "Mateo 26:36" },
-      img: "/life/22-gethsemane.jpg",
-      caption: "In the Garden of Gethsemane — Gebhard Fugel, 1911",
+      year: 24, label: { en: "Matthew 26:36", es: "Mateo 26:36" },
       title: { en: "The agony in the garden", es: "La agonía en el huerto" },
       body: {
         en: "In Gethsemane he asks that the chalice pass from him, and then: not my will but thine be done. His friends sleep while he sweats blood.",
@@ -229,9 +231,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 23, label: { en: "Matthew 26:57", es: "Mateo 26:57" },
-      img: "/life/23-trial.jpg",
-      caption: "Jesus is questioned by the high priest — Gebhard Fugel, 1933",
+      year: 25, label: { en: "Matthew 26:57", es: "Mateo 26:57" },
       title: { en: "Before the high priest", es: "Ante el sumo sacerdote" },
       body: {
         en: "Taken by night to Caiaphas, he is silent under false witness. Put on oath whether he is the Christ, he answers that he is, and is condemned for blasphemy.",
@@ -239,9 +239,35 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 24, label: { en: "John 19:17", es: "Juan 19:17" },
-      img: "/life/24-crucifixion.jpg",
-      caption: "The Crucifixion — Gebhard Fugel, 1911",
+      year: 26, label: { en: "Matthew 27:24", es: "Mateo 27:24" },
+      img: "/life/26-pilate.jpg",
+      caption: "The Way of the Cross, first station — Gebhard Fugel",
+      title: { en: "Condemned by Pilate", es: "Condenado por Pilato" },
+      body: {
+        en: "Pilate finds no cause in him, washes his hands in front of the crowd, and hands him over to be crucified. The first station of the cross.",
+        es: "Pilato no halla culpa en él, se lava las manos ante la multitud y lo entrega para ser crucificado. La primera estación del via crucis.",
+      },
+    },
+    {
+      year: 27, label: { en: "Matthew 27:28", es: "Mateo 27:28" },
+      title: { en: "Scourged and crowned with thorns", es: "Azotado y coronado de espinas" },
+      body: {
+        en: "The soldiers scourge him, put a crown of thorns on his head and a reed in his hand, and kneel to mock him as king of the Jews.",
+        es: "Los soldados lo azotan, le ponen una corona de espinas y una caña en la mano, y se arrodillan para burlarse de él como rey de los judíos.",
+      },
+    },
+    {
+      year: 28, label: { en: "Luke 23:26", es: "Lucas 23:26" },
+      img: "/life/28-cross.jpg",
+      caption: "The Way of the Cross, third station — Gebhard Fugel",
+      title: { en: "He carries his cross", es: "Carga con su cruz" },
+      body: {
+        en: "He goes out carrying his own cross, and Simon of Cyrene is pressed into carrying it behind him. The women of Jerusalem weep as he passes.",
+        es: "Sale cargando su propia cruz, y obligan a Simón de Cirene a llevarla tras él. Las mujeres de Jerusalén lloran a su paso.",
+      },
+    },
+    {
+      year: 29, label: { en: "John 19:17", es: "Juan 19:17" },
       title: { en: "The Crucifixion", es: "La Crucifixión" },
       body: {
         en: "He is crucified at Golgotha between two thieves, gives his mother to the disciple, and dies about the ninth hour. It is finished.",
@@ -249,9 +275,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 25, label: { en: "Matthew 28:1", es: "Mateo 28:1" },
-      img: "/life/25-resurrection.jpg",
-      caption: "The Resurrection — Gebhard Fugel, 1911",
+      year: 30, label: { en: "Matthew 28:1", es: "Mateo 28:1" },
       title: { en: "The Resurrection", es: "La Resurrección" },
       body: {
         en: "On the third day the stone is rolled back and the tomb is empty. He is risen, as he said.",
@@ -259,9 +283,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 26, label: { en: "John 20:11", es: "Juan 20:11" },
-      img: "/life/26-magdalene.jpg",
-      caption: "The Risen Jesus and Mary — Gebhard Fugel, 1931",
+      year: 31, label: { en: "John 20:11", es: "Juan 20:11" },
       title: { en: "Mary Magdalene at the tomb", es: "María Magdalena en el sepulcro" },
       body: {
         en: "She takes him for the gardener until he says her name. She is the first sent to tell the apostles that he lives.",
@@ -269,8 +291,8 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 27, label: { en: "Luke 24:13", es: "Lucas 24:13" },
-      img: "/life/27-emmaus.jpg",
+      year: 32, label: { en: "Luke 24:13", es: "Lucas 24:13" },
+      img: "/life/32-emmaus.jpg",
       caption: "The journey to Emmaus — Gebhard Fugel, 1911",
       title: { en: "The road to Emmaus", es: "El camino de Emaús" },
       body: {
@@ -279,9 +301,7 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 28, label: { en: "John 20:24", es: "Juan 20:24" },
-      img: "/life/28-thomas.jpg",
-      caption: "Doubting Thomas — Gebhard Fugel, 1932",
+      year: 33, label: { en: "John 20:24", es: "Juan 20:24" },
       title: { en: "Thomas touches the wounds", es: "Tomás toca las llagas" },
       body: {
         en: "Thomas will not believe without putting his hand into the side. Eight days later he does, and says: my Lord and my God.",
@@ -289,8 +309,8 @@ export const LIFE_TOPIC = {
       },
     },
     {
-      year: 29, label: { en: "Acts 1:6", es: "Hechos 1:6" },
-      img: "/life/29-ascension.jpg",
+      year: 34, label: { en: "Acts 1:6", es: "Hechos 1:6" },
+      img: "/life/34-ascension.jpg",
       caption: "Ascension — Gebhard Fugel, 1911",
       title: { en: "The Ascension", es: "La Ascensión" },
       body: {
