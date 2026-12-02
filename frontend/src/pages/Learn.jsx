@@ -64,8 +64,12 @@ function Learn() {
   useEffect(() => {
     if (warmImages.current) return
     warmImages.current = true
-    const tl = getTopics(lang).find(x => x.id === 'timeline')
-    ;(tl ? tl.events : []).forEach(e => { if (e.img) { const i = new Image(); i.src = e.img } })
+    // Every topic built as a timeline, not just the Church one, so the
+    // life of Jesus is warmed on arrival as well. The service worker
+    // keeps them, so this only costs anything the first time.
+    getTopics(lang).forEach(t => (t.events || []).forEach(e => {
+      if (e.img) { const i = new Image(); i.src = e.img }
+    }))
   }, [lang])
   function goFrom(current, next) {
     const el = document.querySelector('.page-content')
