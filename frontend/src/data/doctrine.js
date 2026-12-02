@@ -252,6 +252,8 @@ export const DOCTRINE_TOPIC = {
       kind: { en: 'The last things', es: 'Las postrimerías' },
       items: [
         { id: 'particular-judgment', weight: 'dogma', when: '1336', where: 'Benedict XII',
+          img: '/doctrine/judgment-bosch.jpg',
+          caption: 'The Seven Deadly Sins and the Four Last Things — Hieronymus Bosch or follower, c. 1500',
           title: { en: 'Judgment at death', es: 'El juicio en la muerte' },
           ref: { en: '1336', es: '1336' },
           statement: { en: 'Each soul is judged immediately at death and goes at once to heaven, to purgatory, or to hell.',
