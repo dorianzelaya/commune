@@ -164,18 +164,38 @@ function Highlighted({ value }) {
   return <>{parts.map((p, i) => (i % 2 ? <mark key={i}>{p}</mark> : p))}</>
 }
 
+// Seek is a tab, so leaving for Home or Readings unmounts it and every
+// bit of state goes with it. The Bible keeps its place in localStorage;
+// this does the same, so coming back lands on the passage you were
+// reading. Tapping the Seek tab while already here still clears it.
+const SEEK_STATE = 'seek_state'
+
+function readSeekState() {
+  try {
+    const raw = localStorage.getItem(SEEK_STATE)
+    return raw ? JSON.parse(raw) : null
+  } catch {
+    return null
+  }
+}
+
 function Struggle() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
   // Two levels: the directory, where a category opens in place to show its
   // topics, and the passage view. The topic list used to be a page of its
   // own; it only ever listed names, so it is gone.
-  const [group, setGroup] = useState(null)
-  const [result, setResult] = useState(null)
+  const saved = useRef(readSeekState()).current
+  const [group, setGroup] = useState(() => (saved?.group ? GROUPS.find(g => g.name === saved.group) || null : null))
+  const [result, setResult] = useState(saved?.result || null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
-  const [selected, setSelected] = useState('')
-  const [verseIndex, setVerseIndex] = useState(0)
+  const [selected, setSelected] = useState(saved?.selected || '')
+  const [verseIndex, setVerseIndex] = useState(saved?.verseIndex || 0)
+  // True until the saved scroll has been put back, so the effect that
+  // snaps a freshly opened passage to the top does not undo the restore.
+  const restoring = useRef(!!saved)
+  const lastScroll = useRef(saved?.scroll || 0)
   // Where the directory was scrolled to when a topic was opened.
   const directoryScroll = useRef(0)
 
@@ -199,6 +219,60 @@ function Struggle() {
   const searchSeq = useRef(0)
   const searchInputRef = useRef(null)
   const [loadingMore, setLoadingMore] = useState(false)
+
+  // The scrolling element is .page-content, and it is a different node in
+  // the directory and the passage view, so the listener is rebound when
+  // the view changes.
+  useEffect(() => {
+    const el = document.querySelector('.page-content')
+    if (!el) return
+    const onScroll = () => { lastScroll.current = el.scrollTop }
+    el.addEventListener('scroll', onScroll, { passive: true })
+    return () => el.removeEventListener('scroll', onScroll)
+  }, [result, loading])
+
+  // Put back where you were. Retried once because the list below the fold
+  // may not have laid out on the first frame.
+  useEffect(() => {
+    if (!saved) return
+    if (!query && saved.q) setQuery(saved.q)
+    const top = saved.scroll || 0
+    const put = () => {
+      const el = document.querySelector('.page-content')
+      if (el) el.scrollTop = top
+    }
+    requestAnimationFrame(put)
+    const t = setTimeout(put, 140)
+    const done = setTimeout(() => { restoring.current = false }, 220)
+    return () => { clearTimeout(t); clearTimeout(done) }
+  }, [])
+
+  useEffect(() => {
+    try {
+      if (!result && !group && !query) {
+        localStorage.removeItem(SEEK_STATE)
+        return
+      }
+      localStorage.setItem(SEEK_STATE, JSON.stringify({
+        group: group?.name || null,
+        selected,
+        result,
+        verseIndex,
+        q: query,
+        scroll: lastScroll.current,
+      }))
+    } catch {}
+  }, [group, selected, result, verseIndex, query])
+
+  // The scroll position moves after the last state change, so it is
+  // written again on the way out.
+  useEffect(() => () => {
+    try {
+      const raw = localStorage.getItem(SEEK_STATE)
+      if (!raw) return
+      localStorage.setItem(SEEK_STATE, JSON.stringify({ ...JSON.parse(raw), scroll: lastScroll.current }))
+    } catch {}
+  }, [])
 
   // Bottom fade on the verse card, shown only while there is more text below.
   // Driven by scroll position rather than by whether the text overflows at
@@ -226,6 +300,7 @@ function Struggle() {
   // alone here too, because handleBackFromResult restores the saved
   // position and an effect firing first would undo it.
   useEffect(() => {
+    if (restoring.current) return
     if (!result && !loading) return
     const el = document.querySelector('.page-content')
     if (el) el.scrollTop = 0
@@ -320,6 +395,9 @@ function Struggle() {
   // back to the directory from a passage or a search.
   useEffect(() => {
     function reset() {
+      try { localStorage.removeItem(SEEK_STATE) } catch {}
+      restoring.current = false
+      lastScroll.current = 0
       setResult(null)
       setSelected('')
       setError('')
