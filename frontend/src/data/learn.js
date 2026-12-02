@@ -1,5 +1,6 @@
 import { DOCTRINE_TOPIC } from './doctrine'
 import { POPES_TOPIC } from './popes'
+import { LIFE_TOPIC } from './lifeofjesus'
 
 // Topics for the Learn section.
 //
@@ -14,6 +15,7 @@ import { POPES_TOPIC } from './popes'
 // study Bible is not.
 
 const TOPICS = [
+  LIFE_TOPIC,
   {
     id: 'timeline',
     group: 'history',
@@ -925,7 +927,7 @@ export function getTopics(lang) {
       year: e.year,
       img: e.img || null,
       caption: e.caption || '',
-      label: e.label,
+      label: typeof e.label === 'string' ? e.label : pick(e.label),
       title: pick(e.title),
       body: pick(e.body),
     })),
