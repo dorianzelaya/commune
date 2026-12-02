@@ -6,6 +6,7 @@ import BackButton from '../components/BackButton'
 import { authFetch } from '../api'
 import { getLocalDateKey } from '../utils/dateKey'
 import BIBLE_BOOKS, { getBookBySlug } from '../data/bible'
+import { BOOK_SECTIONS } from '../data/bible'
 // Aliased: this file already uses bookName for the stored field in
 // bible_last_read and as a parameter of setLastRead.
 import { bookName as bookLabel, localizeRef } from '../data/bibleIndex'
@@ -620,17 +621,34 @@ function Bible() {
         </div>
         <div className="page-content">
           <div className="bible-book-list">
-            {books.map(b => {
-              const bookRead = readChapters[b.slug] || []
-              return (
-                <button key={b.slug} className="bible-book-btn" onClick={() => setBook(b)}>
-                  <span className="bible-book-name">{bookLabel(b, lang)}</span>
-                  <span className="bible-book-chapters">
-                    {bookRead.length > 0 ? `${bookRead.length}/${b.chapters}` : t('bible.chaptersShort', { n: b.chapters })}
-                  </span>
-                </button>
-              )
-            })}
+            {books.reduce((groups, b) => {
+              // The canon is already in order, so a new divider starts wherever
+              // the section changes. Nothing to sort and nothing to keep in sync.
+              const last = groups[groups.length - 1]
+              if (last && last.key === b.section) last.books.push(b)
+              else groups.push({ key: b.section, books: [b] })
+              return groups
+            }, []).map(g => (
+              <div className="bible-book-group" key={g.key}>
+                <div className="bible-book-divider">
+                  <p className="bible-book-divider-name">
+                    {BOOK_SECTIONS[g.key] ? BOOK_SECTIONS[g.key][lang] || BOOK_SECTIONS[g.key].en : g.key}
+                  </p>
+                  <p className="bible-book-divider-count">{t('bible.booksCount', { n: g.books.length })}</p>
+                </div>
+                {g.books.map(b => {
+                  const bookRead = readChapters[b.slug] || []
+                  return (
+                    <button key={b.slug} className="bible-book-btn" onClick={() => setBook(b)}>
+                      <span className="bible-book-name">{bookLabel(b, lang)}</span>
+                      <span className="bible-book-chapters">
+                        {bookRead.length > 0 ? `${bookRead.length}/${b.chapters}` : t('bible.chaptersShort', { n: b.chapters })}
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
+            ))}
           </div>
         </div>
       </div>

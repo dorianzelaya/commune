@@ -587,3 +587,38 @@
   opacity: 0.75;
   cursor: pointer;
 }
+
+/* ---------- The eight divisions of the canon ----------
+   A labelled rule between runs of books. The label is set like every
+   other eyebrow in the app, so the list gains structure without gaining
+   a new visual language. */
+
+.bible-book-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bible-book-divider {
+  margin: 22px 2px 10px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--cream-border);
+}
+
+.bible-book-group:first-child .bible-book-divider {
+  margin-top: 0;
+}
+
+.bible-book-divider-name {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.bible-book-divider-count {
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--brown-light);
+}
