@@ -239,6 +239,8 @@ export const DOCTRINE_TOPIC = {
                        es: 'Cristo dio a los apóstoles y a sus sucesores el poder de perdonar los pecados, y los pecados graves han de confesarse en especie y número.' },
           scripture: { slug: 'john', chapter: 20, verse: 23, ref: 'John 20:23' } },
         { id: 'marriage', weight: 'dogma', when: '1563', where: 'Council of Trent',
+          img: '/doctrine/marriage.jpg',
+          caption: 'The Seven Sacraments: Marriage — Nicolas Poussin, c. 1637-40',
           title: { en: 'Marriage is indissoluble', es: 'El matrimonio es indisoluble' },
           ref: { en: '1563', es: '1563' },
           statement: { en: 'A consummated sacramental marriage cannot be dissolved by any power on earth.',
