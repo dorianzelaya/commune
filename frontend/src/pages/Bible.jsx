@@ -623,7 +623,7 @@ function Bible() {
     return (
       <div className="page">
         <div className="page-header">
-          <BackButton onClick={() => setTestament(null)} />
+          <BackButton onClick={() => { setBook(null); setTestament(null) }} />
           <p className="readings-eyebrow">{t('bible.edition')}</p>
           <h1 className="bible-testament-title">
             {testament === 'OT' ? t('bible.old') : t('bible.new')}
