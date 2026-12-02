@@ -1,0 +1,304 @@
+// The life of Christ, in order, from the Annunciation to the Ascension.
+//
+// The text is the Gospel narrative and the Creed, both free to use. The
+// paintings are Gebhard Fugel (German, 1863-1939), public domain.
+//
+// `year` is a sort key only, never shown: what the rail prints is the
+// label, which here is the Gospel reference rather than a date, because
+// the Gospels do not date these events and inventing years would be
+// dressing a guess up as a fact.
+export const LIFE_TOPIC = {
+  id: 'life-of-jesus',
+  group: 'history',
+  kind: 'timeline',
+  title: { en: 'The life of Jesus', es: 'La vida de Jesús' },
+  blurb: { en: 'Major events in the life of Christ', es: 'Acontecimientos principales de la vida de Cristo' },
+  events: [
+    {
+      year: 1, label: { en: "Luke 1:26", es: "Lucas 1:26" },
+      title: { en: "The Annunciation", es: "La Anunciación" },
+      body: {
+        en: "The angel Gabriel is sent to a virgin in Nazareth named Mary. She consents, and the Word is made flesh in her womb.",
+        es: "El ángel Gabriel es enviado a una virgen de Nazaret llamada María. Ella consiente, y el Verbo se hace carne en su seno.",
+      },
+    },
+    {
+      year: 2, label: { en: "Luke 2:7", es: "Lucas 2:7" },
+      img: "/life/02-nativity.jpg",
+      caption: "Birth in Bethlehem - Artvee — Gebhard Fugel",
+      title: { en: "The birth in Bethlehem", es: "El nacimiento en Belén" },
+      body: {
+        en: "Mary and Joseph come to Bethlehem for the census and find no room at the inn. Christ is born and laid in a manger.",
+        es: "María y José llegan a Belén para el censo y no encuentran lugar en la posada. Cristo nace y es puesto en un pesebre.",
+      },
+    },
+    {
+      year: 3, label: { en: "Luke 2:8", es: "Lucas 2:8" },
+      img: "/life/03-shepherds.jpg",
+      caption: "The Shepherds in the Field - Artvee — Gebhard Fugel",
+      title: { en: "The shepherds", es: "Los pastores" },
+      body: {
+        en: "The first to hear are shepherds keeping watch at night. The angel tells them a Saviour has been born, and they find the child exactly as they were told.",
+        es: "Los primeros en saberlo son unos pastores que velaban de noche. El ángel les anuncia que ha nacido un Salvador, y encuentran al niño tal como se les dijo.",
+      },
+    },
+    {
+      year: 4, label: { en: "Matthew 2:1", es: "Mateo 2:1" },
+      img: "/life/04-magi.jpg",
+      caption: "The Holy Three Kings - Artvee — Gebhard Fugel",
+      title: { en: "The Magi", es: "Los Magos" },
+      body: {
+        en: "Wise men from the East follow a star to Bethlehem and offer gold, frankincense and myrrh. The first to adore him from outside Israel are Gentiles.",
+        es: "Unos magos de Oriente siguen una estrella hasta Belén y ofrecen oro, incienso y mirra. Los primeros en adorarlo desde fuera de Israel son gentiles.",
+      },
+    },
+    {
+      year: 5, label: { en: "Luke 2:22", es: "Lucas 2:22" },
+      img: "/life/05-presentation.jpg",
+      caption: "Simon and Anna - Artvee — Gebhard Fugel",
+      title: { en: "The Presentation in the Temple", es: "La Presentación en el Templo" },
+      body: {
+        en: "Forty days after the birth his parents bring him to the Temple. Simeon takes him in his arms and calls him a light of revelation to the Gentiles, and Anna speaks of him to all who await redemption.",
+        es: "A los cuarenta días del nacimiento sus padres lo llevan al Templo. Simeón lo toma en brazos y lo llama luz para iluminar a las naciones, y Ana habla de él a cuantos esperaban la redención.",
+      },
+    },
+    {
+      year: 6, label: { en: "Luke 2:46", es: "Lucas 2:46" },
+      img: "/life/06-temple.jpg",
+      caption: "Jesus at age 12 in the temple - Artvee — Gebhard Fugel",
+      title: { en: "Found in the Temple", es: "Hallado en el Templo" },
+      body: {
+        en: "At twelve he stays behind in Jerusalem, and after three days his parents find him among the teachers. He returns to Nazareth and is subject to them.",
+        es: "A los doce años se queda en Jerusalén, y después de tres días sus padres lo encuentran entre los doctores. Vuelve a Nazaret y les está sujeto.",
+      },
+    },
+    {
+      year: 7, label: { en: "Matthew 3:13", es: "Mateo 3:13" },
+      title: { en: "The baptism in the Jordan", es: "El bautismo en el Jordán" },
+      body: {
+        en: "John baptizes him in the Jordan, though he has no sin to wash away. The Spirit descends as a dove and the voice of the Father is heard: this is my beloved Son.",
+        es: "Juan lo bautiza en el Jordán, aunque no tiene pecado que lavar. El Espíritu desciende como paloma y se oye la voz del Padre: este es mi Hijo amado.",
+      },
+    },
+    {
+      year: 8, label: { en: "John 2:1", es: "Juan 2:1" },
+      img: "/life/08-cana.jpg",
+      caption: "The wedding in Kfar Khaura - Artvee — Gebhard Fugel",
+      title: { en: "The wedding at Cana", es: "Las bodas de Caná" },
+      body: {
+        en: "At his mother’s word he turns water into wine, the first of his signs. His public ministry begins at a wedding.",
+        es: "A una palabra de su madre convierte el agua en vino, el primero de sus signos. Su vida pública comienza en una boda.",
+      },
+    },
+    {
+      year: 9, label: { en: "Luke 5:1", es: "Lucas 5:1" },
+      img: "/life/09-call.jpg",
+      caption: "Peter’s Fishing - Artvee — Gebhard Fugel",
+      title: { en: "The call of the first disciples", es: "La llamada de los primeros discípulos" },
+      body: {
+        en: "He teaches from Peter’s boat, then tells him to put out into the deep. After a catch that breaks the nets, Peter, James and John leave everything and follow him.",
+        es: "Enseña desde la barca de Pedro y luego le manda remar mar adentro. Tras una pesca que rompe las redes, Pedro, Santiago y Juan lo dejan todo y lo siguen.",
+      },
+    },
+    {
+      year: 10, label: { en: "Luke 4:16", es: "Lucas 4:16" },
+      img: "/life/10-nazareth.jpg",
+      caption: "Jesus preaches in the synagogue - Artvee — Gebhard Fugel",
+      title: { en: "Rejected at Nazareth", es: "Rechazado en Nazaret" },
+      body: {
+        en: "In his own synagogue he reads Isaiah and tells them the prophecy is fulfilled in their hearing. His neighbours drive him out of the town.",
+        es: "En la sinagoga de su pueblo lee a Isaías y les dice que la profecía se cumple hoy. Sus vecinos lo echan fuera de la ciudad.",
+      },
+    },
+    {
+      year: 11, label: { en: "Matthew 5:1", es: "Mateo 5:1" },
+      img: "/life/11-sermon.jpg",
+      caption: "The Sermon on the Mount - Artvee — Gebhard Fugel",
+      title: { en: "The Sermon on the Mount", es: "El Sermón de la Montaña" },
+      body: {
+        en: "He goes up the mountain and gives the Beatitudes: blessed are the poor in spirit, the meek, the merciful, the clean of heart. The new law is given from a mountain, as the old one was.",
+        es: "Sube al monte y da las bienaventuranzas: bienaventurados los pobres de espíritu, los mansos, los misericordiosos, los limpios de corazón. La nueva ley se da desde un monte, como la antigua.",
+      },
+    },
+    {
+      year: 12, label: { en: "John 3:1", es: "Juan 3:1" },
+      img: "/life/12-nicodemus.jpg",
+      caption: "Jesus and Nicodemus - Artvee — Gebhard Fugel",
+      title: { en: "Nicodemus comes by night", es: "Nicodemo viene de noche" },
+      body: {
+        en: "A ruler of the Jews comes in the dark to question him. Unless a man be born again of water and the Spirit, he cannot enter the kingdom of God.",
+        es: "Un jefe de los judíos viene de noche a preguntarle. Si uno no nace de nuevo, del agua y del Espíritu, no puede entrar en el reino de Dios.",
+      },
+    },
+    {
+      year: 13, label: { en: "Mark 4:35", es: "Marcos 4:35" },
+      img: "/life/13-storm.jpg",
+      caption: "The storm on the lake - Artvee — Gebhard Fugel",
+      title: { en: "The storm on the lake", es: "La tempestad en el lago" },
+      body: {
+        en: "He sleeps while the boat fills with water, then rises and commands the wind and the sea. The disciples ask who this is, that even the wind obeys him.",
+        es: "Duerme mientras la barca se llena de agua; luego se levanta y manda al viento y al mar. Los discípulos se preguntan quién es este, que hasta el viento le obedece.",
+      },
+    },
+    {
+      year: 14, label: { en: "Mark 7:31", es: "Marcos 7:31" },
+      img: "/life/14-ephphatha.jpg",
+      caption: "Effata - Artvee — Gebhard Fugel",
+      title: { en: "Ephphatha", es: "Effetá" },
+      body: {
+        en: "He takes a deaf man aside, touches his ears and his tongue, and says Ephphatha, be opened. The Church still says that word over the newly baptized.",
+        es: "Aparta a un sordo, le toca los oídos y la lengua y dice Effetá, ábrete. La Iglesia sigue diciendo esa palabra sobre los recién bautizados.",
+      },
+    },
+    {
+      year: 15, label: { en: "Luke 7:11", es: "Lucas 7:11" },
+      img: "/life/15-nain.jpg",
+      caption: "The widow’s son in Nain - Artvee — Gebhard Fugel",
+      title: { en: "The widow’s son at Nain", es: "El hijo de la viuda de Naín" },
+      body: {
+        en: "He meets a funeral leaving the town and sees the mother, a widow with no other son. He touches the bier and gives him back to her alive.",
+        es: "Se encuentra con un entierro que sale de la ciudad y ve a la madre, viuda y sin otro hijo. Toca el féretro y se lo devuelve vivo.",
+      },
+    },
+    {
+      year: 16, label: { en: "John 6:1", es: "Juan 6:1" },
+      img: "/life/16-feeding.jpg",
+      caption: "The feeding of the 5000 - Artvee — Gebhard Fugel",
+      title: { en: "The feeding of the five thousand", es: "La multiplicación de los panes" },
+      body: {
+        en: "Five loaves and two fish feed five thousand, with twelve baskets left over. The next day he tells them the bread he will give is his flesh.",
+        es: "Cinco panes y dos peces alimentan a cinco mil, y sobran doce canastos. Al día siguiente les dice que el pan que él dará es su carne.",
+      },
+    },
+    {
+      year: 17, label: { en: "Matthew 14:22", es: "Mateo 14:22" },
+      img: "/life/17-water.jpg",
+      caption: "Jesus walks on the lake - Artvee — Gebhard Fugel",
+      title: { en: "Walking on the water", es: "Caminando sobre el agua" },
+      body: {
+        en: "He comes to them in the fourth watch of the night, walking on the sea. Peter walks out to him, doubts, begins to sink, and is caught by the hand.",
+        es: "Viene hacia ellos de madrugada, caminando sobre el mar. Pedro sale a su encuentro, duda, comienza a hundirse y es tomado de la mano.",
+      },
+    },
+    {
+      year: 18, label: { en: "Matthew 17:1", es: "Mateo 17:1" },
+      title: { en: "The Transfiguration", es: "La Transfiguración" },
+      body: {
+        en: "On a high mountain his face shines like the sun before Peter, James and John. Moses and Elijah stand with him, and the voice from the cloud says: hear him.",
+        es: "En un monte alto su rostro brilla como el sol ante Pedro, Santiago y Juan. Moisés y Elías están con él, y la voz desde la nube dice: escuchadlo.",
+      },
+    },
+    {
+      year: 19, label: { en: "John 11:1", es: "Juan 11:1" },
+      img: "/life/19-lazarus.jpg",
+      caption: "The resurrection of Lazarus - Artvee — Gebhard Fugel",
+      title: { en: "The raising of Lazarus", es: "La resurrección de Lázaro" },
+      body: {
+        en: "He weeps at the tomb of his friend, dead four days, and calls him out by name. It is the sign that decides his enemies on his death.",
+        es: "Llora ante el sepulcro de su amigo, muerto hacía cuatro días, y lo llama por su nombre. Es el signo que decide a sus enemigos a darle muerte.",
+      },
+    },
+    {
+      year: 20, label: { en: "Matthew 21:1", es: "Mateo 21:1" },
+      img: "/life/20-entry.jpg",
+      caption: "The Entry into Jerusalem - Artvee — Gebhard Fugel",
+      title: { en: "The entry into Jerusalem", es: "La entrada en Jerusalén" },
+      body: {
+        en: "He comes into the city on a donkey while the crowd spreads cloaks and branches and cries Hosanna. Within the week the same city calls for his death.",
+        es: "Entra en la ciudad sobre un asno mientras la multitud extiende mantos y ramos y grita Hosanna. En menos de una semana esa misma ciudad pide su muerte.",
+      },
+    },
+    {
+      year: 21, label: { en: "Matthew 26:26", es: "Mateo 26:26" },
+      img: "/life/21-supper.jpg",
+      caption: "The Institution of the Lord’s Supper - Artvee — Gebhard Fugel",
+      title: { en: "The Last Supper", es: "La Última Cena" },
+      body: {
+        en: "On the night before he suffers he takes bread, blesses it and says: this is my body. He gives the chalice as his blood of the new covenant and tells them to do this in memory of him.",
+        es: "La noche antes de padecer toma el pan, lo bendice y dice: esto es mi cuerpo. Da el cáliz como su sangre de la nueva alianza y les manda hacerlo en memoria suya.",
+      },
+    },
+    {
+      year: 22, label: { en: "Matthew 26:36", es: "Mateo 26:36" },
+      img: "/life/22-gethsemane.jpg",
+      caption: "In the Garden of Gethsemane - Artvee — Gebhard Fugel",
+      title: { en: "The agony in the garden", es: "La agonía en el huerto" },
+      body: {
+        en: "In Gethsemane he asks that the chalice pass from him, and then: not my will but thine be done. His friends sleep while he sweats blood.",
+        es: "En Getsemaní pide que pase de él el cáliz, y luego: no se haga mi voluntad, sino la tuya. Sus amigos duermen mientras él suda sangre.",
+      },
+    },
+    {
+      year: 23, label: { en: "Matthew 26:57", es: "Mateo 26:57" },
+      img: "/life/23-trial.jpg",
+      caption: "Jesus is questioned by the high priest - Artvee — Gebhard Fugel",
+      title: { en: "Before the high priest", es: "Ante el sumo sacerdote" },
+      body: {
+        en: "Taken by night to Caiaphas, he is silent under false witness. Put on oath whether he is the Christ, he answers that he is, and is condemned for blasphemy.",
+        es: "Llevado de noche ante Caifás, calla ante los falsos testigos. Puesto bajo juramento sobre si es el Cristo, responde que lo es, y lo condenan por blasfemia.",
+      },
+    },
+    {
+      year: 24, label: { en: "John 19:17", es: "Juan 19:17" },
+      img: "/life/24-crucifixion.jpg",
+      caption: "The Crucifixion - Artvee — Gebhard Fugel",
+      title: { en: "The Crucifixion", es: "La Crucifixión" },
+      body: {
+        en: "He is crucified at Golgotha between two thieves, gives his mother to the disciple, and dies about the ninth hour. It is finished.",
+        es: "Es crucificado en el Gólgota entre dos ladrones, entrega su madre al discípulo y muere hacia la hora nona. Todo está cumplido.",
+      },
+    },
+    {
+      year: 25, label: { en: "Matthew 28:1", es: "Mateo 28:1" },
+      img: "/life/25-resurrection.jpg",
+      caption: "The Resurrection - Artvee — Gebhard Fugel",
+      title: { en: "The Resurrection", es: "La Resurrección" },
+      body: {
+        en: "On the third day the stone is rolled back and the tomb is empty. He is risen, as he said.",
+        es: "Al tercer día la piedra está removida y el sepulcro vacío. Ha resucitado, como lo había dicho.",
+      },
+    },
+    {
+      year: 26, label: { en: "John 20:11", es: "Juan 20:11" },
+      img: "/life/26-magdalene.jpg",
+      caption: "The Risen Jesus and Mary - Artvee — Gebhard Fugel",
+      title: { en: "Mary Magdalene at the tomb", es: "María Magdalena en el sepulcro" },
+      body: {
+        en: "She takes him for the gardener until he says her name. She is the first sent to tell the apostles that he lives.",
+        es: "Lo confunde con el hortelano hasta que él la llama por su nombre. Ella es la primera enviada a decir a los apóstoles que vive.",
+      },
+    },
+    {
+      year: 27, label: { en: "Luke 24:13", es: "Lucas 24:13" },
+      img: "/life/27-emmaus.jpg",
+      caption: "The journey to Emmaus - Artvee — Gebhard Fugel",
+      title: { en: "The road to Emmaus", es: "El camino de Emaús" },
+      body: {
+        en: "He walks with two disciples who do not know him and opens the scriptures to them. They recognise him in the breaking of the bread.",
+        es: "Camina con dos discípulos que no lo reconocen y les explica las Escrituras. Lo reconocen al partir el pan.",
+      },
+    },
+    {
+      year: 28, label: { en: "John 20:24", es: "Juan 20:24" },
+      img: "/life/28-thomas.jpg",
+      caption: "Doubting Thomas - Artvee — Gebhard Fugel",
+      title: { en: "Thomas touches the wounds", es: "Tomás toca las llagas" },
+      body: {
+        en: "Thomas will not believe without putting his hand into the side. Eight days later he does, and says: my Lord and my God.",
+        es: "Tomás no quiere creer sin meter la mano en el costado. Ocho días después lo hace y dice: Señor mío y Dios mío.",
+      },
+    },
+    {
+      year: 29, label: { en: "Acts 1:6", es: "Hechos 1:6" },
+      img: "/life/29-ascension.jpg",
+      caption: "Ascension - Artvee — Gebhard Fugel",
+      title: { en: "The Ascension", es: "La Ascensión" },
+      body: {
+        en: "Forty days after rising he leads them out and is taken up, and a cloud receives him out of their sight. Two angels tell them he will come back the same way.",
+        es: "Cuarenta días después de resucitar los lleva fuera y es elevado, y una nube lo oculta a sus ojos. Dos ángeles les dicen que volverá del mismo modo.",
+      },
+    },
+  ],
+}
+
+export default LIFE_TOPIC
