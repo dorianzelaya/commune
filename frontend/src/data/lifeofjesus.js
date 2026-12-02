@@ -290,8 +290,8 @@ export const LIFE_TOPIC = {
     },
     {
       year: 29, label: { en: "John 19:17", es: "Juan 19:17" },
-      img: "/life/29-crucifixion-1933.jpg",
-      caption: "The Crucifixion — Gebhard Fugel, 1933",
+      img: "/life/29-crucifixion-station12.jpg",
+      caption: "The Way of the Cross, twelfth station \u2014 Gebhard Fugel",
       title: { en: "The Crucifixion", es: "La Crucifixión" },
       body: {
         en: "He is crucified at Golgotha between two thieves, gives his mother to the disciple, and dies about the ninth hour. It is finished.",

@@ -385,7 +385,7 @@ function Learn() {
                       const b = m[2] ? parseInt(m[2], 10) : new Date().getFullYear()
                       return event.year >= a && event.year <= b
                     })
-                    return who ? (
+                    return who && topic.id === 'timeline' ? (
                       <button
                         type="button"
                         className="timeline-pope"

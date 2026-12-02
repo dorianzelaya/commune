@@ -771,3 +771,15 @@
   color: var(--gold);
   opacity: 0.85;
 }
+
+/* timeline-img centring: a tall painting is narrower than the card, and
+   without this it sat against the left edge while wide ones looked fine. */
+.timeline-figure {
+  text-align: center;
+}
+
+.timeline-figure .timeline-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
