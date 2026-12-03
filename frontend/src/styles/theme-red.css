@@ -1875,3 +1875,14 @@ button {
 .page-content .bible-continue-text {
   gap: 2px;
 }
+
+/* The Bible header verse, smaller than Home's: this page is a library
+   index and the verse is a grace note, not the subject. */
+.bible-header-verse .verse-text {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.bible-header-verse .verse-ref {
+  font-size: 12px;
+}

@@ -831,6 +831,12 @@ function Bible() {
       <div className="page-header bible-home-header">
         <p className="readings-eyebrow">{t('bible.edition')}</p>
         <h1 className="bible-testament-title">{t('bible.title')}</h1>
+        {dailyVerse && (
+          <div className="home-header-verse bible-header-verse">
+            <p className="verse-text">“{dailyVerse.text}”</p>
+            <p className="verse-ref">{dailyVerse.ref}</p>
+          </div>
+        )}
       </div>
       <div className="page-content">
         <div className="bible-find">
@@ -875,35 +881,6 @@ function Bible() {
           </div>
         ) : (
           <>
-            {lastRead && lastBook && (
-              <button
-                className="bible-continue-card"
-                onClick={() => {
-                  setTestament(BIBLE_BOOKS.OT.some(x => x.slug === lastBook.slug) ? 'OT' : 'NT')
-                  setBook(lastBook)
-                  fromHome.current = true
-                  setChapter(lastRead.chapter)
-                  loadChapter(lastBook.slug, lastRead.chapter)
-                }}
-              >
-                <div className="bible-continue-text">
-                  <p className="bible-continue-label">{t('bible.continueReading')}</p>
-                  <p className="bible-continue-value">{bookLabel(lastBook, lang)} {lastRead.chapter}</p>
-                  <span className="bible-continue-bar" aria-hidden="true">
-                    <span className="bible-continue-bar-fill" style={{ width: Math.round((lastDone / lastBook.chapters) * 100) + '%' }} />
-                  </span>
-                  <p className="bible-continue-meta">
-                    {lastSection && <span>{lastSection}</span>}
-                    <span>{L('Chapter', 'Capítulo')} {lastRead.chapter} {L('of', 'de')} {lastBook.chapters}</span>
-                  </p>
-                </div>
-                <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M4 12h15" />
-                  <path d="M13 6l6 6-6 6" />
-                </svg>
-              </button>
-            )}
-
             <h2 className="bible-rule-head">
               <span>{L('Sacred Scripture', 'Sagrada Escritura')}</span>
               <span className="bible-rule" aria-hidden="true" />
@@ -966,12 +943,33 @@ function Bible() {
               </button>
             </div>
 
-            {dailyVerse && (
-              <section className="bible-votd">
-                <span className="bible-votd-rule" aria-hidden="true" />
-                <p className="bible-votd-text">“{dailyVerse.text}”</p>
-                <p className="bible-votd-ref">{dailyVerse.ref}</p>
-              </section>
+            {lastRead && lastBook && (
+              <button
+                className="bible-continue-card"
+                onClick={() => {
+                  setTestament(BIBLE_BOOKS.OT.some(x => x.slug === lastBook.slug) ? 'OT' : 'NT')
+                  setBook(lastBook)
+                  fromHome.current = true
+                  setChapter(lastRead.chapter)
+                  loadChapter(lastBook.slug, lastRead.chapter)
+                }}
+              >
+                <div className="bible-continue-text">
+                  <p className="bible-continue-label">{t('bible.continueReading')}</p>
+                  <p className="bible-continue-value">{bookLabel(lastBook, lang)} {lastRead.chapter}</p>
+                  <span className="bible-continue-bar" aria-hidden="true">
+                    <span className="bible-continue-bar-fill" style={{ width: Math.round((lastDone / lastBook.chapters) * 100) + '%' }} />
+                  </span>
+                  <p className="bible-continue-meta">
+                    {lastSection && <span>{lastSection}</span>}
+                    <span>{L('Chapter', 'Capítulo')} {lastRead.chapter} {L('of', 'de')} {lastBook.chapters}</span>
+                  </p>
+                </div>
+                <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M4 12h15" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </button>
             )}
           </>
         )}
