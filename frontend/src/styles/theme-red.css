@@ -1644,7 +1644,8 @@ button {
 
 .page-content .bible-continue-value {
   font-family: var(--font-serif);
-  font-size: 18px;
+  font-size: 17px;
+  line-height: 1.2;
 }
 
 .bible-continue-sub {
@@ -1658,7 +1659,7 @@ button {
 .bible-continue-bar {
   display: block;
   height: 3px;
-  margin: 9px 0 7px;
+  margin: 8px 0 6px;
   border-radius: 2px;
   background: rgba(255, 255, 255, 0.14);
   overflow: hidden;
@@ -1816,7 +1817,7 @@ button {
    share one line instead of taking one each, which was pushing the rest
    of the page below the fold. */
 .page-content .bible-continue-card {
-  padding: 13px 15px !important;
+  padding: 11px 15px 12px !important;
 }
 
 .bible-continue-meta {
@@ -1853,4 +1854,19 @@ button {
   height: 1px;
   margin: 0 auto 16px;
   background: var(--cream-border);
+}
+
+/* Line heights, not just padding: the serif value and the two small
+   lines were each carrying a default leading, which is most of the
+   card's height. */
+.page-content .bible-continue-label {
+  line-height: 1.2;
+}
+
+.bible-continue-meta {
+  line-height: 1.25;
+}
+
+.page-content .bible-continue-text {
+  gap: 2px;
 }
