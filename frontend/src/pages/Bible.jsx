@@ -168,6 +168,9 @@ function Bible() {
     (lang === 'es' ? DAILY_VERSES_ES : DAILY_VERSES)[versePick.month]?.[versePick.index] || null
   const [lastRead, setLastReadState] = useState(getLastRead)
   const [savedVerses, setSavedVerses] = useState(getSavedVerses)
+  // 'saved' or 'history': the two shelves on the Bible home.
+  const [shelf, setShelf] = useState(null)
+  const [find, setFind] = useState('')
   // A verse arriving from a search result lands already highlighted. This
   // reuses the normal selection rather than inventing a second highlight
   // state, so the save bar appears with it, which is a fair next action
@@ -215,6 +218,7 @@ function Bible() {
       setTestament(null)
       setBook(null)
       setChapter(null)
+      setShelf(null)
       setVerses([])
     }
     window.addEventListener('bible:reset', reset)
@@ -711,110 +715,263 @@ function Bible() {
     )
   }
 
-  // Home view
+  // ---------- Saved verses, reading history ----------
+  // Both read state this page already keeps, so neither is a shortcut to
+  // something that does not exist: saved verses are the same list Profile
+  // shows, and the history is built out of the chapters marked read.
+  if (shelf) {
+    const L = (en, es) => (lang === 'es' ? es : en)
+    const leave = () => { setShelf(null); setBook(null); setTestament(null) }
+    const read = Object.entries(readChapters)
+      .map(([slug, list]) => ({ book: getBookBySlug(slug), list }))
+      .filter(x => x.book && x.list.length)
+      .sort((a, b) => b.list.length - a.list.length)
+    return (
+      <div className="page">
+        <div className="page-header">
+          <BackButton onClick={leave} />
+          <p className="readings-eyebrow">{t('bible.title')}</p>
+          <h1 className="bible-testament-title">
+            {shelf === 'saved' ? L('Saved verses', 'Versículos guardados') : L('Reading history', 'Historial de lectura')}
+          </h1>
+        </div>
+        <div className="page-content">
+          {shelf === 'saved' ? (
+            savedVerses.length === 0 ? (
+              <p className="bible-search-empty">{L('Nothing saved yet. Tap a verse while reading to keep it.', 'Nada guardado todavía. Toca un versículo mientras lees para guardarlo.')}</p>
+            ) : (
+              <div className="bible-search-results">
+                {savedVerses.map(v => (
+                  <button
+                    key={v.id}
+                    className="bible-search-result"
+                    onClick={() => {
+                      const b = getBookBySlug(v.bookSlug)
+                      if (!b) return
+                      setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
+                      setBook(b)
+                      setChapter(v.chapter)
+                      loadChapter(b.slug, v.chapter)
+                    }}
+                  >
+                    <span className="bible-search-ref">{bookLabel(v.bookSlug, lang) || v.bookName} {v.chapter}:{v.verse}</span>
+                    <span className="bible-search-text">{v.text}</span>
+                  </button>
+                ))}
+              </div>
+            )
+          ) : (
+            read.length === 0 ? (
+              <p className="bible-search-empty">{L('No chapters read yet.', 'Aún no has leído ningún capítulo.')}</p>
+            ) : (
+              <div className="bible-book-list">
+                {read.map(({ book: b, list }) => (
+                  <button
+                    key={b.slug}
+                    className="bible-book-btn"
+                    onClick={() => {
+                      setShelf(null)
+                      setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
+                      setBook(b)
+                    }}
+                  >
+                    <span className="bible-book-name">{bookLabel(b, lang)}</span>
+                    <span className="bible-book-chapters">{list.length}/{b.chapters}</span>
+                  </button>
+                ))}
+              </div>
+            )
+          )}
+        </div>
+      </div>
+    )
+  }
+
+  // ---------- Home ----------
+
+  const L = (en, es) => (lang === 'es' ? es : en)
+  const q = find.trim()
+  // Reference matching only: "Genesis", "John 3", "John 3:16". A word or
+  // phrase hands off to Seek, which already runs the full text search
+  // against the database rather than against the book list.
+  const refParts = /^\s*(\d?\s*[^\d:.]+?)\s*(?:(\d+)\s*(?:[:.]\s*(\d+))?)?\s*$/.exec(q)
+  const namePart = (refParts ? refParts[1] : q).trim().toLowerCase()
+  const chapPart = refParts && refParts[2] ? parseInt(refParts[2], 10) : null
+  const versePart = refParts && refParts[3] ? parseInt(refParts[3], 10) : null
+  const matches = q
+    ? [...BIBLE_BOOKS.OT, ...BIBLE_BOOKS.NT].filter(b => {
+        const n = (bookLabel(b, lang) || b.name).toLowerCase()
+        return n.startsWith(namePart) || n.includes(namePart) || b.slug.startsWith(namePart.replace(/\s+/g, '-'))
+      }).slice(0, 8)
+    : []
+
+  function openRef(b, chapter, verse) {
+    setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
+    setBook(b)
+    if (!chapter) return
+    const ch = Math.min(Math.max(1, chapter), b.chapters)
+    fromHome.current = true
+    setChapter(ch)
+    loadChapter(b.slug, ch)
+    if (verse) {
+      setLandedVerse(verse)
+      setLandedEnd(verse)
+      landedAt.current = b.slug + ':' + ch
+    }
+  }
+
+  const lastBook = lastRead ? getBookBySlug(lastRead.bookSlug) : null
+  const lastDone = lastBook ? (readChapters[lastBook.slug] || []).length : 0
+  const lastSection = lastBook && BOOK_SECTIONS[lastBook.section]
+    ? (BOOK_SECTIONS[lastBook.section][lang] || BOOK_SECTIONS[lastBook.section].en)
+    : ''
 
   return (
     <div className="page">
-      <div className="page-header">
+      <div className="page-header bible-home-header">
         <p className="readings-eyebrow">{t('bible.edition')}</p>
         <h1 className="bible-testament-title">{t('bible.title')}</h1>
-        {/* Set like the home screen's verse: a gold rule and the text, not
-            a card. Same classes, so the two headers cannot drift apart. */}
-        {dailyVerse && (
-          <div className="home-header-verse bible-header-verse">
-            <p className="verse-text">"{dailyVerse.text}"</p>
-            <p className="verse-ref">{dailyVerse.ref}</p>
-          </div>
-        )}
       </div>
       <div className="page-content">
-
-        <div className="bible-testament-btns">
-          <button className="bible-testament-btn" onClick={() => setTestament('OT')}>
-            {/* Old Testament: filled Ten Commandments tablets. Uses its own
-                466x466 viewBox and fill="currentColor" so it stays gold. */}
-            <svg className="bible-testament-icon" viewBox="0 0 466 466" width="22" height="22" fill="currentColor">
-              <path d="M301.475,106h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,106,301.475,106z"/>
-              <path d="M301.475,176h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,176,301.475,176z"/>
-              <path d="M301.475,246h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,246,301.475,246z"/>
-              <path d="M301.475,316h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,316,301.475,316z"/>
-              <path d="M301.475,386h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,386,301.475,386z"/>
-              <path d="M332.475,0c-31.743,0-62.505,11.331-86.621,31.906c-3.361,2.867-3.761,7.917-0.894,11.278c2.868,3.36,7.917,3.761,11.278,0.894C277.461,25.972,304.536,16,332.475,16C397.278,16,450,68.722,450,133.524V450H285.05c-4.418,0-8,3.582-8,8s3.582,8,8,8H458c4.418,0,8-3.582,8-8V133.524C466,59.898,406.101,0,332.475,0z"/>
-              <path d="M164.525,90h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,90,164.525,90z"/>
-              <path d="M164.525,160h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,160,164.525,160z"/>
-              <path d="M164.525,230h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,230,164.525,230z"/>
-              <path d="M164.525,300h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,300,164.525,300z"/>
-              <path d="M164.525,370h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,370,164.525,370z"/>
-              <path d="M133.525,0C59.899,0,0,59.898,0,133.524V458c0,4.418,3.582,8,8,8h251.05c4.418,0,8-3.582,8-8V133.524C267.05,59.898,207.151,0,133.525,0z M251.05,450H16V133.524C16,68.722,68.722,16,133.525,16S251.05,68.722,251.05,133.524V450z"/>
-            </svg>
-            <p className="bible-testament-btn-title">{t('bible.old')}</p>
-            <p className="bible-testament-btn-sub">{t('bible.booksCount', { n: 46 })}</p>
-          </button>
-          <button className="bible-testament-btn" onClick={() => setTestament('NT')}>
-            <svg className="bible-testament-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-              <line x1="12" y1="2" x2="12" y2="22"/>
-              <line x1="6" y1="8" x2="18" y2="8"/>
-            </svg>
-            <p className="bible-testament-btn-title">{t('bible.new')}</p>
-            <p className="bible-testament-btn-sub">{t('bible.booksCount', { n: 27 })}</p>
-          </button>
+        <div className="bible-find">
+          <svg className="bible-find-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.2" y1="16.2" x2="21" y2="21" />
+          </svg>
+          <input
+            className="bible-search-input"
+            type="search"
+            value={find}
+            onChange={e => setFind(e.target.value)}
+            placeholder={L('Find a book, chapter or verse', 'Busca un libro, capítulo o versículo')}
+            aria-label={L('Find a book, chapter or verse', 'Busca un libro, capítulo o versículo')}
+            autoComplete="off"
+            autoCorrect="off"
+            spellCheck={false}
+          />
+          {find && (
+            <button type="button" className="bible-search-clear" onClick={() => setFind('')} aria-label={L('Clear', 'Borrar')}>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                <path d="M18 6L6 18" />
+                <path d="M6 6l12 12" />
+              </svg>
+            </button>
+          )}
         </div>
 
-        {lastRead && (
-          <button
-            className="bible-continue-card"
-            onClick={() => {
-              const b = getBookBySlug(lastRead.bookSlug)
-              if (!b) return
-              setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
-              setBook(b)
-              fromHome.current = true
-              setChapter(lastRead.chapter)
-              loadChapter(b.slug, lastRead.chapter)
-            }}
-          >
-            <div className="bible-continue-text">
-              <p className="bible-continue-label">{t('bible.continueReading')}</p>
-              <p className="bible-continue-value">{t('bible.bookChapter', { book: bookLabel(lastRead.bookSlug, lang) || lastRead.bookName, n: lastRead.chapter })}</p>
-            </div>
-            <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M9 18l6-6-6-6" />
-            </svg>
-          </button>
-        )}
-
-        {todayReadings.length > 0 && (
-          <div className="bible-today">
-            <h2 className="bible-today-head">
-              <span className="bible-today-label">{t('home.readings')}</span>
-              <span className="bible-today-rule" aria-hidden="true" />
-            </h2>
-            <div className="bible-today-panel">
-              {todayReadings.map(loc => (
-                <button
-                  key={loc.slot}
-                  className="bible-today-row"
-                  onClick={() => openReading(loc)}
-                >
-                  <span className="bible-today-text">
-                    <span className="bible-today-slot">{t(`readings.${loc.slot}`)}</span>
-                    <span className="bible-today-ref">{localizeRef(loc.ref, lang)}</span>
-                  </span>
-                  <span className="bible-today-chevron" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                         strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <polyline points="9 18 15 12 9 6" />
-                    </svg>
-                  </span>
-                </button>
-              ))}
-            </div>
+        {q ? (
+          <div className="bible-search-results">
+            {matches.map(b => (
+              <button key={b.slug} className="bible-book-btn" onClick={() => openRef(b, chapPart, versePart)}>
+                <span className="bible-book-name">
+                  {bookLabel(b, lang)}{chapPart ? ' ' + Math.min(chapPart, b.chapters) : ''}{chapPart && versePart ? ':' + versePart : ''}
+                </span>
+                <span className="bible-book-chapters">{t('bible.chaptersShort', { n: b.chapters })}</span>
+              </button>
+            ))}
+            <button className="bible-find-all" onClick={() => navigate('/struggle?q=' + encodeURIComponent(q))}>
+              {L('Search all of Scripture for', 'Buscar en toda la Escritura')} “{q}”
+            </button>
           </div>
-        )}
+        ) : (
+          <>
+            {lastRead && lastBook && (
+              <button
+                className="bible-continue-card"
+                onClick={() => {
+                  setTestament(BIBLE_BOOKS.OT.some(x => x.slug === lastBook.slug) ? 'OT' : 'NT')
+                  setBook(lastBook)
+                  fromHome.current = true
+                  setChapter(lastRead.chapter)
+                  loadChapter(lastBook.slug, lastRead.chapter)
+                }}
+              >
+                <div className="bible-continue-text">
+                  <p className="bible-continue-label">{t('bible.continueReading')}</p>
+                  <p className="bible-continue-value">{bookLabel(lastBook, lang)} {lastRead.chapter}</p>
+                  {lastSection && <p className="bible-continue-sub">{lastSection}</p>}
+                  <span className="bible-continue-bar" aria-hidden="true">
+                    <span className="bible-continue-bar-fill" style={{ width: Math.round((lastDone / lastBook.chapters) * 100) + '%' }} />
+                  </span>
+                  <p className="bible-continue-count">
+                    {L('Chapter', 'Capítulo')} {lastRead.chapter} {L('of', 'de')} {lastBook.chapters}
+                  </p>
+                </div>
+                <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            )}
 
+            <h2 className="bible-rule-head">
+              <span>{L('Sacred Scripture', 'Sagrada Escritura')}</span>
+              <span className="bible-rule" aria-hidden="true" />
+            </h2>
+
+            <div className="bible-testament-grid">
+              <button className="bible-testament-tile" onClick={() => setTestament('OT')}>
+                <svg className="bible-tile-icon" viewBox="0 0 466 466" width="46" height="46" fill="currentColor" aria-hidden="true">
+                  <path d="M301.475,106h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,106,301.475,106z"/>
+                  <path d="M301.475,176h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,176,301.475,176z"/>
+                  <path d="M301.475,246h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,246,301.475,246z"/>
+                  <path d="M301.475,316h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,316,301.475,316z"/>
+                  <path d="M301.475,386h62c4.418,0,8-3.582,8-8s-3.582-8-8-8h-62c-4.418,0-8,3.582-8,8S297.057,386,301.475,386z"/>
+                  <path d="M332.475,0c-31.743,0-62.505,11.331-86.621,31.906c-3.361,2.867-3.761,7.917-0.894,11.278c2.868,3.36,7.917,3.761,11.278,0.894C277.461,25.972,304.536,16,332.475,16C397.278,16,450,68.722,450,133.524V450H285.05c-4.418,0-8,3.582-8,8s3.582,8,8,8H458c4.418,0,8-3.582,8-8V133.524C466,59.898,406.101,0,332.475,0z"/>
+                  <path d="M164.525,90h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,90,164.525,90z"/>
+                  <path d="M164.525,160h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,160,164.525,160z"/>
+                  <path d="M164.525,230h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,230,164.525,230z"/>
+                  <path d="M164.525,300h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,300,164.525,300z"/>
+                  <path d="M164.525,370h-62c-4.418,0-8,3.582-8,8s3.582,8,8,8h62c4.418,0,8-3.582,8-8S168.943,370,164.525,370z"/>
+                  <path d="M133.525,0C59.899,0,0,59.898,0,133.524V458c0,4.418,3.582,8,8,8h251.05c4.418,0,8-3.582,8-8V133.524C267.05,59.898,207.151,0,133.525,0z M251.05,450H16V133.524C16,68.722,68.722,16,133.525,16S251.05,68.722,251.05,133.524V450z"/>
+                </svg>
+                <p className="bible-tile-title">{t('bible.old')}</p>
+                <p className="bible-tile-sub">{t('bible.booksCount', { n: 46 })}</p>
+              </button>
+              <button className="bible-testament-tile" onClick={() => setTestament('NT')}>
+                <svg className="bible-tile-icon" viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" aria-hidden="true">
+                  <circle cx="12" cy="9" r="6.2" />
+                  <line x1="12" y1="2" x2="12" y2="22" />
+                  <line x1="7" y1="8.4" x2="17" y2="8.4" />
+                </svg>
+                <p className="bible-tile-title">{t('bible.new')}</p>
+                <p className="bible-tile-sub">{t('bible.booksCount', { n: 27 })}</p>
+              </button>
+            </div>
+
+            <div className="bible-shelf-grid">
+              <button className="bible-shelf-btn" onClick={() => setShelf('saved')}>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z" />
+                </svg>
+                <span>{L('Saved verses', 'Versículos guardados')}</span>
+              </button>
+              <button className="bible-shelf-btn" onClick={() => setShelf('history')}>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+                  <path d="M3 4v4h4" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <span>{L('Reading history', 'Historial de lectura')}</span>
+              </button>
+            </div>
+
+            {dailyVerse && (
+              <section className="bible-votd">
+                <p className="bible-votd-label">
+                  <span className="bible-rule" aria-hidden="true" />
+                  <span>{L('Verse of the day', 'Versículo del día')}</span>
+                  <span className="bible-rule" aria-hidden="true" />
+                </p>
+                <p className="bible-votd-text">“{dailyVerse.text}”</p>
+                <p className="bible-votd-ref">{dailyVerse.ref}</p>
+              </section>
+            )}
+          </>
+        )}
       </div>
     </div>
   )
+
 }
 
 export default Bible
