@@ -940,10 +940,9 @@ function Bible() {
                 </span>
               </button>
               <button className="bible-testament-tile" onClick={() => setTestament('NT')}>
-                <svg className="bible-tile-icon" viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" aria-hidden="true">
-                  <circle cx="12" cy="9" r="6.2" />
+                <svg className="bible-tile-icon" viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
                   <line x1="12" y1="2" x2="12" y2="22" />
-                  <line x1="7" y1="8.4" x2="17" y2="8.4" />
+                  <line x1="6" y1="8" x2="18" y2="8" />
                 </svg>
                 <p className="bible-tile-title">{t('bible.new')}</p>
                 <span className="bible-tile-meta">
