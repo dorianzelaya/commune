@@ -889,16 +889,17 @@ function Bible() {
                 <div className="bible-continue-text">
                   <p className="bible-continue-label">{t('bible.continueReading')}</p>
                   <p className="bible-continue-value">{bookLabel(lastBook, lang)} {lastRead.chapter}</p>
-                  {lastSection && <p className="bible-continue-sub">{lastSection}</p>}
                   <span className="bible-continue-bar" aria-hidden="true">
                     <span className="bible-continue-bar-fill" style={{ width: Math.round((lastDone / lastBook.chapters) * 100) + '%' }} />
                   </span>
-                  <p className="bible-continue-count">
-                    {L('Chapter', 'Capítulo')} {lastRead.chapter} {L('of', 'de')} {lastBook.chapters}
+                  <p className="bible-continue-meta">
+                    {lastSection && <span>{lastSection}</span>}
+                    <span>{L('Chapter', 'Capítulo')} {lastRead.chapter} {L('of', 'de')} {lastBook.chapters}</span>
                   </p>
                 </div>
-                <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M9 18l6-6-6-6" />
+                <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M4 12h15" />
+                  <path d="M13 6l6 6-6 6" />
                 </svg>
               </button>
             )}
@@ -925,7 +926,12 @@ function Bible() {
                   <path d="M133.525,0C59.899,0,0,59.898,0,133.524V458c0,4.418,3.582,8,8,8h251.05c4.418,0,8-3.582,8-8V133.524C267.05,59.898,207.151,0,133.525,0z M251.05,450H16V133.524C16,68.722,68.722,16,133.525,16S251.05,68.722,251.05,133.524V450z"/>
                 </svg>
                 <p className="bible-tile-title">{t('bible.old')}</p>
-                <p className="bible-tile-sub">{t('bible.booksCount', { n: 46 })}</p>
+                <span className="bible-tile-meta">
+                  <span className="bible-tile-sub">{t('bible.booksCount', { n: 46 })}</span>
+                  <svg className="bible-tile-chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6" />
+                  </svg>
+                </span>
               </button>
               <button className="bible-testament-tile" onClick={() => setTestament('NT')}>
                 <svg className="bible-tile-icon" viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" aria-hidden="true">
@@ -934,7 +940,12 @@ function Bible() {
                   <line x1="7" y1="8.4" x2="17" y2="8.4" />
                 </svg>
                 <p className="bible-tile-title">{t('bible.new')}</p>
-                <p className="bible-tile-sub">{t('bible.booksCount', { n: 27 })}</p>
+                <span className="bible-tile-meta">
+                  <span className="bible-tile-sub">{t('bible.booksCount', { n: 27 })}</span>
+                  <svg className="bible-tile-chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6" />
+                  </svg>
+                </span>
               </button>
             </div>
 
@@ -957,11 +968,7 @@ function Bible() {
 
             {dailyVerse && (
               <section className="bible-votd">
-                <p className="bible-votd-label">
-                  <span className="bible-rule" aria-hidden="true" />
-                  <span>{L('Verse of the day', 'Versículo del día')}</span>
-                  <span className="bible-rule" aria-hidden="true" />
-                </p>
+                <span className="bible-votd-rule" aria-hidden="true" />
                 <p className="bible-votd-text">“{dailyVerse.text}”</p>
                 <p className="bible-votd-ref">{dailyVerse.ref}</p>
               </section>
