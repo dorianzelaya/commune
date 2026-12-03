@@ -734,15 +734,18 @@
   width: 100%;
   margin-top: 16px;
   padding: 14px 16px;
-  background: rgba(212, 175, 55, 0.10);
-  border: 1px solid rgba(212, 175, 55, 0.32);
+  /* Theme tokens, not gold: this sits on seven different backgrounds
+     and a gold fill goes muddy on half of them. Gold is kept for the
+     label and the chevron. */
+  background: var(--glass-card-strong);
+  border: 1px solid var(--cream-border);
   border-radius: 14px;
   text-align: left;
   transition: background 0.15s ease;
 }
 
 .doctrine-scripture:active {
-  background: rgba(212, 175, 55, 0.20);
+  filter: brightness(1.12);
 }
 
 .doctrine-scripture-text {

@@ -1543,8 +1543,8 @@ button {
 
 /* ============================================================
    Continue reading, set like the scripture link on a dogma card: a
-   gold capsule with an eyebrow over the value and a chevron at the
-   end. The border-left here overrides the gold accent the Bible
+   raised surface with a gold eyebrow over the value and an arrow at
+   the end. The border-left here overrides the gold accent the Bible
    cards share. Marked important because the load-bearing rule at
    the top of this file forces a glass fill on this card, and that
    rule is there to stop it ever rendering white.
@@ -1556,16 +1556,21 @@ button {
   gap: 12px;
   width: 100%;
   padding: 14px 16px;
-  background: rgba(212, 175, 55, 0.10) !important;
-  border: 1px solid rgba(212, 175, 55, 0.32) !important;
-  border-left: 1px solid rgba(212, 175, 55, 0.32) !important;
+  /* One step up from --glass-card, which the testament tiles use, so
+     this card leads by surface contrast rather than by hue. Gold stays
+     an accent: the label, the arrow and the progress fill. */
+  background: var(--glass-card-strong) !important;
+  border: 1px solid var(--cream-border) !important;
+  border-left: 1px solid var(--cream-border) !important;
   border-radius: 14px;
   text-align: left;
   transition: background 0.15s ease;
 }
 
 .page-content .bible-continue-card:active {
-  background: rgba(212, 175, 55, 0.20) !important;
+  /* Brightness rather than a new colour, so every theme presses the
+     same way. */
+  filter: brightness(1.12);
   transform: none;
 }
 
