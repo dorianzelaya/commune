@@ -777,7 +777,9 @@ function Bible() {
               <p className="bible-continue-label">{t('bible.continueReading')}</p>
               <p className="bible-continue-value">{t('bible.bookChapter', { book: bookLabel(lastRead.bookSlug, lang) || lastRead.bookName, n: lastRead.chapter })}</p>
             </div>
-            <span className="bible-continue-arrow">→</span>
+            <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M9 18l6-6-6-6" />
+            </svg>
           </button>
         )}
 
