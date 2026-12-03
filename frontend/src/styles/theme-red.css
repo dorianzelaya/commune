@@ -1545,7 +1545,9 @@ button {
    Continue reading, set like the scripture link on a dogma card: a
    gold capsule with an eyebrow over the value and a chevron at the
    end. The border-left here overrides the gold accent the Bible
-   cards share, which fought the capsule outline.
+   cards share. Marked important because the load-bearing rule at
+   the top of this file forces a glass fill on this card, and that
+   rule is there to stop it ever rendering white.
    ============================================================ */
 
 .page-content .bible-continue-card {
@@ -1554,16 +1556,16 @@ button {
   gap: 12px;
   width: 100%;
   padding: 14px 16px;
-  background: rgba(212, 175, 55, 0.10);
-  border: 1px solid rgba(212, 175, 55, 0.32);
-  border-left: 1px solid rgba(212, 175, 55, 0.32);
+  background: rgba(212, 175, 55, 0.10) !important;
+  border: 1px solid rgba(212, 175, 55, 0.32) !important;
+  border-left: 1px solid rgba(212, 175, 55, 0.32) !important;
   border-radius: 14px;
   text-align: left;
   transition: background 0.15s ease;
 }
 
 .page-content .bible-continue-card:active {
-  background: rgba(212, 175, 55, 0.20);
+  background: rgba(212, 175, 55, 0.20) !important;
   transform: none;
 }
 
