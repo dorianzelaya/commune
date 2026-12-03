@@ -881,6 +881,35 @@ function Bible() {
           </div>
         ) : (
           <>
+            {lastRead && lastBook && (
+              <button
+                className="bible-continue-card"
+                onClick={() => {
+                  setTestament(BIBLE_BOOKS.OT.some(x => x.slug === lastBook.slug) ? 'OT' : 'NT')
+                  setBook(lastBook)
+                  fromHome.current = true
+                  setChapter(lastRead.chapter)
+                  loadChapter(lastBook.slug, lastRead.chapter)
+                }}
+              >
+                <div className="bible-continue-text">
+                  <p className="bible-continue-label">{t('bible.continueReading')}</p>
+                  <p className="bible-continue-value">{bookLabel(lastBook, lang)} {lastRead.chapter}</p>
+                  <span className="bible-continue-bar" aria-hidden="true">
+                    <span className="bible-continue-bar-fill" style={{ width: Math.round((lastDone / lastBook.chapters) * 100) + '%' }} />
+                  </span>
+                  <p className="bible-continue-meta">
+                    {lastSection && <span>{lastSection}</span>}
+                    <span>{L('Chapter', 'Capítulo')} {lastRead.chapter} {L('of', 'de')} {lastBook.chapters}</span>
+                  </p>
+                </div>
+                <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M4 12h15" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            )}
+
             <h2 className="bible-rule-head">
               <span>{L('Sacred Scripture', 'Sagrada Escritura')}</span>
               <span className="bible-rule" aria-hidden="true" />
@@ -942,35 +971,6 @@ function Bible() {
                 <span>{L('Reading history', 'Historial de lectura')}</span>
               </button>
             </div>
-
-            {lastRead && lastBook && (
-              <button
-                className="bible-continue-card"
-                onClick={() => {
-                  setTestament(BIBLE_BOOKS.OT.some(x => x.slug === lastBook.slug) ? 'OT' : 'NT')
-                  setBook(lastBook)
-                  fromHome.current = true
-                  setChapter(lastRead.chapter)
-                  loadChapter(lastBook.slug, lastRead.chapter)
-                }}
-              >
-                <div className="bible-continue-text">
-                  <p className="bible-continue-label">{t('bible.continueReading')}</p>
-                  <p className="bible-continue-value">{bookLabel(lastBook, lang)} {lastRead.chapter}</p>
-                  <span className="bible-continue-bar" aria-hidden="true">
-                    <span className="bible-continue-bar-fill" style={{ width: Math.round((lastDone / lastBook.chapters) * 100) + '%' }} />
-                  </span>
-                  <p className="bible-continue-meta">
-                    {lastSection && <span>{lastSection}</span>}
-                    <span>{L('Chapter', 'Capítulo')} {lastRead.chapter} {L('of', 'de')} {lastBook.chapters}</span>
-                  </p>
-                </div>
-                <svg className="bible-continue-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M4 12h15" />
-                  <path d="M13 6l6 6-6 6" />
-                </svg>
-              </button>
-            )}
           </>
         )}
       </div>
