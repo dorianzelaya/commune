@@ -1548,7 +1548,7 @@ button {
    cards share, which fought the capsule outline.
    ============================================================ */
 
-.bible-continue-card {
+.page-content .bible-continue-card {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1562,12 +1562,12 @@ button {
   transition: background 0.15s ease;
 }
 
-.bible-continue-card:active {
+.page-content .bible-continue-card:active {
   background: rgba(212, 175, 55, 0.20);
   transform: none;
 }
 
-.bible-continue-text {
+.page-content .bible-continue-text {
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -1575,7 +1575,7 @@ button {
   min-width: 0;
 }
 
-.bible-continue-label {
+.page-content .bible-continue-label {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.09em;
@@ -1583,12 +1583,12 @@ button {
   color: var(--gold);
 }
 
-.bible-continue-value {
+.page-content .bible-continue-value {
   font-size: 17px;
   color: var(--brown-dark);
 }
 
-.bible-continue-chevron {
+.page-content .bible-continue-chevron {
   flex: none;
   color: var(--gold);
   opacity: 0.85;
