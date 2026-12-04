@@ -676,16 +676,28 @@ function Bible() {
                   const bookRead = readChapters[b.slug] || []
                   const open = book?.slug === b.slug
                   return (
-                    <div className={`bible-book-item ${open ? 'is-open' : ''}`} data-book={b.slug} key={b.slug}>
+                    <div className={`bible-book-item ${open ? 'is-open' : ''} ${bookRead.length ? 'has-progress' : ''}`} data-book={b.slug} key={b.slug}>
                       <button
                         className="bible-book-btn"
                         aria-expanded={open}
                         onClick={() => setBook(prev => (prev?.slug === b.slug ? null : b))}
                       >
-                        <span className="bible-book-name">{bookLabel(b, lang)}</span>
-                        <span className="bible-book-chapters">
-                          {bookRead.length > 0 ? `${bookRead.length}/${b.chapters}` : t('bible.chaptersShort', { n: b.chapters })}
+                        <span className="bible-book-row">
+                          <span className="bible-book-name">{bookLabel(b, lang)}</span>
+                          <span className="bible-book-end">
+                            <span className="bible-book-chapters">
+                              {bookRead.length > 0 ? `${bookRead.length}/${b.chapters}` : t('bible.chaptersShort', { n: b.chapters })}
+                            </span>
+                            <svg className="bible-book-chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                              <path d="M6 9l6 6 6-6" />
+                            </svg>
+                          </span>
                         </span>
+                        {bookRead.length > 0 && (
+                          <span className="bible-book-bar" aria-hidden="true">
+                            <span className="bible-book-bar-fill" style={{ width: Math.round((bookRead.length / b.chapters) * 100) + '%' }} />
+                          </span>
+                        )}
                       </button>
                       {open && (
                         <div className="bible-chapter-grid bible-chapter-inline">

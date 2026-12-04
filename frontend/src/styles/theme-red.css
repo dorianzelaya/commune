@@ -1886,3 +1886,83 @@ button {
 .bible-header-verse .verse-ref {
   font-size: 12px;
 }
+
+/* ============================================================
+   Book list polish. A chevron so the rows read as expandable, the
+   category heading on one line, and a progress bar on books with
+   chapters read. Everything comes from the theme tokens, so this
+   holds up on every palette.
+   ============================================================ */
+
+/* Scoped to .bible-book-item: the same button class is reused by the
+   reading history and by the search results on the Bible home, which
+   are still a single row. */
+.bible-book-item .bible-book-btn {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9px;
+}
+
+.bible-book-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bible-book-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.bible-book-chev {
+  flex: none;
+  color: var(--brown-light);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.bible-book-item.is-open .bible-book-chev {
+  transform: rotate(180deg);
+  color: var(--gold);
+}
+
+.bible-book-item.is-open .bible-book-name {
+  color: var(--gold);
+}
+
+/* Read books: the count in gold, and the same thin rule the continue
+   card uses. Books with nothing read get no bar at all. */
+.bible-book-item.has-progress .bible-book-chapters {
+  color: var(--gold);
+}
+
+.bible-book-bar {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--cream-border);
+  overflow: hidden;
+}
+
+.bible-book-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+/* Category heading: name and count on one line over the divider. */
+.bible-book-divider {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 2px 9px;
+  padding-bottom: 8px;
+}
+
+.bible-book-divider-count {
+  margin-top: 0;
+}
