@@ -51,7 +51,7 @@ const GROUPS = [
   },
   {
     name: 'Life Situations',
-    subtitle: { en: 'Facing what life brings', es: 'Afrontar lo que trae la vida' },
+    subtitle: { en: "Navigating life's challenges", es: 'Afrontar los retos de la vida' },
     tint: 'cat-life',
     topics: [
       'Family conflict', 'Work stress', 'Relationship trouble',
