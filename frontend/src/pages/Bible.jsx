@@ -262,13 +262,23 @@ function Bible() {
     }
   }, [book, chapter])
 
+  // The component stays mounted when a shelf closes, so its temporary
+  // state has to be cleared on the transition or the next visit inherits
+  // it. Completion data, saved verses and statistics are untouched.
+  useEffect(() => {
+    if (shelf) return
+    setProgOpen(null)
+    progScroll.current = 0
+  }, [shelf])
+
   // Chapters opened from reading progress leave `testament` null, so
   // closing the reader falls through to the progress page rather than to
-  // a book list. The scroll it was at is put back before paint.
+  // a book list. Arriving fresh starts at the top; arriving back from the
+  // reader lands where it was, both before paint.
   useLayoutEffect(() => {
-    if (shelf !== 'progress' || chapter !== null || !progScroll.current) return
+    if (shelf !== 'progress' || chapter !== null) return
     const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = progScroll.current
+    if (el) el.scrollTop = progScroll.current || 0
   }, [shelf, chapter])
 
   // Leaving the tab closes an open book. A book you were actually reading
