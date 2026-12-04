@@ -830,11 +830,8 @@ button {
   gap: 14px;
   width: 100%;
   padding: 18px 16px;
-  /* Fallback fill. The .cat-* modifiers below set `background` as a
-     shorthand, which replaces this outright, so tinted cards render exactly
-     as before. It only shows if a card is ever rendered without its tint
-     class, where the alternative is the browser's default button styling:
-     the white boxes that appeared when the tint rules went missing. */
+  /* One fill for every card now. The .cat-* modifiers used to repaint
+     this per category; they no longer reach the cards at all. */
   background-color: var(--glass-card);
   border: 1px solid var(--cream-border);
   border-radius: 14px;
@@ -851,6 +848,7 @@ button {
   filter: brightness(1.12);
 }
 
+/* A raised neutral square, never a gold one: gold is the glyph. */
 .seek-category-icon {
   display: flex;
   align-items: center;
@@ -859,7 +857,9 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background-color: rgba(0, 0, 0, 0.18);
+  background-color: var(--glass-card-strong);
+  border: 1px solid var(--cream-border);
+  color: var(--gold);
 }
 
 .seek-category-text {
@@ -891,62 +891,40 @@ button {
   color: var(--brown-light);
 }
 
-/* ---------- The six category tints ----------
-   Icon colour only. The card fills used to be translucent tints, which
-   composited with the page behind them: fine when that page was always
-   crimson, mud once it follows the liturgical colour. Gold on green reads
-   olive, green on green vanishes. The icons are opaque, so they carry the
-   category identity in every theme without fighting the background. */
-/* Pushed well apart in hue so the cards are distinguishable at a
-   glance. Kept at moderate opacity so they still sit on the crimson
-   background rather than fighting it. */
+/* ---------- The category tints ----------
+   The cards used to carry six hues, one per category. Six fixed colours
+   cannot hold up across seven themes: green on green vanishes, gold on
+   gold reads olive, and none of them belong to a palette the user chose.
+   The symbol already tells the categories apart, so the chip is now the
+   same neutral surface as every other raised element and the glyph is
+   the same gold as every other accent.
+
+   The .cat-* classes stay on the crest, which nothing currently renders;
+   they no longer reach the cards. */
 
 /* Green */
-.cat-growth .seek-category-icon,
 .seek-group-crest.cat-growth { color: #9ed492; }
 
 /* Gold */
-.cat-virtues .seek-category-icon,
 .seek-group-crest.cat-virtues { color: #f0c76a; }
 
 /* Rose */
-.cat-emotions .seek-category-icon,
 .seek-group-crest.cat-emotions { color: #f0a0b4; }
 
 /* Blue-violet */
-.cat-faith .seek-category-icon,
 .seek-group-crest.cat-faith { color: #a8b2f0; }
 
 /* Deep crimson */
-.cat-vices .seek-category-icon,
 .seek-group-crest.cat-vices { color: #ef9a9a; }
 
 /* Teal */
-.cat-life .seek-category-icon,
 .seek-group-crest.cat-life { color: #86d2d2; }
 
-/* ---------- Icon chips ----------
-   Solid, not translucent. A 44px square can carry a strong colour without
-   turning the row to mud, and because nothing shows through, these look
-   identical whatever the page is doing behind them. Each is a deep version
-   of its category's hue so the pale glyph on top keeps its contrast. */
-
-.cat-growth .seek-category-icon,
 .seek-group-crest.cat-growth    { background-color: #3a6135; }
-
-.cat-virtues .seek-category-icon,
 .seek-group-crest.cat-virtues   { background-color: #6a5118; }
-
-.cat-emotions .seek-category-icon,
 .seek-group-crest.cat-emotions  { background-color: #6a2b44; }
-
-.cat-faith .seek-category-icon,
 .seek-group-crest.cat-faith     { background-color: #353a6b; }
-
-.cat-vices .seek-category-icon,
 .seek-group-crest.cat-vices     { background-color: #5c1b20; }
-
-.cat-life .seek-category-icon,
 .seek-group-crest.cat-life      { background-color: #1d5050; }
 
 /* ---------- Level 2: topic rows ---------- */
@@ -1093,6 +1071,14 @@ button {
 .bible-search-field .bible-search-input {
   margin-bottom: 0;
   padding-right: 42px;
+}
+
+/* The clear button only exists once something has been typed, so an
+   empty field has no reason to hold 42px open on the right. With the
+   magnifier taking the same on the left, that reserved space was enough
+   to clip the Spanish placeholder. */
+.bible-search-field .bible-search-input:placeholder-shown {
+  padding-right: 14px;
 }
 
 /* WebKit draws its own clear affordance on type="search". It is the wrong
@@ -2761,4 +2747,28 @@ button {
 
 .readings-official:active {
   opacity: 0.6;
+}
+
+/* ============================================================
+   Seek landing page.
+   ============================================================ */
+
+/* The same gold rule the readings use for their section headings, so
+   the two sections announce their lists the same way. */
+.seek-browse-label {
+  margin-bottom: 14px;
+}
+
+/* An open category is marked in gold, the way an open book is in the
+   Bible's chapter list. No fill behind it: the panel of topics joined
+   underneath already shows which one is open. */
+.seek-category-group.is-open .seek-category-name,
+.seek-category-group.is-open .seek-category-arrow {
+  color: var(--gold);
+}
+
+/* The description sits under the name without lifting the card: the
+   44px chip still sets the row's height. */
+.seek-category-sub {
+  font-size: 12.5px;
 }

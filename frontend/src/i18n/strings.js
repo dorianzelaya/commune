@@ -223,8 +223,9 @@ export const STRINGS = {
     'rank.sunday': 'Sunday',
     'rank.holyWeek': 'Holy Week',
     'rank.triduum': 'Triduum',
-    'seek.heroTitle': 'Find Scripture For...',
+    'seek.heroTitle': 'Find Scripture.',
     'seek.heroSub': "What's on your heart?",
+    'seek.browse': 'Browse by topic',
     'seek.searchTitle': 'Search the Bible',
     'seek.searchSub': 'All 73 books, Douay-Rheims',
 
@@ -532,8 +533,9 @@ export const STRINGS = {
     'rank.sunday': 'Domingo',
     'rank.holyWeek': 'Semana Santa',
     'rank.triduum': 'Triduo Pascual',
-    'seek.heroTitle': 'Busca Escritura para...',
+    'seek.heroTitle': 'Busca la Escritura.',
     'seek.heroSub': '¿Qué llevas en el corazón?',
+    'seek.browse': 'Explora por tema',
     'seek.searchTitle': 'Busca en la Biblia',
     'seek.searchSub': 'Los 73 libros, Torres Amat',
 

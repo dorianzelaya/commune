@@ -8,21 +8,21 @@ import BIBLE_BOOKS, { getBookBySlug } from '../data/bible'
 import { bookName, localizeRef } from '../data/bibleIndex'
 import { seekLabel } from '../data/seekLabels'
 
-// Each category carries its own identity: a short description, a tint
-// class, and a line icon. The tints are deliberately muted versions of
-// the app's crimson/gold family rather than the brighter primaries used
-// by the old circle layout, so six distinguishable cards still read as
-// one app.
+// Each category carries its own identity: a line of purpose, a tint
+// class and a line icon. The description says what the category is FOR,
+// so the six can be told apart without opening any of them; the icons
+// carry the same gold as every other accent in the app, since six
+// different hues could not stay legible across seven themes.
 const GROUPS = [
   {
     name: 'Growth',
-    subtitle: null,
+    subtitle: { en: 'Growing closer to God', es: 'Acercarte más a Dios' },
     tint: 'cat-growth',
     topics: ['Discernment', 'Wisdom', 'Peace', 'Hope', 'Knowledge'],
   },
   {
     name: 'Virtues',
-    subtitle: null,
+    subtitle: { en: 'Developing Christian virtues', es: 'Cultivar las virtudes cristianas' },
     tint: 'cat-virtues',
     topics: [
       'Humility', 'Charity', 'Patience', 'Courage', 'Gratitude',
@@ -33,25 +33,25 @@ const GROUPS = [
   },
   {
     name: 'Emotions',
-    subtitle: null,
+    subtitle: { en: 'Understanding your feelings', es: 'Entender lo que sientes' },
     tint: 'cat-emotions',
     topics: ['Anxiety', 'Fear', 'Sadness', 'Loneliness', 'Grief', 'Anger', 'Shame'],
   },
   {
     name: 'Faith Struggles',
-    subtitle: null,
+    subtitle: { en: 'Strengthening your faith', es: 'Fortalecer tu fe' },
     tint: 'cat-faith',
     topics: ['Doubt', 'Despair', 'Feeling distant from God', 'Temptation', 'Lukewarmness'],
   },
   {
     name: 'Sins & Vices',
-    subtitle: null,
+    subtitle: { en: 'Overcoming sin and temptation', es: 'Vencer el pecado y la tentación' },
     tint: 'cat-vices',
     topics: ['Lust', 'Pride', 'Envy', 'Gluttony', 'Sloth', 'Greed', 'Wrath'],
   },
   {
     name: 'Life Situations',
-    subtitle: null,
+    subtitle: { en: 'Facing what life brings', es: 'Afrontar lo que trae la vida' },
     tint: 'cat-life',
     topics: [
       'Family conflict', 'Work stress', 'Relationship trouble',
@@ -605,11 +605,10 @@ function Struggle() {
   return (
     <div className="page">
       <div className="page-header">
-        {/* While search is active, Back returns to the category cards
-            rather than leaving Seek, because search is a state of this
-            screen and not a separate page. Passing undefined otherwise
-            keeps BackButton's own default of navigate('/home'). */}
-        <BackButton onClick={searchMode ? () => setQuery('') : undefined} />
+        {/* No back arrow: Seek is a tab, and a tab root has nowhere to
+            go back to. Search is a state of this same screen, and the
+            clear button inside the field returns from it, so the header
+            keeps one height in both states. */}
         <p className="readings-eyebrow">{t('seek.title')}</p>
         {/* Both states are a single line of similar length, so the header
             keeps its height when search becomes active. A header that grew
@@ -626,7 +625,11 @@ function Struggle() {
       <div className="page-content">
         {error && <p className="auth-error">{error}</p>}
 
-        <div className="bible-search-field">
+        <div className="bible-find bible-search-field">
+          <svg className="bible-find-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.2" y1="16.2" x2="21" y2="21" />
+          </svg>
           <input
             ref={searchInputRef}
             className="bible-search-input"
@@ -708,49 +711,57 @@ function Struggle() {
             )}
           </>
         ) : (
-          <div className="seek-category-list">
-            {GROUPS.map(g => {
-              const Icon = GROUP_ICONS[g.name]
-              const open = group?.name === g.name
-              return (
-                <div
-                  key={g.name}
-                  className={`seek-category-group ${open ? 'is-open' : ''}`}
-                >
-                  <button
-                    className={`seek-category-card ${g.tint}`}
-                    onClick={() => toggleGroup(g)}
-                    aria-expanded={open}
+          <>
+            <p className="reading-label seek-browse-label">
+              <span>{t('seek.browse')}</span>
+              <span className="reading-rule" aria-hidden="true" />
+            </p>
+            <div className="seek-category-list">
+              {GROUPS.map(g => {
+                const Icon = GROUP_ICONS[g.name]
+                const open = group?.name === g.name
+                return (
+                  <div
+                    key={g.name}
+                    className={`seek-category-group ${open ? 'is-open' : ''}`}
                   >
-                    <span className="seek-category-icon">
-                      <Icon />
-                    </span>
-                    <span className="seek-category-text">
-                      <span className="seek-category-name">{seekLabel(g.name, lang)}</span>
-                      {g.subtitle && (
-                        <span className="seek-category-sub">{g.subtitle}</span>
-                      )}
-                    </span>
-                    <span className="seek-category-arrow">›</span>
-                  </button>
-                  {open && (
-                    <div className="seek-topic-list seek-topic-inline">
-                      {g.topics.map(topic => (
-                        <button
-                          key={topic}
-                          className={`seek-topic-row ${g.tint}`}
-                          onClick={() => handleSelect(topic)}
-                        >
-                          <span className="seek-topic-name">{seekLabel(topic, lang)}</span>
-                          <span className="seek-topic-arrow">›</span>
-                        </button>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              )
-            })}
-          </div>
+                    <button
+                      className={`seek-category-card ${g.tint}`}
+                      onClick={() => toggleGroup(g)}
+                      aria-expanded={open}
+                    >
+                      <span className="seek-category-icon">
+                        <Icon />
+                      </span>
+                      <span className="seek-category-text">
+                        <span className="seek-category-name">{seekLabel(g.name, lang)}</span>
+                        {g.subtitle && (
+                          <span className="seek-category-sub">
+                            {g.subtitle[lang] || g.subtitle.en}
+                          </span>
+                        )}
+                      </span>
+                      <span className="seek-category-arrow">›</span>
+                    </button>
+                    {open && (
+                      <div className="seek-topic-list seek-topic-inline">
+                        {g.topics.map(topic => (
+                          <button
+                            key={topic}
+                            className={`seek-topic-row ${g.tint}`}
+                            onClick={() => handleSelect(topic)}
+                          >
+                            <span className="seek-topic-name">{seekLabel(topic, lang)}</span>
+                            <span className="seek-topic-arrow">›</span>
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )
+              })}
+            </div>
+          </>
         )}
       </div>
     </div>

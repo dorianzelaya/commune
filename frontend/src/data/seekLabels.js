@@ -12,7 +12,7 @@
 
 const ES = {
   // Groups
-  'Growth': 'Crecimiento',
+  'Growth': 'Crecimiento espiritual',
   'Virtues': 'Virtudes',
   'Emotions': 'Emociones',
   'Faith Struggles': 'Luchas de fe',
@@ -81,7 +81,13 @@ const ES = {
   'Death of a loved one': 'Muerte de un ser querido',
 }
 
-const OVERRIDES = { es: ES }
+// English display names that differ from the identifier. "Growth" is the
+// category string in Postgres; "Spiritual Growth" is what the card says.
+const EN = {
+  'Growth': 'Spiritual Growth',
+}
+
+const OVERRIDES = { en: EN, es: ES }
 
 /** The display name for a Seek group or topic, falling back to English. */
 export function seekLabel(name, lang) {
