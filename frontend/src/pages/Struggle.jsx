@@ -7,6 +7,8 @@ import { authFetch } from '../api'
 import BIBLE_BOOKS, { getBookBySlug } from '../data/bible'
 import { bookName, localizeRef } from '../data/bibleIndex'
 import { seekLabel } from '../data/seekLabels'
+import { getSavedVerses, isVerseSaved, toggleSavedVerse } from '../utils/savedVerses'
+import { shareText } from '../utils/shareText'
 
 // Each category carries its own identity: a line of purpose, a tint
 // class and a line icon. The description says what the category is FOR,
@@ -154,6 +156,46 @@ function ShuffleIcon() {
   )
 }
 
+function BookmarkIcon({ filled }) {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" fill={filled ? 'currentColor' : 'none'}
+         stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"
+         aria-hidden="true">
+      <path d="M6 3.5h12a1 1 0 011 1V21l-7-4-7 4V4.5a1 1 0 011-1z" />
+    </svg>
+  )
+}
+
+function ShareIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+         strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 15V3" />
+      <path d="M8 7l4-4 4 4" />
+      <path d="M5 13v6a2 2 0 002 2h10a2 2 0 002-2v-6" />
+    </svg>
+  )
+}
+
+function ChevronRight({ size = 14 }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor"
+         strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M9 18l6-6-6-6" />
+    </svg>
+  )
+}
+
+function BookIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor"
+         strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M3 5a2 2 0 012-2h5v18H5a2 2 0 01-2-2z" />
+      <path d="M21 5a2 2 0 00-2-2h-5v18h5a2 2 0 002-2z" />
+    </svg>
+  )
+}
+
 // ts_headline returns the verse with matches wrapped in [[HL]]...[[/HL]].
 // Splitting on the markers and building real elements keeps this clear of
 // dangerouslySetInnerHTML; the delimiters are deliberately not HTML, so
@@ -198,6 +240,11 @@ function Struggle() {
   const lastScroll = useRef(saved?.scroll || 0)
   // Where the directory was scrolled to when a topic was opened.
   const directoryScroll = useRef(0)
+  // Saving and sharing go through the same store and the same clipboard
+  // fallbacks as the Bible reader, so a verse kept here is the same entry
+  // the reader and the Saved Verses shelf already know about.
+  const [savedVerses, setSavedVerses] = useState(getSavedVerses)
+  const [toast, setToast] = useState('')
 
   // Bible keyword search. Lives inline on this screen: once the query is
   // long enough the category cards are swapped for results, so there is no
@@ -386,7 +433,68 @@ function Struggle() {
 
   function handleNewVerse() {
     if (!result?.passages?.length) return
+    // Steps through the pool the server already shuffled, so the next tap
+    // is never the passage you are looking at.
     setVerseIndex(i => (i + 1) % result.passages.length)
+  }
+
+  function flash(message) {
+    setToast(message)
+    setTimeout(() => setToast(''), 1800)
+  }
+
+  // The reference carries the location now, because it is translated and
+  // a Spanish citation cannot be parsed back into a book.
+  function passageLocation(p) {
+    if (!p?.book_slug || !getBookBySlug(p.book_slug)) return null
+    return {
+      slug: p.book_slug,
+      chapter: p.chapter,
+      verse: p.verse_start,
+      verseEnd: p.verse_end || p.verse_start,
+      testament: getTestamentForSlug(p.book_slug),
+    }
+  }
+
+  function passageIsSaved(p) {
+    const loc = passageLocation(p)
+    return !!loc && isVerseSaved(savedVerses, loc.slug, loc.chapter, loc.verse)
+  }
+
+  // Opens the passage in the reader. returnTo brings you back here, and
+  // the topic, the passage on screen and the scroll position are all in
+  // SEEK_STATE already, so nothing is refetched and nothing moves.
+  function openPassage(p) {
+    const loc = passageLocation(p)
+    if (!loc) return
+    navigate('/bible', {
+      state: { preview: { ...loc, land: true }, returnTo: '/struggle' },
+    })
+  }
+
+  function togglePassageSaved(p) {
+    const loc = passageLocation(p)
+    if (!loc) return
+    const book = getBookBySlug(loc.slug)
+    const wasSaved = isVerseSaved(savedVerses, loc.slug, loc.chapter, loc.verse)
+    setSavedVerses(toggleSavedVerse(savedVerses, {
+      bookSlug: loc.slug,
+      bookName: book ? book.name : loc.slug,
+      chapter: loc.chapter,
+      verse: loc.verse,
+      // A curated passage is usually several verses. The shelf cites the
+      // range rather than only its first verse.
+      verseEnd: loc.verseEnd,
+      text: p.text,
+    }))
+    flash(wasSaved ? t('seek.removed') : t('seek.saved'))
+  }
+
+  async function sharePassage(p) {
+    // Text, citation, and which Bible it came from, because the two
+    // languages are two different translations.
+    const body = `\u201C${p.text}\u201D\n\u2014 ${localizeRef(p.reference, lang)} (${t('bible.edition')})`
+    if (await shareText(body) === 'copied') flash(t('seek.copied'))
   }
 
   // Back from a result returns to that category's topic list, not all the
@@ -515,53 +623,95 @@ function Struggle() {
             )}
 
             <div className="struggle-section">
-              <p className="struggle-section-label">{t('seek.scripture')}</p>
-              <div className="struggle-verse-slot">
-                {/* The card is static. Only the words cross-fade, because the slot is a
-                    fixed height and fading the box itself just blinked an empty frame
-                    of the same size. */}
-                <div className="struggle-passage">
-                  <AnimatePresence mode="wait">
-                    {current && (
-                      <motion.div
-                        key={verseIndex}
-                        className="struggle-passage-inner"
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        exit={{ opacity: 0 }}
-                        transition={{ duration: 0.22, ease: 'easeInOut' }}
+              <p className="struggle-section-label">
+                <span>{t('seek.scripture')}</span>
+                <span className="struggle-section-rule" aria-hidden="true" />
+              </p>
+              {/* The card is static. Only the words cross-fade, because fading
+                  the box itself just blinked an empty frame of the same size. */}
+              <div className="struggle-passage">
+                <AnimatePresence mode="wait">
+                  {current && (
+                    <motion.div
+                      key={verseIndex}
+                      className="struggle-passage-inner"
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 1 }}
+                      exit={{ opacity: 0 }}
+                      transition={{ duration: 0.22, ease: 'easeInOut' }}
+                    >
+                      <p
+                        ref={verseTextRef}
+                        className={`struggle-text ${verseHasMore ? 'has-more' : ''}`}
+                        onScroll={e => measureVerseScroll(e.currentTarget)}
                       >
-                        <p
-                          ref={verseTextRef}
-                          className={`struggle-text ${verseHasMore ? 'has-more' : ''}`}
-                          onScroll={e => measureVerseScroll(e.currentTarget)}
+                        “{current.text}”
+                      </p>
+                      {passageLocation(current) ? (
+                        <button
+                          className="struggle-ref struggle-ref-btn"
+                          onClick={() => openPassage(current)}
+                          aria-label={t('seek.openPassage', { ref: localizeRef(current.reference, lang) })}
                         >
-                          “{current.text}”
-                        </p>
+                          <span>
+                            {localizeRef(current.reference, lang)}
+                            <ChevronRight size={13} />
+                          </span>
+                        </button>
+                      ) : (
                         <p className="struggle-ref"><span>{localizeRef(current.reference, lang)}</span></p>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
+                      )}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+
+                {current && (
+                  <div className="struggle-actions">
+                    <button
+                      className="struggle-action struggle-action-text"
+                      onClick={handleNewVerse}
+                      disabled={!hasMore}
+                    >
+                      <ShuffleIcon />
+                      <span>{t('seek.anotherVerseShort')}</span>
+                    </button>
+                    <span className="struggle-actions-spacer" />
+                    <button
+                      className={`struggle-action ${passageIsSaved(current) ? 'is-on' : ''}`}
+                      onClick={() => togglePassageSaved(current)}
+                      disabled={!passageLocation(current)}
+                      aria-pressed={passageIsSaved(current)}
+                      aria-label={t(passageIsSaved(current) ? 'seek.removeSave' : 'seek.save')}
+                      title={t(passageIsSaved(current) ? 'seek.removeSave' : 'seek.save')}
+                    >
+                      <BookmarkIcon filled={passageIsSaved(current)} />
+                    </button>
+                    <button
+                      className="struggle-action"
+                      onClick={() => sharePassage(current)}
+                      aria-label={t('seek.share')}
+                      title={t('seek.share')}
+                    >
+                      <ShareIcon />
+                    </button>
+                  </div>
+                )}
               </div>
-              {hasMore && (
-                <button
-                  className="struggle-new-verse-btn"
-                  onClick={handleNewVerse}
-                  aria-label={t('seek.anotherVerse')}
-                  title={t('seek.anotherVerse')}
-                >
-                  <ShuffleIcon />
-                </button>
-              )}
             </div>
 
             {result.prayer && (
               <div className="struggle-section">
-                <p className="struggle-section-label">{t('seek.prayer')}</p>
+                <p className="struggle-section-label">
+                  <span>{t('seek.prayer')}</span>
+                  <span className="struggle-section-rule" aria-hidden="true" />
+                </p>
                 <div className="struggle-prayer">
-                  <p className="struggle-prayer-name">{result.prayer.name}</p>
-                  <p className="struggle-prayer-attr">— {result.prayer.attribution}</p>
+                  <div className="struggle-prayer-head">
+                    <p className="struggle-prayer-name">{result.prayer.name}</p>
+                    {result.prayer.attribution && (
+                      <p className="struggle-prayer-attr">{result.prayer.attribution}</p>
+                    )}
+                  </div>
                   <p className="struggle-prayer-text">{result.prayer.text}</p>
                 </div>
               </div>
@@ -569,7 +719,10 @@ function Struggle() {
 
             {result.saint && (
               <div className="struggle-section">
-                <p className="struggle-section-label">{t('seek.saint')}</p>
+                <p className="struggle-section-label">
+                  <span>{t('seek.saint')}</span>
+                  <span className="struggle-section-rule" aria-hidden="true" />
+                </p>
                 <div className="struggle-saint">
                   <p className="struggle-saint-name">{result.saint.name}</p>
                   <p className="struggle-saint-desc">{result.saint.description}</p>
@@ -579,7 +732,10 @@ function Struggle() {
 
             {result.figure && (
               <div className="struggle-section">
-                <p className="struggle-section-label">{t('seek.figure')}</p>
+                <p className="struggle-section-label">
+                  <span>{t('seek.figure')}</span>
+                  <span className="struggle-section-rule" aria-hidden="true" />
+                </p>
                 <div className="struggle-saint">
                   <p className="struggle-saint-name">{result.figure.name}</p>
                   <p className="struggle-saint-desc">{result.figure.description}</p>
@@ -587,13 +743,18 @@ function Struggle() {
                     <button
                       className="struggle-figure-link"
                       onClick={() => handleFigureLink(result.figure)}
-                    >{t('seek.readStory')}</button>
+                    >
+                      <BookIcon />
+                      <span>{t('seek.readStory')}</span>
+                      <ChevronRight size={13} />
+                    </button>
                   )}
                 </div>
               </div>
             )}
 
           </div>
+          {toast && <div className="bible-toast" role="status">{toast}</div>}
         </div>
       </div>
     )

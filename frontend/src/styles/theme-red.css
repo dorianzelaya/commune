@@ -628,44 +628,22 @@ button {
 
 /* ============================================================
    SEEK — verse slot + shuffle button
-   REPLACE the earlier .struggle-new-verse-btn and
-   .struggle-verse-slot blocks with these. Delete the old ones
-   first so there are no conflicting rules.
+   The card sizes to its passage and carries its own action row.
    ============================================================ */
 
-/* Hard height, not min-height. A min-height only sets a floor, so a long
-   verse still pushed the saint and prayer sections down. A fixed height
-   with internal scrolling means every verse occupies exactly the same
-   space and nothing below ever moves. */
-.struggle-verse-slot {
-  display: flex;
-  flex-direction: column;
-  /* Sized to hold the 75th-percentile passage (233 chars, 6 lines at
-     16px/1.7) plus the card's ~48px of chrome. Fixed, not min-height: a
-     floor still lets a long verse push the saint and prayer sections down,
-     and moves the shuffle button out from under your thumb between taps. */
-  height: 210px;
-}
+/* The card used to be a 210px slot with the passage scrolling inside it,
+   so that every verse took the same room and the sections below never
+   moved. The actions have come inside the card since, which pins the
+   bottom edge in place, so the card can size to its passage again: the
+   only thing that shifts between a short verse and a long one is the
+   card's own height, and the shuffle no longer moves out from under your
+   thumb because it sits on a row of its own. The wrapper that made the
+   slot is gone with it, so these hang off the card. */
 
-/* The card fills the slot and the text scrolls inside it, rather than the
-   slot scrolling the card. Otherwise the card's bottom border gets clipped
-   mid-scroll. min-height: 0 is required or a flex child refuses to shrink
-   below its content and overflow never engages. */
-.struggle-verse-slot .struggle-passage {
-  height: 100%;
-  overflow: hidden;
-  /* Short verses centre in the slot rather than sitting at the top with
-     dead space under them. Has no effect once the text fills the card,
-     because there is no free space left to distribute. */
-  justify-content: center;
-}
-
-/* flex: 0 1 auto, not flex: 1. Growing to fill would leave no slack for the
-   centring above to act on. Shrink plus min-height: 0 still lets a long
-   verse compress and scroll inside the card. */
-.struggle-verse-slot .struggle-text {
-  flex: 0 1 auto;
-  min-height: 0;
+/* A ceiling for the rare long passage, so one outlier cannot push the
+   prayer off the screen. */
+.struggle-passage .struggle-text {
+  max-height: 46vh;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
 }
@@ -675,33 +653,9 @@ button {
    scrolled content, so the fade stays pinned to the bottom edge instead of
    travelling with the text. The class is removed once you reach the end, so
    the final line is never dimmed. */
-.struggle-verse-slot .struggle-text.has-more {
+.struggle-passage .struggle-text.has-more {
   -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
   mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
-}
-
-/* Circular gold icon button, centered under the verse. */
-.struggle-new-verse-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  margin: 14px auto 0;
-  padding: 0;
-  background-color: var(--gold);
-  border: none;
-  border-radius: 50%;
-  color: #4a1420;
-  cursor: pointer;
-  transition: opacity 0.15s ease, transform 0.12s ease;
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-.struggle-new-verse-btn:active {
-  opacity: 0.85;
-  transform: scale(0.94) rotate(180deg);
 }
 
 
@@ -780,11 +734,17 @@ button {
    ============================================================ */
 
 .struggle-figure-link {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px 0 0;
   background: none;
+  /* The shorthand first, then the one edge that stays: written the other
+     way round, `border: none` wipes the divider. */
   border: none;
+  border-top: 1px solid var(--cream-border);
   color: var(--gold);
   font-family: inherit;
   font-size: 13px;
@@ -794,6 +754,10 @@ button {
   -webkit-appearance: none;
   appearance: none;
   transition: opacity 0.15s ease;
+}
+
+.struggle-figure-link span {
+  flex: 1;
 }
 
 .struggle-figure-link:active {
@@ -1415,35 +1379,26 @@ button {
    fading the box only blinked an empty frame the same size.
    ============================================================ */
 
-.struggle-verse-slot {
-  /* Taller than before: the reference capsule takes a row of its own
-     under the passage. */
-  height: 250px;
-}
-
-.struggle-verse-slot .struggle-passage {
-  padding: 22px 20px;
+.struggle-passage {
+  padding: 20px 18px 8px;
   border-radius: 16px;
 }
 
-/* Fills the card so a short verse centres and a long one still scrolls. */
 .struggle-passage-inner {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   width: 100%;
-  height: 100%;
   min-height: 0;
 }
 
-.struggle-verse-slot .struggle-text {
+.struggle-passage .struggle-text {
   text-align: center;
   font-size: 17px;
   line-height: 1.7;
 }
 
 /* Capsule between two rules that fade out towards the card edges. */
-.struggle-verse-slot .struggle-ref {
+.struggle-passage .struggle-ref {
   display: flex;
   flex: none;
   align-items: center;
@@ -1453,8 +1408,8 @@ button {
   font-size: 0;
 }
 
-.struggle-verse-slot .struggle-ref::before,
-.struggle-verse-slot .struggle-ref::after {
+.struggle-passage .struggle-ref::before,
+.struggle-passage .struggle-ref::after {
   content: "";
   flex: 1 1 auto;
   max-width: 72px;
@@ -1463,20 +1418,95 @@ button {
   opacity: 0.55;
 }
 
-.struggle-verse-slot .struggle-ref::after {
+.struggle-passage .struggle-ref::after {
   background: linear-gradient(to left, transparent, var(--gold));
 }
 
-.struggle-verse-slot .struggle-ref span {
+/* The citation itself, gold between the two rules. It used to sit in an
+   outlined capsule, which read as a button without behaving like one;
+   now it IS the button, and the chevron says so. */
+.struggle-passage .struggle-ref span {
+  display: inline-flex;
   flex: none;
-  padding: 7px 18px;
-  border: 1px solid var(--gold);
-  border-radius: 999px;
+  align-items: center;
+  gap: 6px;
   font-family: var(--font-serif);
   font-size: 15px;
   line-height: 1.2;
-  color: var(--brown-dark);
+  color: var(--gold);
   white-space: nowrap;
+}
+
+.struggle-ref-btn {
+  padding: 4px 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.struggle-ref-btn:active {
+  opacity: 0.65;
+}
+
+/* ---------- the actions, inside the card ---------- */
+
+.struggle-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 16px;
+  padding-top: 6px;
+  border-top: 1px solid var(--cream-border);
+}
+
+.struggle-actions-spacer {
+  flex: 1;
+}
+
+.struggle-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 8px;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.12s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.struggle-action:active {
+  transform: scale(0.94);
+  opacity: 0.7;
+}
+
+.struggle-action:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.struggle-action:disabled:active {
+  transform: none;
+}
+
+/* Only the left-hand one carries a label, so it is the only one that
+   needs the icon pulled in tight against its text. */
+.struggle-action-text {
+  padding-left: 0;
+}
+
+.struggle-action-text svg {
+  width: 15px;
+  height: 15px;
 }
 
 /* ============================================================
@@ -2771,4 +2801,76 @@ button {
    44px chip still sets the row's height. */
 .seek-category-sub {
   font-size: 12.5px;
+}
+
+/* ============================================================
+   Seek topic pages.
+   ============================================================ */
+
+/* The same gold-heading-and-rule the readings and the Seek directory
+   use. flex-wrap, because "A BIBLICAL FIGURE WHO UNDERSTANDS" is a long
+   heading and the rule should drop rather than squeeze it. */
+.struggle-section-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  letter-spacing: 0.09em;
+}
+
+.struggle-section-rule {
+  flex: 1 1 40px;
+  height: 1px;
+  background: var(--cream-border);
+}
+
+/* ---------- prayer ---------- */
+
+/* Title and attribution are one block, divided from the prayer itself.
+   The attribution carries no dash: it sits under the title, which is
+   what a dash was standing in for. */
+.struggle-prayer-head {
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--cream-border);
+}
+
+.struggle-prayer-name {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--brown-dark);
+}
+
+.struggle-prayer-attr {
+  margin-top: 4px;
+  margin-bottom: 0;
+  font-size: 12px;
+  color: var(--gold);
+}
+
+/* ---------- saint and biblical figure ---------- */
+
+/* A name set like a name. These were bold sans, which read as a label on
+   the description rather than as the person. */
+.struggle-saint-name {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--brown-dark);
+  margin-bottom: 8px;
+}
+
+.struggle-saint-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--brown-mid);
+}
+
+.struggle-saint,
+.struggle-prayer {
+  padding: 18px 16px;
+  border-radius: 14px;
 }

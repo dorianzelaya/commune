@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router-dom'
+import { savedVerseNumbers } from '../utils/savedVerses'
 import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
 import { useAuth } from '../context/AuthContext'
@@ -381,12 +382,12 @@ function Profile() {
                 <div key={v.id} className="saved-verse-row">
                   <div className="saved-verse-content">
                     <p className="saved-verse-text">"{v.text}"</p>
-                    <p className="saved-verse-ref">{bookName(v.bookSlug, lang) || v.bookName} {v.chapter}:{v.verse}</p>
+                    <p className="saved-verse-ref">{bookName(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</p>
                   </div>
                   <button
                     className="saved-prayer-unsave-btn"
                     onClick={() => handleUnsaveVerse(v.id)}
-                    aria-label={t('profile.removeSaved', { ref: `${bookName(v.bookSlug, lang) || v.bookName} ${v.chapter}:${v.verse}` })}
+                    aria-label={t('profile.removeSaved', { ref: `${bookName(v.bookSlug, lang) || v.bookName} ${v.chapter}:${savedVerseNumbers(v)}` })}
                   >
                     ★
                   </button>

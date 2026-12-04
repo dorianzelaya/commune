@@ -3,6 +3,7 @@ from sqlalchemy.orm import Session
 from database import get_db
 from models import ScripturePassage, StrugglePrayer, StruggleSaint, StruggleBiblicalFigure
 from auth import get_current_user
+from services import reading_segments
 import models
 import random
 
@@ -15,6 +16,39 @@ CRISIS_NOTE = (
     "please reach out to the 988 Suicide and Crisis Lifeline by calling or texting 988. "
     "You may also speak with a priest or trusted person in your life."
 )
+
+
+def passage_location(reference: str) -> dict:
+    """Where a curated passage sits in our own Bible.
+
+    Not the stored columns. `book` holds the citation as written — a
+    modern book name like "1 Kings", which is 3 Kings in the Douay — and
+    `chapter` holds NAB psalm numbering while the text is Vulgate. This
+    resolves the citation exactly the way the text was fetched in the
+    first place, so the client gets a slug and numbers it can navigate
+    to. Returns nulls rather than raising: an unresolvable citation
+    should cost the passage its link, not the whole response.
+    """
+    try:
+        slug, segments = reading_segments(reference)
+        chapter, ranges = segments[0]
+        start = ranges[0][0]
+        end = ranges[-1][1]
+        # 999 is reading_segments' "to the end of the chapter"; as a verse
+        # number it would be a nonsense highlight.
+        if end >= 999:
+            end = start
+        return {
+            "book_slug": slug,
+            "chapter": chapter,
+            "verse_start": start,
+            "verse_end": end,
+        }
+    except Exception as e:
+        print(f"[struggle] could not locate {reference!r}: "
+              f"{type(e).__name__}: {e}", flush=True)
+        return {"book_slug": None, "chapter": None,
+                "verse_start": None, "verse_end": None}
 
 
 def pick(row, field, lang):
@@ -68,7 +102,14 @@ def search_struggle(
     return {
         "category": category,
         "passages": [
-            {"reference": pick(p, "reference", lang), "text": pick(p, "text", lang)}
+            {
+                "reference": pick(p, "reference", lang),
+                "text": pick(p, "text", lang),
+                # Where it is, resolved from the English citation. The
+                # displayed reference is translated, so the client cannot
+                # work this out for itself in Spanish.
+                **passage_location(p.reference),
+            }
             for p in shuffled_passages
         ],
         "saint": {

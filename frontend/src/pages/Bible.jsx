@@ -4,6 +4,8 @@ import { useLocation, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import BackButton from '../components/BackButton'
 import { authFetch } from '../api'
+import { getSavedVerses, isVerseSaved, toggleSavedVerse, savedVerseNumbers } from '../utils/savedVerses'
+import { copyText, shareText } from '../utils/shareText'
 import { getLocalDateKey } from '../utils/dateKey'
 import BIBLE_BOOKS, { getBookBySlug } from '../data/bible'
 import { BOOK_SECTIONS } from '../data/bible'
@@ -72,18 +74,6 @@ function getRandomVersePick() {
 // Saved verses: same shape/pattern as saved_prayers so Profile.jsx can
 // treat them consistently — a flat array in localStorage, unique by a
 // composite id (book+chapter+verse), no backend.
-function getSavedVerses() {
-  try {
-    return JSON.parse(localStorage.getItem('saved_verses') || '[]')
-  } catch {
-    return []
-  }
-}
-
-function verseId(bookSlug, chapter, verseNum) {
-  return `${bookSlug}-${chapter}-${verseNum}`
-}
-
 // "3", "3-9", "3-9, 14" — runs collapse, gaps stay visible.
 function formatVerseList(nums) {
   const sorted = [...nums].sort((a, b) => a - b)
@@ -96,20 +86,6 @@ function formatVerseList(nums) {
     i = j + 1
   }
   return parts.join(', ')
-}
-
-function isVerseSaved(savedVerses, bookSlug, chapter, verseNum) {
-  return savedVerses.some(v => v.id === verseId(bookSlug, chapter, verseNum))
-}
-
-function toggleSavedVerse(savedVerses, entry) {
-  const id = verseId(entry.bookSlug, entry.chapter, entry.verse)
-  const exists = savedVerses.some(v => v.id === id)
-  const updated = exists
-    ? savedVerses.filter(v => v.id !== id)
-    : [...savedVerses, { id, ...entry }]
-  localStorage.setItem('saved_verses', JSON.stringify(updated))
-  return updated
 }
 
 function Bible() {
@@ -564,36 +540,16 @@ function Bible() {
     }
 
     async function copyScripture() {
-      const text = selectedScripture()
-      try {
-        await navigator.clipboard.writeText(text)
-      } catch {
-        // Safari refuses the async clipboard outside a user gesture chain
-        // and older WebViews have no clipboard at all.
-        const ta = document.createElement('textarea')
-        ta.value = text
-        ta.setAttribute('readonly', '')
-        ta.style.position = 'fixed'
-        ta.style.opacity = '0'
-        document.body.appendChild(ta)
-        ta.select()
-        try { document.execCommand('copy') } catch { /* nothing else to try */ }
-        document.body.removeChild(ta)
-      }
+      await copyText(selectedScripture())
       flash(L('Copied', 'Copiado'))
     }
 
     async function shareScripture() {
-      const text = selectedScripture()
-      if (navigator.share) {
-        try {
-          await navigator.share({ text })
-          return
-        } catch {
-          // Cancelled or unsupported: fall through to the clipboard.
-        }
+      // Falls through to the clipboard where there is no share sheet,
+      // and says so, which is what the reader has always done.
+      if (await shareText(selectedScripture()) === 'copied') {
+        flash(L('Copied', 'Copiado'))
       }
-      await copyScripture()
     }
 
     return (
@@ -973,7 +929,7 @@ function Bible() {
                       loadChapter(b.slug, v.chapter)
                     }}
                   >
-                    <span className="bible-search-ref">{bookLabel(v.bookSlug, lang) || v.bookName} {v.chapter}:{v.verse}</span>
+                    <span className="bible-search-ref">{bookLabel(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</span>
                     <span className="bible-search-text">{v.text}</span>
                   </button>
                 ))}
