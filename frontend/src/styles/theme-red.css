@@ -631,31 +631,53 @@ button {
    The card sizes to its passage and carries its own action row.
    ============================================================ */
 
-/* The card used to be a 210px slot with the passage scrolling inside it,
-   so that every verse took the same room and the sections below never
-   moved. The actions have come inside the card since, which pins the
-   bottom edge in place, so the card can size to its passage again: the
-   only thing that shifts between a short verse and a long one is the
-   card's own height, and the shuffle no longer moves out from under your
-   thumb because it sits on a row of its own. The wrapper that made the
-   slot is gone with it, so these hang off the card. */
+/* One height for every passage. Letting the card size to its text meant
+   the prayer, the saint and the figure slid up and down the screen on
+   every shuffle, so the passage goes back to scrolling inside a box of
+   its own. Responsive rather than the old hard 210px, but still fixed
+   for any given screen, which is the part that matters: nothing below
+   the card moves when the passage changes.
 
-/* A ceiling for the rare long passage, so one outlier cannot push the
-   prayer off the screen. */
-.struggle-passage .struggle-text {
-  max-height: 46vh;
+   justify-content uses the `safe` keyword, so a passage that fits is
+   centred and one that overflows falls back to top-aligned instead of
+   having its first lines pushed out of reach above the scrollport. */
+.struggle-scroll {
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  height: clamp(168px, 26vh, 264px);
   overflow-y: auto;
+  /* Reaching the end of the passage should not start scrolling the page
+     underneath it. */
+  overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
 }
 
-/* Fades the bottom edge while there is more text below. A mask on a scroll
-   container is painted against the element's own box, not against the
-   scrolled content, so the fade stays pinned to the bottom edge instead of
-   travelling with the text. The class is removed once you reach the end, so
-   the final line is never dimmed. */
-.struggle-passage .struggle-text.has-more {
-  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
+.struggle-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Fades the edge that has text past it. A mask is paint only: it dims
+   nothing's hit area, so scrolling and selecting still work through it,
+   and a mask on a scroll container is painted against the element's own
+   box rather than the scrolled content, so the fade stays pinned to the
+   edge instead of travelling with the text. Both classes come off at the
+   ends of the passage, so neither the first line nor the last is ever
+   dimmed. The fade is transparency, not a colour, so it works on all
+   seven themes without naming any of them. */
+.struggle-scroll.fade-down {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent 100%);
+}
+
+.struggle-scroll.fade-up {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 26px);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 26px);
+}
+
+.struggle-scroll.fade-up.fade-down {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%);
 }
 
 

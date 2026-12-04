@@ -321,23 +321,32 @@ function Struggle() {
     } catch {}
   }, [])
 
-  // Bottom fade on the verse card, shown only while there is more text below.
-  // Driven by scroll position rather than by whether the text overflows at
-  // all, so the fade clears once you reach the end instead of permanently
-  // dimming the last line of every long verse.
-  const [verseHasMore, setVerseHasMore] = useState(false)
+  // Fades on the verse card, one per edge, shown only while there is text
+  // past it. Driven by scroll position rather than by whether the text
+  // overflows at all, so the bottom fade clears once you reach the end
+  // instead of permanently dimming the last line of every long verse, and
+  // the top one appears only once you have scrolled away from the start.
+  const [verseFade, setVerseFade] = useState({ up: false, down: false })
 
   const measureVerseScroll = useCallback(el => {
     if (!el) return
-    setVerseHasMore(el.scrollHeight - el.scrollTop - el.clientHeight > 4)
+    const next = {
+      up: el.scrollTop > 4,
+      down: el.scrollHeight - el.scrollTop - el.clientHeight > 4,
+    }
+    // Scroll fires continuously; only a real change is worth a render.
+    setVerseFade(prev => (prev.up === next.up && prev.down === next.down ? prev : next))
   }, [])
 
   // A callback ref rather than useRef: AnimatePresence keys the passage by
-  // verseIndex, so the text node is destroyed and recreated on every shuffle.
+  // verseIndex, so the node is destroyed and recreated on every shuffle.
   // This fires exactly when a new one exists, and rAF lets it lay out first
-  // so scrollHeight is real rather than zero.
+  // so scrollHeight is real rather than zero. The new node starts at the
+  // top, which is where a new passage should begin.
   const verseTextRef = useCallback(el => {
-    if (el) requestAnimationFrame(() => measureVerseScroll(el))
+    if (!el) return
+    el.scrollTop = 0
+    requestAnimationFrame(() => measureVerseScroll(el))
   }, [measureVerseScroll])
 
   // Only the passage view opens at the top. `group` used to mean a page
@@ -640,13 +649,17 @@ function Struggle() {
                       exit={{ opacity: 0 }}
                       transition={{ duration: 0.22, ease: 'easeInOut' }}
                     >
-                      <p
+                      {/* The scroller is its own box so the reference and
+                          the actions below stay put while the passage moves
+                          inside it, and so the card keeps one height whatever
+                          the passage runs to. */}
+                      <div
                         ref={verseTextRef}
-                        className={`struggle-text ${verseHasMore ? 'has-more' : ''}`}
+                        className={`struggle-scroll${verseFade.up ? ' fade-up' : ''}${verseFade.down ? ' fade-down' : ''}`}
                         onScroll={e => measureVerseScroll(e.currentTarget)}
                       >
-                        “{current.text}”
-                      </p>
+                        <p className="struggle-text">“{current.text}”</p>
+                      </div>
                       {passageLocation(current) ? (
                         <button
                           className="struggle-ref struggle-ref-btn"
