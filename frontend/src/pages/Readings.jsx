@@ -108,10 +108,14 @@ function Readings() {
   }
 
   const L = (en, es) => (lang === 'es' ? es : en)
-  const dateLabel = new Date(day + 'T12:00:00').toLocaleDateString(
-    lang === 'es' ? 'es-ES' : 'en-US',
-    { weekday: 'long', month: 'long', day: 'numeric' }
-  )
+  const locale = lang === 'es' ? 'es-ES' : 'en-US'
+  const dateOn = new Date(day + 'T12:00:00')
+  const dateLabel = dateOn.toLocaleDateString(locale, { weekday: 'long', month: 'long', day: 'numeric' })
+  // The control says "Today", or a date a person reads rather than an ISO
+  // key: "Dec 5, 2026", "5 dic 2026".
+  const pickLabel = day === today
+    ? L('Today', 'Hoy')
+    : dateOn.toLocaleDateString(locale, { month: 'short', day: 'numeric', year: 'numeric' })
   // The season and its week, not the day's memorial: a saint's red
   // vestment does not tell you it is Advent.
   const litDay = liturgicalDay(day, lang)
@@ -156,6 +160,16 @@ function Readings() {
     return () => { dropped = true }
   }, [readings, lang])
 
+  // The shortcuts stick below the header, so they cover the top of the
+  // scroll area. Publish their height the way PageTransition publishes
+  // the header's, and the headings land clear of both.
+  useEffect(() => {
+    const page = document.querySelector('.page')
+    if (!page) return
+    const nav = document.querySelector('.readings-jump')
+    page.style.setProperty('--jump-h', `${nav ? Math.round(nav.getBoundingClientRect().height) : 0}px`)
+  }, [readings, lang])
+
   // The underline follows the scroll: whichever reading has passed under
   // the header is the marked one.
   useEffect(() => {
@@ -164,10 +178,12 @@ function Readings() {
     const onScroll = () => {
       const page = document.querySelector('.page')
       const h = parseFloat(page ? getComputedStyle(page).getPropertyValue('--header-h') : '') || 120
+      const nav = document.querySelector('.readings-jump')
+      const navH = nav ? nav.getBoundingClientRect().height : 0
       let cur = ''
       for (const b of blocks) {
         const node = document.getElementById('reading-' + b.id)
-        if (node && node.getBoundingClientRect().top <= h + 40) cur = b.id
+        if (node && node.getBoundingClientRect().top <= h + navH + 24) cur = b.id
       }
       setActive(cur || (blocks[0] ? blocks[0].id : ''))
     }
@@ -194,7 +210,7 @@ function Readings() {
         )}
       </div>
 
-      <div className="page-content">
+      <div className="page-content readings-scroll">
         <div className="readings-datebar">
           <button className="readings-step" onClick={() => go(-1)} aria-label={L('Previous day', 'Día anterior')}>
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -206,23 +222,25 @@ function Readings() {
               <rect x="3" y="5" width="18" height="16" rx="2" />
               <path d="M8 3v4M16 3v4M3 10h18" />
             </svg>
-            <span>{day === today ? L('Today', 'Hoy') : day}</span>
+            <span>{pickLabel}</span>
             <input type="date" value={day} onChange={e => pick(e.target.value)} aria-label={L('Choose a date', 'Elegir una fecha')} />
           </label>
-          {day !== today && (
-            <button className="readings-step readings-reset" onClick={() => pick(today)} aria-label={L('Back to today', 'Volver a hoy')}>
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
-                <path d="M3 4v4h4" />
-              </svg>
-            </button>
-          )}
           <button className="readings-step" onClick={() => go(1)} aria-label={L('Next day', 'Día siguiente')}>
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M9 18l6-6-6-6" />
             </svg>
           </button>
         </div>
+
+        {day !== today && (
+          <button className="readings-backtoday" onClick={() => pick(today)}>
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 4v4h4" />
+            </svg>
+            <span>{L('Back to today', 'Volver a hoy')}</span>
+          </button>
+        )}
 
         {error && <p className="auth-error">{error}</p>}
         {loading && !readings && <p className="readings-loading">{t('common.loading')}</p>}

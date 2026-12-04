@@ -2435,199 +2435,6 @@ button {
 
 /* ============================================================
    Daily Mass readings, set like a missal: the date leads, the
-   observance and its vestment colour under it, then the readings
-   as one continuous column rather than a stack of cards.
-   ============================================================ */
-
-.readings-date {
-  font-family: var(--font-serif);
-  font-size: 24px;
-  font-weight: 500;
-  line-height: 1.2;
-  color: var(--brown-dark);
-}
-
-.readings-observance {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 5px;
-  font-size: 13px;
-  color: var(--brown-light);
-}
-
-/* The Church's colour, not the app's: this one is deliberately not a
-   theme token. */
-.readings-vestment {
-  flex: none;
-  width: 9px;
-  height: 9px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-}
-
-/* ---------- date navigation ---------- */
-
-.readings-datebar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin-bottom: 14px;
-}
-
-.readings-step {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 38px;
-  height: 38px;
-  padding: 0;
-  background-color: var(--glass-card);
-  border: 1px solid var(--cream-border);
-  border-radius: 999px;
-  color: var(--brown-dark);
-  cursor: pointer;
-  transition: background-color 0.15s ease;
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-.readings-step:active {
-  background-color: var(--glass-card-strong);
-}
-
-/* The native picker sits invisibly over the pill, so the control is the
-   platform's own date wheel rather than a reimplementation of one. */
-.readings-datepick {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 16px;
-  background-color: var(--glass-card);
-  border: 1px solid var(--cream-border);
-  border-radius: 999px;
-  color: var(--brown-dark);
-  font-size: 13px;
-  cursor: pointer;
-}
-
-.readings-datepick svg {
-  color: var(--gold);
-}
-
-.readings-datepick input {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  border: 0;
-  cursor: pointer;
-}
-
-.readings-today {
-  display: block;
-  margin: 0 auto 16px;
-  padding: 7px 16px;
-  background: none;
-  border: 1px dashed var(--cream-border);
-  border-radius: 999px;
-  color: var(--gold);
-  font-family: inherit;
-  font-size: 12px;
-  cursor: pointer;
-}
-
-/* ---------- jump to a reading ---------- */
-
-.readings-jump {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 22px;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-}
-
-.readings-jump::-webkit-scrollbar {
-  display: none;
-}
-
-.readings-jump-chip {
-  flex: none;
-  padding: 7px 14px;
-  background-color: var(--glass-card);
-  border: 1px solid var(--cream-border);
-  border-radius: 999px;
-  color: var(--brown-mid);
-  font-family: inherit;
-  font-size: 12px;
-  white-space: nowrap;
-  cursor: pointer;
-  transition: background-color 0.15s ease;
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-.readings-jump-chip:active {
-  background-color: var(--glass-card-strong);
-}
-
-/* ---------- the readings ---------- */
-
-.reading-block {
-  scroll-margin-top: calc(var(--header-h, 120px) + 14px);
-}
-
-.reading-label {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-.reading-rule {
-  flex: 1;
-  height: 1px;
-  background: var(--cream-border);
-}
-
-/* The reference is part of the reading, not a footnote to it. */
-.reading-ref {
-  margin-top: 10px;
-  font-family: var(--font-serif);
-  font-size: 19px;
-  color: var(--brown-dark);
-}
-
-.reading-open {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  margin-top: 12px;
-  padding: 6px 0;
-  background: none;
-  border: 0;
-  color: var(--gold);
-  font-family: inherit;
-  font-size: 13px;
-  cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-.reading-open:active {
-  opacity: 0.7;
-}
-
-/* ============================================================
-   Daily Mass readings, set like a missal: the date leads, the
    season and its week under it with the liturgical colour, then
    the readings as one continuous column rather than cards.
    ============================================================ */
@@ -2658,12 +2465,23 @@ button {
   border: 1px solid rgba(255, 255, 255, 0.35);
 }
 
-/* ---------- one date control, not three buttons ---------- */
+/* ---------- one date control ---------- */
+
+/* The scroll area's top padding normally carries the header clearance.
+   Here the shortcuts stick to the top of that area, and a sticky box is
+   pinned relative to the scroll container's CONTENT box, so any top
+   padding would leave a live strip of scrolling text between the header
+   and the stuck bar. The clearance is exactly the header instead, and
+   the breathing room moves onto the first child. */
+.page-content.readings-scroll {
+  padding-top: var(--header-h, 96px);
+}
 
 .readings-datebar {
   display: flex;
   align-items: center;
-  margin-bottom: 18px;
+  margin-top: 20px;
+  margin-bottom: 14px;
   background-color: var(--glass-card);
   border: 1px solid var(--cream-border);
   border-radius: 999px;
@@ -2675,8 +2493,8 @@ button {
   flex: none;
   align-items: center;
   justify-content: center;
-  width: 46px;
-  height: 42px;
+  width: 48px;
+  height: 44px;
   padding: 0;
   background: none;
   border: 0;
@@ -2690,31 +2508,33 @@ button {
   background-color: var(--glass-card-strong);
 }
 
-.readings-reset {
-  width: 42px;
-  color: var(--brown-light);
-  border-left: 1px solid var(--cream-border);
-}
-
-/* The native picker sits invisibly over the middle segment, so the
-   control is the platform's own date wheel. */
+/* One surface, not a pill inside a pill: the middle segment carries no
+   background and no border of its own, only the native picker sitting
+   invisibly over it. The two chevrons are the same width, so the label
+   stays centred whatever the date reads. */
 .readings-datepick {
   position: relative;
   display: flex;
   flex: 1;
+  min-width: 0;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  height: 42px;
-  border-left: 1px solid var(--cream-border);
-  border-right: 1px solid var(--cream-border);
+  height: 44px;
+  background: none;
+  border: 0;
   color: var(--brown-dark);
   font-size: 13px;
   cursor: pointer;
 }
 
 .readings-datepick svg {
+  flex: none;
   color: var(--gold);
+}
+
+.readings-datepick span {
+  white-space: nowrap;
 }
 
 .readings-datepick input {
@@ -2727,12 +2547,45 @@ button {
   cursor: pointer;
 }
 
+/* Only shown once you have wandered off today, and kept out of the
+   control itself so the control never changes shape. */
+.readings-backtoday {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: -2px auto 14px;
+  padding: 5px 10px;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.readings-backtoday:active {
+  opacity: 0.6;
+}
+
 /* ---------- jump to a reading ---------- */
 
+/* Sticky under the header, bled out to the full page width so no text
+   shows through at the gutters, and spread across that width rather
+   than bunched to the left. On a feast with five shortcuts and a narrow
+   screen the row scrolls sideways instead of wrapping. */
 .readings-jump {
+  position: sticky;
+  top: 0;
+  z-index: 5;
   display: flex;
-  gap: 20px;
-  margin-bottom: 24px;
+  margin: 0 -20px 20px;
+  padding: 0 20px;
+  background-color: rgba(var(--page-overlay-rgb), 0.93);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  backdrop-filter: blur(18px) saturate(1.5);
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
@@ -2743,14 +2596,16 @@ button {
 }
 
 .readings-jump-item {
-  flex: none;
-  padding: 4px 0 8px;
+  flex: 1 1 0;
+  min-width: max-content;
+  padding: 11px 8px 9px;
   background: none;
   border: 0;
   border-bottom: 2px solid transparent;
   color: var(--brown-light);
   font-family: inherit;
   font-size: 13px;
+  text-align: center;
   white-space: nowrap;
   cursor: pointer;
   transition: color 0.15s ease, border-color 0.15s ease;
@@ -2765,8 +2620,10 @@ button {
 
 /* ---------- the readings ---------- */
 
+/* Clear of the header AND of the sticky shortcuts, whose height
+   Readings.jsx measures and publishes as --jump-h. */
 .reading-block {
-  scroll-margin-top: calc(var(--header-h, 120px) + 14px);
+  scroll-margin-top: calc(var(--header-h, 120px) + var(--jump-h, 0px) + 16px);
 }
 
 .reading-label {
@@ -2795,9 +2652,14 @@ button {
 }
 
 /* One line per verse, a gap between stanzas. The divisions come from
-   the reference itself, so nothing here is invented. */
+   the reference itself, so nothing here is invented.
+
+   The indent is typographic, not editorial: each verse starts at the
+   margin and its own wrapped continuation is tucked in behind it, so
+   you can see where a verse begins without a single line break being
+   added to the text. */
 .psalm-stanza {
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .psalm-stanza:last-child {
@@ -2806,6 +2668,8 @@ button {
 
 .psalm-line {
   display: block;
+  padding-left: 1.25em;
+  text-indent: -1.25em;
 }
 
 .reading-open {
