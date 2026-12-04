@@ -24,14 +24,25 @@ function PageTransition({ children }) {
     const page = root.querySelector('.page')
     if (!header || !page) return
 
+    // Floor, never round. offsetHeight rounds, and a header that really
+    // measures 109.1875px reports 109 on one screen and 110 on the next.
+    // --header-h is the line other elements park against, so a value a
+    // fraction of a pixel TALLER than the header opens a hairline under
+    // it with the scrolling content showing through. Flooring puts that
+    // fraction inside the header, which paints over it.
     const apply = () => {
-      page.style.setProperty('--header-h', `${header.offsetHeight}px`)
+      const h = Math.floor(header.getBoundingClientRect().height)
+      page.style.setProperty('--header-h', `${h}px`)
     }
 
     apply()
 
+    // border-box, not the default content box. A header whose border or
+    // padding changes keeps the same content box, so the default would
+    // never fire and --header-h would sit a pixel wrong for the life of
+    // the page.
     const observer = new ResizeObserver(apply)
-    observer.observe(header)
+    observer.observe(header, { box: 'border-box' })
     return () => observer.disconnect()
   })
 

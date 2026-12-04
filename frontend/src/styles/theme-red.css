@@ -2571,10 +2571,40 @@ button {
 
 /* ---------- jump to a reading ---------- */
 
-/* Sticky under the header, bled out to the full page width so no text
-   shows through at the gutters, and spread across that width rather
-   than bunched to the left. On a feast with five shortcuts and a narrow
-   screen the row scrolls sideways instead of wrapping. */
+/* Once the shortcuts reach the header they become the bottom of the
+   chrome, so the header stops fading out and hands its edge and its
+   shadow down to them. Both surfaces then end on the same value, and a
+   sub-pixel disagreement between an absolutely positioned header and a
+   composited sticky bar shows that colour instead of a strip of
+   scrolling scripture.
+
+   The border stays 0.5px and only changes colour. Removing it would
+   change the header's height, --header-h would follow, the pin line
+   would move, and the bar could stick and unstick in a loop. The stops
+   match the ones it fades between, so the two gradients interpolate
+   rather than snapping. */
+.page-header.readings-chrome {
+  background: linear-gradient(
+    to bottom,
+    rgba(var(--page-overlay-rgb), 0.9) 0%,
+    rgba(var(--page-overlay-rgb), 0.89) 65%,
+    rgba(var(--page-overlay-rgb), 0.88) 100%
+  );
+  border-bottom-color: rgba(var(--page-overlay-rgb), 0.88);
+  box-shadow: none;
+}
+
+/* Scoped to this page's header, so no other header picks up a
+   transition it has no use for. */
+.readings-head,
+.readings-jump {
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* Bled out to the full page width so no text shows at the gutters, and
+   spread across that width rather than bunched to the left. On a feast
+   with five shortcuts and a narrow screen the row scrolls sideways
+   instead of wrapping. */
 .readings-jump {
   position: sticky;
   top: 0;
@@ -2582,13 +2612,18 @@ button {
   display: flex;
   margin: 0 -20px 20px;
   padding: 0 20px;
-  background-color: rgba(var(--page-overlay-rgb), 0.93);
-  -webkit-backdrop-filter: blur(18px) saturate(1.5);
-  backdrop-filter: blur(18px) saturate(1.5);
-  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 0.5px solid transparent;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
+}
+
+.readings-jump.is-stuck {
+  background-color: rgba(var(--page-overlay-rgb), 0.88);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  backdrop-filter: blur(18px) saturate(1.5);
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 6px 18px rgba(30, 6, 10, 0.28);
 }
 
 .readings-jump::-webkit-scrollbar {
@@ -2690,4 +2725,40 @@ button {
 
 .reading-open:active {
   opacity: 0.7;
+}
+
+/* ---------- which Bible this is ---------- */
+
+/* Set off by a rule, not boxed: it is a note at the foot of the page,
+   not a warning about it. */
+.readings-disclosure {
+  margin-top: 34px;
+  padding-top: 20px;
+  border-top: 1px solid var(--cream-border);
+  text-align: center;
+}
+
+.readings-disclosure p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--brown-light);
+}
+
+.readings-official {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  color: var(--gold);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.readings-official svg {
+  flex: none;
+  opacity: 0.8;
+}
+
+.readings-official:active {
+  opacity: 0.6;
 }

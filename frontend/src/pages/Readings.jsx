@@ -59,6 +59,7 @@ function Readings() {
   const [loading, setLoading] = useState(false)
   const seq = useRef(0)
   const [active, setActive] = useState('')
+  const [stuck, setStuck] = useState(false)
   const [stanzas, setStanzas] = useState(null)
 
   useEffect(() => {
@@ -116,6 +117,19 @@ function Readings() {
   const pickLabel = day === today
     ? L('Today', 'Hoy')
     : dateOn.toLocaleDateString(locale, { month: 'short', day: 'numeric', year: 'numeric' })
+  // USCCB files its daily readings under MMDDYY, with a separate Spanish
+  // edition at its own path. Built from the day on screen, so the link
+  // always points at the readings being read.
+  const usccbKey = day.slice(5, 7) + day.slice(8, 10) + day.slice(2, 4)
+  const officialUrl = lang === 'es'
+    ? `https://bible.usccb.org/es/bible/lecturas/${usccbKey}.cfm`
+    : `https://bible.usccb.org/bible/readings/${usccbKey}.cfm`
+  // The Spanish scripture is Torres Amat, not the Douay, so the notice
+  // has to name whichever text is actually on the screen.
+  const disclosure = L(
+    'Scripture passages are presented using the Douay-Rheims Bible. Wording, verse numbering, and passage boundaries may differ from the approved liturgical text.',
+    'Los pasajes bíblicos provienen de la Biblia Torres Amat. La redacción, la numeración de los versículos y la extensión de las lecturas pueden diferir del texto litúrgico aprobado.'
+  )
   // The season and its week, not the day's memorial: a saint's red
   // vestment does not tell you it is Advent.
   const litDay = liturgicalDay(day, lang)
@@ -179,7 +193,12 @@ function Readings() {
       const page = document.querySelector('.page')
       const h = parseFloat(page ? getComputedStyle(page).getPropertyValue('--header-h') : '') || 120
       const nav = document.querySelector('.readings-jump')
-      const navH = nav ? nav.getBoundingClientRect().height : 0
+      const navRect = nav ? nav.getBoundingClientRect() : null
+      const navH = navRect ? navRect.height : 0
+      // Pinned means its top has arrived at the header. Only then does it
+      // become chrome; floating in the middle of the page it is just the
+      // labels and their underline.
+      setStuck(!!navRect && navRect.top <= h + 0.5)
       let cur = ''
       for (const b of blocks) {
         const node = document.getElementById('reading-' + b.id)
@@ -199,7 +218,10 @@ function Readings() {
 
   return (
     <div className="page">
-      <div className="page-header">
+      {/* With the shortcuts stuck beneath it the header is no longer the
+          bottom of the chrome, so it hands its edge and its shadow over
+          to them and the two read as one surface. */}
+      <div className={`page-header readings-head${stuck ? ' readings-chrome' : ''}`}>
         <p className="readings-eyebrow">{t('readings.eyebrow')}</p>
         <h1 className="readings-date">{dateLabel}</h1>
         {observance && (
@@ -246,7 +268,7 @@ function Readings() {
         {loading && !readings && <p className="readings-loading">{t('common.loading')}</p>}
 
         {blocks.length > 1 && (
-          <div className="readings-jump">
+          <div className={`readings-jump${stuck ? ' is-stuck' : ''}`}>
             {blocks.map(b => (
               <button
                 key={b.id}
@@ -294,6 +316,20 @@ function Readings() {
             </div>
           ))}
         </div>
+
+        {blocks.length > 0 && (
+          <div className="readings-disclosure">
+            <p>{disclosure}</p>
+            <a className="readings-official" href={officialUrl} target="_blank" rel="noopener noreferrer">
+              <span>{L('View official Mass readings', 'Ver las lecturas oficiales de la Misa')}</span>
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M14 4h6v6" />
+                <path d="M20 4l-9 9" />
+                <path d="M19 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1h5" />
+              </svg>
+            </a>
+          </div>
+        )}
       </div>
     </div>
   )
