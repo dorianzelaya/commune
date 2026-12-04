@@ -836,17 +836,61 @@ function Bible() {
   if (shelf) {
     const L = (en, es) => (lang === 'es' ? es : en)
     const leave = () => { setShelf(null); setBook(null); setTestament(null) }
-    const read = Object.entries(readChapters)
-      .map(([slug, list]) => ({ book: getBookBySlug(slug), list }))
-      .filter(x => x.book && x.list.length)
-      .sort((a, b) => b.list.length - a.list.length)
+    // Everything below is derived from readChapters, the same store the
+    // chapter grid and the reader's completion toggle write to. Nothing is
+    // hardcoded: the totals come from the book list itself.
+    const allBooks = [...BIBLE_BOOKS.OT, ...BIBLE_BOOKS.NT]
+    const doneIn = b => Math.min((readChapters[b.slug] || []).length, b.chapters)
+    const tally = list => list.reduce((acc, b) => {
+      const d = doneIn(b)
+      acc.read += d
+      acc.total += b.chapters
+      if (d >= b.chapters) acc.done += 1
+      return acc
+    }, { read: 0, total: 0, done: 0 })
+    const all = tally(allBooks)
+    const ot = tally(BIBLE_BOOKS.OT)
+    const nt = tally(BIBLE_BOOKS.NT)
+    const pct = (r, t) => (t ? (r / t) * 100 : 0)
+    // Three chapters out of 1334 is 0.2%, not 0. A real but tiny fraction
+    // says so rather than rounding itself away.
+    const fmtPct = v => (v === 0 ? '0%' : v < 0.1 ? '<0.1%' : v < 10 ? v.toFixed(1) + '%' : Math.round(v) + '%')
+    const inProgress = allBooks
+      .filter(b => doneIn(b) > 0 && doneIn(b) < b.chapters)
+      .sort((a, b) => pct(doneIn(b), b.chapters) - pct(doneIn(a), a.chapters))
+    const finished = allBooks.filter(b => doneIn(b) >= b.chapters)
+    const C = 2 * Math.PI * 52
+    const openBook = b => {
+      setShelf(null)
+      setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
+      setBook(b)
+    }
+    const progRow = (b, extra) => (
+      <button key={b.slug} className="bible-prog-row" onClick={() => openBook(b)}>
+        <span className="bible-prog-head">
+          <span className="bible-prog-name">{bookLabel(b, lang)}</span>
+          {extra || <span className="bible-prog-pct">{fmtPct(pct(doneIn(b), b.chapters))}</span>}
+        </span>
+        <span className="bible-prog-bar">
+          <span className="bible-prog-bar-fill" style={{ width: Math.max(pct(doneIn(b), b.chapters), doneIn(b) ? 2 : 0) + '%' }} />
+        </span>
+        <span className="bible-prog-foot">
+          <span className="bible-prog-note">
+            {doneIn(b)} {L('of', 'de')} {b.chapters} {L('chapters completed', 'capítulos completados')}
+          </span>
+          <svg className="bible-prog-chev" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </span>
+      </button>
+    )
     return (
       <div className="page">
         <div className="page-header">
           <BackButton onClick={leave} />
           <p className="readings-eyebrow">{t('bible.title')}</p>
           <h1 className="bible-testament-title">
-            {shelf === 'saved' ? L('Saved verses', 'Versículos guardados') : L('Reading history', 'Historial de lectura')}
+            {shelf === 'saved' ? L('Saved verses', 'Versículos guardados') : L('Reading progress', 'Progreso de lectura')}
           </h1>
         </div>
         <div className="page-content">
@@ -875,26 +919,83 @@ function Bible() {
               </div>
             )
           ) : (
-            read.length === 0 ? (
-              <p className="bible-search-empty">{L('No chapters read yet.', 'Aún no has leído ningún capítulo.')}</p>
-            ) : (
-              <div className="bible-book-list">
-                {read.map(({ book: b, list }) => (
-                  <button
-                    key={b.slug}
-                    className="bible-book-btn"
-                    onClick={() => {
-                      setShelf(null)
-                      setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
-                      setBook(b)
-                    }}
-                  >
-                    <span className="bible-book-name">{bookLabel(b, lang)}</span>
-                    <span className="bible-book-chapters">{list.length}/{b.chapters}</span>
-                  </button>
+            <>
+              <div className="bible-progress-card">
+                <div className="bible-ring-wrap">
+                  <svg className="bible-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle className="bible-ring-track" cx="60" cy="60" r="52" />
+                    <circle
+                      className="bible-ring-fill"
+                      cx="60"
+                      cy="60"
+                      r="52"
+                      style={{ strokeDasharray: C, strokeDashoffset: C * (1 - Math.min(pct(all.read, all.total), 100) / 100) }}
+                    />
+                  </svg>
+                  <span className="bible-ring-center">
+                    <span className="bible-ring-pct">{fmtPct(pct(all.read, all.total))}</span>
+                    <span className="bible-ring-label">{L('Bible completed', 'Biblia completada')}</span>
+                  </span>
+                </div>
+                <div className="bible-progress-stats">
+                  <span className="bible-progress-stat">
+                    <span className="bible-progress-figure">{all.read}</span>
+                    <span className="bible-progress-caption">{L('Chapters read', 'Capítulos leídos')}</span>
+                  </span>
+                  <span className="bible-progress-stat">
+                    <span className="bible-progress-figure">{all.done} / {allBooks.length}</span>
+                    <span className="bible-progress-caption">{L('Books completed', 'Libros completados')}</span>
+                  </span>
+                </div>
+              </div>
+
+              <h2 className="bible-rule-head"><span>{L('By testament', 'Por testamento')}</span><span className="bible-rule" aria-hidden="true" /></h2>
+              <div className="bible-prog-list">
+                {[[t('bible.old'), ot], [t('bible.new'), nt]].map(([name, s]) => (
+                  <div className="bible-prog-row is-static" key={name}>
+                    <span className="bible-prog-head">
+                      <span className="bible-prog-name">{name}</span>
+                      <span className="bible-prog-pct">{fmtPct(pct(s.read, s.total))}</span>
+                    </span>
+                    <span className="bible-prog-bar">
+                      <span className="bible-prog-bar-fill" style={{ width: Math.max(pct(s.read, s.total), s.read ? 2 : 0) + '%' }} />
+                    </span>
+                    <span className="bible-prog-foot">
+                      <span className="bible-prog-note">
+                        {s.read} {L('of', 'de')} {s.total} {L('chapters read', 'capítulos leídos')}
+                      </span>
+                    </span>
+                  </div>
                 ))}
               </div>
-            )
+
+              {inProgress.length > 0 && (
+                <>
+                  <h2 className="bible-rule-head"><span>{L('Books in progress', 'Libros en curso')}</span><span className="bible-rule" aria-hidden="true" /></h2>
+                  <div className="bible-prog-list">{inProgress.map(b => progRow(b))}</div>
+                </>
+              )}
+
+              {finished.length > 0 && (
+                <>
+                  <h2 className="bible-rule-head"><span>{L('Completed books', 'Libros terminados')}</span><span className="bible-rule" aria-hidden="true" /></h2>
+                  <div className="bible-prog-list">
+                    {finished.map(b => progRow(b, (
+                      <svg className="bible-prog-done" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <polyline points="4 12.5 9.5 18 20 6" />
+                      </svg>
+                    )))}
+                  </div>
+                </>
+              )}
+
+              {all.read === 0 && (
+                <p className="bible-search-empty">
+                  {L('Nothing marked as read yet. Mark a chapter complete in the reader and it will show here.',
+                     'Aún no has marcado ningún capítulo. Marca uno como leído y aparecerá aquí.')}
+                </p>
+              )}
+            </>
           )}
         </div>
       </div>
@@ -1075,13 +1176,13 @@ function Bible() {
                 </svg>
                 <span>{L('Saved verses', 'Versículos guardados')}</span>
               </button>
-              <button className="bible-shelf-btn" onClick={() => setShelf('history')}>
+              <button className="bible-shelf-btn" onClick={() => setShelf('progress')}>
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
-                  <path d="M3 4v4h4" />
-                  <path d="M12 7v5l3 2" />
+                  <line x1="5" y1="20" x2="5" y2="14" />
+                  <line x1="12" y1="20" x2="12" y2="9" />
+                  <line x1="19" y1="20" x2="19" y2="4" />
                 </svg>
-                <span>{L('Reading history', 'Historial de lectura')}</span>
+                <span>{L('Reading progress', 'Progreso de lectura')}</span>
               </button>
             </div>
           </>

@@ -1629,6 +1629,10 @@ button {
 
 .bible-find .bible-search-input {
   padding-left: 42px;
+  /* The input carries its own 16px bottom margin. The wrapper owns the
+     spacing instead, otherwise the wrapper is 16px taller than the field
+     and the centred icon sits half that distance too low. */
+  margin-bottom: 0;
 }
 
 .bible-find-all {
@@ -2193,4 +2197,179 @@ button {
 .bible-nav-chev {
   flex: none;
   color: var(--gold);
+}
+
+/* ============================================================
+   Reading progress page. A record of where you are in Scripture:
+   thin gold indicators on theme surfaces, no badges or streaks.
+   ============================================================ */
+
+.bible-progress-card {
+  padding: 22px 16px 18px;
+  background-color: var(--glass-card);
+  border: 1px solid var(--cream-border);
+  border-radius: 18px;
+}
+
+.bible-ring-wrap {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px;
+}
+
+.bible-ring {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.bible-ring-track {
+  fill: none;
+  stroke: var(--cream-border);
+  stroke-width: 4;
+}
+
+/* Round cap, so a fraction of a percent still shows as a mark on the
+   ring rather than disappearing. */
+.bible-ring-fill {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 4;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.bible-ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.bible-ring-pct {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  line-height: 1;
+  color: var(--brown-dark);
+}
+
+.bible-ring-label {
+  font-size: 9px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--brown-light);
+}
+
+.bible-progress-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.bible-progress-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.bible-progress-figure {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  line-height: 1;
+  color: var(--gold);
+}
+
+.bible-progress-caption {
+  font-size: 12px;
+  color: var(--brown-light);
+}
+
+.bible-prog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bible-prog-row {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 100%;
+  padding: 14px 15px;
+  background-color: var(--glass-card);
+  border: 1px solid var(--cream-border);
+  border-radius: 14px;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.bible-prog-row.is-static {
+  cursor: default;
+}
+
+.bible-prog-row:not(.is-static):active {
+  background-color: var(--glass-card-strong);
+}
+
+.bible-prog-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bible-prog-name {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  color: var(--brown-dark);
+}
+
+.bible-prog-pct {
+  font-size: 14px;
+  color: var(--gold);
+}
+
+.bible-prog-done {
+  color: var(--gold);
+}
+
+.bible-prog-bar {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--cream-border);
+  overflow: hidden;
+}
+
+.bible-prog-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+.bible-prog-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bible-prog-note {
+  font-size: 12px;
+  color: var(--brown-light);
+}
+
+.bible-prog-chev {
+  flex: none;
+  color: var(--brown-light);
 }
