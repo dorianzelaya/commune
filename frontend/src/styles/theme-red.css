@@ -2373,3 +2373,62 @@ button {
   flex: none;
   color: var(--brown-light);
 }
+
+/* ---------- progress disclosure ----------
+   The chapter grid opens under the book here too, so reading progress
+   is a place you can read from rather than a signpost to another page. */
+
+.bible-prog-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.bible-prog-item.is-open .bible-prog-row {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.bible-prog-chev {
+  transition: transform 0.18s ease;
+}
+
+.bible-prog-item.is-open .bible-prog-chev {
+  transform: rotate(180deg);
+  color: var(--gold);
+}
+
+.bible-prog-panel {
+  padding: 12px;
+  background-color: rgba(0, 0, 0, 0.12);
+  border: 1px solid var(--cream-border);
+  border-top: none;
+  border-radius: 0 0 14px 14px;
+  animation: bible-prog-open 0.18s ease;
+}
+
+@keyframes bible-prog-open {
+  from { opacity: 0; }
+}
+
+.bible-prog-legend {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 12px;
+  font-size: 11px;
+  color: var(--brown-light);
+}
+
+.bible-legend-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-radius: 999px;
+  background: var(--cream-border);
+  vertical-align: middle;
+}
+
+.bible-legend-dot.is-done {
+  background: var(--gold);
+}

@@ -172,6 +172,10 @@ function Bible() {
   const [shelf, setShelf] = useState(null)
   // Transient confirmation after copy, share or save.
   const [toast, setToast] = useState('')
+  // Which book is open on the reading progress page, and where that page
+  // was scrolled to when a chapter was opened from it.
+  const [progOpen, setProgOpen] = useState(null)
+  const progScroll = useRef(0)
   const [find, setFind] = useState('')
   // A verse arriving from a search result lands already highlighted. This
   // reuses the normal selection rather than inventing a second highlight
@@ -257,6 +261,15 @@ function Bible() {
       requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'smooth' }))
     }
   }, [book, chapter])
+
+  // Chapters opened from reading progress leave `testament` null, so
+  // closing the reader falls through to the progress page rather than to
+  // a book list. The scroll it was at is put back before paint.
+  useLayoutEffect(() => {
+    if (shelf !== 'progress' || chapter !== null || !progScroll.current) return
+    const el = document.querySelector('.page-content')
+    if (el) el.scrollTop = progScroll.current
+  }, [shelf, chapter])
 
   // Leaving the tab closes an open book. A book you were actually reading
   // still comes back, because that is restored from the chapter, not from
@@ -865,25 +878,63 @@ function Bible() {
       setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
       setBook(b)
     }
-    const progRow = (b, extra) => (
-      <button key={b.slug} className="bible-prog-row" onClick={() => openBook(b)}>
-        <span className="bible-prog-head">
-          <span className="bible-prog-name">{bookLabel(b, lang)}</span>
-          {extra || <span className="bible-prog-pct">{fmtPct(pct(doneIn(b), b.chapters))}</span>}
-        </span>
-        <span className="bible-prog-bar">
-          <span className="bible-prog-bar-fill" style={{ width: Math.max(pct(doneIn(b), b.chapters), doneIn(b) ? 2 : 0) + '%' }} />
-        </span>
-        <span className="bible-prog-foot">
-          <span className="bible-prog-note">
-            {doneIn(b)} {L('of', 'de')} {b.chapters} {L('chapters completed', 'capítulos completados')}
-          </span>
-          <svg className="bible-prog-chev" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <path d="M9 18l6-6-6-6" />
-          </svg>
-        </span>
-      </button>
-    )
+    const progRow = (b, extra) => {
+      const isOpen = progOpen === b.slug
+      const done = readChapters[b.slug] || []
+      return (
+        <div className={`bible-prog-item ${isOpen ? 'is-open' : ''}`} key={b.slug}>
+          <button
+            className="bible-prog-row"
+            aria-expanded={isOpen}
+            onClick={() => setProgOpen(prev => (prev === b.slug ? null : b.slug))}
+          >
+            <span className="bible-prog-head">
+              <span className="bible-prog-name">{bookLabel(b, lang)}</span>
+              {extra || <span className="bible-prog-pct">{fmtPct(pct(doneIn(b), b.chapters))}</span>}
+            </span>
+            <span className="bible-prog-bar">
+              <span className="bible-prog-bar-fill" style={{ width: Math.max(pct(doneIn(b), b.chapters), doneIn(b) ? 2 : 0) + '%' }} />
+            </span>
+            <span className="bible-prog-foot">
+              <span className="bible-prog-note">
+                {doneIn(b)} {L('of', 'de')} {b.chapters} {L('chapters completed', 'capítulos completados')}
+              </span>
+              <svg className="bible-prog-chev" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </span>
+          </button>
+          {isOpen && (
+            <div className="bible-prog-panel">
+              <div className="bible-chapter-grid">
+                {Array.from({ length: b.chapters }, (_, i) => i + 1).map(num => (
+                  <button
+                    key={num}
+                    className={`bible-chapter-btn ${done.includes(num) ? 'read' : ''}`}
+                    onClick={() => {
+                      // Left deliberately without a testament: closing the
+                      // reader then lands back here instead of on a book list.
+                      const el = document.querySelector('.page-content')
+                      progScroll.current = el ? el.scrollTop : 0
+                      setDirection(1)
+                      setBook(b)
+                      setChapter(num)
+                      loadChapter(b.slug, num)
+                    }}
+                  >
+                    {num}
+                  </button>
+                ))}
+              </div>
+              <p className="bible-prog-legend">
+                <span><i className="bible-legend-dot is-done" />{L('Completed', 'Completado')}</span>
+                <span><i className="bible-legend-dot" />{L('Unread', 'Sin leer')}</span>
+              </p>
+            </div>
+          )}
+        </div>
+      )
+    }
     return (
       <div className="page">
         <div className="page-header">
