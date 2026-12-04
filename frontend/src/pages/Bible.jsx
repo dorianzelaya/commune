@@ -170,6 +170,8 @@ function Bible() {
   const [savedVerses, setSavedVerses] = useState(getSavedVerses)
   // 'saved' or 'history': the two shelves on the Bible home.
   const [shelf, setShelf] = useState(null)
+  // Transient confirmation after copy, share or save.
+  const [toast, setToast] = useState('')
   const [find, setFind] = useState('')
   // A verse arriving from a search result lands already highlighted. This
   // reuses the normal selection rather than inventing a second highlight
@@ -515,8 +517,61 @@ function Bible() {
   // Chapter reading view
   if (chapter !== null && book !== null) {
     const alreadyRead = readChapters[book.slug]?.includes(chapter)
+    const L = (en, es) => (lang === 'es' ? es : en)
     const selectedIsSaved = selectedVerses.length > 0 &&
       selectedVerses.every(n => isVerseSaved(savedVerses, book.slug, chapter, n))
+    const selRef = `${bookLabel(book, lang)} ${chapter}:${formatVerseList(selectedVerses)}`
+
+    // Consecutive verses read as prose; a scattered selection keeps its
+    // numbers, otherwise the quote silently joins unrelated lines.
+    function selectedScripture() {
+      const chosen = verses
+        .filter(v => selectedVerses.includes(v.verse))
+        .sort((a, b) => a.verse - b.verse)
+      const runs = chosen.every((v, i) => i === 0 || v.verse === chosen[i - 1].verse + 1)
+      const body = runs
+        ? chosen.map(v => v.text).join(' ')
+        : chosen.map(v => `${v.verse} ${v.text}`).join(' ')
+      return `\u201C${body}\u201D \u2014 ${selRef}`
+    }
+
+    function flash(msg) {
+      setToast(msg)
+      setTimeout(() => setToast(''), 1800)
+    }
+
+    async function copyScripture() {
+      const text = selectedScripture()
+      try {
+        await navigator.clipboard.writeText(text)
+      } catch {
+        // Safari refuses the async clipboard outside a user gesture chain
+        // and older WebViews have no clipboard at all.
+        const ta = document.createElement('textarea')
+        ta.value = text
+        ta.setAttribute('readonly', '')
+        ta.style.position = 'fixed'
+        ta.style.opacity = '0'
+        document.body.appendChild(ta)
+        ta.select()
+        try { document.execCommand('copy') } catch { /* nothing else to try */ }
+        document.body.removeChild(ta)
+      }
+      flash(L('Copied', 'Copiado'))
+    }
+
+    async function shareScripture() {
+      const text = selectedScripture()
+      if (navigator.share) {
+        try {
+          await navigator.share({ text })
+          return
+        } catch {
+          // Cancelled or unsupported: fall through to the clipboard.
+        }
+      }
+      await copyScripture()
+    }
 
     return (
       <div className="page">
@@ -542,18 +597,21 @@ function Bible() {
               className={`bible-read-toggle ${alreadyRead ? 'read' : ''}`}
               onClick={handleToggleRead}
               aria-label={alreadyRead ? t('bible.markChapterUnread') : t('bible.markChapterRead')}
-              title={alreadyRead ? t('bible.read') : t('bible.markRead')}
             >
               <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
                    stroke="currentColor" strokeWidth="2"
                    strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="12" cy="12" r="9" />
-                {alreadyRead && <polyline points="8.5 12.2 11 14.7 15.7 9.7" />}
+                {/* Always rendered so the tick can fade rather than appear. */}
+                <polyline points="8.5 12.2 11 14.7 15.7 9.7" />
               </svg>
+              <span className="bible-read-toggle-label">
+                {alreadyRead ? L('Completed', 'Completado') : L('Mark as read', 'Marcar leído')}
+              </span>
             </button>
           </div>
         </div>
-        <div className="page-content">
+        <div className={`page-content ${selectedVerses.length ? 'has-action-bar' : ''}`}>
           <AnimatePresence mode="wait" custom={direction}>
             <motion.div
               key={chapter}
@@ -597,6 +655,11 @@ function Bible() {
                           <span className="bible-verse-num">{v.verse}</span>
                           <span className="bible-verse-text">{v.text}</span>
                           {saved && <span className="bible-verse-saved-mark">★</span>}
+                          {isSelected && (
+                            <svg className="bible-verse-check" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                              <polyline points="4 12.5 9.5 18 20 6" />
+                            </svg>
+                          )}
                         </div>
                       </div>
                     )
@@ -606,13 +669,25 @@ function Bible() {
               {!loading && !error && verses.length > 0 && (
                 <div className="bible-nav-row">
                   {chapter > 1 && (
-                    <button className="bible-nav-btn" onClick={() => goToChapter(chapter - 1, -1)}>
-                      {`\u2190 ${t('bible.chapterN', { n: chapter - 1 })}`}
+                    <button className="bible-nav-btn is-prev" onClick={() => goToChapter(chapter - 1, -1)}>
+                      <svg className="bible-nav-chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M15 18l-6-6 6-6" />
+                      </svg>
+                      <span className="bible-nav-text">
+                        <span className="bible-nav-label">{L('Previous', 'Anterior')}</span>
+                        <span className="bible-nav-chapter">{t('bible.chapterN', { n: chapter - 1 })}</span>
+                      </span>
                     </button>
                   )}
                   {chapter < book.chapters && (
-                    <button className="bible-nav-btn" onClick={() => goToChapter(chapter + 1, 1)}>
-                      {`${t('bible.chapterN', { n: chapter + 1 })} \u2192`}
+                    <button className="bible-nav-btn is-next" onClick={() => goToChapter(chapter + 1, 1)}>
+                      <span className="bible-nav-text">
+                        <span className="bible-nav-label">{L('Next', 'Siguiente')}</span>
+                        <span className="bible-nav-chapter">{t('bible.chapterN', { n: chapter + 1 })}</span>
+                      </span>
+                      <svg className="bible-nav-chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M9 18l6-6-6-6" />
+                      </svg>
                     </button>
                   )}
                 </div>
@@ -622,22 +697,49 @@ function Bible() {
         </div>
 
         {selectedVerses.length > 0 && (
-          <div className="bible-save-verse-bar">
-            <span className="bible-save-verse-ref">
-              {bookLabel(book, lang)} {chapter}:{formatVerseList(selectedVerses)}
-            </span>
-            <button className="bible-save-verse-btn" onClick={handleSaveVerse}>
-              {selectedIsSaved ? t('bible.removeVerse') : t('bible.saveVerse')}
-            </button>
-            <button
-              className="bible-save-verse-clear"
-              onClick={() => setSelectedVerses([])}
-              aria-label="Clear selection"
-            >
-              ×
-            </button>
+          <div className="bible-action-bar">
+            <div className="bible-action-head">
+              <span className="bible-action-ref">{selRef}</span>
+              <span className="bible-action-count">
+                {selectedVerses.length} {selectedVerses.length === 1 ? L('verse', 'versículo') : L('verses', 'versículos')}
+              </span>
+              <button
+                className="bible-action-close"
+                onClick={() => setSelectedVerses([])}
+                aria-label={L('Clear selection', 'Quitar la selección')}
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                  <path d="M18 6L6 18" />
+                  <path d="M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+            <div className="bible-action-row">
+              <button className={`bible-action-btn ${selectedIsSaved ? 'on' : ''}`} onClick={() => { handleSaveVerse(); flash(selectedIsSaved ? L('Removed', 'Quitado') : L('Saved', 'Guardado')) }}>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill={selectedIsSaved ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z" />
+                </svg>
+                <span>{selectedIsSaved ? L('Saved', 'Guardado') : L('Save', 'Guardar')}</span>
+              </button>
+              <button className="bible-action-btn" onClick={copyScripture}>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="12" height="12" rx="2" />
+                  <path d="M5 15V5a2 2 0 012-2h10" />
+                </svg>
+                <span>{L('Copy', 'Copiar')}</span>
+              </button>
+              <button className="bible-action-btn" onClick={shareScripture}>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 16V4" />
+                  <path d="M8 8l4-4 4 4" />
+                  <path d="M5 14v5a1 1 0 001 1h12a1 1 0 001-1v-5" />
+                </svg>
+                <span>{L('Share', 'Compartir')}</span>
+              </button>
+            </div>
           </div>
         )}
+        {toast && <div className="bible-toast">{toast}</div>}
       </div>
     )
   }

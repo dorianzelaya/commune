@@ -1966,3 +1966,231 @@ button {
 .bible-book-divider-count {
   margin-top: 0;
 }
+
+/* ============================================================
+   Scripture reader polish. Everything here draws on the theme
+   tokens; gold is used for icons, numbers and the tick, never as
+   a surface.
+   ============================================================ */
+
+/* ---------- chapter completion ---------- */
+
+.bible-read-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--brown-light);
+  cursor: pointer;
+  transition: color 0.2s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.bible-read-toggle.read {
+  color: var(--gold);
+}
+
+/* The tick is always in the DOM so it fades instead of popping. */
+.bible-read-toggle polyline {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.bible-read-toggle.read polyline {
+  opacity: 1;
+}
+
+.bible-read-toggle-label {
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: inherit;
+  opacity: 0.85;
+}
+
+/* ---------- verse selection ---------- */
+
+/* The right gutter is reserved on every verse, selected or not, so the
+   tick never reflows a line of Scripture when it appears. */
+.bible-verse {
+  padding-right: 26px;
+}
+
+.bible-verse.selected {
+  background-color: var(--glass-card-strong);
+}
+
+.bible-verse-check {
+  position: absolute;
+  top: 7px;
+  right: 6px;
+  color: var(--gold);
+}
+
+/* ---------- contextual action bar ---------- */
+
+.bible-action-bar {
+  position: fixed;
+  left: 14px;
+  right: 14px;
+  bottom: 96px;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  background-color: rgba(var(--page-overlay-rgb), 0.94);
+  border: 1px solid var(--cream-border);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.bible-action-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.bible-action-ref {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  color: var(--brown-dark);
+}
+
+.bible-action-count {
+  flex: 1;
+  font-size: 11px;
+  color: var(--brown-light);
+}
+
+.bible-action-close {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin: -4px -4px -4px 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 999px;
+  color: var(--brown-light);
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.bible-action-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.bible-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 4px;
+  background-color: var(--glass-card);
+  border: 1px solid var(--cream-border);
+  border-radius: 12px;
+  color: var(--brown-dark);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.bible-action-btn svg {
+  color: var(--gold);
+}
+
+.bible-action-btn:active {
+  background-color: var(--glass-card-strong);
+}
+
+.bible-action-btn.on {
+  border-color: var(--gold);
+}
+
+/* The bar floats over the end of the chapter, so the column grows to
+   clear it while a selection is live. */
+.page-content.has-action-bar {
+  padding-bottom: 230px;
+}
+
+/* ---------- confirmation ---------- */
+
+.bible-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 208px;
+  z-index: 40;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  background-color: rgba(var(--page-overlay-rgb), 0.96);
+  border: 1px solid var(--cream-border);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--brown-dark);
+  animation: bible-toast-in 0.18s ease;
+}
+
+@keyframes bible-toast-in {
+  from { opacity: 0; transform: translate(-50%, 6px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* ---------- previous and next chapter ---------- */
+
+.bible-nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 14px;
+}
+
+.bible-nav-btn.is-next {
+  justify-content: flex-end;
+}
+
+.bible-nav-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.bible-nav-btn.is-next .bible-nav-text {
+  align-items: flex-end;
+}
+
+.bible-nav-label {
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--brown-light);
+}
+
+.bible-nav-chapter {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 1.2;
+  color: var(--brown-dark);
+}
+
+.bible-nav-chev {
+  flex: none;
+  color: var(--gold);
+}
