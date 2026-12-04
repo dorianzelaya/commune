@@ -375,7 +375,7 @@ export const STRINGS = {
     'saint.perfectVerse': 'Mateo 5:48',
 
     // bible
-    'bible.edition': 'Biblia Douay-Rheims',
+    'bible.edition': 'Biblia Torres Amat',
     'bible.title': 'La Sagrada Biblia',
     'bible.old': 'Antiguo Testamento',
     'bible.new': 'Nuevo Testamento',
@@ -507,7 +507,7 @@ export const STRINGS = {
     'seek.loadMore': 'Cargar {n} más',
     'seek.crisisNote': 'Si estás en crisis o tienes pensamientos de hacerte daño, comunícate con la Línea 988 de Prevención del Suicidio y Crisis llamando o enviando un mensaje de texto al 988. También puedes hablar con un sacerdote o con una persona de confianza en tu vida.',
     'home.tile.bible': 'Biblia',
-    'home.tile.bible.sub': 'Biblia católica Douay-Rheims',
+    'home.tile.bible.sub': 'Biblia católica Torres Amat',
     'home.tile.saint': 'Santo del día',
     'home.tile.saint.sub': 'Conoce al santo de hoy',
     'home.tile.seek': 'Busca',
@@ -535,7 +535,7 @@ export const STRINGS = {
     'seek.heroTitle': 'Busca Escritura para...',
     'seek.heroSub': '¿Qué llevas en el corazón?',
     'seek.searchTitle': 'Busca en la Biblia',
-    'seek.searchSub': 'Los 73 libros, Douay-Rheims',
+    'seek.searchSub': 'Los 73 libros, Torres Amat',
 
     // profile
     'profile.yourAccount': 'Tu cuenta',
