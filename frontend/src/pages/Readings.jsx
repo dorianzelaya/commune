@@ -3,7 +3,8 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import { localizeRef, bookName } from '../data/bibleIndex'
 import BIBLE_BOOKS from '../data/bible'
-import { seasonName } from '../data/seasons'
+import { liturgicalDay } from '../data/liturgicalWeek'
+import { parsePsalmRef, vulgateFor } from '../data/psalmStanzas'
 import { authFetch } from '../api'
 import { getLocalDateKey } from '../utils/dateKey'
 
@@ -57,6 +58,8 @@ function Readings() {
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
   const seq = useRef(0)
+  const [active, setActive] = useState('')
+  const [stanzas, setStanzas] = useState(null)
 
   useEffect(() => {
     const id = ++seq.current
@@ -109,15 +112,69 @@ function Readings() {
     lang === 'es' ? 'es-ES' : 'en-US',
     { weekday: 'long', month: 'long', day: 'numeric' }
   )
-  const observance = readings?.saint_name || seasonName(readings?.liturgical_season, t)
-  const vestment = VESTMENT[(readings?.liturgical_color || '').toLowerCase()]
+  // The season and its week, not the day's memorial: a saint's red
+  // vestment does not tell you it is Advent.
+  const litDay = liturgicalDay(day, lang)
+  const observance = litDay.label
+  const vestment = VESTMENT[litDay.color]
 
   const blocks = readings ? [
-    { id: 'first', label: t('readings.first'), ref: readings.first_reading_ref, text: readings.first_reading_text },
-    { id: 'psalm', label: L('Responsorial psalm', 'Salmo responsorial'), ref: readings.psalm_ref, text: readings.psalm_text },
-    { id: 'second', label: t('readings.second'), ref: readings.second_reading_ref, text: readings.second_reading_text },
-    { id: 'gospel', label: t('readings.gospel'), ref: readings.gospel_ref, text: readings.gospel_text },
+    { id: 'first', label: t('readings.first'), short: t('readings.first'), ref: readings.first_reading_ref, text: readings.first_reading_text },
+    { id: 'psalm', label: L('Responsorial psalm', 'Salmo responsorial'), short: L('Psalm', 'Salmo'), ref: readings.psalm_ref, text: readings.psalm_text },
+    { id: 'second', label: t('readings.second'), short: t('readings.second'), ref: readings.second_reading_ref, text: readings.second_reading_text },
+    { id: 'gospel', label: t('readings.gospel'), short: t('readings.gospel'), ref: readings.gospel_ref, text: readings.gospel_text },
   ].filter(b => b.ref) : []
+
+  // The psalm as stanzas, from our own Douay text rather than the flat
+  // paragraph. The refrain is absent on purpose: it is a Lectionary text
+  // and needs a licence. If one is obtained it slots in above the first
+  // stanza and between the others, and nothing else moves.
+  useEffect(() => {
+    setStanzas(null)
+    const parsed = parsePsalmRef(readings?.psalm_ref)
+    if (!parsed) return
+    const map = vulgateFor(parsed.nab, parsed.stanzas[0][0])
+    if (!map) return
+    let dropped = false
+    authFetch(`/bible/chapter/psalms/${map.chapter}?lang=${lang}`)
+      .then(r => (r.ok ? r.json() : null))
+      .then(data => {
+        if (dropped || !data || !data.verses) return
+        const byNum = {}
+        data.verses.forEach(v => { byNum[v.verse] = v.text })
+        const built = parsed.stanzas
+          .map(group => group
+            .map(n => {
+              const vm = vulgateFor(parsed.nab, n)
+              return { n, text: vm && vm.chapter === map.chapter ? byNum[n + vm.offset] : null }
+            })
+            .filter(x => x.text))
+          .filter(g => g.length)
+        if (built.length) setStanzas(built)
+      })
+      .catch(() => {})
+    return () => { dropped = true }
+  }, [readings, lang])
+
+  // The underline follows the scroll: whichever reading has passed under
+  // the header is the marked one.
+  useEffect(() => {
+    const el = document.querySelector('.page-content')
+    if (!el) return
+    const onScroll = () => {
+      const page = document.querySelector('.page')
+      const h = parseFloat(page ? getComputedStyle(page).getPropertyValue('--header-h') : '') || 120
+      let cur = ''
+      for (const b of blocks) {
+        const node = document.getElementById('reading-' + b.id)
+        if (node && node.getBoundingClientRect().top <= h + 40) cur = b.id
+      }
+      setActive(cur || (blocks[0] ? blocks[0].id : ''))
+    }
+    onScroll()
+    el.addEventListener('scroll', onScroll, { passive: true })
+    return () => el.removeEventListener('scroll', onScroll)
+  }, [readings, lang, stanzas])
 
   function jump(id) {
     const el = document.getElementById('reading-' + id)
@@ -152,6 +209,14 @@ function Readings() {
             <span>{day === today ? L('Today', 'Hoy') : day}</span>
             <input type="date" value={day} onChange={e => pick(e.target.value)} aria-label={L('Choose a date', 'Elegir una fecha')} />
           </label>
+          {day !== today && (
+            <button className="readings-step readings-reset" onClick={() => pick(today)} aria-label={L('Back to today', 'Volver a hoy')}>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+                <path d="M3 4v4h4" />
+              </svg>
+            </button>
+          )}
           <button className="readings-step" onClick={() => go(1)} aria-label={L('Next day', 'Día siguiente')}>
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M9 18l6-6-6-6" />
@@ -159,20 +224,18 @@ function Readings() {
           </button>
         </div>
 
-        {day !== today && (
-          <button className="readings-today" onClick={() => pick(today)}>
-            {L('Back to today', 'Volver a hoy')}
-          </button>
-        )}
-
         {error && <p className="auth-error">{error}</p>}
         {loading && !readings && <p className="readings-loading">{t('common.loading')}</p>}
 
         {blocks.length > 1 && (
           <div className="readings-jump">
             {blocks.map(b => (
-              <button key={b.id} className="readings-jump-chip" onClick={() => jump(b.id)}>
-                {b.label}
+              <button
+                key={b.id}
+                className={`readings-jump-item ${active === b.id ? 'is-active' : ''}`}
+                onClick={() => jump(b.id)}
+              >
+                {b.short}
               </button>
             ))}
           </div>
@@ -190,7 +253,17 @@ function Readings() {
                 <span className="reading-rule" aria-hidden="true" />
               </p>
               <p className="reading-ref">{localizeRef(b.ref, lang)}</p>
-              <p className="reading-text">{b.text}</p>
+              {b.id === 'psalm' && stanzas ? (
+                <div className="psalm-stanzas">
+                  {stanzas.map((group, i) => (
+                    <p className="reading-text psalm-stanza" key={i}>
+                      {group.map(v => <span className="psalm-line" key={v.n}>{v.text}</span>)}
+                    </p>
+                  ))}
+                </div>
+              ) : (
+                <p className="reading-text">{b.text}</p>
+              )}
               {refLocation(b.ref) && (
                 <button className="reading-open" onClick={() => openInBible(b.ref)}>
                   <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
