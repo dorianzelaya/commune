@@ -1,0 +1,118 @@
+{
+ "reviewed": "the 16 edition-normalisation corrections",
+ "basis": "rebuild-after-repairs.txt, produced against production after the 12 Bible repairs and the citation corrections",
+ "rows": [
+  {
+   "id": 313,
+   "category": "Discernment",
+   "reference": "James 1:5",
+   "expected_current": "But if any of you want wisdom, let him ask of God, who gives to all men abundantly, and upbraids not: and it shall be given him.",
+   "replacement": "But if any of you lack wisdom, let him ask of God who giveth to all men aboundantly, and upbraideth not: and it shall be given him."
+  },
+  {
+   "id": 314,
+   "category": "Discernment",
+   "reference": "Proverbs 3:5-6",
+   "expected_current": "Have confidence in the Lord with all thy heart, and lean not upon thy own prudence. In all thy ways think on him, and he will direct thy steps.",
+   "replacement": "Have confidence in our Lord with all thy heart and lean not upon thine own prudence. In all thy ways think on him, and he will direct thy steps."
+  },
+  {
+   "id": 315,
+   "category": "Discernment",
+   "reference": "Romans 12:2",
+   "expected_current": "And be not conformed to this world; but be reformed in the newness of your mind, that you may prove what is the good, and the acceptable, and the perfect will of God.",
+   "replacement": "And be not conformed to this world; but be reformed in the newness of your mind, that you may prove what the good, & acceptable, & perfect will of God is."
+  },
+  {
+   "id": 316,
+   "category": "Wisdom",
+   "reference": "Proverbs 9:10",
+   "expected_current": "The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is prudence.",
+   "replacement": "The beginning of wisdom, the fear of our Lord: and the knowledge of the holy, prudence."
+  },
+  {
+   "id": 317,
+   "category": "Wisdom",
+   "reference": "Wisdom 7:7",
+   "expected_current": "Wherefore I wished, and understanding was given me: and I called upon God, and the spirit of wisdom came upon me.",
+   "replacement": "For this cause I wished, and understanding was given me: and I invocated, and the spirit of wisdom came upon me:"
+  },
+  {
+   "id": 318,
+   "category": "Wisdom",
+   "reference": "1 Corinthians 1:25",
+   "expected_current": "For the foolishness of God is wiser than men; and the weakness of God is stronger than men.",
+   "replacement": "For that which is the foolish of God, is wiser than men; and that which is the infirm of God, is stronger than men."
+  },
+  {
+   "id": 319,
+   "category": "Peace",
+   "reference": "John 14:27",
+   "expected_current": "Peace I leave with you, my peace I give unto you: not as the world gives, do I give unto you. Let not your heart be troubled, nor let it be afraid.",
+   "replacement": "Peace I leave to you, my peace I give to you; not as the world giveth, do I give to you. Let not your heart be troubled, nor fear."
+  },
+  {
+   "id": 320,
+   "category": "Peace",
+   "reference": "Philippians 4:6-7",
+   "expected_current": "Be nothing solicitous: but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasses all understanding, keep your hearts and minds in Christ Jesus.",
+   "replacement": "Be nothing careful: but in every thing by prayer & supplication with thanks-giving let your petitions be known with God. And the peace of God which passeth all understanding, keep your hearts and intelligences in Christ Jesus."
+  },
+  {
+   "id": 321,
+   "category": "Peace",
+   "reference": "Isaiah 26:3",
+   "expected_current": "The old error is passed away: thou wilt keep peace: peace, because we have hoped in thee.",
+   "replacement": "The old error is gone: thou wilt keep peace: peace, because we have hoped in thee."
+  },
+  {
+   "id": 322,
+   "category": "Hope",
+   "reference": "Jeremiah 29:11",
+   "expected_current": "For I know the thoughts that I think towards you, says the Lord, thoughts of peace, and not of affliction, to give you an end and patience.",
+   "replacement": "For I know the cogitations, that I intend upon you, saith our Lord, cogitations of peace, and not of affliction, to give you an end and patience."
+  },
+  {
+   "id": 323,
+   "category": "Hope",
+   "reference": "Romans 15:13",
+   "expected_current": "Now the God of hope fill you with all joy and peace in believing, that you may abound in hope, and in the power of the Holy Ghost.",
+   "replacement": "And the God of hope replenish you with all joy and peace in believing; that you may abound in hope, and in the virtue of the Holy Ghost."
+  },
+  {
+   "id": 324,
+   "category": "Hope",
+   "reference": "Lamentations 3:22-23",
+   "expected_current": "The mercies of the Lord that we are not consumed: because his commiserations have not failed. They are new every morning, great is thy faithfulness.",
+   "replacement": "The mercies of our Lord that we are not consumed: because his commiserations have not failed. New in the morning, great is thy fidelity."
+  },
+  {
+   "id": 325,
+   "category": "Knowledge",
+   "reference": "Proverbs 1:7",
+   "expected_current": "The fear of the Lord is the beginning of wisdom. Fools despise wisdom and instruction.",
+   "replacement": "The fear of our Lord is the beginning of wisdom. Fools despise wisdom and doctrine."
+  },
+  {
+   "id": 326,
+   "category": "Knowledge",
+   "reference": "Colossians 2:2-3",
+   "expected_current": "That their hearts may be comforted, being instructed in charity, and unto all riches of fulness of understanding, unto the knowledge of the mystery of God the Father and of Christ Jesus, in whom are hid all the treasures of wisdom and knowledge.",
+   "replacement": "that their hearts may be comforted, instructed in charity, and unto all the riches of the fullness of understanding, unto the knowledge of the mystery of God the Father of Christ Jesus, in whom be all the treasures of wisdom and knowledge hid."
+  },
+  {
+   "id": 327,
+   "category": "Knowledge",
+   "reference": "2 Peter 1:5",
+   "expected_current": "And you, employing all care, minister in your faith, virtue: and in virtue, knowledge.",
+   "replacement": "And you employing all care, minister ye in your faith, virtue: and in virtue, knowledge:"
+  },
+  {
+   "id": 1437,
+   "category": "Resilience",
+   "reference": "Isaiah 43:2-3",
+   "expected_current": "When thou shalt pass through the waters, I will be with thee, and the floods shall not cover thee: when thou shalt walk in fire, thou shalt not be burnt, and the flame shall not burn in thee: Because I am the Lord thy God the holy one of Israel thy saviour, I have given Egypt thy propitiation, Aethiopia and Saba for thee.",
+   "replacement": "When thou shalt pass through the waters, I will be with thee, and the floods shall not cover thee: when thou shalt walk in fire, thou shalt not be burnt, and the flame shall not burn in thee: Because I am the Lord thy God the holy one of Israel thy saviour, I have given \u00c6gypt thy propitiation, \u00c6thiopia and Saba for thee."
+  }
+ ]
+}

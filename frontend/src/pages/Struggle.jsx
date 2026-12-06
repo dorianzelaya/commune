@@ -499,10 +499,32 @@ function Struggle() {
     flash(wasSaved ? t('seek.removed') : t('seek.saved'))
   }
 
+  // Where this passage sits in the edition we are actually quoting, but
+  // only when that is not where the citation says. The citations are
+  // written in ordinary modern numbering and the text is the Douay, whose
+  // psalms run a number behind and whose Matthew 5 runs a verse behind. So
+  // "Psalm 23:1-3" is the citation people know while the words underneath
+  // are printed at Psalm 22:1-3, and naming the edition beside the modern
+  // citation alone claims the numbering is the edition's when it is not.
+  // Identical in most books, so this adds nothing to most references.
+  function douayRef(p) {
+    if (!p?.book_slug || !p.chapter) return ''
+    const cited = /(\d+)\s*:\s*(\d+)/.exec(p.reference || '')
+    if (cited && Number(cited[1]) === p.chapter && Number(cited[2]) === p.verse_start) return ''
+    const name = bookName(p.book_slug, lang)
+    if (!name) return ''
+    const verses = p.verse_end && p.verse_end !== p.verse_start
+      ? `${p.verse_start}-${p.verse_end}`
+      : `${p.verse_start}`
+    return `${name} ${p.chapter}:${verses}`
+  }
+
   async function sharePassage(p) {
     // Text, citation, and which Bible it came from, because the two
     // languages are two different translations.
-    const body = `\u201C${p.text}\u201D\n\u2014 ${localizeRef(p.reference, lang)} (${t('bible.edition')})`
+    const here = douayRef(p)
+    const edition = here ? `${t('bible.edition')}, ${here}` : t('bible.edition')
+    const body = `\u201C${p.text}\u201D\n\u2014 ${localizeRef(p.reference, lang)} (${edition})`
     if (await shareText(body) === 'copied') flash(t('seek.copied'))
   }
 
@@ -668,6 +690,11 @@ function Struggle() {
                         >
                           <span>
                             {localizeRef(current.reference, lang)}
+                            {douayRef(current) ? (
+                              <span className="struggle-ref-edition">
+                                {douayRef(current)}
+                              </span>
+                            ) : null}
                             <ChevronRight size={13} />
                           </span>
                         </button>

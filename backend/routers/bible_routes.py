@@ -93,7 +93,8 @@ def search_verses(
     # cfg, col and tsq come only from the two fixed branches above, never from
     # user input. The query text itself is always bound as :q.
     count = db.execute(
-        text(f"SELECT count(*) FROM {search_table} WHERE {col} @@ {tsq}"),
+        text(f"SELECT count(*) FROM {search_table} "
+             f"WHERE {col} @@ {tsq} AND verse_num > 0"),
         params,
     ).scalar()
 
@@ -106,7 +107,10 @@ def search_verses(
             f"FROM ("
             f"  SELECT book_slug, chapter_num, verse_num, text, id "
             f"  FROM {search_table} "
-            f"  WHERE {col} @@ {tsq} "
+            # Same reason as the chapter query: verse 0 is the 1610 editors'
+            # chapter argument, so a search for "Jerusalem" should not offer
+            # a headnote as a verse.
+            f"  WHERE {col} @@ {tsq} AND verse_num > 0 "
             f"  ORDER BY ts_rank_cd({col}, {tsq}) DESC, id "
             f"  LIMIT :limit OFFSET :offset"
             f") s"
@@ -209,6 +213,7 @@ def get_chapter(
             text(
                 "SELECT verse_num, text FROM bible_verses_es "
                 "WHERE book_slug = :book AND chapter_num = :chapter "
+                "AND verse_num > 0 "
                 "ORDER BY verse_num"
             ),
             {"book": book, "chapter": chapter},
@@ -230,8 +235,14 @@ def get_chapter(
 
     rows = db.execute(
         text(
+            # verse_num > 0: this edition carries its own chapter arguments,
+            # the 1610 editors' summary of what the chapter contains, stored
+            # as verse 0. They are not Scripture, and 48 of them across 26
+            # books were being served and counted as the chapter's first
+            # verse.
             "SELECT verse_num, text, book_title FROM bible_verses "
             "WHERE book_slug = :book AND chapter_num = :chapter "
+            "AND verse_num > 0 "
             "ORDER BY verse_num"
         ),
         {"book": book, "chapter": chapter},
@@ -249,9 +260,14 @@ def get_chapter(
     print(f"[bible] {book} {chapter} missing locally, falling back upstream", flush=True)
     data = _fetch_upstream_chapter(book, chapter)
     book_title = data.get("book_title", "")
+    # verse > 0: the upstream serves this edition's chapter arguments as
+    # verse 0, the 1610 editors' summary of the chapter rather than
+    # scripture. Filtering here covers both the response and the backfill
+    # below, which is how they reached our own table to begin with.
     verses = [
         {"verse": v["verse"], "text": strip_markup(v["text"])}
         for v in data.get("verses", [])
+        if int(v.get("verse", 0)) > 0
     ]
 
     if verses:

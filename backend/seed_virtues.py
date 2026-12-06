@@ -103,7 +103,7 @@ CITATIONS = {
         "Proverbs 6:6-8", "1 Timothy 4:15-16", "Sirach 7:15-16",
         "Proverbs 22:29", "Philippians 3:13-14", "Luke 16:10-11",
         "Proverbs 27:23-24", "1 Peter 5:8-9", "Titus 3:14",
-        "Matthew 25:20-21", "Psalm 90:17-18", "Proverbs 14:23",
+        "Matthew 25:20-21", "Psalm 90:17", "Proverbs 14:23",
         "2 Timothy 2:15",
     ],
 
@@ -116,7 +116,7 @@ CITATIONS = {
         "Proverbs 21:5", "Wisdom 8:7-8", "Proverbs 12:15-16",
         "1 Peter 4:7", "Proverbs 18:13", "Romans 12:2-3",
         "Proverbs 11:14", "Matthew 7:24-25", "Sirach 18:19-20",
-        "Proverbs 16:9", "Psalm 111:10-11", "Proverbs 24:3-4",
+        "Proverbs 16:9", "Psalm 111:10", "Proverbs 24:3-4",
         "Titus 2:6-7",
     ],
     "Justice": [
@@ -233,7 +233,7 @@ async def build_rows():
                 continue
 
             try:
-                text = await fetch_reading_text(ref)
+                text = await fetch_reading_text(ref, "seek_curated")
             except Exception as e:
                 failures.append((category, ref, f"fetch failed: {type(e).__name__}: {e}"))
                 continue

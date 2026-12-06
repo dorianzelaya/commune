@@ -3,7 +3,7 @@ from sqlalchemy.orm import Session
 from database import get_db
 from models import ScripturePassage, StrugglePrayer, StruggleSaint, StruggleBiblicalFigure
 from auth import get_current_user
-from services import reading_segments
+from services import resolved_segments, verified_scripture_flags
 import models
 import random
 
@@ -30,11 +30,11 @@ def passage_location(reference: str) -> dict:
     should cost the passage its link, not the whole response.
     """
     try:
-        slug, segments = reading_segments(reference)
+        slug, segments = resolved_segments(reference, "seek_curated")
         chapter, ranges = segments[0]
         start = ranges[0][0]
         end = ranges[-1][1]
-        # 999 is reading_segments' "to the end of the chapter"; as a verse
+        # 999 is the previous parser's "to the end of the chapter"; as a verse
         # number it would be a nonsense highlight.
         if end >= 999:
             end = start
@@ -99,6 +99,22 @@ def search_struggle(
         StruggleBiblicalFigure.category == category
     ).first()
 
+    # One query for the whole pool: is each passage's mapping confirmed AND
+    # are the stored words the ones that mapping points at.
+    #
+    # Only the English can be checked. Our Torres Amat text is incomplete,
+    # so there is nothing to confirm a Spanish passage against and nothing
+    # that would distinguish a whole one from a truncated one. A Spanish
+    # reader is served the same passage as before and the flag says, truly,
+    # that it has not been verified.
+    if lang == "es":
+        verified = {}
+    else:
+        verified = verified_scripture_flags(db, [
+            (p.id, p.reference, "seek_curated", p.text)
+            for p in shuffled_passages
+        ])
+
     return {
         "category": category,
         "passages": [
@@ -109,6 +125,12 @@ def search_struggle(
                 # displayed reference is translated, so the client cannot
                 # work this out for itself in Spanish.
                 **passage_location(p.reference),
+                # False when the mapping could not be confirmed, when our
+                # text is missing a verse the citation asks for, or when
+                # the stored words are not the ones the mapping points at.
+                # The passage is still served; it is just not something to
+                # present as checked.
+                "scripture_verified": verified.get(p.id, False),
             }
             for p in shuffled_passages
         ],

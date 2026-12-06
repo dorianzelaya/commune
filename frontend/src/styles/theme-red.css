@@ -1459,6 +1459,18 @@ button {
   white-space: nowrap;
 }
 
+/* Where this passage is printed in our own edition, shown only when that
+   differs from the citation: the psalms and a handful of other places.
+   Secondary to the citation, so it is smaller and not gold, and it sits on
+   the same line because the pair reads as one reference. */
+.struggle-passage .struggle-ref span .struggle-ref-edition {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft, currentColor);
+  opacity: 0.6;
+}
+
 .struggle-ref-btn {
   padding: 4px 0;
   background: none;

@@ -6,7 +6,8 @@ import os
 import httpx
 import re
 from database import get_db
-from services import reading_segments, spanish_reading_text, fetch_daily_content
+from services import (resolved_segments, verified_scripture_flags,
+                      spanish_reading_text, fetch_daily_content)
 from auth import get_current_user
 from saint_titles import lookup_title
 import models
@@ -94,15 +95,31 @@ def translate_to_spanish(text: str) -> str | None:
         return None
 
 
-def reading_locations(row):
+def reading_locations(db, row):
     """Where each of today's citations lives in the reader: slug and chapter.
 
     Resolved here rather than in the browser because a psalm citation
     arrives in Hebrew numbering while the text is stored in the Vulgate, so
-    "Psalm 98" opens Vulgate 97. reading_segments already handles that, and
-    the same parser settles chapter jumps and cross-chapter runs. A citation
-    that will not resolve is left out rather than guessed at.
+    "Psalm 98" opens Vulgate 97. resolved_segments already handles that, and
+    settles chapter jumps and cross-chapter runs with it. A citation that
+    will not resolve is left out rather than guessed at.
     """
+    # Whether each citation is confirmed, mapping and stored words both.
+    # The text here is what was cached when the day was first fetched, so a
+    # corrected mapping does not correct it until the rebuild migration has
+    # run; the flag has to answer for the words, not just the numbers.
+    verified = verified_scripture_flags(db, [
+        (slot, getattr(row, ref_key, None), "daily_readings",
+         getattr(row, text_key, None) or "")
+        for slot, ref_key, text_key in (
+            ("first", "first_reading_ref", "first_reading_text"),
+            ("psalm", "psalm_ref", "psalm_text"),
+            ("second", "second_reading_ref", "second_reading_text"),
+            ("gospel", "gospel_ref", "gospel_text"),
+        )
+        if getattr(row, ref_key, None)
+    ])
+
     out = []
     for slot, ref_key in (
         ("first", "first_reading_ref"),
@@ -114,7 +131,7 @@ def reading_locations(row):
         if not ref:
             continue
         try:
-            slug, segments = reading_segments(ref)
+            slug, segments = resolved_segments(ref, "daily_readings")
         except Exception:
             continue
         if not segments:
@@ -129,6 +146,8 @@ def reading_locations(row):
             "book_slug": slug,
             "chapter": chapter,
             "verse": verse,
+            # See the Seek route: false means served but not confirmed.
+            "scripture_verified": verified.get(slot, False),
         })
     return out
 
@@ -225,7 +244,7 @@ async def get_today_readings(
             "saint_type": cached.saint_type,
             "saint_description": desc,
             "saint_quote": quote,
-            "locations": reading_locations(cached),
+            "locations": reading_locations(db, cached),
         }
 
     try:

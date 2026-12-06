@@ -45,15 +45,15 @@ CITATIONS = {
     "Wisdom": [
         "Proverbs 9:10", "James 3:17", "Wisdom 7:7-8", "Sirach 1:14",
         "Proverbs 4:7", "Ecclesiastes 7:12", "1 Corinthians 1:25",
-        "Psalm 111:10-11", "Proverbs 2:6", "Job 28:28", "Wisdom 6:12",
+        "Psalm 111:10", "Proverbs 2:6", "Job 28:28", "Wisdom 6:12",
         "Sirach 6:18", "Colossians 2:3", "Proverbs 3:13-15",
         "1 Corinthians 3:19", "Psalm 90:12-13", "Daniel 2:20-21",
         "Proverbs 19:20", "Sirach 21:15", "Matthew 7:24", "James 1:5",
         "Wisdom 8:7", "Proverbs 15:33", "Ecclesiastes 2:26", "Romans 11:33",
     ],
     "Peace": [
-        "John 14:27", "Philippians 4:6-7", "Isaiah 26:3", "Psalm 4:8-9",
-        "Matthew 11:28-29", "Romans 5:1", "Colossians 3:15", "Psalm 29:11-12",
+        "John 14:27", "Philippians 4:6-7", "Isaiah 26:3", "Psalm 4:8",
+        "Matthew 11:28-29", "Romans 5:1", "Colossians 3:15", "Psalm 29:11",
         "Numbers 6:24-26", "John 16:33", "Isaiah 9:6", "2 Thessalonians 3:16",
         "Psalm 34:14-15", "Romans 12:18", "Matthew 5:9", "Galatians 5:22",
         "Ephesians 2:14", "Isaiah 32:17", "Proverbs 16:7", "Psalm 85:8-9",
@@ -64,7 +64,7 @@ CITATIONS = {
         "Romans 15:13", "Jeremiah 29:11", "Psalm 42:5-6", "Romans 8:24-25",
         "Hebrews 11:1", "Lamentations 3:22-24", "Isaiah 40:31",
         "1 Peter 1:3", "Psalm 130:5-6", "Romans 5:3-5", "Titus 2:13",
-        "Psalm 33:20-23", "Hebrews 6:19", "Proverbs 23:18", "Micah 7:7",
+        "Psalm 33:20-22", "Hebrews 6:19", "Proverbs 23:18", "Micah 7:7",
         "1 Corinthians 13:13", "Psalm 71:5-6", "Colossians 1:27",
         "Romans 12:12", "Psalm 39:7-8", "Job 11:18", "Isaiah 41:10",
         "2 Corinthians 4:16-18", "Psalm 62:5-6", "1 Thessalonians 4:13",
@@ -101,11 +101,11 @@ CITATIONS = {
     "Sadness": [
         "Psalm 34:18-19", "Matthew 5:4", "Revelation 21:4", "Psalm 147:3-4",
         "John 16:22", "Psalm 30:5-6", "Isaiah 61:3", "2 Corinthians 1:3-4",
-        "Psalm 42:11-12", "Lamentations 3:31-33", "Psalm 126:5-6",
+        "Psalm 42:11", "Lamentations 3:31-33", "Psalm 126:5-6",
         "Ecclesiastes 3:4", "Romans 8:18", "Psalm 56:8-9", "John 11:35",
         "Psalm 6:6-10", "Isaiah 25:8", "Jeremiah 31:13", "Psalm 31:9-11",
         "1 Peter 5:10", "Psalm 71:20-22", "Job 5:11", "Psalm 138:7-8",
-        "Nehemiah 8:10", "Psalm 43:5-6",
+        "Nehemiah 8:10", "Psalm 43:5",
     ],
     "Loneliness": [
         "Psalm 139:7-11", "Deuteronomy 31:6", "Isaiah 41:10",
@@ -152,12 +152,12 @@ CITATIONS = {
         "Romans 4:20-21", "Matthew 21:21", "Luke 1:37", "John 14:1",
         "Psalm 62:8-9", "2 Corinthians 5:7", "Jude 1:22", "Psalm 73:26-27",
         "Matthew 17:20", "Romans 10:17", "Habakkuk 2:4", "John 6:68-69",
-        "1 Peter 1:8-9", "Psalm 27:13-15", "Isaiah 40:28-29",
+        "1 Peter 1:8-9", "Psalm 27:13-14", "Isaiah 40:28-29",
         "Ephesians 3:16-17", "Hebrews 10:23",
     ],
     "Despair": [
         "Psalm 34:18-19", "Isaiah 40:31", "Romans 8:38-39",
-        "2 Corinthians 4:8-9", "Psalm 42:11-12", "Lamentations 3:22-24",
+        "2 Corinthians 4:8-9", "Psalm 42:11", "Lamentations 3:22-24",
         "Jeremiah 29:11", "Psalm 40:1-4", "John 16:33", "Psalm 130:1-3",
         "Isaiah 41:10", "Psalm 3:3-4", "Romans 15:13", "Psalm 71:20-21",
         "Micah 7:8", "Psalm 143:7-9", "1 Peter 5:7", "Psalm 30:5-6",
@@ -169,7 +169,7 @@ CITATIONS = {
         "Deuteronomy 4:29", "Psalm 34:18-19", "Matthew 7:7-8",
         "Psalm 139:7-11", "Hosea 6:1", "Luke 15:20", "Psalm 42:1-3",
         "Revelation 3:20", "Psalm 63:1-2", "Zechariah 1:3", "Joel 2:12-13",
-        "Isaiah 59:1-2", "Psalm 73:28-29", "1 John 1:9", "Acts 17:27",
+        "Isaiah 59:1-2", "Psalm 73:28", "1 John 1:9", "Acts 17:27",
         "Psalm 22:1-3", "Hebrews 4:16", "Psalm 27:8-9", "Malachi 3:7",
         "Romans 8:38-39", "Psalm 16:8-9",
     ],
@@ -242,7 +242,7 @@ CITATIONS = {
         "Matthew 25:26-27", "Proverbs 19:15", "Sirach 22:1-2",
         "1 Thessalonians 4:11", "Proverbs 10:4", "Ephesians 5:15-16",
         "Titus 3:14", "Proverbs 21:25", "Luke 12:35-37",
-        "2 Timothy 4:5", "Psalm 90:17-18", "Proverbs 14:23", "James 4:17",
+        "2 Timothy 4:5", "Psalm 90:17", "Proverbs 14:23", "James 4:17",
     ],
     "Greed": [
         "1 Timothy 6:9-10", "Luke 12:15", "Hebrews 13:5",
@@ -281,7 +281,7 @@ CITATIONS = {
     "Work stress": [
         "Colossians 3:23-24", "Matthew 11:28-30", "Philippians 4:13",
         "Ecclesiastes 3:13", "Proverbs 16:3", "1 Peter 5:7",
-        "Psalm 90:17-18", "Exodus 20:9-10", "Galatians 6:9",
+        "Psalm 90:17", "Exodus 20:9-10", "Galatians 6:9",
         "2 Thessalonians 3:13", "Proverbs 12:11", "Matthew 6:33",
         "Psalm 127:1-3", "1 Corinthians 15:58", "Ecclesiastes 2:24",
         "Proverbs 14:23", "Isaiah 40:29-31", "Psalm 55:22-23",
@@ -373,7 +373,7 @@ async def build_rows():
                 continue
 
             try:
-                text = await fetch_reading_text(ref)
+                text = await fetch_reading_text(ref, "seek_curated")
             except Exception as e:
                 failures.append((category, ref, f"fetch failed: {type(e).__name__}: {e}"))
                 continue

@@ -6,3 +6,9 @@
 __pycache__/
 *.pyc
 backend/seek_dump.json
+
+# Cached raw upstream Bible responses, written by audit_upstream_text.py so
+# the comparison can be re-run and re-classified without fetching 1,334
+# chapters again. Local working data: large, regenerable, and not ours to
+# redistribute.
+backend/.upstream-cache/

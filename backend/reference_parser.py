@@ -189,11 +189,29 @@ def strip_markup(text: str) -> str:
     """
     Removes Douay-Rheims API markup tags from verse text.
     """
-    text = re.sub(r'<cr>.*?</cr>', '', text)
-    text = re.sub(r'<na>.*?</na>', '', text)
-    text = re.sub(r'<sc>(.*?)</sc>', r'\1', text)
-    text = re.sub(r'<i>(.*?)</i>', r'\1', text)
-    text = re.sub(r'<alt>(.*?)</alt>', r'\1', text)
+    # What each tag holds, read off the upstream rather than guessed at.
+    # Isaiah 9:6 comes down as
+    #
+    #   For <na>(c)</na> <sc>A little Child is Born</sc> TO US, <cr>[1]</cr> and
+    #
+    # so the three are quite different things and must be treated as three
+    # different things:
+    #
+    #   <sc>  scripture, set in small capitals by the 1610 printer. "A little
+    #         Child is Born", "Well to The Romans". Unwrapped: the words stay.
+    #   <na>  an annotation marker, "(c)", pointing at a note we do not carry.
+    #         Dropped with its contents; it is not part of the verse.
+    #   <cr>  a cross-reference marker, "[1]". Dropped the same way.
+    #
+    # Both halves of that have been got wrong here. Something once removed
+    # every tagged span alike, which is how Isaiah 9:6 came to be stored as
+    # "For TO US," with the child who is born missing from it. Correcting
+    # that by unwrapping everything then left the "(c)" sitting in the verse
+    # as though the annotation marker were scripture. A tag may not carry
+    # words out of the verse, and may not leave its own marker in it.
+    text = re.sub(r'<(cr|na)>.*?</\1>', '', text or '')
+    text = re.sub(r'</?(?:sc|i|alt)>', '', text)
+    text = re.sub(r'\s+([,.;:!?])', r'\1', text)
     text = re.sub(r' +', ' ', text)
 
     # Replace archaic ligatures

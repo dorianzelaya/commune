@@ -42,7 +42,11 @@ async def fetch_verse_text(book_slug: str, chapter: int, verse_ranges: list) -> 
         return ""
 
     data = response.json()
-    verses = {v["verse"]: v["text"] for v in data.get("verses", [])}
+    # verse 0 is the 1610 chapter argument, an editorial summary rather than
+    # scripture. Our own table is filtered for it and the upstream has to be
+    # too, or a reading fetched over the network starts with a headnote.
+    verses = {v["verse"]: v["text"] for v in data.get("verses", [])
+              if v.get("verse", 0) > 0}
 
     collected = []
     for start, end in verse_ranges:
@@ -52,6 +56,152 @@ async def fetch_verse_text(book_slug: str, chapter: int, verse_ranges: list) -> 
                 collected.append(strip_markup(text))
 
     return " ".join(collected)
+
+
+def _as_ranges(verses):
+    """[1,2,3,7,8] -> [(1,3),(7,8)]. The callers all want ranges.
+
+    The citation's own order is kept. It used to sort, which reads like a
+    tidying step and is not one: a lectionary citation can name its verses
+    out of order on purpose. "Psalm 102:16-18, 19-21, 29, 22-23" is read at
+    Mass in that order, and sorting moved verse 29 to the end of the
+    reading. Verses are deduplicated keeping the first mention, because a
+    citation like "2-3Ab, 3cd-4" names verse 3 twice and the reading should
+    say it once.
+    """
+    out, seen = [], set()
+    for v in verses:
+        if v in seen:
+            continue
+        seen.add(v)
+        if out and v == out[-1][1] + 1:
+            out[-1][1] = v
+        else:
+            out.append([v, v])
+    return [(a, b) for a, b in out]
+
+
+def scripture_is_verified(reference: str, source: str) -> bool:
+    """Whether this citation's mapping is confirmed.
+
+    This is about the mapping alone. It is not enough on its own to call a
+    passage verified, because the words being served are stored text that
+    may predate the mapping: use verified_scripture_flags for that.
+    """
+    try:
+        from scripture.resolver import resolve
+        return bool(resolve(reference, source).verified)
+    except Exception:
+        return False
+
+
+def _normalise(s):
+    return ' '.join((s or '').split())
+
+
+def verified_scripture_flags(db, items):
+    """Which of these passages are confirmed, text and all.
+
+    `items` is [(key, reference, source, text_being_served)] and the result
+    is {key: bool}. A passage counts as verified only when three things
+    hold: the resolver confirmed the mapping, our own text carries every
+    verse the citation asks for, and the words about to be shown are those
+    verses. The third is the point. The text is stored, not fetched per
+    request, so a corrected mapping does not correct what the reader sees
+    until the rebuild migration has run over it; without this check the
+    flag would promise a passage had been verified while the words under it
+    were still the ones resolved the old way.
+
+    One query for the whole set, so a topic page costs the same as before.
+    """
+    from scripture.resolver import resolve
+
+    plans, wanted = {}, set()
+    for key, reference, source, _served in items:
+        try:
+            r = resolve(reference, source)
+        except Exception:
+            plans[key] = None
+            continue
+        if not r.verified or not r.segments:
+            plans[key] = None
+            continue
+        verses = [(r.slug, ch, v) for ch, vs in r.segments for v in vs]
+        plans[key] = verses
+        wanted.update((slug, ch) for slug, ch, _ in verses)
+
+    found = {}
+    if wanted:
+        from sqlalchemy import text as _sql
+        clauses, params = [], {}
+        for i, (slug, ch) in enumerate(sorted(wanted)):
+            clauses.append(f'(book_slug = :s{i} and chapter_num = :c{i})')
+            params[f's{i}'] = slug
+            params[f'c{i}'] = ch
+        rows = db.execute(_sql(
+            'select book_slug, chapter_num, verse_num, text from bible_verses '
+            'where verse_num > 0 and (' + ' or '.join(clauses) + ')'
+        ), params).mappings().all()
+        for row in rows:
+            found[(row['book_slug'], row['chapter_num'], row['verse_num'])] = \
+                (row['text'] or '').strip()
+
+    out = {}
+    for key, reference, source, served in items:
+        verses = plans.get(key)
+        if not verses:
+            out[key] = False
+            continue
+        parts = [found.get(v) for v in verses]
+        if any(not p for p in parts):          # our text is missing a verse
+            out[key] = False
+            continue
+        out[key] = _normalise(' '.join(parts)) == _normalise(served)
+    return out
+
+
+def resolved_segments(reference: str, source: str):
+    """(slug, segments) for a citation, from the verified resolver first.
+
+    The resolver knows which numbering each source writes in and has a
+    checked verse map; it is used only when it reports the result verified.
+    When it cannot confirm a mapping it returns verified=False rather than a
+    best guess, and rather than show nothing we fall back to the parser the
+    app used before, which is what the reader sees today. So the resolver can
+    only correct a citation, never break one, and an unconfirmed mapping
+    never decides what gets displayed.
+
+    Segments come back as [(chapter, [(start, end), ...]), ...], the shape
+    every caller already expects.
+    """
+    resolved = None
+    try:
+        from scripture.resolver import resolve
+        r = resolve(reference, source)
+        if r.segments:
+            resolved = r.slug, [(ch, _as_ranges(vs)) for ch, vs in r.segments]
+        if r.verified and resolved:
+            return resolved
+        print(f"[scripture] {reference!r} ({source}) not verified, trying the "
+              f"previous parser: {'; '.join(r.notes[:2]) or 'no detail'}", flush=True)
+    except Exception as e:
+        print(f"[scripture] resolver failed on {reference!r} ({source}): "
+              f"{type(e).__name__}: {e}", flush=True)
+
+    try:
+        return reading_segments(reference)
+    except Exception as e:
+        if resolved is None:
+            raise
+        # The previous parser cannot read this citation either, and there is
+        # a difference between showing a passage whose mapping is not fully
+        # confirmed and showing a blank reading. Take the unconfirmed one and
+        # say so: it is still reported unverified by the resolver, nothing
+        # treats it as checked, and the alternative here is nothing at all.
+        print(f"[scripture] previous parser also failed on {reference!r} "
+              f"({type(e).__name__}: {e}); falling back to the unconfirmed "
+              f"mapping rather than an empty reading", flush=True)
+        return resolved
 
 
 def reading_segments(reference: str):
@@ -136,7 +286,7 @@ def spanish_reading_text(db, reference: str) -> str:
     if not reference:
         return ""
     try:
-        slug, segments = reading_segments(reference)
+        slug, segments = resolved_segments(reference, "daily_readings")
     except (ValueError, NotImplementedError, KeyError, IndexError) as e:
         print(f"[readings] spanish resolve failed for {reference!r}: "
               f"{type(e).__name__}: {e}", flush=True)
@@ -156,10 +306,16 @@ def spanish_reading_text(db, reference: str) -> str:
     return " ".join(collected).strip()
 
 
-async def fetch_reading_text(reference: str) -> str:
+async def fetch_reading_text(reference: str, source: str = "daily_readings") -> str:
     """
     Takes a raw USCCB reference string like "Matthew 6:24-34" and returns
     the full clean verse text from the Douay-Rheims API.
+
+    `source` says which numbering the citation is written in, and it has to
+    be passed: the Seek seeders call this with hand written citations in
+    ordinary modern numbering, which is not what the lectionary uses. Read
+    with the wrong one, every psalm with a superscription comes back a
+    verse out.
 
     Some citations, mostly for major feasts, jump chapters mid-reference
     with a semicolon rather than a hyphen — e.g.
@@ -172,7 +328,7 @@ async def fetch_reading_text(reference: str) -> str:
         return ""
 
     try:
-        slug, segments = reading_segments(reference)
+        slug, segments = resolved_segments(reference, source)
         parts = []
         for chapter, ranges in segments:
             part = await fetch_verse_text(slug, chapter, ranges)
