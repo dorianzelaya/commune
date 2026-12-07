@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import { localizeRef, bookName } from '../data/bibleIndex'
+import { bySharedAddress, isScriptureNotice } from '../utils/verseAddresses'
 import BIBLE_BOOKS from '../data/bible'
 import { liturgicalDay } from '../data/liturgicalWeek'
 import { parsePsalmRef, vulgateFor } from '../data/psalmStanzas'
@@ -158,15 +159,24 @@ function Readings() {
       .then(r => (r.ok ? r.json() : null))
       .then(data => {
         if (dropped || !data || !data.verses) return
-        const byNum = {}
-        data.verses.forEach(v => { byNum[v.verse] = v.text })
+        // Looked up by shared address rather than read in order, because a
+        // stanza names our verse numbers. In Spanish a chapter arrives as
+        // one block per printed verse, so a verse the edition splits
+        // contributes both halves to the one address and a verse it merges
+        // answers for two addresses from one block. In English this is the
+        // one-to-one mapping it always was.
+        const { text: byNum, source: srcOf } = bySharedAddress(data.verses)
         const built = parsed.stanzas
           .map(group => group
             .map(n => {
               const vm = vulgateFor(parsed.nab, n)
-              return { n, text: vm && vm.chapter === map.chapter ? byNum[n + vm.offset] : null }
+              const at = vm && vm.chapter === map.chapter ? n + vm.offset : null
+              return { n, text: at ? byNum[at] : null, src: at ? srcOf[at] : null }
             })
-            .filter(x => x.text))
+            .filter(x => x.text)
+            // Two of our verses printed as one must not print twice: the
+            // second address resolves to the same block as the first.
+            .filter((x, i, a) => i === 0 || x.src !== a[i - 1].src))
           .filter(g => g.length)
         if (built.length) setStanzas(built)
       })
@@ -301,6 +311,11 @@ function Readings() {
                     </p>
                   ))}
                 </div>
+              ) : isScriptureNotice(b.text) ? (
+                // Not Scripture: either this edition does not contain the
+                // passage, or it could not be loaded. Rendering it in the
+                // Scripture face would present the sentence as the reading.
+                <p className="reading-notice">{b.text}</p>
               ) : (
                 <p className="reading-text">{b.text}</p>
               )}

@@ -37,6 +37,23 @@ export function toggleSavedVerse(savedVerses, entry) {
   return updated
 }
 
+/**
+ * Remove every saved entry at any of these addresses, in one write.
+ *
+ * toggleSavedVerse works from one address and flips it, which is right for
+ * a single verse and wrong for a block that answers for two: it would have
+ * to be told which of the two the entry is actually filed under, and if it
+ * guesses it adds a second entry instead of removing the first. This takes
+ * the addresses and removes whatever is there, so the caller does not have
+ * to know.
+ */
+export function removeSavedVerses(savedVerses, bookSlug, chapter, verseNums) {
+  const ids = new Set(verseNums.map(n => verseId(bookSlug, chapter, n)))
+  const updated = savedVerses.filter(v => !ids.has(v.id))
+  localStorage.setItem(KEY, JSON.stringify(updated))
+  return updated
+}
+
 /** "12", or "12-14" when the entry is a passage rather than one verse. */
 export function savedVerseNumbers(v) {
   return v.verseEnd && v.verseEnd !== v.verse ? `${v.verse}-${v.verseEnd}` : `${v.verse}`

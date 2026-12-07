@@ -353,6 +353,77 @@ button {
   font-weight: 600;
 }
 
+/* The Spanish edition's own verse numbers. Six of its chapters are
+   numbered differently from ours, so a verse it splits in two prints as
+   "10-11" in the margin. Only the width of that one label changes; the
+   colour, weight and size are the margin's existing ones. */
+.bible-verse-num {
+  white-space: nowrap;
+}
+
+/* The retry under a chapter load failure. Nothing was cached, so this
+   refetches the chapter alone. Styled as the quiet text button it is. */
+.bible-chapter-notice {
+  text-align: center;
+}
+
+.bible-retry-btn {
+  background: none;
+  border: none;
+  padding: 6px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The same, on a Seek card. */
+.struggle-notice {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--brown-light);
+  font-style: italic;
+  margin: 0;
+  text-align: center;
+}
+
+/* A reading that is a notice rather than Scripture: this edition does not
+   contain the passage, or it could not be loaded. Same column, quieter
+   voice, so it is not mistaken for the reading. */
+.reading-notice {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--brown-light);
+  font-style: italic;
+  margin: 0;
+}
+
+/* Why this chapter's numbering is not the printed edition's. Quieter than
+   Scripture and above it, so it reads as a note and not as a verse. */
+.bible-edition-note {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--brown-light);
+  margin: 0 0 14px;
+  font-style: italic;
+}
+
+/* A verse this edition does not contain. The notice stands in its place
+   rather than a neighbour's words, and it is visibly not Scripture: no
+   serif, no tap target, no star. */
+.bible-verse.is-unavailable {
+  cursor: default;
+}
+
+.bible-verse.is-unavailable .bible-verse-text {
+  font-family: inherit;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--brown-light);
+}
+
 /* Chapter read toggle */
 .bible-chapter-title-row {
   display: flex;

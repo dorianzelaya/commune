@@ -8,6 +8,7 @@ import BIBLE_BOOKS, { getBookBySlug } from '../data/bible'
 import { bookName, localizeRef } from '../data/bibleIndex'
 import { seekLabel } from '../data/seekLabels'
 import { getSavedVerses, isVerseSaved, toggleSavedVerse } from '../utils/savedVerses'
+import { isScriptureNotice } from '../utils/verseAddresses'
 import { shareText } from '../utils/shareText'
 
 // Each category carries its own identity: a line of purpose, a tint
@@ -680,7 +681,15 @@ function Struggle() {
                         className={`struggle-scroll${verseFade.up ? ' fade-up' : ''}${verseFade.down ? ' fade-down' : ''}`}
                         onScroll={e => measureVerseScroll(e.currentTarget)}
                       >
-                        <p className="struggle-text">“{current.text}”</p>
+                        {isScriptureNotice(current.text) ? (
+                          // Not Scripture: this edition does not contain
+                          // the passage, or it could not be loaded. Not
+                          // wrapped in quotation marks, because nothing is
+                          // being quoted.
+                          <p className="struggle-notice">{current.text}</p>
+                        ) : (
+                          <p className="struggle-text">“{current.text}”</p>
+                        )}
                       </div>
                       {passageLocation(current) ? (
                         <button

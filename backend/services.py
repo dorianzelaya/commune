@@ -249,61 +249,206 @@ def reading_segments(reference: str):
     return slug, segments
 
 
-# The Spanish module does not number a psalm's superscription, so its verse
-# numbers run one lower than the Vulgate wherever the Douay counts a title.
-# Four non-psalm chapters are one low from verse 1 for a similar reason,
-# Torres Amat closing the previous chapter with the Douay's verse 1. Any
-# other chapter whose counts differ does so at a merge point partway down,
-# where a flat offset would be wrong, so those are left alone.
-_ES_WHOLE_LOW = {("aggeus", 2), ("ecclesiastes", 7), ("jonas", 2), ("numbers", 13)}
+# The Spanish text is a different printed edition and numbers six of its
+# chapters differently. Which six, and the reading that established each, is
+# in scripture/spanish.py. There used to be a guess here instead: it compared
+# the two chapters' highest verse numbers and, if Spanish was shorter, shifted
+# every verse by the difference, with a hand-kept set of exceptions and a
+# blanket rule for the Psalter. That inferred an alignment from two counts,
+# which is exactly what equal or unequal lengths cannot tell you, and the
+# Psalter rule is wrong for this edition: it is already in our numbering.
 
 
-def _es_verse_offset(db, slug: str, chapter: int) -> int:
+def spanish_edition_state(db):
+    """(ok, why, trusted) for the Spanish dataset in this database.
+
+    `trusted` is the set of surfaces whose cached Spanish Scripture may be
+    served, as recorded by their replacement migrations.
+
+    Read on every call, deliberately. The first version cached a positive
+    answer for the life of the process, which meant a database re-imported
+    with a different dataset went on being served by a worker that had
+    already said yes -- the exact combination the marker exists to prevent,
+    surviving in memory after the thing it described was replaced. One
+    `select` against a one-row table is not worth that.
+    """
     from sqlalchemy import text as _sql
-    en = db.execute(_sql("select max(verse_num) from bible_verses "
-                         "where book_slug=:s and chapter_num=:c"),
-                    {"s": slug, "c": chapter}).scalar()
-    es = db.execute(_sql("select max(verse_num) from bible_verses_es "
-                         "where book_slug=:s and chapter_num=:c"),
-                    {"s": slug, "c": chapter}).scalar()
-    if not en or not es:
-        return 0
-    diff = en - es
-    if diff > 0 and (slug == "psalms" or (slug, chapter) in _ES_WHOLE_LOW):
-        return diff
-    return 0
+    from scripture import spanish as _sp
+    try:
+        row = db.execute(_sql(
+            'select dataset, checksum, seek_migrated, readings_migrated '
+            'from bible_editions_es order by applied_at desc limit 1')
+        ).mappings().first()
+    except Exception as e:                       # no table yet, or no column
+        try:
+            db.rollback()
+        except Exception:
+            pass
+        return False, _sp.MISMATCH_NOTE.format(
+            found=f'unreadable ({type(e).__name__}), which usually means the '
+                  'Spanish tables are not there yet',
+            want=_sp.DATASET), frozenset()
+    if row is None:
+        return False, _sp.MISMATCH_NOTE.format(
+            found='nothing at all', want=_sp.DATASET), frozenset()
+    ok, why = _sp.edition_matches(row['dataset'], row['checksum'])
+    if not ok:
+        return False, why, frozenset()
+    trusted = frozenset(
+        s for s in _sp.SURFACES if row[f'{s}_migrated'])
+    return True, '', trusted
 
 
-def spanish_reading_text(db, reference: str) -> str:
+def spanish_edition_ready(db) -> tuple[bool, str]:
+    """(ok, why) -- may this resolver serve Spanish Scripture at all?"""
+    ok, why, _trusted = spanish_edition_state(db)
+    return ok, why
+
+
+def spanish_cache_trusted(db, surface: str) -> bool:
+    """Has this surface's replacement migration run against this dataset?
+
+    Until it has, every cached Spanish value in that surface was written
+    under some other dataset and resolver, so it is ignored and the passage
+    is resolved live instead. Nothing is written back in the meantime
+    either: the replacement migrations guard their writes on the text they
+    were reviewed against, and an app quietly filling columns between the
+    dry run and the apply would block the whole run.
+    """
+    ok, _why, trusted = spanish_edition_state(db)
+    return ok and surface in trusted
+
+
+def spanish_segments(slug: str, segments):
+    """Shared Douay segments -> this edition's (chapter, verse) rows.
+
+    Returns (rows, absent, notes). Order is the order asked for, a native row
+    reached twice is returned once, and a shared verse this edition does not
+    contain comes back in `absent` rather than being quietly skipped or
+    replaced by its neighbour.
+    """
+    from scripture import spanish as _sp
+    rows, absent, notes = [], [], []
+    seen = set()
+    for chapter, ranges in segments:
+        wanted = [v for start, end in ranges for v in range(start, end + 1)]
+        res = _sp.to_edition(slug, chapter, wanted)
+        for pair in res.pairs:
+            if pair in seen:
+                continue
+            seen.add(pair)
+            rows.append(pair)
+        absent.extend(res.absent)
+        notes.extend(res.notes)
+    return rows, absent, notes
+
+
+def spanish_reading_text(db, reference: str, source: str = "daily_readings"):
     """The same citation read out of bible_verses_es.
 
-    The English readings come from the upstream Douay API. Spanish has no
-    upstream, but the whole Torres Amat text is already in our own table, so
-    the citation is resolved identically and read from there. Returns "" when
-    the citation cannot be resolved, and the caller then keeps the English.
+    Returns (text, absent, missing, notes), and the three failure kinds are
+    kept apart because they mean entirely different things:
+
+        absent   this edition does not contain the verse. A fact about a
+                 printed book, settled by reading it, and the reader is
+                 told so.
+        missing  the verse should be in bible_verses_es and is not. That is
+                 our database being wrong, not the edition, and calling it
+                 an edition omission would hide a broken import behind a
+                 notice about a book printed in 1884.
+        notes    the citation could not be resolved at all.
+
+    An empty text with nothing in any of the three never happens: a caller
+    can tell "nothing to serve and here is why" from "nothing asked for".
     """
     from sqlalchemy import text as _sql
     if not reference:
-        return ""
+        return '', [], [], []
+    ready, why = spanish_edition_ready(db)
+    if not ready:
+        # A resolver/dataset mismatch is our fault, not an edition omission,
+        # so it comes back as a note. Nothing is cached and nothing is served.
+        return '', [], [], [why]
     try:
-        slug, segments = resolved_segments(reference, "daily_readings")
+        slug, segments = resolved_segments(reference, source)
     except (ValueError, NotImplementedError, KeyError, IndexError) as e:
         print(f"[readings] spanish resolve failed for {reference!r}: "
               f"{type(e).__name__}: {e}", flush=True)
-        return ""
+        return '', [], [], [f'the citation could not be resolved: '
+                            f'{type(e).__name__}: {e}']
 
-    collected = []
-    for chapter, ranges in segments:
-        off = _es_verse_offset(db, slug, chapter)
-        for start, end in ranges:
-            rows = db.execute(_sql(
-                "select text from bible_verses_es where book_slug=:s "
-                "and chapter_num=:c and verse_num between :a and :b "
-                "order by verse_num"),
-                {"s": slug, "c": chapter,
-                 "a": max(1, start - off), "b": max(1, end - off)}).all()
-            collected.extend(r[0].strip() for r in rows if r[0])
-    return " ".join(collected).strip()
+    rows, absent, notes = spanish_segments(slug, segments)
+    collected, missing = [], []
+    for chapter, verse in rows:
+        got = db.execute(_sql(
+            "select text from bible_verses_es where book_slug=:s "
+            "and chapter_num=:c and verse_num=:v"),
+            {"s": slug, "c": chapter, "v": verse}).scalar()
+        if got and got.strip():
+            collected.append(got.strip())
+        else:
+            # The mapping says this native verse exists, so its absence from
+            # the table is a gap in our data, not in the edition.
+            missing.append((chapter, verse))
+            notes.append(f'{slug} {chapter}:{verse} is mapped but not in '
+                         'bible_verses_es: the Spanish import is incomplete')
+    return " ".join(collected).strip(), absent, missing, notes
+
+
+def spanish_scripture(db, reference: str, source: str = "daily_readings",
+                      stored: str | None = None, surface: str | None = None):
+    """What to show a Spanish reader for one citation, and whether to keep it.
+
+    Returns (text, cacheable). The three response paths -- the Bible reader,
+    Seek and the Daily Readings -- all used to end with "or the English",
+    each in its own way, so a Spanish reader could be served an English
+    sentence under a Spanish heading by three different routes. This is the
+    one place that decides, so they cannot drift apart again:
+
+        stored text        kept as it is.
+        resolved whole     the Spanish text. Cacheable.
+        resolved in part   the Spanish text plus the edition notice.
+                           Cacheable: being short is a fact about the book.
+        not in the edition the notice alone. Cacheable, same reason.
+        anything else      FAILED_ES, and never cacheable. Our data, our
+                           resolver, or a dataset this resolver does not
+                           map. The next request tries again.
+
+    `stored` is passed when the caller has a cached Spanish column to
+    prefer, with `surface` naming which cache it is ('seek' or 'readings').
+    It is served only once that surface's replacement migration has run
+    against this dataset. Before that it is text written by some other
+    resolver against some other dataset, and preferring it to live
+    resolution was a hole straight through the deployment safeguard: the
+    first version returned it before the dataset was checked at all, so a
+    populated column served the old mapping's verses no matter what the
+    database said it held. An empty citation returns ("", False): nothing
+    was asked for, so nothing is said.
+    """
+    from scripture import spanish as _sp
+    # The gate first, always, and before the cache is even looked at.
+    ok, _why, trusted = spanish_edition_state(db)
+    if not ok:
+        return _sp.FAILED_ES, False
+    if stored and stored.strip() and surface in trusted:
+        return stored, False
+    if not reference:
+        return '', False
+    text_es, absent, missing, notes = spanish_reading_text(db, reference, source)
+    # What counts as a failure, carefully: `notes` is not it. It also
+    # carries the editorial note for the six chapters that are numbered
+    # differently, so "psalms 15: they split our 15:10 into their 15:10 and
+    # 15:11" would have been read as a broken resolution and the psalm
+    # served as a load failure. A failure is our table being short of a
+    # verse the mapping names, or nothing coming back with the edition not
+    # being the reason.
+    if missing or (not text_es and not absent):
+        return _sp.FAILED_ES, False
+    if text_es and absent:
+        return f'{text_es} [{_sp.UNAVAILABLE_ES}]', True
+    if absent and not text_es:
+        return _sp.UNAVAILABLE_ES, True
+    return text_es, True
 
 
 async def fetch_reading_text(reference: str, source: str = "daily_readings") -> str:

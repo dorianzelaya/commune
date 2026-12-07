@@ -7,6 +7,8 @@ from reference_parser import strip_markup
 from database import get_db
 from auth import get_current_user
 import models
+from scripture import spanish as sp
+from services import spanish_edition_ready
 
 router = APIRouter(prefix="/bible", tags=["bible"])
 
@@ -206,9 +208,36 @@ def get_chapter(
     The response shape is unchanged, so the frontend needs no changes.
     """
     if lang == "es":
-        # Torres Amat, 1825, public domain. A transcribed text rather
-        # than a scan, so verse numbers are the translator's own and
-        # nothing here is reconstructed.
+        # Torres Amat, Montaner y Simón, Barcelona 1883-1884, in the
+        # Emendatio transcription. Public domain text, CC0-1.0 transcription.
+        # The table holds the edition's own verse numbers, which differ from
+        # ours in six chapters, so the rows are served back at the shared
+        # addresses the reader navigates and a saved verse stores. Where the
+        # edition splits one of our verses in two, both halves come back
+        # under the one shared number; where it joins two of ours, the one
+        # row answers both; where it has neither, the verse carries the
+        # notice instead of somebody else's words.
+        #
+        # Gated on the dataset this resolver maps. The set this replaces
+        # numbered the Psalter differently and was served through an offset
+        # guessed at request time, which this work deleted; the rows of the
+        # two sets are indistinguishable, so running this resolver over the
+        # old ones serves wrong verses in silence. A mismatch serves the
+        # Spanish reader an explicit failure. English is a different table
+        # and a different path and keeps working throughout.
+        ready, why = spanish_edition_ready(db)
+        if not ready:
+            print(f"[bible] {why}", flush=True)
+            return {
+                "book": book,
+                "book_title": "",
+                "chapter": chapter,
+                "lang": "es",
+                "verse_count": 0,
+                "shared_verse_count": 0,
+                "verses": [],
+                "unavailable": sp.FAILED_ES,
+            }
         es = db.execute(
             text(
                 "SELECT verse_num, text FROM bible_verses_es "
@@ -219,19 +248,44 @@ def get_chapter(
             {"book": book, "chapter": chapter},
         ).mappings().all()
         if es:
-            return {
+            native = {r["verse_num"]: (r["text"] or "").strip() for r in es}
+            blocks = sp.chapter_blocks(book, chapter, native)
+            out = {
                 "book": book,
                 "book_title": "",
                 "chapter": chapter,
                 "lang": "es",
-                "verse_count": len(es),
-                "verses": [
-                    {"verse": r["verse_num"], "text": r["text"]}
-                    for r in es
-                ],
+                # The number of blocks the reader shows. A merged native
+                # verse is one block answering two shared addresses, so this
+                # is not the same as the count of shared addresses, which is
+                # shared_verse_count below.
+                "verse_count": len(blocks),
+                "shared_verse_count": sp.shared_chapter_length(
+                    book, chapter, max(native) if native else 0),
+                "verses": blocks,
             }
-        print(f"[bible] no Spanish for {book} {chapter}, serving English",
-              flush=True)
+            note = sp.chapter_note(book, chapter)
+            if note:
+                # So the client can show why this chapter's numbering is not
+                # the printed edition's, rather than looking like a bug.
+                out["edition_note"] = note
+            return out
+        # The edition is the right one and this chapter is not in it. That
+        # is our import, not the printing: all 1,334 chapters are in the
+        # dataset. Either way the Spanish reader is told it could not be
+        # loaded rather than handed the English text under a Spanish
+        # heading, which reads as though the Spanish Bible says it.
+        print(f"[bible] no Spanish rows for {book} {chapter}", flush=True)
+        return {
+            "book": book,
+            "book_title": "",
+            "chapter": chapter,
+            "lang": "es",
+            "verse_count": 0,
+            "shared_verse_count": 0,
+            "verses": [],
+            "unavailable": sp.FAILED_ES,
+        }
 
     rows = db.execute(
         text(

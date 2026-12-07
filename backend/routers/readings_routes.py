@@ -7,7 +7,9 @@ import httpx
 import re
 from database import get_db
 from services import (resolved_segments, verified_scripture_flags,
-                      spanish_reading_text, fetch_daily_content)
+                      spanish_reading_text, spanish_scripture,
+                      spanish_cache_trusted, fetch_daily_content)
+from scripture import spanish as sp
 from auth import get_current_user
 from saint_titles import lookup_title
 import models
@@ -155,10 +157,38 @@ def reading_locations(db, row):
 def spanish_reading_fields(db: Session, row):
     """The four readings in Spanish, resolved once per date and cached.
 
-    Falls back to the English text for any slot that could not be resolved:
-    a reading the user cannot read at all is worse than one in the wrong
-    language, and an unresolvable citation is the rare case.
+    Spanish mode never serves English. Three outcomes, kept apart because
+    they are three different facts:
+
+        no citation for the slot   nothing is rendered. There is no reading
+                                   scheduled, so there is nothing to say
+                                   about one.
+        not in this edition        the Spanish notice. True of an 1884
+                                   printing, so it is cached like any other
+                                   resolved text.
+        could not be loaded        FAILED_ES. Our data or our resolver, not
+                                   the edition, and never cached: the next
+                                   request tries again, and an import or a
+                                   fix makes it right without anyone having
+                                   to clear a row.
+
+    Returning the English text under a Spanish heading was the old
+    behaviour. It reads as though the Spanish Bible contains that English
+    sentence, and it hides a broken import behind something that looks
+    deliberate.
+
+    A slot whose verses are part missing from our table and part genuinely
+    absent from the edition is a load failure, not a partial reading. The
+    text that would be built from it is short for two unrelated reasons and
+    only one of them is true of the book, so it is never cached as valid.
     """
+    # Cached Spanish is served only once the replacement migration has run
+    # against the dataset now in the database. Before that, every cached
+    # value was written by another resolver against another dataset, so it
+    # is resolved live instead and not written back -- writing between the
+    # migration's dry run and its apply would block the run, which guards
+    # on the text it was reviewed against.
+    trusted = spanish_cache_trusted(db, 'readings')
     slots = (
         ("first_reading_ref", "first_reading_text", "first_reading_text_es"),
         ("psalm_ref", "psalm_text", "psalm_text_es"),
@@ -170,13 +200,23 @@ def spanish_reading_fields(db: Session, row):
     for ref_key, en_key, es_key in slots:
         ref = getattr(row, ref_key)
         have = getattr(row, es_key)
-        if ref and not have:
-            got = spanish_reading_text(db, ref)
-            if got:
-                setattr(row, es_key, got)
-                have = got
-                changed = True
-        out.append(have or getattr(row, en_key))
+        if not ref:
+            out.append('')            # nothing scheduled: render nothing
+            continue
+        if have and trusted:
+            out.append(have)
+            continue
+        got, cacheable = spanish_scripture(db, ref, surface='readings')
+        if not cacheable or not trusted:
+            # Our side, including the mixed case: some rows missing from our
+            # table and some verses genuinely absent from the edition. That
+            # is not a partial reading and must not be cached as one.
+            print(f"[readings] spanish not cached for {ref!r}", flush=True)
+            out.append(got or sp.FAILED_ES)
+            continue
+        setattr(row, es_key, got)
+        changed = True
+        out.append(got)
     if changed:
         db.commit()
     return tuple(out)

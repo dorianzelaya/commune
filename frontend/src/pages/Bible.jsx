@@ -4,7 +4,13 @@ import { useLocation, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import BackButton from '../components/BackButton'
 import { authFetch } from '../api'
-import { getSavedVerses, isVerseSaved, toggleSavedVerse, savedVerseNumbers } from '../utils/savedVerses'
+import { getSavedVerses, savedVerseNumbers } from '../utils/savedVerses'
+// Shared addresses versus this Spanish edition's own verse numbers. See
+// utils/verseAddresses.js: in English every one of these is the identity,
+// which is what keeps the English reader exactly as it was.
+import { sharedOf, verseLabel, blockSaved as blockIsSaved,
+         toggleSavedBlocks, noticeRun, isNoticeBlock,
+         chapterIsKeepable } from '../utils/verseAddresses'
 import { copyText, shareText } from '../utils/shareText'
 import { getLocalDateKey } from '../utils/dateKey'
 import BIBLE_BOOKS, { getBookBySlug } from '../data/bible'
@@ -121,6 +127,10 @@ function Bible() {
     return ch ? parseInt(ch) : null
   })
   const [verses, setVerses] = useState([])
+  // Set only when the backend declines to serve Spanish for this chapter.
+  const [notice, setNotice] = useState('')
+  // Set for the six chapters this Spanish edition numbers differently.
+  const [editionNote, setEditionNote] = useState('')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [chapterCache, setChapterCache] = useState({})
@@ -327,7 +337,10 @@ function Bible() {
     if (!preview?.verse || verses.length === 0) return
     scrolledToPreview.current = true
     requestAnimationFrame(() => {
-      const el = document.querySelector(`[data-verse="${preview.verse}"]`)
+      // ~= matches one space-separated token, so a merged block carrying
+      // "11 12" is found by either address. That is what makes a citation
+      // at our 4:12 land on the verse the edition prints it inside.
+      const el = document.querySelector(`[data-verses~="${preview.verse}"]`)
       if (el) el.scrollIntoView({ block: 'start' })
     })
   }, [verses])
@@ -339,7 +352,7 @@ function Bible() {
     const target = pendingVerse.current
     pendingVerse.current = null
     requestAnimationFrame(() => {
-      const el = document.querySelector(`[data-verse="${target}"]`)
+      const el = document.querySelector(`[data-verses~="${target}"]`)
       if (el) el.scrollIntoView({ block: 'start' })
     })
   }, [verses])
@@ -352,7 +365,7 @@ function Bible() {
       if (!chapterCache[nextKey]) {
         authFetch(`/bible/chapter/${book.slug}/${chapter + 1}?lang=${lang}`)
           .then(r => r.json())
-          .then(data => setChapterCache(prev => ({ ...prev, [nextKey]: data.verses })))
+          .then(data => { if (chapterIsKeepable(data)) setChapterCache(prev => ({ ...prev, [nextKey]: data })) })
           .catch(() => {})
       }
     }
@@ -362,7 +375,7 @@ function Bible() {
       if (!chapterCache[prevKey]) {
         authFetch(`/bible/chapter/${book.slug}/${chapter - 1}?lang=${lang}`)
           .then(r => r.json())
-          .then(data => setChapterCache(prev => ({ ...prev, [prevKey]: data.verses })))
+          .then(data => { if (chapterIsKeepable(data)) setChapterCache(prev => ({ ...prev, [prevKey]: data })) })
           .catch(() => {})
       }
     }
@@ -422,7 +435,10 @@ function Bible() {
   async function loadChapter(bookSlug, chapterNum) {
     const cacheKey = `${lang}-${bookSlug}-${chapterNum}`
     if (chapterCache[cacheKey]) {
-      setVerses(chapterCache[cacheKey])
+      const hit = chapterCache[cacheKey]
+      setVerses(hit.verses || [])
+      setNotice(hit.unavailable || '')
+      setEditionNote(hit.edition_note || '')
       return
     }
     setLoading(true)
@@ -432,8 +448,17 @@ function Bible() {
         `/bible/chapter/${bookSlug}/${chapterNum}?lang=${lang}`)
       if (!response.ok) throw new Error(t('bible.loadError'))
       const data = await response.json()
-      setVerses(data.verses)
-      setChapterCache(prev => ({ ...prev, [cacheKey]: data.verses }))
+      setVerses(data.verses || [])
+      // Spanish only, and only when the backend declines to serve: the
+      // dataset in the database is not the one its resolver maps, or the
+      // chapter is not in our copy. Either way it says so in Spanish
+      // instead of handing back the English text under a Spanish heading.
+      setNotice(data.unavailable || '')
+      // Why this chapter's numbers are not the printed edition's.
+      setEditionNote(data.edition_note || '')
+      if (chapterIsKeepable(data)) {
+        setChapterCache(prev => ({ ...prev, [cacheKey]: data }))
+      }
     } catch (err) {
       setError(err.message)
     } finally {
@@ -452,34 +477,32 @@ function Bible() {
     setReadChapters({ ...updated })
   }
 
-  function handleVerseTap(verseNum) {
+  // Takes the block, not a number: where the Spanish edition prints our
+  // 4:11 and 4:12 as one verse, tapping it selects both shared addresses,
+  // so saving and sharing cover the words on screen exactly once and a
+  // range built from the selection has no hole in it.
+  function handleVerseTap(v) {
+    if (isNoticeBlock(v)) return
     setLandedVerse(null); setLandedEnd(null)
-    setSelectedVerses(prev => (prev.includes(verseNum)
-      ? prev.filter(n => n !== verseNum)
-      : [...prev, verseNum].sort((a, b) => a - b)))
+    const nums = sharedOf(v)
+    setSelectedVerses(prev => (nums.every(n => prev.includes(n))
+      ? prev.filter(n => !nums.includes(n))
+      : [...new Set([...prev, ...nums])].sort((a, b) => a - b)))
   }
 
   function handleSaveVerse() {
     if (selectedVerses.length === 0 || !book) return
-    const chosen = verses.filter(v => selectedVerses.includes(v.verse))
+    // A block is chosen when any of its shared addresses is selected, which
+    // is how a merged verse selected from its second address still saves.
+    const chosen = verses.filter(v => !isNoticeBlock(v) &&
+      sharedOf(v).some(n => selectedVerses.includes(n)))
     if (chosen.length === 0) return
-    // Save adds whatever is not saved yet, and only removes when the whole
-    // selection is already saved, so a mixed selection never deletes.
-    const allSaved = chosen.every(v => isVerseSaved(savedVerses, book.slug, chapter, v.verse))
-    let updated = savedVerses
-    chosen.forEach(v => {
-      const already = isVerseSaved(updated, book.slug, chapter, v.verse)
-      if (allSaved || !already) {
-        updated = toggleSavedVerse(updated, {
-          bookSlug: book.slug,
-          bookName: book.name,
-          chapter,
-          verse: v.verse,
-          text: v.text,
-        })
-      }
-    })
-    setSavedVerses(updated)
+    // The decision itself lives in utils/verseAddresses.js, so the checks
+    // in scripts/check-saved-verses.mjs run the code this button runs
+    // rather than a restatement of it.
+    setSavedVerses(toggleSavedBlocks(savedVerses, chosen, {
+      bookSlug: book.slug, bookName: book.name, chapter,
+    }))
     setSelectedVerses([])
   }
 
@@ -517,20 +540,38 @@ function Bible() {
   if (chapter !== null && book !== null) {
     const alreadyRead = readChapters[book.slug]?.includes(chapter)
     const L = (en, es) => (lang === 'es' ? es : en)
+    // Per block, not per raw address: a merged block is one entry covering
+    // two addresses, so asking isVerseSaved about each of them separately
+    // said "not saved" about the second and the button offered to save
+    // something it was about to remove. Same answer as the star, and the
+    // same answer the save button acts on.
     const selectedIsSaved = selectedVerses.length > 0 &&
-      selectedVerses.every(n => isVerseSaved(savedVerses, book.slug, chapter, n))
+      verses.filter(v => !isNoticeBlock(v) &&
+          sharedOf(v).some(n => selectedVerses.includes(n)))
+        .every(v => blockIsSaved(savedVerses, book.slug, chapter, v))
     const selRef = `${bookLabel(book, lang)} ${chapter}:${formatVerseList(selectedVerses)}`
 
     // Consecutive verses read as prose; a scattered selection keeps its
     // numbers, otherwise the quote silently joins unrelated lines.
     function selectedScripture() {
       const chosen = verses
-        .filter(v => selectedVerses.includes(v.verse))
+        .filter(v => !isNoticeBlock(v) &&
+          sharedOf(v).some(n => selectedVerses.includes(n)))
         .sort((a, b) => a.verse - b.verse)
-      const runs = chosen.every((v, i) => i === 0 || v.verse === chosen[i - 1].verse + 1)
+      // Consecutive by shared address, which is what the citation is in: a
+      // block that answers for 11 and 12 runs on into 13.
+      const runs = chosen.every((v, i) => {
+        if (i === 0) return true
+        const prev = sharedOf(chosen[i - 1])
+        return sharedOf(v)[0] === prev[prev.length - 1] + 1 ||
+          sharedOf(v)[0] === prev[prev.length - 1]
+      })
       const body = runs
         ? chosen.map(v => v.text).join(' ')
-        : chosen.map(v => `${v.verse} ${v.text}`).join(' ')
+        // The printed number, so a Spanish quote can be found in a Spanish
+        // Bible. The citation at the end stays in shared addresses, which
+        // is what every other citation in the app is in.
+        : chosen.map(v => `${verseLabel(v)} ${v.text}`).join(' ')
       return `\u201C${body}\u201D \u2014 ${selRef}`
     }
 
@@ -603,35 +644,123 @@ function Bible() {
             >
               {loading && <p className="readings-loading">{t('common.loading')}</p>}
               {error && <p className="auth-error">{error}</p>}
+              {/* Spanish, and only when the backend declined to serve this
+                  chapter: the dataset in the database is not the one its
+                  resolver maps, or the chapter is not in our copy. It says
+                  so in Spanish instead of quietly showing the English. */}
+              {!loading && !error && notice && verses.length === 0 && (
+                <div className="bible-chapter-notice">
+                  <p className="bible-search-empty">{notice}</p>
+                  {/* Nothing was cached, so this refetches rather than
+                      re-reading the failure, and the reader does not have
+                      to reload the app to get the chapter once the import
+                      has run. Navigating away and back works too, for the
+                      same reason. */}
+                  <button
+                    type="button"
+                    className="bible-retry-btn"
+                    onClick={() => loadChapter(book.slug, chapter)}
+                  >
+                    {L('Try again', 'Reintentar')}
+                  </button>
+                </div>
+              )}
+              {/* Six chapters of the Spanish edition are numbered
+                  differently from the addresses the rest of the app
+                  navigates by, so the margin here is not the number a
+                  citation would use. Said in one sentence, in the reader's
+                  language. The backend also sends the editorial note that
+                  records which verses differ and why; that is for the
+                  audit trail and the migration previews, not for a reader,
+                  so it is not printed. */}
+              {!loading && editionNote && verses.length > 0 && (
+                <p className="bible-edition-note">
+                  {L('This chapter is numbered as the 1884 edition prints it, '
+                     + 'which differs from the verse numbers used elsewhere in '
+                     + 'Commune.',
+                     'Este capítulo lleva la numeración de la edición de 1884, '
+                     + 'distinta de la que se usa en el resto de Commune.')}
+                </p>
+              )}
               {!loading && verses.length > 0 && (
                 <div className="bible-verses">
                   {verses.map((v, vi) => {
                     const headings = lang === 'es' ? PERICOPES_ES : PERICOPES
-                    const heading = headings[book.slug]?.[chapter]?.[v.verse]
-                    const saved = isVerseSaved(savedVerses, book.slug, chapter, v.verse)
-                    const isSelected = selectedVerses.includes(v.verse)
+                    const mine = sharedOf(v)
+                    const first = mine[0]
+                    const last = mine[mine.length - 1]
+                    const at = headings[book.slug]?.[chapter]
+                    // Keyed by shared address, so a heading at our 4:12
+                    // still appears where the edition prints 4:12 inside
+                    // its 4:11. First match wins: a block answering for two
+                    // addresses cannot carry two headings.
+                    const heading = at && mine.map(n => at[n]).find(Boolean)
+                    const saved = blockIsSaved(savedVerses, book.slug, chapter, v)
+                    const isSelected = mine.some(n => selectedVerses.includes(n))
                     // A section heading breaks the landed band: the verse under
                     // it starts a fresh block instead of being pulled up into the
                     // heading, and the verse above it closes off.
-                    const nextHeading = headings[book.slug]?.[chapter]?.[verses[vi + 1]?.verse]
+                    const nextShared = sharedOf(verses[vi + 1] || {})
+                    const nextHeading = at &&
+                      nextShared.map(n => at[n]).find(Boolean)
+                    const landedTo = landedEnd || landedVerse
                     const inLanded = landedVerse != null &&
-                      v.verse >= landedVerse && v.verse <= (landedEnd || landedVerse)
-                    const bandStart = inLanded && (v.verse === landedVerse || !!heading)
+                      mine.some(n => n >= landedVerse && n <= landedTo)
+                    const bandStart = inLanded &&
+                      (mine.includes(landedVerse) || !!heading)
                     const bandEnd = inLanded &&
-                      (v.verse === (landedEnd || landedVerse) || !!nextHeading)
+                      (mine.includes(landedTo) || !!nextHeading)
+                    // The run is measured from the block's own ends, so a
+                    // merged block does not read as a one-verse island.
                     const selStart = isSelected &&
-                      (!selectedVerses.includes(v.verse - 1) || !!heading)
+                      (!selectedVerses.includes(first - 1) || !!heading)
                     const selEnd = isSelected &&
-                      (!selectedVerses.includes(v.verse + 1) || !!nextHeading)
+                      (!selectedVerses.includes(last + 1) || !!nextHeading)
+                    if (isNoticeBlock(v)) {
+                      // A verse this edition does not contain. The notice
+                      // stands in its place rather than a neighbour's
+                      // words, and it is not tappable, saveable or
+                      // shareable.
+                      //
+                      // One notice per run, not per verse: Sirach 29 is
+                      // missing two in a row, and printing the same
+                      // sentence twice reads as a fault in the app rather
+                      // than a gap in the book. The run still ends exactly
+                      // where the edition picks up again, so a partly
+                      // available passage still shows which part is there.
+                      const sameAsPrev = isNoticeBlock(verses[vi - 1]) &&
+                        !!verses[vi - 1].unavailable === !!v.unavailable
+                      if (sameAsPrev) return null
+                      // Every address in the run, so navigating to any of
+                      // them finds this element. Dropping the repeated
+                      // sentences must not drop the addresses with them.
+                      const run = noticeRun(verses, vi)
+                      return (
+                        <div key={`gap-${first}-${vi}`}>
+                          {heading && <p className="bible-section-heading">{heading}</p>}
+                          <div className="bible-verse is-unavailable"
+                               data-verse={run[0]}
+                               data-verses={run.join(' ')}>
+                            {/* No number. There is no printed verse here,
+                                and our own number would read as this
+                                edition's, which in this chapter it is
+                                not: our 18 is printed as its 16. */}
+                            <span className="bible-verse-num" aria-hidden="true" />
+                            <span className="bible-verse-text">{v.text}</span>
+                          </div>
+                        </div>
+                      )
+                    }
                     return (
-                      <div key={v.verse}>
+                      <div key={`${first}-${vi}`}>
                         {heading && <p className="bible-section-heading">{heading}</p>}
                         <div
-                          data-verse={v.verse}
+                          data-verse={first}
+                          data-verses={mine.join(' ')}
                           className={`bible-verse ${isSelected ? 'selected' : ''} ${selStart ? 'selected-start' : ''} ${selEnd ? 'selected-end' : ''} ${saved ? 'saved' : ''} ${inLanded ? 'landed' : ''} ${bandStart ? 'landed-start' : ''} ${bandEnd ? 'landed-end' : ''} ${heading ? 'has-heading' : ''}`}
-                          onClick={() => handleVerseTap(v.verse)}
+                          onClick={() => handleVerseTap(v)}
                         >
-                          <span className="bible-verse-num">{v.verse}</span>
+                          <span className="bible-verse-num">{verseLabel(v)}</span>
                           <span className="bible-verse-text">{v.text}</span>
                           {saved && <span className="bible-verse-saved-mark">★</span>}
                           {isSelected && (

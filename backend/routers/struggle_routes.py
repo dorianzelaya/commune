@@ -3,7 +3,8 @@ from sqlalchemy.orm import Session
 from database import get_db
 from models import ScripturePassage, StrugglePrayer, StruggleSaint, StruggleBiblicalFigure
 from auth import get_current_user
-from services import resolved_segments, verified_scripture_flags
+from services import (resolved_segments, verified_scripture_flags,
+                      spanish_scripture)
 import models
 import random
 
@@ -99,14 +100,29 @@ def search_struggle(
         StruggleBiblicalFigure.category == category
     ).first()
 
+    # The Spanish Scripture text, decided once per passage by the same
+    # function the Bible reader and the Daily Readings use.
+    #
+    # `pick` would have fallen back to the English column whenever text_es
+    # was empty, which is an English sentence under a Spanish heading and
+    # reads as though the Spanish Bible says it. Scripture does not fall
+    # back. The saint, prayer and figure blurbs still do, because those are
+    # our own prose awaiting translation rather than a claim about what a
+    # printed Bible contains.
+    es_text = {}
+    if lang == "es":
+        for p in shuffled_passages:
+            got, _cacheable = spanish_scripture(
+                db, p.reference, "seek_curated", p.text_es, surface='seek')
+            es_text[p.id] = got
+
     # One query for the whole pool: is each passage's mapping confirmed AND
     # are the stored words the ones that mapping points at.
     #
-    # Only the English can be checked. Our Torres Amat text is incomplete,
-    # so there is nothing to confirm a Spanish passage against and nothing
-    # that would distinguish a whole one from a truncated one. A Spanish
-    # reader is served the same passage as before and the flag says, truly,
-    # that it has not been verified.
+    # Only the English can be checked. A Spanish passage is checked against
+    # its native source verses by migrations/spanish_seek_report.py at
+    # migration time, not per request, so the flag here says truly that it
+    # has not been verified on this path.
     if lang == "es":
         verified = {}
     else:
@@ -120,7 +136,7 @@ def search_struggle(
         "passages": [
             {
                 "reference": pick(p, "reference", lang),
-                "text": pick(p, "text", lang),
+                "text": es_text[p.id] if lang == "es" else p.text,
                 # Where it is, resolved from the English citation. The
                 # displayed reference is translated, so the client cannot
                 # work this out for itself in Spanish.
