@@ -25,6 +25,7 @@ from database import SessionLocal
 from models import ScripturePassage
 from services import fetch_reading_text
 from reference_parser import parse_reference
+from migrations import _seek_guard
 
 
 CITATIONS = {
@@ -259,6 +260,9 @@ async def build_rows():
 
 
 def main():
+    _seek_guard.refuse('seed_virtues.py',
+                       'the Seek Scripture collection for the Virtues')
+
     print("Fetching verse text for the Virtues group...", flush=True)
     rows, failures = asyncio.run(build_rows())
 

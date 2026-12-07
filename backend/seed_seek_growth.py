@@ -6,6 +6,11 @@ per verse in ScripturePassage, one saint and one prayer per category.
 Safe to re-run: each insert is guarded by a check for that category already
 existing in the table, so running this twice won't create duplicates.
 
+It no longer seeds Scripture. The Seek collection is the approved 747
+selections, built from our own Bible tables by
+migrations/replace_seek_collection.py; PASSAGES below is kept only as the
+record of what this script used to insert. See seed() for why.
+
 Run from the backend folder with the venv active:
     python seed_seek_growth.py
 """
@@ -155,39 +160,58 @@ PRAYERS = {
 
 
 def seed():
+    """Seed the Growth group's saints and prayers. Not its Scripture.
+
+    PASSAGES above is left as the record of what this script once
+    inserted; nothing reads it. The Seek Scripture collection is the
+    approved 747 selections now, built from our own Bible tables by
+    migrations/replace_seek_collection.py, and these five categories hold
+    75 of them. Inserting the twenty-odd rows above on top of that would
+    add Scripture nobody selected -- and their text is typed into this
+    file rather than fetched, in Challoner's wording, which is not the
+    1582/1610 edition the app serves everywhere else.
+
+    The saint and prayer guards used to ask whether the category already
+    had a passage, which tied them to a table they do not write. On a
+    fresh database built in the right order -- Bibles, then the collection
+    migration -- that question answers "yes" before this script has run at
+    all, and the saints and prayers would have been skipped forever. Each
+    now asks about its own table.
+    """
     db = SessionLocal()
-    added_passages = added_saints = added_prayers = 0
-    skipped = []
+    added_saints = added_prayers = 0
+    had_saint, had_prayer = [], []
 
     try:
         for category in GROWTH_CATEGORIES:
-            existing = db.query(models.ScripturePassage).filter(
-                models.ScripturePassage.category == category
-            ).first()
-            if existing:
-                skipped.append(category)
-                continue
+            if db.query(models.StruggleSaint).filter(
+                    models.StruggleSaint.category == category).first():
+                had_saint.append(category)
+            else:
+                db.add(models.StruggleSaint(category=category,
+                                            **SAINTS[category]))
+                added_saints += 1
 
-            for p in PASSAGES[category]:
-                db.add(models.ScripturePassage(category=category, **p))
-                added_passages += 1
-
-            s = SAINTS[category]
-            db.add(models.StruggleSaint(category=category, **s))
-            added_saints += 1
-
-            pr = PRAYERS[category]
-            db.add(models.StrugglePrayer(category=category, **pr))
-            added_prayers += 1
+            if db.query(models.StrugglePrayer).filter(
+                    models.StrugglePrayer.category == category).first():
+                had_prayer.append(category)
+            else:
+                db.add(models.StrugglePrayer(category=category,
+                                             **PRAYERS[category]))
+                added_prayers += 1
 
         db.commit()
 
     finally:
         db.close()
 
-    print(f"Added: {added_passages} passages, {added_saints} saints, {added_prayers} prayers")
-    if skipped:
-        print(f"Skipped (already present): {', '.join(skipped)}")
+    print(f"Added: {added_saints} saints, {added_prayers} prayers")
+    print("Scripture: none. The collection is built by "
+          "migrations/replace_seek_collection.py.")
+    if had_saint:
+        print(f"Saint already present: {', '.join(had_saint)}")
+    if had_prayer:
+        print(f"Prayer already present: {', '.join(had_prayer)}")
 
 
 if __name__ == "__main__":

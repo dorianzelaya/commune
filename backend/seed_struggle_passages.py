@@ -29,6 +29,7 @@ from database import SessionLocal
 from models import ScripturePassage
 from services import fetch_reading_text
 from reference_parser import parse_reference
+from migrations import _seek_guard
 
 
 CITATIONS = {
@@ -399,6 +400,12 @@ async def build_rows():
 
 
 def main():
+    # Before anything is fetched or read. The collection is the approved
+    # 747 now; the list above is how the obsolete 1,237 were built, and
+    # this function opens by deleting every "Psalm " row, which in the
+    # approved collection is 78 of the selections.
+    _seek_guard.refuse('seed_struggle_passages.py')
+
     print("Fetching verse text from the Douay-Rheims source...", flush=True)
     rows, failures = asyncio.run(build_rows())
 

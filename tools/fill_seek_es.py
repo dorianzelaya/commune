@@ -12,12 +12,42 @@ against their own reference and pulling from the Bible would break it.
 
 reference_es was null on every row, so Spanish mode showed English book
 names. Those are formatted here from the book name and verse range.
+
+SUPERSEDED. The Seek collection is the approved 747 selections now, and
+migrations/replace_seek_collection.py writes every row's English, Spanish
+and Spanish reference together, from our own Bible tables, validated
+against the editorial manifest before anything is committed. This script
+fills gaps that no longer exist and would write Spanish into the
+collection outside that guard, so it refuses. Kept as the record of how
+reference_es came to be formatted the way it is -- the migration uses the
+same formula, which is why the Spanish label reads unchanged.
 """
 import sys
 from sqlalchemy import text
 from database import engine
 
 APPLY = '--apply' in sys.argv
+
+SUPERSEDED = """
+fill_seek_es.py does not write the Seek collection any more.
+
+  Every row's text_es and reference_es is written by
+  migrations/replace_seek_collection.py, together with its English, in one
+  transaction, from bible_verses_es through the application's own Spanish
+  resolver and validated against the approved editorial manifest. This
+  script would write Spanish outside that guard, and the gaps it was
+  written to fill are not there any longer.
+
+  To build or rebuild the collection:
+
+    python3 migrations/replace_seek_collection.py                   # read-only
+    python3 migrations/replace_seek_collection.py \\
+        --write-plan migrations/approved-seek-collection.json       # read-only
+    python3 migrations/replace_seek_collection.py \\
+        --approved migrations/approved-seek-collection.json --apply
+
+  Nothing was read and nothing was written.
+"""
 
 SLUG = {
     '1 Chronicles': '1-paralipomenon', '2 Chronicles': '2-paralipomenon',
@@ -59,6 +89,11 @@ ES = {
 
 
 def main():
+    raise SystemExit(SUPERSEDED)
+
+
+def _what_it_used_to_do():
+    """The original body. Nothing calls it; it is the record."""
     with engine.connect() as c:
         books = [r[0] for r in c.execute(text('select distinct book from scripture_passages'))]
         missing = [b for b in books if b not in ES]
