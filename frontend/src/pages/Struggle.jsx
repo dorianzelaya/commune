@@ -505,9 +505,17 @@ function Struggle() {
   // written in ordinary modern numbering and the text is the Douay, whose
   // psalms run a number behind and whose Matthew 5 runs a verse behind. So
   // "Psalm 23:1-3" is the citation people know while the words underneath
-  // are printed at Psalm 22:1-3, and naming the edition beside the modern
-  // citation alone claims the numbering is the edition's when it is not.
-  // Identical in most books, so this adds nothing to most references.
+  // are printed at Psalm 22:1-3. Identical in most books, so this is empty
+  // for most references.
+  //
+  // For sharePassage only. The card shows the citation by itself: the two
+  // side by side read as clutter, and on a psalm they look like a mistake.
+  // A shared quotation leaves the app, though, so it still says which
+  // edition it came from and where the passage is printed there --
+  // naming the edition beside the modern citation alone would claim the
+  // numbering is the edition's when it is not. The alternative numbering a
+  // reader can navigate by is in the Bible reader's margin, which is
+  // untouched.
   function douayRef(p) {
     if (!p?.book_slug || !p.chapter) return ''
     const cited = /(\d+)\s*:\s*(\d+)/.exec(p.reference || '')
@@ -699,11 +707,6 @@ function Struggle() {
                         >
                           <span>
                             {localizeRef(current.reference, lang)}
-                            {douayRef(current) ? (
-                              <span className="struggle-ref-edition">
-                                {douayRef(current)}
-                              </span>
-                            ) : null}
                             <ChevronRight size={13} />
                           </span>
                         </button>
