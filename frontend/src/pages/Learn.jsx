@@ -881,6 +881,51 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   // The index's theme selector. Shut on arrival: the reader came for a
   // theme's parables, not for the list of themes.
   const [themeOpen, setThemeOpen] = useState(false)
+  const themePickerRef = useRef(null)
+  useLayoutEffect(() => {
+    if (variant !== 'index' || !themeOpen) return
+    const picker = themePickerRef.current
+    const toggle = picker?.querySelector('.parable-themes-toggle')
+    const menu = picker?.querySelector('.parable-themes-list')
+    const scroller = picker?.closest('.page-content')
+    if (!toggle || !menu || !scroller) return
+
+    // Keep the floating menu above the bottom navigation. On a short
+    // screen its options scroll independently, not the Scripture list.
+    const viewport = window.visualViewport
+    function fitMenu() {
+      const bottom = Math.min(scroller.getBoundingClientRect().bottom,
+        viewport ? viewport.offsetTop + viewport.height : window.innerHeight)
+      const reserve = Math.max(96, parseFloat(getComputedStyle(scroller).paddingBottom) || 0)
+      const available = bottom - reserve - toggle.getBoundingClientRect().bottom - 6
+      menu.style.maxHeight = Math.max(0, Math.floor(available)) + 'px'
+    }
+    function dismissOutside(event) {
+      if (!picker.contains(event.target)) setThemeOpen(false)
+    }
+    function dismissEscape(event) {
+      if (event.key !== 'Escape') return
+      event.preventDefault()
+      event.stopPropagation()
+      setThemeOpen(false)
+      toggle.focus({ preventScroll: true })
+    }
+    fitMenu()
+    document.addEventListener('pointerdown', dismissOutside, true)
+    document.addEventListener('keydown', dismissEscape, true)
+    scroller.addEventListener('scroll', fitMenu, { passive: true })
+    window.addEventListener('resize', fitMenu)
+    viewport?.addEventListener('resize', fitMenu)
+    viewport?.addEventListener('scroll', fitMenu)
+    return () => {
+      document.removeEventListener('pointerdown', dismissOutside, true)
+      document.removeEventListener('keydown', dismissEscape, true)
+      scroller.removeEventListener('scroll', fitMenu)
+      window.removeEventListener('resize', fitMenu)
+      viewport?.removeEventListener('resize', fitMenu)
+      viewport?.removeEventListener('scroll', fitMenu)
+    }
+  }, [variant, themeOpen])
   const [query, setQuery] = useState('')
   // One pill, moved with a transform between measured chip boxes. Letting
   // framer-motion animate layout here meant re-measuring a horizontal
@@ -937,6 +982,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   // down one theme drops you into the middle of the next.
   function pickTheme(i) {
     setThemeOpen(false)
+    themePickerRef.current?.querySelector('.parable-themes-toggle')?.focus({ preventScroll: true })
     setActive(i)
     if (onActiveChange) onActiveChange(i)
     const box = document.querySelector('.page-content')
@@ -1043,7 +1089,15 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
         /* One control instead of a row of chips that ran off the right
            edge. It names the theme you are in, counts it, and opens to
            the rest. Nothing scrolls sideways. */
-        <div className={'parable-themes' + (themeOpen ? ' is-open' : '')}>
+        <div
+          ref={themePickerRef}
+          className={'parable-themes' + (themeOpen ? ' is-open' : '')}
+          onBlur={event => {
+            if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) {
+              setThemeOpen(false)
+            }
+          }}
+        >
           <p className="parable-themes-label">{browseLabel}</p>
           <button
             type="button"

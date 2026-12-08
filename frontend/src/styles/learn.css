@@ -672,7 +672,12 @@
 /* ---------- browse by theme ---------- */
 
 .parable-index .parable-themes {
+  position: relative;
   margin: 0 0 18px;
+}
+
+.parable-index .parable-themes.is-open {
+  z-index: 3;
 }
 
 /* Muted, not gold. The gold on this page belongs to the Scripture
@@ -729,15 +734,24 @@
   transform: rotate(180deg);
 }
 
-/* A panel of its own. Sharing the page's background made the options
-   read as the first seven rows of the Scripture list underneath, which
-   is the one thing the menu must not look like. */
+/* A floating panel, not an accordion. Its opaque themed base keeps
+   the Scripture underneath from showing through the glass tint. */
 .parable-index .parable-themes-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  box-sizing: border-box;
   margin-top: 6px;
   padding: 5px;
-  background-color: var(--glass-card);
+  max-height: 50vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background-color: var(--page-deep);
+  background-image: linear-gradient(var(--glass-card), var(--glass-card));
   border: 1px solid var(--cream-border);
   border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
 }
 
 .parable-index .parable-themes-item {
@@ -870,4 +884,60 @@
   .parable-index .parable-themes-caret {
     transition: none;
   }
+}
+
+/* -------------------------------------------------------------------
+   The theme menu as glass
+   -------------------------------------------------------------------
+   Appearance only. Nothing here sets position, inset or z-index: the
+   menu floats over the Scripture list and this block has no opinion
+   about how, so it composes with that layout rather than restating it.
+
+   Floating over text is what forces the change. The inline panel used
+   --glass-card, 8% white, which is right for a card sitting ON the
+   page and far too thin over one: the references underneath read
+   straight through the options.
+
+   So the header's idiom rather than the card's: the page's own overlay
+   tone at an opacity that occludes, over a real backdrop blur. It is a
+   tint, not a colour, so each theme's menu is that theme's deep end
+   rather than a charcoal panel dropped on top of it.
+
+   Not the bottom bar's crystal, though. That one is lit from the top
+   edge by an inset white highlight, which is right for a floating pill
+   seen against the whole page and would read as a glare line across a
+   menu you are trying to read seven words through. Border, blur and a
+   shadow in the theme's own deep tone, and no highlight.
+   ------------------------------------------------------------------- */
+
+.parable-index .parable-themes-list {
+  padding: 6px;
+  border-radius: 12px;
+  border: 1px solid var(--cream-border);
+  /* --page-bg-rgb, the gradient's MID stop, not --page-overlay-rgb,
+     its deep end. The deep end is where each theme's hue drains out:
+     on the white season it is 23,19,16, near neutral, and a menu
+     filled with it read as the grey slab this is meant to replace.
+     The mid stop still carries the season (61,47,21 there, 74,20,32
+     on crimson, 30,58,95 on blue), so every theme's menu is made of
+     that theme's own colour. */
+  background-color: rgba(var(--page-bg-rgb), 0.93);
+  /* Darkened just enough to sit under the page's bright top without
+     glowing, and graded so the pane has a near edge and a far one. */
+  background-image: linear-gradient(
+    to bottom,
+    rgba(var(--page-overlay-rgb), 0.34),
+    rgba(var(--page-overlay-rgb), 0.52));
+  -webkit-backdrop-filter: blur(22px) saturate(1.4);
+  backdrop-filter: blur(22px) saturate(1.4);
+  /* Depth in the theme's colour, the way the bottom bar casts its
+     shadow, so the menu lifts off the page without a grey halo. */
+  box-shadow: 0 14px 32px rgba(var(--page-overlay-rgb), 0.55);
+}
+
+/* Lifted off the glass rather than painted onto it: the panel is
+   already dark, so the marked row reads by being lighter than its
+   surface, the same move --glass-card-strong makes on a card. */
+.parable-index .parable-themes-item.is-active {
+  background-color: rgba(255, 255, 255, 0.11);
 }
