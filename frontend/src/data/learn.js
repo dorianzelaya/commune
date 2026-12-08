@@ -22,6 +22,31 @@ const TOPICS = [
     kind: 'timeline',
     title: { en: 'Timeline of the Church', es: 'Cronología de la Iglesia' },
     blurb: { en: 'Major events in the history of the Church', es: 'Acontecimientos principales de la historia de la Iglesia' },
+    // These labels are dates, not citations. The life of Jesus puts a
+    // chapter-and-verse in the same field and prints it on the button
+    // that opens the reader; here the label belongs above the title,
+    // where a date belongs on a timeline.
+    datedLabels: true,
+    // Five periods laid over the twenty-four events below. Headings
+    // only: `at` is the index of the first event of each, the events
+    // themselves keep their order and the rail runs through unbroken.
+    chapters: [
+      { at: 0, numeral: 'I',
+        title: { en: 'Christ and the Apostolic Church',
+                 es: 'Cristo y la Iglesia apostólica' } },
+      { at: 6, numeral: 'II',
+        title: { en: 'The Early Church and Councils',
+                 es: 'La Iglesia primitiva y los concilios' } },
+      { at: 12, numeral: 'III',
+        title: { en: 'The Medieval Church',
+                 es: 'La Iglesia medieval' } },
+      { at: 19, numeral: 'IV',
+        title: { en: 'The Reformation and Catholic Reform',
+                 es: 'La Reforma y la reforma católica' } },
+      { at: 21, numeral: 'V',
+        title: { en: 'The Modern Church',
+                 es: 'La Iglesia moderna' } },
+    ],
     // Years carry a sortable number and a display label, because the honest
     // label is often a range or an approximation. Pentecost is dated
     // between 30 and 33 and the martyrdom of Peter and Paul between 64 and
@@ -941,6 +966,7 @@ export function getTopics(lang) {
     kind: topic.kind || 'prose',
     searchable: !!topic.searchable,
     accordion: !!topic.accordion,
+    datedLabels: !!topic.datedLabels,
     title: pick(topic.title),
     blurb: pick(topic.blurb),
     sections: (topic.sections || []).map(s => ({

@@ -135,6 +135,11 @@ function Learn() {
     listState.current.openTopic = null
     listState.current.query = ''
     listState.current.queryTopic = null
+    // The papacy keeps a period, a direction, a search and a place in
+    // the line. Like the rest, they belong to the visit.
+    listState.current.active = 0
+    listState.current.newestFirst = true
+    delete scrollMem.current['topic:popes']
     delete scrollMem.current['topic:doctrine']
     for (const k of Object.keys(scrollMem.current)) {
       if (k.startsWith('doc:')) delete scrollMem.current[k]
@@ -264,11 +269,11 @@ function Learn() {
 
           {d.when || d.where ? (
             <section className="doctrine-section">
-              <h2 className="doctrine-head">
-                <span className="doctrine-head-name">
+              <h2 className="learn-head">
+                <span className="learn-head-name">
                   {L('Historical definition', 'Definición histórica')}
                 </span>
-                <span className="doctrine-head-rule" aria-hidden="true" />
+                <span className="learn-head-rule" aria-hidden="true" />
               </h2>
               <dl className="doctrine-facts">
                 {d.when ? (
@@ -289,9 +294,9 @@ function Learn() {
 
           {d.scripture ? (
             <section className="doctrine-section">
-              <h2 className="doctrine-head">
-                <span className="doctrine-head-name">{L('Scripture', 'Escritura')}</span>
-                <span className="doctrine-head-rule" aria-hidden="true" />
+              <h2 className="learn-head">
+                <span className="learn-head-name">{L('Scripture', 'Escritura')}</span>
+                <span className="learn-head-rule" aria-hidden="true" />
               </h2>
               <button type="button" className="doctrine-ref" onClick={openScripture}>
                 <span className="doctrine-ref-book" aria-hidden="true">
@@ -350,6 +355,26 @@ function Learn() {
       if (years < 1) return L('under a year', 'menos de un año')
       return years === 1 ? L('1 year', '1 año') : `${years} ${L('years', 'años')}`
     })()
+    // "249th pope". English needs the suffix; Spanish sets the number
+    // after the noun and takes none.
+    const ordinal = (() => {
+      const n = pope.num
+      if (lang === 'es') return `${n}.º papa`
+      const t2 = n % 100, t1 = n % 10
+      const suf = t2 >= 11 && t2 <= 13 ? 'th'
+        : t1 === 1 ? 'st' : t1 === 2 ? 'nd' : t1 === 3 ? 'rd' : 'th'
+      return `${n}${suf} pope`
+    })()
+    // One field holds the birth date and the birthplace run together,
+    // as "31 October 1705 Sant' Arcangelo di Romagna, Papal States".
+    // Split only when it really does open with a date, so the many
+    // early popes whose field is a place alone keep it whole.
+    const placeText = (lang === 'es' && POPE_PLACES_ES[pope.num]) || pope.place || ''
+    const bornParts = (() => {
+      const m = /^(\d{1,2}\s+\S+\s+\d{3,4})\s+(.+)$/.exec(placeText.trim())
+      return m ? [m[1], m[2]] : [null, placeText.trim() || null]
+    })()
+    const hasDetails = !!(pope.born || bornParts[0] || bornParts[1] || pope.feast || pope.saint)
     if (!pope) return null
     return (
       <div className="page">
@@ -358,40 +383,61 @@ function Learn() {
           <p className="readings-eyebrow">{pope.era}</p>
           <h1 className="struggle-category-title">{pope.title}</h1>
         </div>
-        <div className="page-content">
+        <div className="page-content pope-page">
+          {/* Framed to the portrait rather than cropped to a disc: most
+              of these are paintings in their own proportions, and a
+              circle took a bite out of every one of them. */}
           {POPE_IMAGES[pope.num] ? (
-            <img className="pope-portrait" src={POPE_IMAGES[pope.num]} alt="" loading="lazy" />
+            <figure className="pope-plate">
+              <span className="pope-plate-frame">
+                <img src={POPE_IMAGES[pope.num]} alt="" loading="lazy" decoding="async" />
+              </span>
+            </figure>
           ) : null}
-          <div className="pope-card">
-            <div className="pope-field">
-              <span>{L('Number', 'Número')}</span><strong>{pope.num}</strong>
-            </div>
-            <div className="pope-field">
-              <span>{L('Reign', 'Pontificado')}</span>
-              <strong>{pope.ref}{span ? ` · ${span}` : ''}</strong>
-            </div>
-            {pope.born ? (
-              <div className="pope-field">
-                <span>{L('Birth name', 'Nombre de pila')}</span><strong>{pope.born}</strong>
-              </div>
-            ) : null}
-            {pope.place ? (
-              <div className="pope-field">
-                <span>{L('From', 'Origen')}</span>
-                <strong>{(lang === 'es' && POPE_PLACES_ES[pope.num]) || pope.place}</strong>
-              </div>
-            ) : null}
-            {pope.feast ? (
-              <div className="pope-field">
-                <span>{L('Feast day', 'Fiesta')}</span><strong>{pope.feast}</strong>
-              </div>
-            ) : null}
-            {pope.saint ? (
-              <div className="pope-field">
-                <span>{L('Honoured as', 'Veneración')}</span><strong>{L('Saint', 'Santo')}</strong>
-              </div>
-            ) : null}
-          </div>
+          {pope.ref ? <p className="pope-dates">{pope.ref}</p> : null}
+          {ordinal || span ? (
+            <p className="pope-standing">
+              {[ordinal, span].filter(Boolean).join(' · ')}
+            </p>
+          ) : null}
+
+          {hasDetails ? (
+            <section className="pope-section">
+              <h2 className="learn-head">
+                <span className="learn-head-name">{t('learn.biographicalDetails')}</span>
+                <span className="learn-head-rule" aria-hidden="true" />
+              </h2>
+              <dl className="pope-facts">
+                {pope.born ? (
+                  <div className="pope-fact">
+                    <dt>{L('Birth name', 'Nombre de pila')}</dt>
+                    <dd>{pope.born}</dd>
+                  </div>
+                ) : null}
+                {bornParts[0] || bornParts[1] ? (
+                  <div className="pope-fact">
+                    <dt>{L('Born', 'Nacimiento')}</dt>
+                    <dd>
+                      {bornParts[0] ? <span className="pope-fact-line">{bornParts[0]}</span> : null}
+                      {bornParts[1] ? <span className="pope-fact-line">{bornParts[1]}</span> : null}
+                    </dd>
+                  </div>
+                ) : null}
+                {pope.feast ? (
+                  <div className="pope-fact">
+                    <dt>{L('Feast day', 'Fiesta')}</dt>
+                    <dd><span className="pope-fact-line">{pope.feast}</span></dd>
+                  </div>
+                ) : null}
+                {pope.saint ? (
+                  <div className="pope-fact">
+                    <dt>{L('Honoured as', 'Veneración')}</dt>
+                    <dd><span className="pope-fact-line">{L('Saint', 'Santo')}</span></dd>
+                  </div>
+                ) : null}
+              </dl>
+            </section>
+          ) : null}
           {during.length > 0 ? (
             <div className="pope-during">
               <h2 className="pope-during-heading">
@@ -410,26 +456,57 @@ function Learn() {
               ))}
             </div>
           ) : null}
+          {/* Only when there is something to print. For much of the
+              first three centuries there is nothing but a name and an
+              approximate decade, and an empty heading would suggest
+              otherwise. */}
           {body ? (
-            <div className="pope-summary">
-              <p>{body}</p>
-              <p className="pope-source">
-                {POPE_SUMMARIES[pope.num] ? L('Catholic Encyclopedia, 1913', 'Enciclopedia Católica, 1913') : ''}
-              </p>
-            </div>
+            <section className="pope-section">
+              <h2 className="learn-head">
+                <span className="learn-head-name">{t('learn.biography')}</span>
+                <span className="learn-head-rule" aria-hidden="true" />
+              </h2>
+              <p className="pope-bio">{body}</p>
+              {POPE_SUMMARIES[pope.num] ? (
+                <p className="pope-source">
+                  {L('Catholic Encyclopedia, 1913', 'Enciclopedia Católica, 1913')}
+                </p>
+              ) : null}
+            </section>
           ) : null}
-          <div className="pope-nav">
+          {/* `all` is the line in its own order, never the directory's.
+              Reading the papacy newest first does not make Pius VI the
+              predecessor of Clement XIV. Peter has no predecessor and
+              the reigning pope no successor, so each side stands empty
+              rather than wrapping round. */}
+          <nav className="pope-nav">
             {idx > 0 ? (
-              <button className="pope-nav-btn" onClick={() => setView('pope:' + all[idx - 1].num)}>
-                {'\u2190 ' + all[idx - 1].title}
+              <button
+                type="button"
+                className="pope-nav-link is-prev"
+                onClick={() => setView('pope:' + all[idx - 1].num)}
+              >
+                <span className="pope-nav-label">{t('learn.predecessor')}</span>
+                <span className="pope-nav-name">
+                  <span className="pope-nav-arrow" aria-hidden="true">{'\u2190'}</span>
+                  {all[idx - 1].title}
+                </span>
               </button>
             ) : <span />}
-            {idx < all.length - 1 ? (
-              <button className="pope-nav-btn" onClick={() => setView('pope:' + all[idx + 1].num)}>
-                {all[idx + 1].title + ' \u2192'}
+            {idx >= 0 && idx < all.length - 1 ? (
+              <button
+                type="button"
+                className="pope-nav-link is-next"
+                onClick={() => setView('pope:' + all[idx + 1].num)}
+              >
+                <span className="pope-nav-label">{t('learn.successor')}</span>
+                <span className="pope-nav-name">
+                  {all[idx + 1].title}
+                  <span className="pope-nav-arrow" aria-hidden="true">{'\u2192'}</span>
+                </span>
               </button>
             ) : <span />}
-          </div>
+          </nav>
         </div>
       </div>
     )
@@ -545,19 +622,41 @@ function Learn() {
                 ? 'index'
                 : topic.id === 'doctrine'
                 ? 'reference'
+                : topic.id === 'popes'
+                ? 'directory'
                 : undefined}
               browseLabel={SCRIPTURE_INDEXES.includes(topic.id)
                 ? t('learn.browseByTheme')
+                : topic.id === 'popes'
+                ? t('learn.browseByPeriod')
                 : undefined}
-              searchLabel={topic.id === 'doctrine' ? t('learn.searchDogmas') : undefined}
+              searchLabel={topic.id === 'doctrine'
+                ? t('learn.searchDogmas')
+                : topic.id === 'popes'
+                ? t('learn.searchPopes')
+                : undefined}
+              sortLabels={topic.id === 'popes' ? {
+                count: t('learn.popeCount'),
+                newest: t('learn.newestFirst'),
+                oldest: t('learn.oldestFirst'),
+              } : undefined}
+              // Which end the line is read from survives the trip into
+              // one pope, the same as the period and the search do.
+              initialNewestFirst={topic.id === 'popes'
+                ? listState.current.newestFirst !== false
+                : undefined}
+              onSortChange={topic.id === 'popes'
+                ? (v => { listState.current.newestFirst = v })
+                : undefined}
               // The dogmas keep their search across the trip into one
               // of them, the way they keep the open category. Only the
               // dogmas: the popes are searchable through this same
               // component and are not being changed here.
-              initialQuery={topic.id === 'doctrine' && listState.current.queryTopic === topic.id
+              initialQuery={(topic.id === 'doctrine' || topic.id === 'popes')
+                && listState.current.queryTopic === topic.id
                 ? (listState.current.query || '')
                 : ''}
-              onQueryChange={topic.id === 'doctrine'
+              onQueryChange={topic.id === 'doctrine' || topic.id === 'popes'
                 ? (v => { listState.current.queryTopic = topic.id; listState.current.query = v })
                 : undefined}
               initialActive={topic.id === 'popes'
@@ -610,7 +709,15 @@ function Learn() {
                 )}
                 <div className="timeline-entry" data-entry={ei}>
                   <span className="timeline-node" aria-hidden="true" />
-                  {!chaptered && <span className="timeline-year">{event.label}</span>}
+                  {/* A dated timeline keeps its date above the title
+                      even under chapters: on the life of Jesus this
+                      field holds a chapter-and-verse and belongs on
+                      the button that opens the reader, but here it is
+                      the year, and a year with nothing above it is
+                      the one thing a history cannot do without. */}
+                  {(!chaptered || topic.datedLabels) && (
+                    <span className="timeline-year">{event.label}</span>
+                  )}
                   {/* Under a chapter the event is a level down; without
                       chapters it is the first heading after the page
                       title, so the level moves with the structure. */}
@@ -972,7 +1079,7 @@ function testamentFor(slug) {
   return BIBLE_BOOKS.OT.some(b => b.slug === slug) ? 'OT' : 'NT'
 }
 
-function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel, searchLabel, initialQuery, onQueryChange }) {
+function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel, searchLabel, initialQuery, onQueryChange, sortLabels, initialNewestFirst, onSortChange }) {
   const navigate = useNavigate()
 
   // A unit is a kind for the miracles and a gospel for the parables. They
@@ -990,12 +1097,12 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
     u.count += g.items.length
   })
 
-  // An "All" chip first, newest to oldest, so the current pope is the first
-  // thing on the page.
+  // "All" first, in the line's own order. Which end it is read from is
+  // the sort control's business now, so it is decided once, below, for
+  // every period rather than baked into this one unit.
   if (allLabel) {
     const everything = units.flatMap(u => u.sub.flatMap(sg => sg.items))
-    const ordered = [...everything].sort((a, b) => (b.num || 0) - (a.num || 0))
-    units.unshift({ name: allLabel, sub: [{ gospel: null, items: ordered }], count: ordered.length })
+    units.unshift({ name: allLabel, all: true, sub: [{ gospel: null, items: everything }], count: everything.length })
   }
 
   const [active, setActive] = useState(initialActive || 0)
@@ -1003,9 +1110,14 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   // The index's theme selector. Shut on arrival: the reader came for a
   // theme's parables, not for the list of themes.
   const [themeOpen, setThemeOpen] = useState(false)
+  // Newest first by default: the directory opens on the reigning pope,
+  // which is the one a reader is most often looking for.
+  const [newestFirst, setNewestFirstState] = useState(initialNewestFirst !== false)
+  const setNewestFirst = v => { setNewestFirstState(v); if (onSortChange) onSortChange(v) }
+  const directory = variant === 'directory'
   const themePickerRef = useRef(null)
   useLayoutEffect(() => {
-    if (variant !== 'index' || !themeOpen) return
+    if ((variant !== 'index' && !directory) || !themeOpen) return
     const picker = themePickerRef.current
     const toggle = picker?.querySelector('.parable-themes-toggle')
     const menu = picker?.querySelector('.parable-themes-list')
@@ -1116,12 +1228,19 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   }
 
   const q = query.trim().toLowerCase()
+  // Skipping the synthetic "All", which holds the same popes a second
+  // time: searching across it and the periods together listed every
+  // match twice, once under each.
   const results = q
-    ? units.flatMap(u => u.sub.flatMap(sg => sg.items
+    ? units.filter(u => !u.all).flatMap(u => u.sub.flatMap(sg => sg.items
         .filter(it => it.title.toLowerCase().includes(q) ||
                       String(it.ref).toLowerCase().includes(q) ||
                       String(it.num || '') === q)
         .map(it => ({ it, era: u.name, gospel: sg.gospel }))))
+        // Results are read from the same end as the list behind them.
+        .sort((a, b) => directory
+          ? (newestFirst ? (b.it.num || 0) - (a.it.num || 0) : (a.it.num || 0) - (b.it.num || 0))
+          : 0)
     : []
 
   if (!unit) return null
@@ -1129,13 +1248,19 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   return (
     <div className={'parables'
       + (variant === 'index' ? ' parable-index' : '')
-      + (variant === 'reference' ? ' doctrine-index' : '')}>
-      {searchable && (variant === 'reference' ? (
+      + (variant === 'reference' ? ' doctrine-index' : '')
+      + (directory ? ' parable-directory' : '')
+      // The period picker and the search field are the ones already
+      // built for the Scripture indexes and the dogmas. They are shared
+      // by scope rather than copied, so there is one of each.
+      + (variant === 'index' || directory ? ' parable-picker' : '')
+      + (searchLabel ? ' learn-find' : '')}>
+      {searchable && (searchLabel ? (
         /* The glass sits in the field rather than beside it, so the
            field reads as one thing to press. Decorative: the input
            keeps its own label. */
-        <div className="doctrine-search">
-          <span className="doctrine-search-glass" aria-hidden="true">
+        <div className="learn-search">
+          <span className="learn-search-glass" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none"
                  stroke="currentColor" strokeWidth="1.8"
                  strokeLinecap="round" strokeLinejoin="round">
@@ -1145,7 +1270,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
           </span>
           <input
             type="search"
-            className="parable-search doctrine-search-input"
+            className="parable-search learn-search-input"
             value={query}
             onChange={e => setQuery(e.target.value)}
             placeholder={searchLabel}
@@ -1162,6 +1287,36 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
           aria-label="Search"
         />
       ))}
+
+      {directory && (
+        /* The count and the direction on one line: the count answers
+           how big the thing you are looking at is, and the control
+           beside it is the only decision there is to make about it. */
+        <div className="parable-tools">
+          <p className="parable-count">
+            {(sortLabels?.count || '{n}').replace('{n}', String(q ? results.length : unit.count))}
+          </p>
+          <button
+            type="button"
+            className="parable-sort"
+            onClick={() => setNewestFirst(!newestFirst)}
+            aria-label={newestFirst ? sortLabels?.newest : sortLabels?.oldest}
+          >
+            <span className="parable-sort-text">
+              {newestFirst ? sortLabels?.newest : sortLabels?.oldest}
+            </span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
+                 stroke="currentColor" strokeWidth="1.8"
+                 strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="14" y2="7" />
+              <line x1="4" y1="12" x2="11" y2="12" />
+              <line x1="4" y1="17" x2="8" y2="17" />
+              <polyline points="17 9 20 6 23 9" />
+              <line x1="20" y1="6" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      )}
 
       {q ? (
         <div className="parable-group">
@@ -1180,7 +1335,20 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
                 <img className="parable-thumb" src={POPE_IMAGES[it.num]} alt="" loading="lazy" />
               ) : it.num ? <span className="parable-thumb blank" /> : null}
               <span className="parable-name">{it.title}</span>
-              <span className="parable-ref">{it.ref}</span>
+              {directory ? (
+                <span className="parable-row-end">
+                  <span className="parable-ref">{it.ref}</span>
+                  <span className="parable-row-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                         stroke="currentColor" strokeWidth="1.8"
+                         strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                  </span>
+                </span>
+              ) : (
+                <span className="parable-ref">{it.ref}</span>
+              )}
             </button>
           ))}
         </div>
@@ -1238,7 +1406,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
         </div>
       ) : (
       <>
-      {variant === 'index' ? (
+      {variant === 'index' || directory ? (
         /* One control instead of a row of chips that ran off the right
            edge. It names the theme you are in, counts it, and opens to
            the rest. Nothing scrolls sideways. */
@@ -1336,7 +1504,11 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
                   ) : sg.gospel}
                 </h4>
               : null}
-          {sg.items.map(item => (
+          {(directory
+            ? [...sg.items].sort((a, b) => newestFirst
+                ? (b.num || 0) - (a.num || 0)
+                : (a.num || 0) - (b.num || 0))
+            : sg.items).map(item => (
             item.slug ? (
               <button
                 type="button"
@@ -1382,7 +1554,20 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
                   <img className="parable-thumb" src={POPE_IMAGES[item.num]} alt="" loading="lazy" />
                 ) : item.num ? <span className="parable-thumb blank" /> : null}
                 <span className="parable-name">{item.title}</span>
-                <span className="parable-ref">{item.ref}</span>
+                {directory ? (
+                  <span className="parable-row-end">
+                    <span className="parable-ref">{item.ref}</span>
+                    <span className="parable-row-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                           stroke="currentColor" strokeWidth="1.8"
+                           strokeLinecap="round" strokeLinejoin="round">
+                        <polyline points="9 18 15 12 9 6" />
+                      </svg>
+                    </span>
+                  </span>
+                ) : (
+                  <span className="parable-ref">{item.ref}</span>
+                )}
               </button>
             )
           ))}

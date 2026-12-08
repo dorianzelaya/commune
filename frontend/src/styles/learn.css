@@ -671,19 +671,19 @@
 
 /* ---------- browse by theme ---------- */
 
-.parable-index .parable-themes {
+.parable-picker .parable-themes {
   position: relative;
   margin: 0 0 18px;
 }
 
-.parable-index .parable-themes.is-open {
+.parable-picker .parable-themes.is-open {
   z-index: 3;
 }
 
 /* Muted, not gold. The gold on this page belongs to the Scripture
    references and the gospel rules; a gold label here competed with
    them and pulled the eye to the furniture instead of the addresses. */
-.parable-index .parable-themes-label {
+.parable-picker .parable-themes-label {
   margin: 0 0 8px;
   font-family: var(--font-ui);
   font-size: 11.5px;
@@ -697,7 +697,7 @@
    whole width is one control you can press. Unfilled, so it still
    reads as drawn on the page's own gradient rather than a grey slab
    lifted off it. */
-.parable-index .parable-themes-toggle {
+.parable-picker .parable-themes-toggle {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -713,7 +713,7 @@
   cursor: pointer;
 }
 
-.parable-index .parable-themes-current {
+.parable-picker .parable-themes-current {
   flex: 1 1 auto;
   min-width: 0;
   font-family: var(--font-ui);
@@ -722,7 +722,7 @@
   color: var(--brown-dark);
 }
 
-.parable-index .parable-themes-caret {
+.parable-picker .parable-themes-caret {
   flex: none;
   display: flex;
   color: var(--gold);
@@ -730,13 +730,13 @@
   transition: transform 160ms ease;
 }
 
-.parable-index .parable-themes.is-open .parable-themes-caret {
+.parable-picker .parable-themes.is-open .parable-themes-caret {
   transform: rotate(180deg);
 }
 
 /* A floating panel, not an accordion. Its opaque themed base keeps
    the Scripture underneath from showing through the glass tint. */
-.parable-index .parable-themes-list {
+.parable-picker .parable-themes-list {
   position: absolute;
   top: 100%;
   left: 0;
@@ -754,7 +754,7 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
 }
 
-.parable-index .parable-themes-item {
+.parable-picker .parable-themes-item {
   display: flex;
   align-items: baseline;
   gap: 12px;
@@ -770,7 +770,7 @@
   cursor: pointer;
 }
 
-.parable-index .parable-themes-name {
+.parable-picker .parable-themes-name {
   flex: 1 1 auto;
   min-width: 0;
   font-family: var(--font-ui);
@@ -782,17 +782,17 @@
 /* The theme you are in: a fill, gold text and a tick. Three signals
    because this row sits directly under a control already showing the
    same words, and colour alone left the two looking duplicated. */
-.parable-index .parable-themes-item.is-active {
+.parable-picker .parable-themes-item.is-active {
   background-color: var(--glass-card-strong);
 }
 
-.parable-index .parable-themes-item.is-active .parable-themes-name,
-.parable-index .parable-themes-item.is-active .parable-themes-n {
+.parable-picker .parable-themes-item.is-active .parable-themes-name,
+.parable-picker .parable-themes-item.is-active .parable-themes-n {
   color: var(--gold-light);
   opacity: 1;
 }
 
-.parable-index .parable-themes-tick {
+.parable-picker .parable-themes-tick {
   flex: none;
   display: flex;
   width: 13px;
@@ -800,11 +800,11 @@
   visibility: hidden;
 }
 
-.parable-index .parable-themes-item.is-active .parable-themes-tick {
+.parable-picker .parable-themes-item.is-active .parable-themes-tick {
   visibility: visible;
 }
 
-.parable-index .parable-themes-n {
+.parable-picker .parable-themes-n {
   flex: none;
   font-family: var(--font-ui);
   font-size: 12.5px;
@@ -872,8 +872,8 @@
 
 /* ---------- keyboard ---------- */
 
-.parable-index .parable-themes-toggle:focus-visible,
-.parable-index .parable-themes-item:focus-visible,
+.parable-picker .parable-themes-toggle:focus-visible,
+.parable-picker .parable-themes-item:focus-visible,
 .parable-index .parable-row:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 3px;
@@ -881,7 +881,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .parable-index .parable-themes-caret {
+  .parable-picker .parable-themes-caret {
     transition: none;
   }
 }
@@ -910,7 +910,7 @@
    shadow in the theme's own deep tone, and no highlight.
    ------------------------------------------------------------------- */
 
-.parable-index .parable-themes-list {
+.parable-picker .parable-themes-list {
   padding: 6px;
   border-radius: 12px;
   border: 1px solid var(--cream-border);
@@ -938,7 +938,7 @@
 /* Lifted off the glass rather than painted onto it: the panel is
    already dark, so the marked row reads by being lighter than its
    surface, the same move --glass-card-strong makes on a card. */
-.parable-index .parable-themes-item.is-active {
+.parable-picker .parable-themes-item.is-active {
   background-color: rgba(255, 255, 255, 0.11);
 }
 
@@ -958,14 +958,14 @@
 
 /* ---------- the search field ---------- */
 
-.doctrine-index .doctrine-search {
+.learn-find .learn-search {
   position: relative;
   display: flex;
   align-items: center;
   margin-bottom: 18px;
 }
 
-.doctrine-index .doctrine-search-glass {
+.learn-find .learn-search-glass {
   position: absolute;
   left: 14px;
   display: flex;
@@ -973,7 +973,7 @@
   pointer-events: none;
 }
 
-.doctrine-index .doctrine-search-input {
+.learn-find .learn-search-input {
   width: 100%;
   min-height: 48px;
   margin: 0;
@@ -986,12 +986,12 @@
   font-size: 15px;
 }
 
-.doctrine-index .doctrine-search-input::placeholder {
+.learn-find .learn-search-input::placeholder {
   color: var(--brown-light);
   opacity: 1;
 }
 
-.doctrine-index .doctrine-search-input:focus-visible {
+.learn-find .learn-search-input:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 2px;
 }
@@ -1186,14 +1186,14 @@
   margin-top: 26px;
 }
 
-.doctrine-page .doctrine-head {
+.learn-head {
   display: flex;
   align-items: center;
   gap: 12px;
   margin: 0 0 4px;
 }
 
-.doctrine-page .doctrine-head-name {
+.learn-head-name {
   flex: none;
   font-family: var(--font-ui);
   font-size: 11.5px;
@@ -1203,7 +1203,7 @@
   color: var(--gold);
 }
 
-.doctrine-page .doctrine-head-rule {
+.learn-head-rule {
   flex: 1 1 0;
   min-width: 0;
   height: 1px;
@@ -1290,5 +1290,281 @@
 .doctrine-page .doctrine-ref:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* -------------------------------------------------------------------
+   A dated timeline under chapters
+   -------------------------------------------------------------------
+   The Church timeline runs on the same design as the life of Jesus and
+   differs in one thing: it keeps its dates. The filled gold chip those
+   dates used to sit in was the loudest thing on the page and turned a
+   column of years into a column of buttons, so the date is set as
+   text, in gold, above the title it belongs to.
+   ------------------------------------------------------------------- */
+
+.timeline-life .timeline-year {
+  display: block;
+  margin: 0 0 2px;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  color: var(--gold);
+  opacity: 0.9;
+}
+
+/* The title follows straight under the date rather than opening the
+   entry, so the pair reads as one block. */
+.timeline-life .timeline-year + .timeline-title {
+  margin-top: 0;
+}
+
+/* ===================================================================
+   The papacy directory
+   -------------------------------------------------------------------
+   Scoped to .parable-directory. The period picker and the search field
+   are the ones already built for the Scripture indexes and the dogmas:
+   this page carries .parable-picker and .learn-find and gets them, so
+   there is one of each rather than three that drift apart.
+   =================================================================== */
+
+/* How many, and from which end. One line, because together they are a
+   caption on the list rather than two controls. */
+.parable-directory .parable-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 12px 0 2px;
+}
+
+.parable-directory .parable-count {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brown-light);
+}
+
+.parable-directory .parable-sort {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font: inherit;
+  cursor: pointer;
+}
+
+.parable-directory .parable-sort-text {
+  font-family: var(--font-ui);
+  font-size: 13px;
+}
+
+/* Portraits stay round here: in a directory they are identifying marks
+   at a glance, not pictures to look at. The page for one pope is where
+   the painting gets its own proportions back. */
+.parable-directory .parable-row {
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+}
+
+.parable-directory .parable-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--font-ui);
+}
+
+.parable-directory .parable-row-end {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.parable-directory .parable-row-chevron {
+  display: flex;
+  color: var(--gold);
+  opacity: 0.6;
+}
+
+.parable-directory .parable-sort:focus-visible,
+.parable-directory .parable-row:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* ===================================================================
+   One pope
+   =================================================================== */
+
+.pope-page .pope-plate {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 14px;
+}
+
+/* Fitted to the picture, like the dogmas' plate: these are paintings
+   in every shape there is and a fixed disc cropped all of them. */
+.pope-page .pope-plate-frame {
+  display: block;
+  max-width: 100%;
+  padding: 5px;
+  background-color: rgba(var(--page-overlay-rgb), 0.35);
+  border: 1px solid var(--cream-border);
+  border-radius: 3px;
+}
+
+.pope-page .pope-plate-frame img {
+  display: block;
+  max-width: 100%;
+  max-height: 38vh;
+  width: auto;
+  height: auto;
+  border-radius: 1px;
+}
+
+/* The years are what a reader comes to this page for first. */
+.pope-page .pope-dates {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--gold);
+}
+
+.pope-page .pope-standing {
+  margin: 5px 0 0;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  text-align: center;
+  color: var(--brown-light);
+}
+
+.pope-page .pope-section {
+  margin-top: 26px;
+}
+
+/* Label above, value below, rather than the two fighting for one line:
+   a birth name can run to seven words and a birthplace to a sentence. */
+.pope-page .pope-facts {
+  margin: 0;
+}
+
+.pope-page .pope-fact {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--cream-border);
+}
+
+.pope-page .pope-fact dt {
+  margin-bottom: 5px;
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brown-light);
+}
+
+.pope-page .pope-fact dd {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--brown-dark);
+}
+
+.pope-page .pope-fact-line {
+  display: block;
+}
+
+.pope-page .pope-bio {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--brown-dark);
+}
+
+.pope-page .pope-source {
+  margin: 10px 0 0;
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  font-style: italic;
+  color: var(--brown-light);
+}
+
+/* ---------- predecessor and successor ---------- */
+
+.pope-page .pope-nav {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--cream-border);
+}
+
+.pope-page .pope-nav-link {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.pope-page .pope-nav-link.is-next {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.pope-page .pope-nav-label {
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brown-light);
+}
+
+.pope-page .pope-nav-name {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--gold);
+}
+
+.pope-page .pope-nav-arrow {
+  opacity: 0.8;
+}
+
+.pope-page .pope-nav-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
   border-radius: 3px;
 }
