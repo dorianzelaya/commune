@@ -1568,3 +1568,210 @@
   outline-offset: 3px;
   border-radius: 3px;
 }
+
+/* -------------------------------------------------------------------
+   Liturgical colours
+   -------------------------------------------------------------------
+   Fixed hexadecimals, not theme tokens. These are the colours the
+   Church actually vests in, and they have to stay themselves whichever
+   season the reader has the app set to: a violet swatch that turned
+   green in Ordinary Time would be telling them something false.
+
+   Named beside the swatch rather than left as a dot, so the row still
+   says what it means without colour vision.
+   ------------------------------------------------------------------- */
+
+.learn-colours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  margin: 2px 0 10px;
+}
+
+.learn-colour {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.learn-colour-dot {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  /* A hairline on every swatch, so white reads as a disc on a dark
+     page instead of a hole, and the others all sit the same. */
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35),
+              0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+
+.learn-colour-dot.is-violet { background-color: #6b4296; }
+.learn-colour-dot.is-rose   { background-color: #d9869f; }
+.learn-colour-dot.is-white  { background-color: #f3efe4; }
+.learn-colour-dot.is-green  { background-color: #2f7d50; }
+.learn-colour-dot.is-red    { background-color: #b4242f; }
+
+.learn-colour-name {
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brown-light);
+}
+
+/* ===================================================================
+   The glossary
+   -------------------------------------------------------------------
+   A dictionary page: terms on the page's own gradient, parted by
+   hairlines and gathered under their letter. The cards and their gold
+   left edges are gone, so what the eye picks out going down the page
+   is the words themselves rather than three hundred boxes.
+
+   Scoped to .glossary-page, which only this view carries. The search
+   field is the one the dogmas and the popes already use, reached
+   through .learn-find.
+   =================================================================== */
+
+/* Room down the right for the rail, so no definition ever runs under
+   it. The rail's own width plus the gap it needs to clear the text. */
+.glossary-page {
+  padding-right: 42px;
+}
+
+.glossary-page .glossary-list {
+  display: block;
+}
+
+.glossary-page .glossary-letter-group + .glossary-letter-group {
+  margin-top: 22px;
+}
+
+.glossary-page .glossary-letter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 2px;
+  padding-top: 4px;
+}
+
+.glossary-page .glossary-letter-mark {
+  flex: none;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--gold);
+}
+
+.glossary-page .glossary-letter-rule {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 1px;
+  background-color: var(--gold);
+  opacity: 0.4;
+}
+
+/* No card, no gold edge: a hairline between one term and the next is
+   all the separation a dictionary has ever needed. */
+.glossary-page .glossary-entry {
+  padding: 13px 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--cream-border);
+  border-radius: 0;
+}
+
+.glossary-page .glossary-letter-group .glossary-entry:last-child {
+  border-bottom: 0;
+}
+
+.glossary-page .glossary-term {
+  margin: 0 0 3px;
+  font-size: 16.5px;
+}
+
+/* --brown-mid, not --brown-light: the definitions are the body of this
+   page, not a caption under something else, and they were set at the
+   weight the app uses for asides. */
+.glossary-page .glossary-def {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--brown-mid);
+}
+
+/* ---------- the alphabet down the edge ---------- */
+
+/* Fixed, and inset from both ends: the header floats over the top of
+   the page and the navigation bar over the bottom, so the rail is
+   given the space between them and centres itself in it. It shrinks
+   its own line-height before it would ever reach either.  */
+.glossary-rail {
+  position: fixed;
+  top: calc(var(--header-h, 96px) + 10px);
+  bottom: 104px;
+  right: 2px;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: 30px;
+  /* No panel behind it. A box here would be a second piece of chrome
+     on a page whose whole point is to get out of the way. */
+  background: none;
+  border: 0;
+  overscroll-behavior: contain;
+}
+
+.glossary-rail-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  min-height: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--gold);
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+/* A letter with nothing under it stays on the rail, so the alphabet
+   keeps its shape and a finger sliding down it keeps its bearings. */
+.glossary-rail-letter.is-empty {
+  color: var(--brown-light);
+  opacity: 0.3;
+  cursor: default;
+}
+
+.glossary-rail-letter.is-active {
+  color: var(--gold-light);
+  opacity: 1;
+  transform: scale(1.35);
+}
+
+.glossary-rail-letter:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+  border-radius: 3px;
+}
+
+/* On a short screen the alphabet has to fit anyway, so it gives up
+   leading before it gives up letters. */
+@media (max-height: 680px) {
+  .glossary-rail-letter { font-size: 9.5px; line-height: 1.3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glossary-rail-letter.is-active { transform: none; }
+}

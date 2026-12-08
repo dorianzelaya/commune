@@ -330,6 +330,7 @@ const TOPICS = [
     sections: [
       {
         heading: { en: 'Advent', es: 'Adviento' },
+        colours: ['violet', 'rose'],
         body: {
           en: 'Four weeks of preparation before Christmas, beginning the Church\u2019s year. A season of waiting rather than celebration, which is why the colour is violet and the Gloria is not sung. The third Sunday, Gaudete, lightens to rose.',
           es: 'Cuatro semanas de preparación antes de la Navidad, con las que comienza el año de la Iglesia. Es un tiempo de espera más que de fiesta, y por eso el color es el morado y no se canta el Gloria. El tercer domingo, Gaudete, se aligera al rosa.',
@@ -337,6 +338,7 @@ const TOPICS = [
       },
       {
         heading: { en: 'Christmas', es: 'Navidad' },
+        colours: ['white'],
         body: {
           en: 'From Christmas Day to the Baptism of the Lord. White, the colour of feasts of the Lord, of Our Lady and of the saints who were not martyrs.',
           es: 'Desde el día de Navidad hasta el Bautismo del Señor. Blanco, el color de las fiestas del Señor, de la Virgen y de los santos que no fueron mártires.',
@@ -344,6 +346,7 @@ const TOPICS = [
       },
       {
         heading: { en: 'Ordinary Time', es: 'Tiempo Ordinario' },
+        colours: ['green'],
         body: {
           en: 'The longest stretch of the year, in two parts: after Christmas until Lent, and after Pentecost until Advent. Green, for growth. Ordinary here means counted, as in the numbered weeks, not plain.',
           es: 'El tramo más largo del año, en dos partes: después de Navidad hasta la Cuaresma, y después de Pentecostés hasta el Adviento. Verde, color de crecimiento. Ordinario aquí significa contado, por las semanas numeradas, no común.',
@@ -351,6 +354,7 @@ const TOPICS = [
       },
       {
         heading: { en: 'Lent', es: 'Cuaresma' },
+        colours: ['violet', 'rose'],
         body: {
           en: 'Forty days from Ash Wednesday, kept by prayer, fasting and almsgiving. Violet again, and the Alleluia is set aside until Easter. The fourth Sunday, Laetare, lightens to rose.',
           es: 'Cuarenta días desde el Miércoles de Ceniza, vividos con oración, ayuno y limosna. De nuevo el morado, y el Aleluya se reserva hasta la Pascua. El cuarto domingo, Laetare, se aligera al rosa.',
@@ -358,6 +362,7 @@ const TOPICS = [
       },
       {
         heading: { en: 'The Triduum', es: 'El Triduo' },
+        colours: ['white', 'red'],
         body: {
           en: 'Holy Thursday evening to Easter Sunday: the Lord\u2019s Supper, his Passion, and his rising. White on Thursday, red on Good Friday, white again at the Vigil.',
           es: 'Desde la tarde del Jueves Santo hasta el Domingo de Pascua: la Última Cena, la Pasión y la Resurrección. Blanco el jueves, rojo el Viernes Santo, y blanco otra vez en la Vigilia.',
@@ -365,6 +370,7 @@ const TOPICS = [
       },
       {
         heading: { en: 'Easter', es: 'Pascua' },
+        colours: ['white', 'red'],
         body: {
           en: 'Fifty days to Pentecost, the longest feast in the year. White throughout, and red on Pentecost itself for the fire of the Holy Spirit.',
           es: 'Cincuenta días hasta Pentecostés, la fiesta más larga del año. Blanco durante todo el tiempo, y rojo el día de Pentecostés por el fuego del Espíritu Santo.',
@@ -972,6 +978,10 @@ export function getTopics(lang) {
     sections: (topic.sections || []).map(s => ({
       heading: pick(s.heading),
       body: pick(s.body),
+      // The colours the season is actually kept in, primary first. A
+      // section without them, like the one explaining the scheme, shows
+      // no swatch rather than an empty row.
+      colours: s.colours || [],
     })),
     // Headings laid over the events, where a topic declares them. A
     // topic without them renders exactly as it did.

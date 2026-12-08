@@ -30,6 +30,31 @@ import BIBLE_BOOKS from '../data/bible'
 const SCRIPTURE_INDEXES = ['parables', 'teachings', 'miracles']
 
 /**
+ * The letter a term files under.
+ *
+ * Accents fold into their base letter, so "Ángel" belongs with the A's,
+ * which is also where the Spanish collation has already sorted it. The
+ * one exception is ñ: in Spanish that is a letter of its own and not an
+ * n wearing a tilde, so it is pulled out before the folding happens.
+ */
+function initialOf(term) {
+  const first = (term || '').trim().charAt(0).toUpperCase()
+  if (first === '\u00d1') return '\u00d1'
+  return first.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+}
+
+const ALPHABET_EN = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
+// Spanish keeps Ñ between N and O. It earns its place on the rail even
+// in an edition that has no term under it: a reader looking for one
+// should find the letter there and see that it is empty, rather than
+// wonder whether the rail is broken.
+const ALPHABET_ES = 'ABCDEFGHIJKLMN\u00d1OPQRSTUVWXYZ'.split('')
+
+function alphabetFor(lang) {
+  return lang === 'es' ? ALPHABET_ES : ALPHABET_EN
+}
+
+/**
  * The Learn section: what the faith is, rather than what today asks of you.
  *
  * Two kinds of thing live here. Reference, which you look something up in,
@@ -514,6 +539,20 @@ function Learn() {
 
   if (view === 'glossary') {
     const results = searchGlossary(query, lang)
+    const searching = query.trim().length > 0
+    // Terms gathered under their initial. The list arrives sorted by
+    // the displayed language already, so this only has to notice where
+    // one letter stops and the next begins.
+    const letters = []
+    if (!searching) {
+      for (const entry of results) {
+        const k = initialOf(entry.term)
+        const last = letters[letters.length - 1]
+        if (last && last.letter === k) last.entries.push(entry)
+        else letters.push({ letter: k, entries: [entry] })
+      }
+    }
+    const present = new Set(letters.map(l => l.letter))
     return (
       <div className="page">
         <div className="page-header">
@@ -521,20 +560,36 @@ function Learn() {
           <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
           <h1 className="struggle-category-title">{t('profile.glossary')}</h1>
         </div>
-        <div className="page-content">
-          <input
-            className="glossary-search"
-            type="search"
-            value={query}
-            onChange={e => setQuery(e.target.value)}
-            placeholder={t('profile.searchTerms')}
-            autoComplete="off"
-            autoCorrect="off"
-            spellCheck={false}
-          />
+        <div className="page-content glossary-page">
+          <div className="learn-find">
+            <div className="learn-search">
+              <span className="learn-search-glass" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none"
+                     stroke="currentColor" strokeWidth="1.8"
+                     strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="16.5" y1="16.5" x2="21" y2="21" />
+                </svg>
+              </span>
+              <input
+                className="parable-search learn-search-input"
+                type="search"
+                value={query}
+                onChange={e => setQuery(e.target.value)}
+                placeholder={t('learn.searchTerms')}
+                aria-label={t('learn.searchTerms')}
+                autoComplete="off"
+                autoCorrect="off"
+                spellCheck={false}
+              />
+            </div>
+          </div>
           {results.length === 0 ? (
             <p className="profile-empty-text">{t('profile.noTerms', { query })}</p>
-          ) : (
+          ) : searching ? (
+            /* A search is already an answer to "where is it": the
+               letters would be rail for a list that no longer runs
+               A to Z. */
             <div className="glossary-list">
               {results.map(entry => (
                 <div key={entry.term} className="glossary-entry">
@@ -543,8 +598,32 @@ function Learn() {
                 </div>
               ))}
             </div>
+          ) : (
+            <div className="glossary-list">
+              {letters.map(group => (
+                <section
+                  className="glossary-letter-group"
+                  key={group.letter}
+                  id={'letter-' + group.letter}
+                >
+                  <h2 className="glossary-letter">
+                    <span className="glossary-letter-mark">{group.letter}</span>
+                    <span className="glossary-letter-rule" aria-hidden="true" />
+                  </h2>
+                  {group.entries.map(entry => (
+                    <div key={entry.term} className="glossary-entry">
+                      <p className="glossary-term">{entry.term}</p>
+                      <p className="glossary-def">{entry.definition}</p>
+                    </div>
+                  ))}
+                </section>
+              ))}
+            </div>
           )}
         </div>
+        {!searching && results.length > 0 && (
+          <GlossaryIndex alphabet={alphabetFor(lang)} present={present} />
+        )}
       </div>
     )
   }
@@ -821,6 +900,25 @@ function Learn() {
             topic.sections.map(section => (
               <div className="learn-block" key={section.heading}>
                 <h2 className="learn-block-heading">{section.heading}</h2>
+                {/* The colours the season is kept in, named as well as
+                    shown: a swatch alone asks the reader to know the
+                    scheme already, and these are the real liturgical
+                    colours, not whichever one the app is wearing. */}
+                {section.colours.length > 0 ? (
+                  <p className="learn-colours">
+                    {section.colours.map(c => (
+                      <span className="learn-colour" key={c}>
+                        <span
+                          className={'learn-colour-dot is-' + c}
+                          aria-hidden="true"
+                        />
+                        <span className="learn-colour-name">
+                          {t('learn.colour.' + c)}
+                        </span>
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
                 <p className="learn-block-body">{section.body}</p>
               </div>
             ))
@@ -1077,6 +1175,131 @@ export default Learn
 // Genesis, Malachi and 2 Machabees to the testament picker instead.
 function testamentFor(slug) {
   return BIBLE_BOOKS.OT.some(b => b.slug === slug) ? 'OT' : 'NT'
+}
+
+/**
+ * The alphabet down the right edge.
+ *
+ * A rail rather than a control panel: no box around it, nothing to
+ * open. Pressing a letter goes to it, and so does sliding a finger
+ * down the rail, which is the whole point of the thing on a list this
+ * long. The letter you are reading lights up as you scroll.
+ *
+ * It lives outside .page-content, fixed between the header and the
+ * floating bar, because it has to stay put while the glossary moves
+ * underneath it.
+ */
+// Where a letter comes to rest under the header, and how far past it a
+// heading may drift and still count as the one being read. The second
+// has to be the larger of the two, or a letter you have just jumped to
+// reports the letter above it.
+const LETTER_REST = 10
+const LETTER_REACH = 18
+
+function GlossaryIndex({ alphabet, present }) {
+  const [active, setActive] = useState(null)
+  const railRef = useRef(null)
+
+  // Which letter is being read. The heading that has most recently
+  // passed under the header is the one you are in.
+  useEffect(() => {
+    const box = document.querySelector('.page-content')
+    if (!box) return
+    const read = () => {
+      const page = document.querySelector('.page')
+      const headerH = parseFloat(
+        page ? getComputedStyle(page).getPropertyValue('--header-h') : ''
+      ) || 96
+      let current = null
+      for (const h of document.querySelectorAll('.glossary-letter-group')) {
+        if (h.getBoundingClientRect().top - headerH <= LETTER_REACH) current = h.id.slice(7)
+        else break
+      }
+      setActive(current || (alphabet.find(l => present.has(l)) ?? null))
+    }
+    read()
+    box.addEventListener('scroll', read, { passive: true })
+    return () => box.removeEventListener('scroll', read)
+  }, [alphabet, present])
+
+  function jumpTo(letter) {
+    if (!present.has(letter)) return
+    const box = document.querySelector('.page-content')
+    const head = document.getElementById('letter-' + letter)
+    if (!box || !head) return
+    const page = document.querySelector('.page')
+    const headerH = parseFloat(
+      page ? getComputedStyle(page).getPropertyValue('--header-h') : ''
+    ) || 96
+    const top = head.getBoundingClientRect().top - box.getBoundingClientRect().top
+      + box.scrollTop - headerH - LETTER_REST
+    // A jump, not a glide. Sliding down the rail fires this many times
+    // a second, and an animation for each would fight every one after
+    // it; it also costs nothing under reduced motion, there being no
+    // motion to reduce.
+    box.scrollTo({ top: Math.max(0, top), behavior: 'auto' })
+    setActive(letter)
+  }
+
+  // Dragging: the finger leaves the button it started on almost at
+  // once, so the rail follows the pointer itself rather than waiting
+  // for each letter to be pressed in turn.
+  // By offsetTop, not by the painted box. The letter being read is
+  // scaled up to mark it, and a transform grows the rect it reports,
+  // so measuring that way let the marked letter swallow part of its
+  // neighbour and a finger sliding past landed one letter short.
+  function letterAt(clientY) {
+    const rail = railRef.current
+    if (!rail) return null
+    const y = clientY - rail.getBoundingClientRect().top
+    for (const el of rail.querySelectorAll('.glossary-rail-letter')) {
+      if (y >= el.offsetTop && y <= el.offsetTop + el.offsetHeight) return el.dataset.letter
+    }
+    return null
+  }
+  function onPointerDown(e) {
+    railRef.current?.setPointerCapture?.(e.pointerId)
+    const l = letterAt(e.clientY)
+    if (l) jumpTo(l)
+  }
+  function onPointerMove(e) {
+    if (e.buttons === 0) return
+    const l = letterAt(e.clientY)
+    if (l && l !== active) jumpTo(l)
+  }
+
+  return (
+    <nav
+      className="glossary-rail"
+      ref={railRef}
+      aria-label="A to Z"
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      // The rail swallows vertical panning so a drag down it scrolls
+      // the glossary to a letter instead of scrolling the page.
+      style={{ touchAction: 'none' }}
+    >
+      {alphabet.map(letter => {
+        const has = present.has(letter)
+        return (
+          <button
+            type="button"
+            key={letter}
+            data-letter={letter}
+            className={'glossary-rail-letter'
+              + (has ? '' : ' is-empty')
+              + (active === letter ? ' is-active' : '')}
+            tabIndex={has ? 0 : -1}
+            disabled={!has}
+            aria-current={active === letter ? 'true' : undefined}
+            onClick={() => jumpTo(letter)}
+          >
+            {letter}
+          </button>
+        )
+      })}
+    </nav>
+  )
 }
 
 function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel, searchLabel, initialQuery, onQueryChange, sortLabels, initialNewestFirst, onSortChange }) {
