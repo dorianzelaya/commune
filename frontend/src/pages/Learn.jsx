@@ -42,6 +42,17 @@ function Learn() {
   const [view, setView] = useState(initialView)
   // Coming back from a pope should land where you left, not at the top.
   const listState = useRef({ active: 0 })
+  // The theme the parables index was reading, carried in the url as ?c=
+  // so it survives the trip out to the Bible and back. A ref of its own
+  // rather than a field on listState, which belongs to the popes: the
+  // two lists restore on different rules and sharing the slot would let
+  // one overwrite the other's place.
+  const themeMem = useRef((() => {
+    const q = new URLSearchParams(location.search)
+    const c = q.get('c')
+    const t = q.get('topic')
+    return c != null && t ? { [t]: Number(c) || 0 } : {}
+  })())
   // Back from a pope returns to wherever he was opened from.
   const popeFrom = useRef('topic:popes')
   // Where each view was scrolled to, so leaving and coming back lands there.
@@ -430,9 +441,17 @@ function Learn() {
                 : topic.id === 'doctrine'
                 ? (item => goFrom('topic:doctrine', 'doc:' + item.id))
                 : undefined}
-              initialActive={topic.id === 'popes' ? listState.current.active : 0}
+              variant={topic.id === 'parables' ? 'index' : undefined}
+              browseLabel={topic.id === 'parables' ? t('learn.browseByTheme') : undefined}
+              initialActive={topic.id === 'popes'
+                ? listState.current.active
+                : topic.id === 'parables'
+                ? (themeMem.current.parables || 0)
+                : 0}
               onActiveChange={topic.id === 'popes'
                 ? (i => { listState.current.active = i; scrollMem.current['topic:popes'] = null })
+                : topic.id === 'parables'
+                ? (i => { themeMem.current.parables = i })
                 : undefined}
             />
           ) : topic.kind === 'timeline' ? (
@@ -831,7 +850,7 @@ function testamentFor(slug) {
   return BIBLE_BOOKS.OT.some(b => b.slug === slug) ? 'OT' : 'NT'
 }
 
-function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange }) {
+function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel }) {
   const navigate = useNavigate()
 
   // A unit is a kind for the miracles and a gospel for the parables. They
@@ -859,6 +878,9 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
 
   const [active, setActive] = useState(initialActive || 0)
   const [openUnit, setOpenUnit] = useState(initialOpen || null)
+  // The index's theme selector. Shut on arrival: the reader came for a
+  // theme's parables, not for the list of themes.
+  const [themeOpen, setThemeOpen] = useState(false)
   const [query, setQuery] = useState('')
   // One pill, moved with a transform between measured chip boxes. Letting
   // framer-motion animate layout here meant re-measuring a horizontal
@@ -885,6 +907,16 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
     const m = /(\d+):(\d+)(?:-(\d+))?/.exec(item.ref) || []
     const start = m[2] ? parseInt(m[2], 10) : item.verse
     const end = m[3] ? parseInt(m[3], 10) : start
+    // Where to come back to. The index carries the theme it was reading
+    // and the offset it was at, the way the timeline already carries
+    // ?y=, so returning from the Bible lands on the same row rather
+    // than at the top of the first theme. Only the index: the other
+    // lists that share this component return exactly as they did.
+    let back = '/learn?topic=' + topicId
+    if (variant === 'index') {
+      const box = document.querySelector('.page-content')
+      back += '&y=' + Math.round(box ? box.scrollTop : 0) + '&c=' + active
+    }
     navigate('/bible', {
       state: {
         preview: {
@@ -895,9 +927,20 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
           land: true,
           testament: testamentFor(item.slug),
         },
-        returnTo: '/learn?topic=' + topicId,
+        returnTo: back,
       },
     })
+  }
+
+  // Picking a theme replaces the whole list under the selector, so the
+  // reader starts at the top of it. Without this a tap from halfway
+  // down one theme drops you into the middle of the next.
+  function pickTheme(i) {
+    setThemeOpen(false)
+    setActive(i)
+    if (onActiveChange) onActiveChange(i)
+    const box = document.querySelector('.page-content')
+    if (box) box.scrollTop = 0
   }
 
   const q = query.trim().toLowerCase()
@@ -912,7 +955,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   if (!unit) return null
 
   return (
-    <div className="parables">
+    <div className={'parables' + (variant === 'index' ? ' parable-index' : '')}>
       {searchable && (
         <input
           type="search"
@@ -996,6 +1039,58 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
         </div>
       ) : (
       <>
+      {variant === 'index' ? (
+        /* One control instead of a row of chips that ran off the right
+           edge. It names the theme you are in, counts it, and opens to
+           the rest. Nothing scrolls sideways. */
+        <div className={'parable-themes' + (themeOpen ? ' is-open' : '')}>
+          <p className="parable-themes-label">{browseLabel}</p>
+          <button
+            type="button"
+            className="parable-themes-toggle"
+            aria-expanded={themeOpen}
+            onClick={() => setThemeOpen(o => !o)}
+          >
+            {/* The name alone. The count belongs to the menu, where the
+                themes are being compared with each other; on the shut
+                control it was a loose number beside the chevron. */}
+            <span className="parable-themes-current">{unit.name}</span>
+            <span className="parable-themes-caret" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
+                   stroke="currentColor" strokeWidth="1.8"
+                   strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </span>
+          </button>
+          {themeOpen && (
+            <div className="parable-themes-list">
+              {units.map((u, i) => (
+                <button
+                  type="button"
+                  key={u.name}
+                  className={'parable-themes-item' + (i === active ? ' is-active' : '')}
+                  aria-current={i === active ? 'true' : undefined}
+                  onClick={() => pickTheme(i)}
+                >
+                  <span className="parable-themes-name">{u.name}</span>
+                  <span className="parable-themes-n">{u.count}</span>
+                  {/* Always rendered, hidden unless this is the one, so
+                      the counts stay in a single column instead of
+                      shifting sideways on the marked row. */}
+                  <span className="parable-themes-tick" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none"
+                         stroke="currentColor" strokeWidth="2.4"
+                         strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="4 12.5 9.5 18 20 6" />
+                    </svg>
+                  </span>
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      ) : (
       <div className="parable-chips">
         {pill && (
           <span
@@ -1020,11 +1115,19 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
           </button>
         ))}
       </div>
+      )}
 
       {unit.sub.map(sg => (
         <div className="parable-group" key={sg.gospel}>
           {sg.gospel && unit.name !== sg.gospel
-              ? <h4 className="parable-group-heading">{sg.gospel}</h4>
+              ? <h4 className="parable-group-heading">
+                  {variant === 'index' ? (
+                    <>
+                      <span className="parable-group-name">{sg.gospel}</span>
+                      <span className="parable-group-rule" aria-hidden="true" />
+                    </>
+                  ) : sg.gospel}
+                </h4>
               : null}
           {sg.items.map(item => (
             item.slug ? (
@@ -1036,9 +1139,28 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
               >
                 {item.num ? <span className="parable-num">{item.num}</span> : null}
                 <span className="parable-name">{item.title}</span>
-                <span className="parable-ref">
-                  {sg.gospel ? item.ref.replace(sg.gospel + ' ', '') : item.ref}
-                </span>
+                {variant === 'index' ? (
+                  /* Reference and chevron travel together, so a title
+                     that wraps to two lines pushes the pair as one and
+                     the chevron never drifts away from the address it
+                     belongs to. */
+                  <span className="parable-row-end">
+                    <span className="parable-ref">
+                      {sg.gospel ? item.ref.replace(sg.gospel + ' ', '') : item.ref}
+                    </span>
+                    <span className="parable-row-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                           stroke="currentColor" strokeWidth="1.8"
+                           strokeLinecap="round" strokeLinejoin="round">
+                        <polyline points="9 18 15 12 9 6" />
+                      </svg>
+                    </span>
+                  </span>
+                ) : (
+                  <span className="parable-ref">
+                    {sg.gospel ? item.ref.replace(sg.gospel + ' ', '') : item.ref}
+                  </span>
+                )}
               </button>
             ) : (
               <button

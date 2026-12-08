@@ -658,3 +658,216 @@
     transition: none;
   }
 }
+
+/* ===================================================================
+   The parables index
+   -------------------------------------------------------------------
+   Everything below is scoped to .parable-index, which only the
+   parables topic carries. Teachings, miracles, the popes and the
+   dogmas render through the same component and must keep the chips
+   and the rows they already have, so no rule here may be written
+   against a bare .parable-* class.
+   =================================================================== */
+
+/* ---------- browse by theme ---------- */
+
+.parable-index .parable-themes {
+  margin: 0 0 18px;
+}
+
+/* Muted, not gold. The gold on this page belongs to the Scripture
+   references and the gospel rules; a gold label here competed with
+   them and pulled the eye to the furniture instead of the addresses. */
+.parable-index .parable-themes-label {
+  margin: 0 0 8px;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brown-light);
+}
+
+/* A field, not a pair of hairlines: the outline is what tells you the
+   whole width is one control you can press. Unfilled, so it still
+   reads as drawn on the page's own gradient rather than a grey slab
+   lifted off it. */
+.parable-index .parable-themes-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  background: none;
+  border: 1px solid var(--cream-border);
+  border-radius: 10px;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.parable-index .parable-themes-current {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--brown-dark);
+}
+
+.parable-index .parable-themes-caret {
+  flex: none;
+  display: flex;
+  color: var(--gold);
+  opacity: 0.8;
+  transition: transform 160ms ease;
+}
+
+.parable-index .parable-themes.is-open .parable-themes-caret {
+  transform: rotate(180deg);
+}
+
+/* A panel of its own. Sharing the page's background made the options
+   read as the first seven rows of the Scripture list underneath, which
+   is the one thing the menu must not look like. */
+.parable-index .parable-themes-list {
+  margin-top: 6px;
+  padding: 5px;
+  background-color: var(--glass-card);
+  border: 1px solid var(--cream-border);
+  border-radius: 10px;
+}
+
+.parable-index .parable-themes-item {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 11px;
+  background: none;
+  border: 0;
+  border-radius: 7px;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.parable-index .parable-themes-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--brown-dark);
+}
+
+/* The theme you are in: a fill, gold text and a tick. Three signals
+   because this row sits directly under a control already showing the
+   same words, and colour alone left the two looking duplicated. */
+.parable-index .parable-themes-item.is-active {
+  background-color: var(--glass-card-strong);
+}
+
+.parable-index .parable-themes-item.is-active .parable-themes-name,
+.parable-index .parable-themes-item.is-active .parable-themes-n {
+  color: var(--gold-light);
+  opacity: 1;
+}
+
+.parable-index .parable-themes-tick {
+  flex: none;
+  display: flex;
+  width: 13px;
+  color: var(--gold-light);
+  visibility: hidden;
+}
+
+.parable-index .parable-themes-item.is-active .parable-themes-tick {
+  visibility: visible;
+}
+
+.parable-index .parable-themes-n {
+  flex: none;
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--brown-light);
+}
+
+/* ---------- gospel headings ---------- */
+
+.parable-index .parable-group-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.parable-index .parable-group-name {
+  flex: none;
+}
+
+/* Flat gold, not the landing page's fade. A rule that dies away
+   halfway reads as decoration; in an index it is a ruled line on a
+   page of references and has to hold the same weight end to end. */
+.parable-index .parable-group-rule {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 1px;
+  background-color: var(--gold);
+  opacity: 0.55;
+}
+
+/* ---------- rows ---------- */
+
+/* Baseline, not centre. A title that wraps to two lines should leave
+   its reference beside the first line, where the eye reading down the
+   column of addresses expects it. */
+.parable-index .parable-row {
+  align-items: baseline;
+  gap: 16px;
+  min-height: 44px;
+}
+
+.parable-index .parable-name {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--brown-dark);
+}
+
+.parable-index .parable-row-end {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.parable-index .parable-row-chevron {
+  display: flex;
+  color: var(--gold);
+  opacity: 0.6;
+}
+
+.parable-index .parable-row:active .parable-name {
+  opacity: 0.7;
+}
+
+/* ---------- keyboard ---------- */
+
+.parable-index .parable-themes-toggle:focus-visible,
+.parable-index .parable-themes-item:focus-visible,
+.parable-index .parable-row:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .parable-index .parable-themes-caret {
+    transition: none;
+  }
+}
