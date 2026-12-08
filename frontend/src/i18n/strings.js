@@ -255,6 +255,15 @@ export const STRINGS = {
     'learn.topics': 'Jesus Christ',
     'learn.history': 'The Catholic Church',
     'learn.glossarySub': 'Catholic and biblical terms, A to Z',
+    // Short forms, for the four links beside the painting. The topics
+    // keep their full titles everywhere else; set in a column under a
+    // heading that already says Jesus Christ, "The parables of Jesus"
+    // four times over is the subject repeated rather than four ways in.
+    'learn.jesus.life': 'His life',
+    'learn.jesus.parables': 'Parables',
+    'learn.jesus.teachings': 'Teachings',
+    'learn.jesus.miracles': 'Miracles',
+    'learn.plateCaption': 'Heinrich Hofmann, 1889',
     'home.tile.learn': 'Learn',
     'home.tile.learn.sub': 'Catholic teaching and history',
     'profile.noTerms': 'No terms match "{query}".',
@@ -573,6 +582,11 @@ export const STRINGS = {
     'learn.topics': 'Jesucristo',
     'learn.history': 'La Iglesia católica',
     'learn.glossarySub': 'Términos católicos y bíblicos, de la A a la Z',
+    'learn.jesus.life': 'Su vida',
+    'learn.jesus.parables': 'Parábolas',
+    'learn.jesus.teachings': 'Enseñanzas',
+    'learn.jesus.miracles': 'Milagros',
+    'learn.plateCaption': 'Heinrich Hofmann, 1889',
     'home.tile.learn': 'Aprender',
     'home.tile.learn.sub': 'Doctrina e historia católica',
     'profile.noTerms': 'Ningún término coincide con «{query}».',

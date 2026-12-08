@@ -479,54 +479,158 @@ function Learn() {
   }
 
   // ---------- Index ----------
+  // Short labels for the four links beside the painting, by topic id.
+  // Everything else about those topics -- their titles, their content,
+  // where they go -- is untouched; this is only how they are named in a
+  // column under one heading that already says Jesus Christ.
+  const gospelLabel = {
+    'life-of-jesus': t('learn.jesus.life'),
+    parables: t('learn.jesus.parables'),
+    teachings: t('learn.jesus.teachings'),
+    miracles: t('learn.jesus.miracles'),
+  }
+  const gospels = ordered(topics, 'topics',
+    ['life-of-jesus', 'parables', 'teachings', 'miracles'])
+  const church = ordered(topics, 'history', ['doctrine', 'timeline', 'popes'])
+  const liturgical = topics.find(x => x.group === 'reference')
+
   return (
     <div className="page">
-      <div className="page-header">
+      <div className="page-header learn-header">
         <BackButton />
         <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
         <h1 className="struggle-category-title">{t('learn.title')}</h1>
+        <Ornament />
       </div>
       <div className="page-content">
-        <Section label={t('learn.topics')}>
-          {ordered(topics, 'topics', ['life-of-jesus', 'parables', 'teachings', 'miracles']).map(x => (
-            <Row
-              key={x.id}
-              name={x.title}
-              value={x.blurb}
-              onClick={() => setView('topic:' + x.id)}
-            />
-          ))}
-        </Section>
+        <div className="learn-measure">
 
-        <Section label={t('learn.history')}>
-          {ordered(topics, 'history', ['doctrine', 'timeline', 'popes']).map(x => (
-            <Row
-              key={x.id}
-              name={x.title}
-              value={x.blurb}
-              onClick={() => setView('topic:' + x.id)}
-            />
-          ))}
-        </Section>
+          {/* One plate, and the four ways into the gospels beside it. */}
+          <section className="learn-section">
+            <SectionHead>{t('learn.topics')}</SectionHead>
+            <div className="learn-plate-row">
+              <figure className="learn-plate">
+                <span className="learn-plate-frame">
+                  <img
+                    src="/learn/christ.jpg"
+                    alt=""
+                    width="520"
+                    height="650"
+                    decoding="async"
+                  />
+                </span>
+                <figcaption className="learn-plate-caption">
+                  {t('learn.plateCaption')}
+                </figcaption>
+              </figure>
+              <div className="learn-gospel-links">
+                {gospels.map(x => (
+                  <Entry
+                    key={x.id}
+                    name={gospelLabel[x.id] || x.title}
+                    onClick={() => setView('topic:' + x.id)}
+                  />
+                ))}
+              </div>
+            </div>
+          </section>
 
-        <Section label={t('learn.reference')}>
-          <Row
-            name={t('profile.glossary')}
-            value={t('learn.glossarySub')}
-            onClick={() => setView('glossary')}
-          />
-          {topics.filter(x => x.group === 'reference').map(x => (
-            <Row
-              key={x.id}
-              name={x.title}
-              value={x.blurb}
-              onClick={() => setView('topic:' + x.id)}
-            />
-          ))}
-        </Section>
+          {/* The Church, set as a contents list: hairlines, no box. */}
+          <section className="learn-section">
+            <SectionHead>{t('learn.history')}</SectionHead>
+            <div className="learn-list">
+              {church.map(x => (
+                <Entry
+                  key={x.id}
+                  name={x.title}
+                  note={x.blurb}
+                  onClick={() => setView('topic:' + x.id)}
+                />
+              ))}
+            </div>
+          </section>
 
+          {/* The two things you look something up in, side by side. */}
+          <section className="learn-section">
+            <SectionHead>{t('learn.reference')}</SectionHead>
+            <div className="learn-pair">
+              <button
+                className="learn-pair-item"
+                onClick={() => setView('glossary')}
+              >
+                <span className="learn-pair-icon" aria-hidden="true">
+                  <GlossaryMark />
+                </span>
+                <span className="learn-pair-name">{t('profile.glossary')}</span>
+              </button>
+              {liturgical && (
+                <button
+                  className="learn-pair-item"
+                  onClick={() => setView('topic:' + liturgical.id)}
+                >
+                  <span className="learn-pair-icon" aria-hidden="true">
+                    <YearMark />
+                  </span>
+                  <span className="learn-pair-name">{liturgical.title}</span>
+                </button>
+              )}
+            </div>
+          </section>
+
+        </div>
       </div>
     </div>
+  )
+}
+
+/* The same heading on all three sections: the name, then a thin gold
+   rule running out beside it. Gold, where the rules between the links
+   are the neutral border colour, so the eye can tell a new section
+   from the next line of one. */
+function SectionHead({ children }) {
+  return (
+    <h2 className="learn-section-head">
+      <span className="learn-section-title">{children}</span>
+      <span className="learn-section-rule" aria-hidden="true" />
+    </h2>
+  )
+}
+
+/* Two rules tapering to a small cross. The one ornament on the page. */
+function Ornament() {
+  return (
+    <div className="learn-rule" aria-hidden="true">
+      <span className="learn-rule-line" />
+      <svg className="learn-rule-cross" viewBox="0 0 11 15" fill="currentColor">
+        {/* A Latin cross with the arms stepped out a little at the ends,
+            which is how one is cut on a printed title page. */}
+        <path d="M4.6 0h1.8v4.1h3.4v.9l-.9.5.9.5v.9H6.4V15H4.6V6.9H1.2V6l.9-.5-.9-.5v-.9h3.4V0Z" />
+      </svg>
+      <span className="learn-rule-line" />
+    </div>
+  )
+}
+
+function GlossaryMark() {
+  // An open book, for the thing you look a word up in.
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 6.5C10.5 5 8.5 4.5 3 4.5v13c5.5 0 7.5.5 9 2 1.5-1.5 3.5-2 9-2v-13c-5.5 0-7.5.5-9 2Z" />
+      <path d="M12 6.5v13" />
+    </svg>
+  )
+}
+
+function YearMark() {
+  // The year as a ring, with the point of the year marked on it.
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3" />
+      <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+    </svg>
   )
 }
 
@@ -559,6 +663,25 @@ function Row({ name, value, onClick }) {
         {value && <span className="home-row-value">{value}</span>}
       </span>
       <span className="home-row-chevron" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </span>
+    </button>
+  )
+}
+
+/* One destination: a line of type over a hairline, with the chevron
+   the rest of the app uses. No fill, no box. */
+function Entry({ name, note, onClick }) {
+  return (
+    <button className="learn-entry" onClick={onClick}>
+      <span className="learn-entry-text">
+        <span className="learn-entry-name">{name}</span>
+        {note && <span className="learn-entry-note">{note}</span>}
+      </span>
+      <span className="learn-entry-chevron" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
              strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <polyline points="9 18 15 12 9 6" />

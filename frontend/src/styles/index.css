@@ -13,3 +13,9 @@
 
 /* Theme override — must stay last */
 @import './theme-red.css';
+
+/* Learn's landing page. After the theme override on purpose: it owns
+   its own class names and declares no colour of its own, only the
+   tokens the themes set, so nothing here needs overriding and nothing
+   in the override needs to reach it. */
+@import './learn.css';

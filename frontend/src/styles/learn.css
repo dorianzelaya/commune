@@ -1,0 +1,396 @@
+/* ============================================================
+   The Learn landing page.
+
+   Set as the front matter of a devotional book rather than as a
+   feed. An old Catholic book opens with one engraved plate facing
+   the title page, a ruled device under the title, and a contents
+   list of entries separated by hairlines. That is the whole idea
+   here: one plate, one ornament, and otherwise type and 1px lines.
+
+   No colour is declared in this file. Every value is a token the
+   seven liturgical themes already redefine in base.css, so the page
+   follows the season without a per-theme rule anywhere.
+
+   The shared .home-section / .home-panel / .home-row classes are
+   deliberately NOT used: Home still wants its rounded panels, and
+   this page is the one that steps away from them.
+   ============================================================ */
+
+/* ---------- header ---------- */
+
+/* Tighter than the shared .page-header. The eyebrow and title are
+   two short lines and the old padding left them floating. */
+.learn-header {
+  padding-top: 12px;
+  padding-bottom: 10px;
+}
+
+.learn-header .readings-eyebrow {
+  margin-bottom: 2px;
+}
+
+/* The device under the title: two rules tapering to a small cross.
+   Centred, and the only symmetrical thing on the page -- a centred
+   device beneath the title is the convention this page borrows, so
+   the symmetry is the point rather than an inconsistency. */
+.learn-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 12px 0 2px;
+  color: var(--gold);
+}
+
+.learn-rule-line {
+  flex: 1;
+  max-width: 108px;
+  height: 1px;
+  background: linear-gradient(to var(--learn-rule-dir, right),
+                              transparent, currentColor);
+  opacity: 0.5;
+}
+
+.learn-rule-line:first-child {
+  --learn-rule-dir: right;
+}
+
+.learn-rule-line:last-child {
+  --learn-rule-dir: left;
+}
+
+.learn-rule-cross {
+  flex-shrink: 0;
+  width: 11px;
+  height: 15px;
+  opacity: 0.85;
+}
+
+/* ---------- sections ---------- */
+
+.learn-section {
+  margin-bottom: 30px;
+}
+
+.learn-section:last-child {
+  margin-bottom: 4px;
+}
+
+/* The name, then a rule running out beside it to the margin. The same
+   shape on all three sections, so they read as the same level. */
+.learn-section-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 12px;
+}
+
+/* Sentence case and serif, not a tracked-out label. The page already
+   carries one uppercase eyebrow and a second level of them turns the
+   hierarchy into shouting. */
+.learn-section-title {
+  flex-shrink: 0;
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--brown-dark);
+}
+
+/* Gold, and fading out the way the device under the page title does,
+   so the two read as the same family of marks.
+
+   The rules between the links are --cream-border, a neutral hairline.
+   Keeping these two apart is the whole job of this rule: one says a
+   new section begins, the other says here is the next line of this
+   one, and a reader should not have to work out which. */
+.learn-section-rule {
+  flex: 1;
+  min-width: 0;
+  height: 1px;
+  background: linear-gradient(to right, var(--gold), transparent);
+  opacity: 0.45;
+}
+
+/* ---------- the plate, and the four ways into the gospels ---------- */
+
+/* stretch, so the plate is exactly as tall as the four links beside
+   it however long the labels run in a given language. */
+.learn-plate-row {
+  display: grid;
+  grid-template-columns: minmax(0, 122px) minmax(0, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+/* The figure is the picture and its credit. The arch and the clipping
+   belong to the frame inside it, or the caption would be cut off by
+   the same overflow that shapes the arch. */
+.learn-plate {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+/* One painting, arched at the top the way an altarpiece panel is.
+   A plain rectangle would be the image tile this page is moving
+   away from, and a rounded rectangle would be the card. The radius
+   is deliberately under half the width: at exactly half the arch
+   closes into a dome and the plate reads as a headstone. */
+.learn-plate-frame {
+  position: relative;
+  flex: 1;
+  min-height: 190px;
+  border-radius: 46px 46px 2px 2px;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.22);
+}
+
+.learn-plate-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  /* The painting is lit from the face outward, so left alone it is
+     the brightest thing on the page and pulls ahead of the gold.
+     A touch down sets it back into the page. */
+  filter: saturate(0.92) brightness(0.95);
+}
+
+/* The ruled edge, and a vignette that settles the picture onto the
+   page instead of leaving it as a lit rectangle on a dark ground.
+   Both on one pseudo-element, over the picture, at the arch radius. */
+.learn-plate-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--gold);
+  border-radius: inherit;
+  box-shadow: inset 0 0 22px 6px rgba(0, 0, 0, 0.42);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+/* The painter's name under the plate, the way a book credits one. The
+   painting is public domain and the credit is not required; it is here
+   because a teaching page that shows a work should say whose it is. */
+.learn-plate-caption {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-ui);
+  font-size: 9.5px;
+  line-height: 1.35;
+  letter-spacing: 0.015em;
+  color: var(--brown-light);
+  opacity: 0.72;
+}
+
+/* The heading moved out above the plate, so these four are all that
+   sits beside it. Centred against the painting rather than hanging
+   from its top edge. */
+.learn-gospel-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ---------- an entry ---------- */
+
+/* Every destination on the page is one of these. A row of type with
+   a hairline above it, no fill and no border box. */
+.learn-entry {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 11px 0;
+  background: none;
+  border: none;
+  border-top: 1px solid var(--cream-border);
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+
+.learn-entry:first-child {
+  border-top: none;
+}
+
+.learn-entry:active .learn-entry-name {
+  color: var(--gold);
+}
+
+.learn-entry-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.learn-entry-name {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--brown-dark);
+}
+
+.learn-entry-note {
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--brown-mid);
+  /* Descriptions read as prose, so they stop short of the full
+     measure rather than running to the chevron. */
+  max-width: 34em;
+}
+
+.learn-entry-chevron {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  align-self: center;
+  color: var(--gold);
+  opacity: 0.7;
+}
+
+.learn-entry-chevron svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* The gospel links sit beside the plate, so they are set a step
+   smaller and tighter than the entries that run the full width. */
+.learn-gospel-links .learn-entry {
+  padding: 9px 0;
+}
+
+.learn-gospel-links .learn-entry-name {
+  font-size: 16px;
+}
+
+/* ---------- the church, as a contents list ---------- */
+
+.learn-list {
+  display: flex;
+  flex-direction: column;
+  /* Closes the list the way the section opened, so the three
+     entries read as one block without a box around them. */
+  border-bottom: 1px solid var(--cream-border);
+}
+
+/* ---------- reference, paired ---------- */
+
+/* No top border: the section rule above is what opens this block, and
+   a neutral hairline 12px under a gold one reads as a mistake. */
+.learn-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-bottom: 1px solid var(--cream-border);
+}
+
+.learn-pair-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 14px 13px 0;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  min-width: 0;
+}
+
+/* A single rule between the two, not a box around each. */
+.learn-pair-item + .learn-pair-item {
+  border-left: 1px solid var(--cream-border);
+  padding-left: 14px;
+}
+
+.learn-pair-item:active .learn-pair-name {
+  color: var(--gold);
+}
+
+.learn-pair-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  color: var(--gold);
+  opacity: 0.85;
+}
+
+.learn-pair-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.learn-pair-name {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--brown-dark);
+  min-width: 0;
+}
+
+/* ---------- keyboard ---------- */
+
+/* The entries have no fill, so the ring is the only thing that can
+   show focus. Offset so it reads as a ruled box around the line
+   rather than as a border the design did not ask for. */
+.learn-entry:focus-visible,
+.learn-pair-item:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* ---------- wider screens ---------- */
+
+/* A phone is the common case and the grid above is built for it.
+   Past a tablet the plate can take its proper size and the measure
+   has to be held, or the entries stretch into unreadable lines. */
+@media (min-width: 560px) {
+  .learn-plate-row {
+    grid-template-columns: minmax(0, 172px) minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .learn-plate-frame {
+    border-radius: 66px 66px 2px 2px;
+  }
+
+  .learn-section-title {
+    font-size: 21px;
+  }
+
+  .learn-entry-name {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 760px) {
+  .learn-measure {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+}
+
+/* ---------- reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .learn-entry,
+  .learn-pair-item {
+    transition: none;
+  }
+}
