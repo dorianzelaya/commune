@@ -500,7 +500,6 @@ function Learn() {
         <BackButton />
         <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
         <h1 className="struggle-category-title">{t('learn.title')}</h1>
-        <Ornament />
       </div>
       <div className="page-content">
         <div className="learn-measure">
@@ -593,21 +592,6 @@ function SectionHead({ children }) {
       <span className="learn-section-title">{children}</span>
       <span className="learn-section-rule" aria-hidden="true" />
     </h2>
-  )
-}
-
-/* Two rules tapering to a small cross. The one ornament on the page. */
-function Ornament() {
-  return (
-    <div className="learn-rule" aria-hidden="true">
-      <span className="learn-rule-line" />
-      <svg className="learn-rule-cross" viewBox="0 0 11 15" fill="currentColor">
-        {/* A Latin cross with the arms stepped out a little at the ends,
-            which is how one is cut on a printed title page. */}
-        <path d="M4.6 0h1.8v4.1h3.4v.9l-.9.5.9.5v.9H6.4V15H4.6V6.9H1.2V6l.9-.5-.9-.5v-.9h3.4V0Z" />
-      </svg>
-      <span className="learn-rule-line" />
-    </div>
   )
 }
 

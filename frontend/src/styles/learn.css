@@ -19,51 +19,17 @@
 /* ---------- header ---------- */
 
 /* Tighter than the shared .page-header. The eyebrow and title are
-   two short lines and the old padding left them floating. */
+   two short lines and the old padding left them floating. The bottom
+   was 10px when a device sat under the title and carried its own
+   margin; with the title now the last thing in the header it needs
+   that space back, short of the 16px the shared header uses. */
 .learn-header {
   padding-top: 12px;
-  padding-bottom: 10px;
+  padding-bottom: 14px;
 }
 
 .learn-header .readings-eyebrow {
   margin-bottom: 2px;
-}
-
-/* The device under the title: two rules tapering to a small cross.
-   Centred, and the only symmetrical thing on the page -- a centred
-   device beneath the title is the convention this page borrows, so
-   the symmetry is the point rather than an inconsistency. */
-.learn-rule {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin: 12px 0 2px;
-  color: var(--gold);
-}
-
-.learn-rule-line {
-  flex: 1;
-  max-width: 108px;
-  height: 1px;
-  background: linear-gradient(to var(--learn-rule-dir, right),
-                              transparent, currentColor);
-  opacity: 0.5;
-}
-
-.learn-rule-line:first-child {
-  --learn-rule-dir: right;
-}
-
-.learn-rule-line:last-child {
-  --learn-rule-dir: left;
-}
-
-.learn-rule-cross {
-  flex-shrink: 0;
-  width: 11px;
-  height: 15px;
-  opacity: 0.85;
 }
 
 /* ---------- sections ---------- */
