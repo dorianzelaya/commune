@@ -360,3 +360,301 @@
     transition: none;
   }
 }
+
+/* ============================================================
+   The life of Jesus, as a chaptered timeline.
+
+   Everything here is scoped to .timeline-life or .timeline-header,
+   which only the life-of-jesus topic carries. The Church timeline and
+   the papacy use the same .timeline-* classes from home.css and are
+   deliberately left exactly as they are.
+
+   No colour of its own: the same tokens the seven themes redefine.
+   ============================================================ */
+
+/* ---------- header ---------- */
+
+/* Forty events of scrolling, so the header gives back what it can.
+   Scoped to this page by the class the topic adds. */
+.timeline-header {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.timeline-header .readings-eyebrow {
+  margin-bottom: 1px;
+}
+
+.timeline-header .struggle-category-title {
+  font-size: 20px;
+}
+
+/* ---------- contents ---------- */
+
+/* Sticky inside the scroller rather than part of the header, which is
+   how chapter navigation stays in reach without the header growing.
+   The negative margins let it span the full width while the timeline
+   keeps the left padding its rail needs. */
+.timeline-contents {
+  position: sticky;
+  /* Negative, because a sticky box inside a scroller is constrained to
+     that scroller's CONTENT box, and this one's top padding is the
+     header clearance plus 20px of breathing room. At top: 0 the bar
+     parked 20px below the header and a live strip of scrolling text
+     ran through the slot between two sheets of glass. Backing the pin
+     line up by that 20px lands it exactly on --header-h. Sticky never
+     lifts a box above its own flow position, so at rest the bar still
+     sits in the page with its breathing room above it, and it only
+     closes up against the header once it has been scrolled to. */
+  top: -20px;
+  z-index: 3;
+  margin: -4px -20px 14px;
+  padding: 0 20px;
+  /* Glass, the way the floating navigation is: enough of the page's
+     own deep tone to hide an event passing underneath, thin enough
+     that the gradient still shows through. At full opacity it read as
+     a black band laid across the brightest part of the page. */
+  background-color: rgba(var(--page-overlay-rgb), 0.52);
+  backdrop-filter: blur(16px) saturate(1.1);
+  -webkit-backdrop-filter: blur(16px) saturate(1.1);
+  border-bottom: 1px solid var(--cream-border);
+}
+
+.timeline-contents-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  color: var(--gold);
+  font: inherit;
+}
+
+.timeline-contents-label {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.timeline-contents-caret {
+  transition: transform 160ms ease;
+}
+
+.timeline-contents.is-open .timeline-contents-caret {
+  transform: rotate(180deg);
+}
+
+.timeline-contents-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 10px;
+}
+
+.timeline-contents-item {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 7px 0;
+  background: none;
+  border: none;
+  border-top: 1px solid var(--cream-border);
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+
+.timeline-contents-item:active .timeline-contents-name {
+  color: var(--gold);
+}
+
+.timeline-contents-num {
+  flex-shrink: 0;
+  width: 2.1em;
+  font-family: var(--font-serif);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+  opacity: 0.85;
+}
+
+.timeline-contents-name {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--brown-dark);
+}
+
+/* ---------- chapter headings ---------- */
+
+/* The numeral, the name, then the rule running out beside it: the same
+   mark the Learn landing page uses for a section, so a chapter here
+   reads at the same level as a section there. */
+.timeline-life .timeline-chapter {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 16px;
+  padding-top: 4px;
+}
+
+.timeline-life .timeline-chapter:not(:first-child) {
+  margin-top: 26px;
+}
+
+.timeline-life .timeline-chapter-num {
+  flex-shrink: 0;
+  font-family: var(--font-serif);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  opacity: 0.9;
+}
+
+.timeline-life .timeline-chapter-name {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--brown-dark);
+}
+
+/* Gold, where the rail and the markers are also gold but the hairline
+   under the contents bar is not: a chapter opening is a louder mark
+   than a divider. Shrinks away rather than wrapping when a translated
+   heading takes the width. */
+.timeline-life .timeline-chapter-rule {
+  flex: 1 1 0;
+  min-width: 0;
+  align-self: center;
+  height: 1px;
+  background: linear-gradient(to right, var(--gold), transparent);
+  opacity: 0.45;
+}
+
+/* ---------- the rail and its markers ---------- */
+
+/* Thinner than the shared rail. */
+.timeline-life::before {
+  left: 5px;
+  top: 10px;
+  width: 1px;
+  opacity: 0.4;
+}
+
+/* A ring with a centre, not a bead. The page colour fills the gap
+   between them so the rail does not show through the middle. */
+.timeline-life .timeline-node {
+  left: -26px;
+  top: 7px;
+  width: 11px;
+  height: 11px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background-image: none;
+  background-color: var(--page-deep);
+  box-shadow: 0 0 0 3px var(--page-deep);
+}
+
+.timeline-life .timeline-node::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background-color: var(--gold);
+  transform: translate(-50%, -50%);
+}
+
+/* ---------- the event ---------- */
+
+.timeline-life .timeline-entry {
+  margin-bottom: 20px;
+}
+
+/* The title carries the entry now that the gold reference box above it
+   is gone, so it is the first and the largest thing in the block. */
+.timeline-life .timeline-title {
+  font-size: 19px;
+  margin-top: 0;
+}
+
+.timeline-life .timeline-body {
+  margin-top: 5px;
+}
+
+/* One tappable thing: the citation itself, in gold, between a book and
+   a chevron. It replaces a filled gold box that printed the reference
+   and a separate link underneath that said "Read the passage" -- two
+   controls for one passage, one of which was not a control at all. */
+.timeline-life .timeline-ref {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin: 2px 0 0;
+  padding: 4px 0;
+  background: none;
+  border: none;
+  color: var(--gold);
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.timeline-life .timeline-ref-label {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+  opacity: 0.95;
+}
+
+.timeline-life .timeline-ref-book,
+.timeline-life .timeline-ref-chevron {
+  flex-shrink: 0;
+  opacity: 0.75;
+}
+
+.timeline-life .timeline-ref:active {
+  opacity: 0.65;
+}
+
+.timeline-life .timeline-figure {
+  margin-top: 12px;
+}
+
+/* ---------- keyboard ---------- */
+
+.timeline-life .timeline-ref:focus-visible,
+.timeline-contents-toggle:focus-visible,
+.timeline-contents-item:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* ---------- reduced motion ---------- */
+
+/* The caret turn is the only animation here; the chapter scroll asks
+   matchMedia for itself, because scroll-behavior cannot be set per
+   call from a media query. */
+@media (prefers-reduced-motion: reduce) {
+  .timeline-contents-caret {
+    transition: none;
+  }
+}

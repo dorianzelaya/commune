@@ -13,6 +13,27 @@ export const LIFE_TOPIC = {
   kind: 'timeline',
   title: { en: 'The life of Jesus', es: 'La vida de Jesús' },
   blurb: { en: 'Major events in the life of Christ', es: 'Acontecimientos principales de la vida de Cristo' },
+  // Where the five chapters begin, by index into `events`. Chapters are
+  // headings laid over the order below, not a reordering of it: `at` is
+  // the first event of each, the events themselves are untouched, and
+  // the rail runs through unbroken.
+  chapters: [
+    { at: 0, numeral: 'I',
+      title: { en: 'The Incarnation and Childhood',
+               es: 'La Encarnación y la infancia' } },
+    { at: 7, numeral: 'II',
+      title: { en: 'The Beginning of His Ministry',
+               es: 'El comienzo de su ministerio' } },
+    { at: 13, numeral: 'III',
+      title: { en: 'The Public Ministry',
+               es: 'El ministerio público' } },
+    { at: 24, numeral: 'IV',
+      title: { en: 'Holy Week and the Passion',
+               es: 'La Semana Santa y la Pasión' } },
+    { at: 34, numeral: 'V',
+      title: { en: 'The Resurrection and Ascension',
+               es: 'La Resurrección y la Ascensión' } },
+  ],
   events: [
     {
       year: 1, label: { en: "Luke 1:26-38", es: "Lucas 1:26-38" },

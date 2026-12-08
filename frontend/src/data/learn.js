@@ -947,6 +947,13 @@ export function getTopics(lang) {
       heading: pick(s.heading),
       body: pick(s.body),
     })),
+    // Headings laid over the events, where a topic declares them. A
+    // topic without them renders exactly as it did.
+    chapters: (topic.chapters || []).map(c => ({
+      at: c.at,
+      numeral: c.numeral,
+      title: pick(c.title),
+    })),
     events: (topic.events || []).map(e => ({
       year: e.year,
       img: e.img || null,

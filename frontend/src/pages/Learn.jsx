@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useLayoutEffect } from 'react'
+import { Fragment, useState, useEffect, useRef, useLayoutEffect } from 'react'
 import { POPE_IMAGES } from '../data/popeImages'
 import { POPE_SUMMARIES_EXTRA } from '../data/popeSummariesExtra'
 import { POPE_PLACES_ES } from '../data/popePlacesEs'
@@ -363,9 +363,50 @@ function Learn() {
 
   // ---------- A topic ----------
   if (topic) {
+    // A timeline that declares chapters gets the chaptered treatment;
+    // one that does not renders exactly as it did before.
+    const chaptered = topic.kind === 'timeline' && (topic.chapters || []).length > 0
+    const chapterAt = {}
+    if (chaptered) for (const c of topic.chapters) chapterAt[c.at] = c
+
+    // Scroll the chapter under the sticky contents bar rather than under
+    // the top of the scroller, or the heading lands behind it. Measured
+    // from the bar itself, so changing its height cannot put this out.
+    const goToChapter = at => {
+      // After the next paint, because the list is still open in the DOM
+      // at the moment the chapter is tapped. Measuring then gave the
+      // open height and the scroll overshot by the length of the list.
+      requestAnimationFrame(() => {
+        const box = document.querySelector('.page-content')
+        const head = document.getElementById('chapter-' + at)
+        if (!box || !head) return
+        // Both sheets of chrome, not just one. The header is absolute
+        // and the bar sticks underneath it, so a heading has to clear
+        // the two of them or it lands behind the title. The header
+        // publishes its own measured height; the bar's is the toggle
+        // plus its hairline, measured rather than assumed because a
+        // translated label can wrap it onto a second line.
+        const page = document.querySelector('.page')
+        const headerH = parseFloat(
+          page ? getComputedStyle(page).getPropertyValue('--header-h') : ''
+        ) || 96
+        const tog = document.querySelector('.timeline-contents-toggle')
+        const clear = headerH
+          + (tog ? tog.getBoundingClientRect().height : 44) + 1 + 14
+        const top = head.getBoundingClientRect().top
+          - box.getBoundingClientRect().top + box.scrollTop - clear
+        // A jump, not a glide. The last chapter is twelve thousand
+        // pixels down; animating that takes seconds and throws the
+        // whole life of Christ past the reader on the way. Landing
+        // there is also what a table of contents is for, and it costs
+        // nothing under reduced motion because there is no motion.
+        box.scrollTo({ top: Math.max(0, top), behavior: 'auto' })
+      })
+    }
+
     return (
       <div className="page">
-        <div className="page-header">
+        <div className={'page-header' + (chaptered ? ' timeline-header' : '')}>
           <BackButton onClick={() => setView(null)} />
           <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
           <h1 className="struggle-category-title">{topic.title}</h1>
@@ -395,12 +436,46 @@ function Learn() {
                 : undefined}
             />
           ) : topic.kind === 'timeline' ? (
-            <div className="timeline">
+            <>
+              {/* Outside the timeline, so the rail begins at the first
+                  marker instead of running up behind this bar. */}
+              {chaptered && (
+                <Contents
+                  chapters={topic.chapters}
+                  label={t('learn.contents')}
+                  onPick={goToChapter}
+                />
+              )}
+            <div className={'timeline' + (chaptered ? ' timeline-life' : '')}>
               {topic.events.map((event, ei) => (
-                <div className="timeline-entry" data-entry={ei} key={event.label + event.title}>
+                <Fragment key={event.label + event.title}>
+                {/* A sibling of the entries rather than the first thing
+                    inside one, so the entry keeps its own spacing and
+                    the marker stays level with the title however many
+                    lines a translated chapter name runs to. */}
+                {chapterAt[ei] && (
+                  <h2
+                    className="timeline-chapter"
+                    id={'chapter-' + chapterAt[ei].at}
+                  >
+                    <span className="timeline-chapter-num">
+                      {chapterAt[ei].numeral}
+                    </span>
+                    <span className="timeline-chapter-name">
+                      {chapterAt[ei].title}
+                    </span>
+                    <span className="timeline-chapter-rule" aria-hidden="true" />
+                  </h2>
+                )}
+                <div className="timeline-entry" data-entry={ei}>
                   <span className="timeline-node" aria-hidden="true" />
-                  <span className="timeline-year">{event.label}</span>
-                  <h2 className="timeline-title">{event.title}</h2>
+                  {!chaptered && <span className="timeline-year">{event.label}</span>}
+                  {/* Under a chapter the event is a level down; without
+                      chapters it is the first heading after the page
+                      title, so the level moves with the structure. */}
+                  {chaptered
+                    ? <h3 className="timeline-title">{event.title}</h3>
+                    : <h2 className="timeline-title">{event.title}</h2>}
                   <p className="timeline-body">{event.body}</p>
                   {(() => {
                     const all = ((topics.find(x => x.id === 'popes') || {}).parables || [])
@@ -429,7 +504,7 @@ function Learn() {
                   {event.scripture ? (
                     <button
                       type="button"
-                      className="timeline-read"
+                      className={chaptered ? 'timeline-ref' : 'timeline-read'}
                       onClick={() => {
                         // The entry index rides along in the URL so the
                         // reader's back button returns to this entry and
@@ -450,10 +525,37 @@ function Learn() {
                         })
                       }}
                     >
-                      <span>{lang === 'es' ? 'Leer el pasaje' : 'Read the passage'}</span>
-                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                        <path d="M9 18l6-6-6-6" />
-                      </svg>
+                      {/* One tappable thing where there used to be two:
+                          the reference, which the filled box above used
+                          to print, and the action, which said the same
+                          in words. The citation is the label now. */}
+                      {chaptered ? (
+                        <>
+                          <svg className="timeline-ref-book" viewBox="0 0 24 24"
+                               width="15" height="15" fill="none"
+                               stroke="currentColor" strokeWidth="1.6"
+                               strokeLinecap="round" strokeLinejoin="round"
+                               aria-hidden="true">
+                            <path d="M12 6.5C10.5 5 8.5 4.5 3 4.5v13c5.5 0 7.5.5 9 2 1.5-1.5 3.5-2 9-2v-13c-5.5 0-7.5.5-9 2Z" />
+                            <path d="M12 6.5v13" />
+                          </svg>
+                          <span className="timeline-ref-label">{event.label}</span>
+                          <svg className="timeline-ref-chevron" viewBox="0 0 24 24"
+                               width="14" height="14" fill="none"
+                               stroke="currentColor" strokeWidth="2"
+                               strokeLinecap="round" strokeLinejoin="round"
+                               aria-hidden="true">
+                            <path d="M9 18l6-6-6-6" />
+                          </svg>
+                        </>
+                      ) : (
+                        <>
+                          <span>{lang === 'es' ? 'Leer el pasaje' : 'Read the passage'}</span>
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M9 18l6-6-6-6" />
+                          </svg>
+                        </>
+                      )}
                     </button>
                   ) : null}
                   {event.img ? (
@@ -463,8 +565,10 @@ function Learn() {
                     </figure>
                   ) : null}
                 </div>
+                </Fragment>
               ))}
             </div>
+            </>
           ) : (
             topic.sections.map(section => (
               <div className="learn-block" key={section.heading}>
@@ -578,6 +682,49 @@ function Learn() {
 
         </div>
       </div>
+    </div>
+  )
+}
+
+/* The five chapters, behind one line. Closed to begin with, because the
+   page is a story and a table of contents across the top of it would be
+   the first thing a reader meets instead of the Annunciation.
+   Sticky, so it stays in reach forty events down without the header
+   itself having to grow. */
+function Contents({ chapters, label, onPick }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <div className={'timeline-contents' + (open ? ' is-open' : '')}>
+      <button
+        type="button"
+        className="timeline-contents-toggle"
+        aria-expanded={open}
+        onClick={() => setOpen(v => !v)}
+      >
+        <span className="timeline-contents-label">{label}</span>
+        <svg className="timeline-contents-caret" viewBox="0 0 24 24"
+             width="15" height="15" fill="none" stroke="currentColor"
+             strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+             aria-hidden="true">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </button>
+      {open && (
+        <ul className="timeline-contents-list">
+          {chapters.map(c => (
+            <li key={c.at}>
+              <button
+                type="button"
+                className="timeline-contents-item"
+                onClick={() => { setOpen(false); onPick(c.at) }}
+              >
+                <span className="timeline-contents-num">{c.numeral}</span>
+                <span className="timeline-contents-name">{c.title}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }
