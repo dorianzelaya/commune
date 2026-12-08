@@ -19,6 +19,21 @@ function setSavedIds(ids) {
   localStorage.setItem('saved_prayers', JSON.stringify(ids.map(id => ({ id }))))
 }
 
+// Creeds and litanies are never centred, however short. A creed is a
+// recitation the eye follows line by line, and a litany is a column of
+// invocations and responses; centring either turns it into a poem.
+const NEVER_CENTRED = ['prayers.cat.creeds', 'prayers.cat.litany']
+
+// Short enough to sit in the middle of the page the way a card prayer
+// does. Past this a centred block becomes a ragged diamond and the eye
+// loses the start of each line.
+const CENTRE_UNDER = 220
+
+function isShortPrayer(text, categoryKey) {
+  if (NEVER_CENTRED.includes(categoryKey)) return false
+  return (text || '').trim().length <= CENTRE_UNDER
+}
+
 function Prayers() {
   const { t, lang } = useLang()
   const PRAYERS = getPrayers(lang)
@@ -100,23 +115,37 @@ function Prayers() {
             </button>
           </div>
         </div>
-        <div className="page-content">
+        <div className="page-content prayer-page">
           {selected.image && (
-            <div className="prayer-image-block">
-              <img src={selected.image} alt={selected.name} className="prayer-image" />
+            <figure className="prayer-plate">
+              {/* The frame wraps the painting rather than the column:
+                  these are every shape there is, and a full-width box
+                  left the upright ones stranded in empty space. */}
+              <span className="prayer-plate-frame">
+                <img src={selected.image} alt="" decoding="async" loading="lazy" />
+              </span>
               {selected.caption && (
-                <p className="prayer-image-caption">{selected.caption}</p>
+                <figcaption className="prayer-plate-caption">{selected.caption}</figcaption>
               )}
-            </div>
+            </figure>
           )}
-          <div className="prayer-detail-card">
-            <p className="prayer-detail-text">{selected.text}</p>
-          </div>
+          {/* On the page itself, not in a box on it. The words are what
+              the reader came for, and a card around them made them look
+              like a quotation of a prayer rather than the prayer. */}
+          <p
+            className={'prayer-text'
+              + (isShortPrayer(selected.text, categoryLabelKey(expanded)) ? ' is-centred' : '')}
+          >
+            {selected.text}
+          </p>
           {selected.history && (
-            <div className="prayer-history-card">
-              <p className="prayer-history-label">{t('prayers.about')}</p>
-              <p className="prayer-history-text">{selected.history}</p>
-            </div>
+            <section className="prayer-about">
+              <h2 className="learn-head">
+                <span className="learn-head-name">{t('prayers.about')}</span>
+                <span className="learn-head-rule" aria-hidden="true" />
+              </h2>
+              <p className="prayer-about-text">{selected.history}</p>
+            </section>
           )}
         </div>
       </div>
@@ -206,7 +235,7 @@ function Prayers() {
         <p className="readings-eyebrow">{t('prayers.traditional')}</p>
         <h1 className="struggle-category-title">{t('prayers.title')}</h1>
       </div>
-      <div className="page-content">
+      <div className="page-content prayers-page">
         {/* The day's prayers get a section of their own rather than a bare
             panel. Every other panel is introduced by a heading, so one
             without it broke the rhythm of the page. The heading names when

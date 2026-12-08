@@ -341,3 +341,210 @@
   width: 13px;
   height: 13px;
 }
+
+
+/* ============================================================
+   A prayer book
+   ------------------------------------------------------------
+   Two scopes, and nothing outside them. .prayers-page is the
+   directory and .prayer-page is one prayer. Both are needed
+   because the accordion underneath is shared: the dogmas index
+   renders through these same .prayers-* classes, so no rule
+   here may be written against a bare one or it would reach
+   into a page this is not about.
+   ============================================================ */
+
+/* The panel stops being a box and becomes a ruled column. Hairlines
+   above and below, nothing at the sides: the categories sit on the
+   page's own gradient the way entries sit on a page of a book. */
+.prayers-page .prayers-panel {
+  border: 0;
+  border-top: 1px solid var(--cream-border);
+  border-bottom: 1px solid var(--cream-border);
+  border-radius: 0;
+  overflow: visible;
+}
+
+.prayers-page .prayers-row {
+  align-items: flex-start;
+  padding: 14px 2px;
+  /* Unfilled. The fill was doing the work of separating one category
+     from the next, which the rules between them already do. */
+  background-color: transparent;
+}
+
+.prayers-page .prayers-row:active {
+  background-color: transparent;
+}
+
+.prayers-page .prayers-row:active .prayers-row-name {
+  opacity: 0.7;
+}
+
+/* Smaller than the page title above it, which is the only thing on
+   this screen that should carry that weight. */
+.prayers-page .prayers-row-name {
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+/* --brown-mid, not --brown-light: these lines say what is inside a
+   category and are the only guide to it before you open it, so they
+   are content rather than an aside. */
+.prayers-page .prayers-row-sub {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--brown-mid);
+}
+
+.prayers-page .prayers-row-toggle {
+  align-self: center;
+}
+
+.prayers-page .prayers-group.is-open .prayers-row-name {
+  color: var(--gold-light);
+}
+
+/* ---------- the prayers inside a category ---------- */
+
+/* One rule down the left for the whole opened block, instead of a
+   darker ground behind it: the prayers read as hanging off their
+   category without the page growing another panel. */
+.prayers-page .prayers-sublist {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  background: none;
+  border-top: 0;
+  border-left: 1px solid var(--gold);
+}
+
+.prayers-page .prayers-subrow {
+  gap: 12px;
+  min-height: 46px;
+  padding: 11px 2px;
+  font-family: var(--font-ui);
+}
+
+.prayers-page .prayers-subrow:last-child {
+  border-bottom: 0;
+}
+
+.prayers-page .prayers-subrow-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--brown-dark);
+}
+
+.prayers-page .prayers-subrow-chevron {
+  flex: none;
+  display: flex;
+  width: 15px;
+  color: var(--gold);
+  opacity: 0.6;
+}
+
+.prayers-page .prayers-subrow-chevron svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* Saved prayers keep their mark, and it stays gold so the difference
+   from an unsaved row is visible at a glance down the column. */
+.prayers-page .prayers-subrow-star {
+  flex: none;
+  color: var(--gold);
+  font-size: 12px;
+}
+
+.prayers-page .prayers-row:focus-visible,
+.prayers-page .prayers-subrow:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+
+/* ============================================================
+   One prayer
+   ============================================================ */
+
+/* Fitted to the painting, centred, and never cropped: width and
+   height both give way to the picture's own proportions. */
+.prayer-page .prayer-plate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 0 22px;
+}
+
+.prayer-page .prayer-plate-frame {
+  display: block;
+  max-width: 100%;
+  padding: 5px;
+  background-color: rgba(var(--page-overlay-rgb), 0.35);
+  border: 1px solid var(--cream-border);
+  border-radius: 3px;
+}
+
+.prayer-page .prayer-plate-frame img {
+  display: block;
+  max-width: 100%;
+  max-height: 34vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 1px;
+}
+
+.prayer-page .prayer-plate-caption {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--brown-light);
+}
+
+/* The prayer itself: no card, no gold edge, no fill. Set larger and
+   looser than anything else on the page, because this is the one
+   thing on it meant to be said aloud.
+
+   pre-wrap so that a prayer which does carry its own line breaks
+   keeps them; none in the book does today, and the day one is added
+   it will set itself correctly without anyone remembering why. */
+.prayer-page .prayer-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.95;
+  white-space: pre-wrap;
+  color: var(--brown-dark);
+}
+
+/* Short prayers only, and never a creed or a litany. */
+.prayer-page .prayer-text.is-centred {
+  max-width: 30ch;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* ---------- about this prayer ---------- */
+
+.prayer-page .prayer-about {
+  margin-top: 30px;
+}
+
+/* Smaller, sans, and dimmer than the prayer: this is the note at the
+   foot of the page, and it should never be mistaken for the words. */
+.prayer-page .prayer-about-text {
+  margin: 10px 0 0;
+  font-family: var(--font-ui);
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--brown-mid);
+}
