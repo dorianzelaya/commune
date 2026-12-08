@@ -57,10 +57,15 @@ function Learn() {
   const [view, setView] = useState(initialView)
   // Coming back from a pope should land where you left, not at the top.
   const listState = useRef({ active: 0 })
-  // The theme each Scripture index was reading, carried in the url as
-  // ?c= so it survives the trip out to the Bible and back. Keyed by
-  // topic, because the three indexes are three separate places and
-  // returning from a miracle should not land you in a parable.
+  // One pending return, put here by the url the Bible sent us back
+  // with. Not a memory of where you have been: nothing writes to it as
+  // you browse, so the only theme it can ever hold is the one you were
+  // reading when you opened a passage, and it is dropped the moment you
+  // step back out to Learn. Entering a section any other way finds it
+  // empty and starts at the first theme.
+  //
+  // Keyed by topic, because the three indexes are three separate places
+  // and returning from a miracle should not land you in a parable.
   //
   // A ref of its own rather than a field on listState, which belongs to
   // the popes: those restore on different rules and sharing the slot
@@ -107,6 +112,20 @@ function Learn() {
       if (e.img) { const i = new Image(); i.src = e.img }
     }))
   }, [lang])
+  // Stepping back out to the Learn index spends whatever the Bible left
+  // behind, the theme and the offset together: they are one return trip
+  // and they expire at the same moment. Without this, opening a passage
+  // and then going out to Learn would still reopen the section on that
+  // theme, at that offset, which is the stale state the reader has just
+  // walked away from. Leaving Learn by any other route unmounts it and
+  // takes both refs with it.
+  //
+  // Only the Scripture indexes. The timeline and the popes keep their
+  // own places by their own rules, and neither is being changed here.
+  function dropPendingReturn() {
+    themeMem.current = {}
+    for (const id of SCRIPTURE_INDEXES) delete scrollMem.current['topic:' + id]
+  }
   function goFrom(current, next) {
     const el = document.querySelector('.page-content')
     scrollMem.current[current] = [el ? el.scrollTop : 0, window.scrollY || 0]
@@ -436,7 +455,7 @@ function Learn() {
     return (
       <div className="page">
         <div className={'page-header' + (chaptered ? ' timeline-header' : '')}>
-          <BackButton onClick={() => setView(null)} />
+          <BackButton onClick={() => { dropPendingReturn(); setView(null) }} />
           <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
           <h1 className="struggle-category-title">{topic.title}</h1>
         </div>
@@ -468,10 +487,15 @@ function Learn() {
                 : SCRIPTURE_INDEXES.includes(topic.id)
                 ? (themeMem.current[topic.id] || 0)
                 : 0}
+              // The indexes record nothing as you browse. Choosing a
+              // theme used to write it to themeMem, which made the
+              // choice outlive the visit: step out to Learn, come back,
+              // and the section opened on wherever you had been rather
+              // than at its first theme. The only thing that should
+              // bring you back to a theme is the trip to the Bible, and
+              // that carries the theme itself, in ?c=.
               onActiveChange={topic.id === 'popes'
                 ? (i => { listState.current.active = i; scrollMem.current['topic:popes'] = null })
-                : SCRIPTURE_INDEXES.includes(topic.id)
-                ? (i => { themeMem.current[topic.id] = i })
                 : undefined}
             />
           ) : topic.kind === 'timeline' ? (
