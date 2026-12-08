@@ -941,3 +941,354 @@
 .parable-index .parable-themes-item.is-active {
   background-color: rgba(255, 255, 255, 0.11);
 }
+
+/* ===================================================================
+   The dogmas
+   -------------------------------------------------------------------
+   Two scopes, and nothing outside them. .doctrine-index is the list of
+   categories; .doctrine-page is one dogma. Both are needed because the
+   markup underneath is borrowed: the accordion is the Prayers page's
+   .prayers-* rows and the search field is the one the popes use, so no
+   rule here may be written against a bare .prayers-* or .parable-search
+   class or it would reach into pages this is not about.
+
+   A reference book, not a catalogue: the page's own gradient showing
+   through, ruled lines rather than boxes, and the type doing the work.
+   =================================================================== */
+
+/* ---------- the search field ---------- */
+
+.doctrine-index .doctrine-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.doctrine-index .doctrine-search-glass {
+  position: absolute;
+  left: 14px;
+  display: flex;
+  color: var(--brown-light);
+  pointer-events: none;
+}
+
+.doctrine-index .doctrine-search-input {
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 11px 14px 11px 41px;
+  background: none;
+  border: 1px solid var(--cream-border);
+  border-radius: 10px;
+  color: var(--brown-dark);
+  font-family: var(--font-ui);
+  font-size: 15px;
+}
+
+.doctrine-index .doctrine-search-input::placeholder {
+  color: var(--brown-light);
+  opacity: 1;
+}
+
+.doctrine-index .doctrine-search-input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ---------- categories ---------- */
+
+/* No panel. The categories sit on the page's own gradient, parted by
+   rules, the way entries are parted on a page of a reference book. */
+.doctrine-index .prayers-panel {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  overflow: visible;
+  box-shadow: none;
+}
+
+.doctrine-index .prayers-group {
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--cream-border);
+}
+
+.doctrine-index .prayers-group:last-child {
+  border-bottom: 1px solid var(--cream-border);
+}
+
+.doctrine-index .prayers-row {
+  align-items: flex-start;
+  gap: 14px;
+  min-height: 56px;
+  padding: 14px 0;
+  background: none;
+  border: 0;
+}
+
+/* Lighter than the page title above it, which is the only thing on
+   this screen that should be shouting. */
+.doctrine-index .prayers-row-name {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--brown-dark);
+}
+
+.doctrine-index .prayers-group.is-open .prayers-row-name {
+  color: var(--gold-light);
+}
+
+.doctrine-index .prayers-row-sub {
+  margin-top: 3px;
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--brown-light);
+}
+
+/* Colour and placement only. The turn itself is already on the svg
+   inside, down when shut and up when open; rotating the span as well
+   stacked the two and left every chevron pointing backwards. */
+.doctrine-index .prayers-row-toggle {
+  align-self: center;
+  flex: none;
+  color: var(--gold);
+}
+
+/* ---------- the dogmas inside a category ---------- */
+
+/* One rule down the left for the whole opened block, so the entries
+   read as hanging off the category rather than as seven loose rows. */
+.doctrine-index .prayers-sublist {
+  margin: 0 0 14px;
+  padding: 0 0 0 20px;
+  background: none;
+  border: 0;
+  border-left: 1px solid var(--gold);
+  box-shadow: none;
+}
+
+.doctrine-index .prayers-subrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.doctrine-index .prayers-subrow + .prayers-subrow {
+  border-top: 1px solid var(--cream-border);
+}
+
+.doctrine-index .prayers-subrow-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--brown-dark);
+}
+
+.doctrine-index .prayers-subrow-chevron {
+  flex: none;
+  display: flex;
+  width: 15px;
+  color: var(--gold);
+  opacity: 0.65;
+}
+
+.doctrine-index .prayers-row:focus-visible,
+.doctrine-index .prayers-subrow:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+
+
+/* ===================================================================
+   One dogma
+   =================================================================== */
+
+.doctrine-page .doctrine-label {
+  margin: 0 0 8px;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* The one paragraph the page exists for, set to be read. */
+.doctrine-page .doctrine-statement {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--brown-dark);
+}
+
+/* ---------- the painting ---------- */
+
+/* The frame is drawn on the picture, not on the column: the span
+   shrink-wraps the image, so a tall narrow panel gets a tall narrow
+   frame instead of sitting inside a wide empty box. */
+.doctrine-page .doctrine-plate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 22px 0 0;
+}
+
+.doctrine-page .doctrine-plate-frame {
+  display: block;
+  max-width: 100%;
+  padding: 5px;
+  background-color: rgba(var(--page-overlay-rgb), 0.35);
+  border: 1px solid var(--cream-border);
+  border-radius: 3px;
+}
+
+/* Height capped rather than width, so portraits stay a readable size
+   without running off the screen; the width follows from the picture's
+   own proportions, so nothing is cropped or stretched. */
+.doctrine-page .doctrine-plate-frame img {
+  display: block;
+  max-width: 100%;
+  max-height: 46vh;
+  width: auto;
+  height: auto;
+  border-radius: 1px;
+}
+
+.doctrine-page .doctrine-plate-caption {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--brown-light);
+}
+
+/* ---------- sections ---------- */
+
+.doctrine-page .doctrine-section {
+  margin-top: 26px;
+}
+
+.doctrine-page .doctrine-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 4px;
+}
+
+.doctrine-page .doctrine-head-name {
+  flex: none;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.doctrine-page .doctrine-head-rule {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 1px;
+  background-color: var(--gold);
+  opacity: 0.5;
+}
+
+/* ---------- the historical facts ---------- */
+
+/* Rows on the page, not a card. Label left, value right, parted by the
+   same hairline the index uses. */
+.doctrine-page .doctrine-facts {
+  margin: 0;
+}
+
+.doctrine-page .doctrine-fact {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--cream-border);
+}
+
+.doctrine-page .doctrine-fact dt {
+  flex: none;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--brown-light);
+}
+
+/* Right aligned, and allowed to wrap: a council's name in Spanish can
+   be long enough to need two lines. */
+.doctrine-page .doctrine-fact dd {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: right;
+  color: var(--brown-dark);
+}
+
+/* ---------- the passage ---------- */
+
+.doctrine-page .doctrine-ref {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--cream-border);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.doctrine-page .doctrine-ref-book {
+  flex: none;
+  display: flex;
+  color: var(--gold);
+}
+
+.doctrine-page .doctrine-ref-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--font-ui);
+  font-size: 15.5px;
+  color: var(--brown-dark);
+}
+
+.doctrine-page .doctrine-ref-chevron {
+  flex: none;
+  display: flex;
+  color: var(--gold);
+  opacity: 0.65;
+}
+
+.doctrine-page .doctrine-ref:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 3px;
+}

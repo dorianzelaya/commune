@@ -82,10 +82,12 @@ function Learn() {
   // Coming back from the reader carries ?at=<entry>, which seeds the
   // same anchor the in-page navigation uses.
   const scrollMem = useRef((() => {
-    const q = new URLSearchParams(location.search)
-    const t = q.get('topic')
-    const y = q.get('y')
-    return t && y ? { ['topic:' + t]: [Number(y), 0] } : {}
+    const y = new URLSearchParams(location.search).get('y')
+    // Under the view the url actually opens, which is the dogma itself
+    // when ?doc= is present and the index otherwise. Filing a dogma's
+    // offset under the index would have scrolled the list of
+    // categories to wherever that one dogma had been read to.
+    return initialView && y ? { [initialView]: [Number(y), 0] } : {}
   })())
 
   // Returning from the reader restores the exact offset the page was at,
@@ -125,6 +127,18 @@ function Learn() {
   function dropPendingReturn() {
     themeMem.current = {}
     for (const id of SCRIPTURE_INDEXES) delete scrollMem.current['topic:' + id]
+    // Dogmas keeps more of a visit than the indexes do: which category
+    // is open, what was typed in the search, how far down the list and
+    // how far into the dogma you had read. All of it belongs to the
+    // visit, so all of it goes at the same moment.
+    listState.current.open = null
+    listState.current.openTopic = null
+    listState.current.query = ''
+    listState.current.queryTopic = null
+    delete scrollMem.current['topic:doctrine']
+    for (const k of Object.keys(scrollMem.current)) {
+      if (k.startsWith('doc:')) delete scrollMem.current[k]
+    }
   }
   function goFrom(current, next) {
     const el = document.querySelector('.page-content')
@@ -212,7 +226,10 @@ function Learn() {
             land: true,
             testament: testamentFor(d.scripture.slug),
           },
-          returnTo: '/learn?topic=doctrine&doc=' + d.id,
+          // The offset too, so coming back lands on the line you
+          // were reading rather than at the top of the dogma.
+          returnTo: '/learn?topic=doctrine&doc=' + d.id
+            + '&y=' + Math.round(document.querySelector('.page-content')?.scrollTop || 0),
         },
       })
     }
@@ -223,32 +240,78 @@ function Learn() {
           <p className="readings-eyebrow">{d.article}</p>
           <h1 className="struggle-category-title">{d.title}</h1>
         </div>
-        <div className="page-content">
+        <div className="page-content doctrine-page">
+          {/* What the Church holds comes first, before the picture of
+              it. The painting illustrates the dogma; it is not the
+              thing being taught, and leading with it pushed the one
+              paragraph that matters below the fold. */}
+          <p className="doctrine-label">{L('The dogma', 'El dogma')}</p>
+          <p className="doctrine-statement">{d.statement}</p>
+
           {d.img ? (
-            <figure className="timeline-figure doctrine-figure">
-              <img className="timeline-img" src={d.img} alt="" decoding="async" />
-              {d.caption ? <figcaption className="timeline-caption">{d.caption}</figcaption> : null}
+            <figure className="doctrine-plate">
+              {/* The frame is fitted to the picture rather than to the
+                  column: these are mostly portrait paintings, and a
+                  full-width box left them stranded in empty space. */}
+              <span className="doctrine-plate-frame">
+                <img src={d.img} alt="" decoding="async" loading="lazy" />
+              </span>
+              {d.caption
+                ? <figcaption className="doctrine-plate-caption">{d.caption}</figcaption>
+                : null}
             </figure>
           ) : null}
-          <p className="doctrine-statement">{d.statement}</p>
-          <div className="pope-card">
-            <div className="pope-field">
-              <span>{L('Defined in', 'Definido en')}</span><strong>{d.when}</strong>
-            </div>
-            <div className="pope-field">
-              <span>{L('Defined by', 'Definido por')}</span><strong>{d.where}</strong>
-            </div>
-          </div>
+
+          {d.when || d.where ? (
+            <section className="doctrine-section">
+              <h2 className="doctrine-head">
+                <span className="doctrine-head-name">
+                  {L('Historical definition', 'Definición histórica')}
+                </span>
+                <span className="doctrine-head-rule" aria-hidden="true" />
+              </h2>
+              <dl className="doctrine-facts">
+                {d.when ? (
+                  <div className="doctrine-fact">
+                    <dt>{L('Defined in', 'Definido en')}</dt>
+                    <dd>{d.when}</dd>
+                  </div>
+                ) : null}
+                {d.where ? (
+                  <div className="doctrine-fact">
+                    <dt>{L('Defined by', 'Definido por')}</dt>
+                    <dd>{d.where}</dd>
+                  </div>
+                ) : null}
+              </dl>
+            </section>
+          ) : null}
+
           {d.scripture ? (
-            <button type="button" className="doctrine-scripture" onClick={openScripture}>
-              <span className="doctrine-scripture-text">
-                <span className="doctrine-scripture-label">{L('Read the passage', 'Leer el pasaje')}</span>
-                <span className="doctrine-scripture-ref">{d.scripture.ref}</span>
-              </span>
-              <svg className="doctrine-scripture-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M9 18l6-6-6-6" />
-              </svg>
-            </button>
+            <section className="doctrine-section">
+              <h2 className="doctrine-head">
+                <span className="doctrine-head-name">{L('Scripture', 'Escritura')}</span>
+                <span className="doctrine-head-rule" aria-hidden="true" />
+              </h2>
+              <button type="button" className="doctrine-ref" onClick={openScripture}>
+                <span className="doctrine-ref-book" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none"
+                       stroke="currentColor" strokeWidth="1.7"
+                       strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M12 6.5S10 5 6.5 5H3v12.5h3.5c3.5 0 5.5 1.5 5.5 1.5s2-1.5 5.5-1.5H21V5h-3.5C14 5 12 6.5 12 6.5z" />
+                    <line x1="12" y1="6.5" x2="12" y2="19" />
+                  </svg>
+                </span>
+                <span className="doctrine-ref-text">{d.scripture.ref}</span>
+                <span className="doctrine-ref-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
+                       stroke="currentColor" strokeWidth="1.8"
+                       strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </span>
+              </button>
+            </section>
           ) : null}
         </div>
       </div>
@@ -478,9 +541,24 @@ function Learn() {
                 : topic.id === 'doctrine'
                 ? (item => goFrom('topic:doctrine', 'doc:' + item.id))
                 : undefined}
-              variant={SCRIPTURE_INDEXES.includes(topic.id) ? 'index' : undefined}
+              variant={SCRIPTURE_INDEXES.includes(topic.id)
+                ? 'index'
+                : topic.id === 'doctrine'
+                ? 'reference'
+                : undefined}
               browseLabel={SCRIPTURE_INDEXES.includes(topic.id)
                 ? t('learn.browseByTheme')
+                : undefined}
+              searchLabel={topic.id === 'doctrine' ? t('learn.searchDogmas') : undefined}
+              // The dogmas keep their search across the trip into one
+              // of them, the way they keep the open category. Only the
+              // dogmas: the popes are searchable through this same
+              // component and are not being changed here.
+              initialQuery={topic.id === 'doctrine' && listState.current.queryTopic === topic.id
+                ? (listState.current.query || '')
+                : ''}
+              onQueryChange={topic.id === 'doctrine'
+                ? (v => { listState.current.queryTopic = topic.id; listState.current.query = v })
                 : undefined}
               initialActive={topic.id === 'popes'
                 ? listState.current.active
@@ -894,7 +972,7 @@ function testamentFor(slug) {
   return BIBLE_BOOKS.OT.some(b => b.slug === slug) ? 'OT' : 'NT'
 }
 
-function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel }) {
+function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel, searchLabel, initialQuery, onQueryChange }) {
   const navigate = useNavigate()
 
   // A unit is a kind for the miracles and a gospel for the parables. They
@@ -970,7 +1048,11 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
       viewport?.removeEventListener('scroll', fitMenu)
     }
   }, [variant, themeOpen])
-  const [query, setQuery] = useState('')
+  // Seeded from above and reported back, so a search survives the
+  // trip into a dogma and out again. The list itself still owns the
+  // live value; only the page remembers it across the visit.
+  const [query, setQueryState] = useState(initialQuery || '')
+  const setQuery = v => { setQueryState(v); if (onQueryChange) onQueryChange(v) }
   // One pill, moved with a transform between measured chip boxes. Letting
   // framer-motion animate layout here meant re-measuring a horizontal
   // scroller and the whole list under it on every frame.
@@ -1045,8 +1127,32 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
   if (!unit) return null
 
   return (
-    <div className={'parables' + (variant === 'index' ? ' parable-index' : '')}>
-      {searchable && (
+    <div className={'parables'
+      + (variant === 'index' ? ' parable-index' : '')
+      + (variant === 'reference' ? ' doctrine-index' : '')}>
+      {searchable && (variant === 'reference' ? (
+        /* The glass sits in the field rather than beside it, so the
+           field reads as one thing to press. Decorative: the input
+           keeps its own label. */
+        <div className="doctrine-search">
+          <span className="doctrine-search-glass" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none"
+                 stroke="currentColor" strokeWidth="1.8"
+                 strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="21" y2="21" />
+            </svg>
+          </span>
+          <input
+            type="search"
+            className="parable-search doctrine-search-input"
+            value={query}
+            onChange={e => setQuery(e.target.value)}
+            placeholder={searchLabel}
+            aria-label={searchLabel}
+          />
+        </div>
+      ) : (
         <input
           type="search"
           className="parable-search"
@@ -1055,7 +1161,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
           placeholder="Search"
           aria-label="Search"
         />
-      )}
+      ))}
 
       {q ? (
         <div className="parable-group">
@@ -1105,6 +1211,9 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
                   </span>
                 </button>
                 {isOpen && (
+                  /* The rule down the left belongs to the whole opened
+                     block rather than to each row, so the entries read
+                     as one thing hanging off their category. */
                   <div className="prayers-sublist">
                     {rows.map(item => (
                       <button
