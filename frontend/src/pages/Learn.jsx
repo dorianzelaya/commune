@@ -15,6 +15,21 @@ import { getTopics } from '../data/learn'
 import BIBLE_BOOKS from '../data/bible'
 
 /**
+ * The Scripture indexes: the parables, the teachings and the miracles.
+ *
+ * One job between them. Each is a set of themed lists of passages whose
+ * rows open the reader, so they get one implementation, the index
+ * variant of ParableList, rather than three that drift apart.
+ *
+ * Named rather than inferred. The popes and the dogmas render through
+ * the same component and are not indexes of Scripture: they have no
+ * Bible to open and no theme to come back to, so widening the test to
+ * everything that shares the code would hand them a control they have
+ * no use for.
+ */
+const SCRIPTURE_INDEXES = ['parables', 'teachings', 'miracles']
+
+/**
  * The Learn section: what the faith is, rather than what today asks of you.
  *
  * Two kinds of thing live here. Reference, which you look something up in,
@@ -42,11 +57,14 @@ function Learn() {
   const [view, setView] = useState(initialView)
   // Coming back from a pope should land where you left, not at the top.
   const listState = useRef({ active: 0 })
-  // The theme the parables index was reading, carried in the url as ?c=
-  // so it survives the trip out to the Bible and back. A ref of its own
-  // rather than a field on listState, which belongs to the popes: the
-  // two lists restore on different rules and sharing the slot would let
-  // one overwrite the other's place.
+  // The theme each Scripture index was reading, carried in the url as
+  // ?c= so it survives the trip out to the Bible and back. Keyed by
+  // topic, because the three indexes are three separate places and
+  // returning from a miracle should not land you in a parable.
+  //
+  // A ref of its own rather than a field on listState, which belongs to
+  // the popes: those restore on different rules and sharing the slot
+  // would let one overwrite the other's place.
   const themeMem = useRef((() => {
     const q = new URLSearchParams(location.search)
     const c = q.get('c')
@@ -441,17 +459,19 @@ function Learn() {
                 : topic.id === 'doctrine'
                 ? (item => goFrom('topic:doctrine', 'doc:' + item.id))
                 : undefined}
-              variant={topic.id === 'parables' ? 'index' : undefined}
-              browseLabel={topic.id === 'parables' ? t('learn.browseByTheme') : undefined}
+              variant={SCRIPTURE_INDEXES.includes(topic.id) ? 'index' : undefined}
+              browseLabel={SCRIPTURE_INDEXES.includes(topic.id)
+                ? t('learn.browseByTheme')
+                : undefined}
               initialActive={topic.id === 'popes'
                 ? listState.current.active
-                : topic.id === 'parables'
-                ? (themeMem.current.parables || 0)
+                : SCRIPTURE_INDEXES.includes(topic.id)
+                ? (themeMem.current[topic.id] || 0)
                 : 0}
               onActiveChange={topic.id === 'popes'
                 ? (i => { listState.current.active = i; scrollMem.current['topic:popes'] = null })
-                : topic.id === 'parables'
-                ? (i => { themeMem.current.parables = i })
+                : SCRIPTURE_INDEXES.includes(topic.id)
+                ? (i => { themeMem.current[topic.id] = i })
                 : undefined}
             />
           ) : topic.kind === 'timeline' ? (
