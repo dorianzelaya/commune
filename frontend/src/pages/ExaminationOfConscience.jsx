@@ -1,7 +1,13 @@
-import { useState } from 'react'
+import { useState, useLayoutEffect } from 'react'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
 import { getExamination } from '../data/examinationIndex'
+
+// The prayer the opening reflection tells the reader to begin with. It
+// already exists in the Prayers section; the examination links to it
+// rather than printing a second copy that could drift from the first.
+const HOLY_SPIRIT_PRAYER = 'prayer-to-the-holy-spirit'
 
 
 const ACT_OF_CONTRITION = "O My God, I am heartily sorry for having offended you, and I detest all my sins, because of your just punishments, but most of all, because they offend you, my God, who are all good and deserving of all my love. I firmly resolve, with the help of your grace, to sin no more, and to avoid the near occasions of sin. Amen."
@@ -22,11 +28,37 @@ function splitNumeral(text, id) {
 
 function ExaminationOfConscience() {
   const { t, lang } = useLang()
+  const navigate = useNavigate()
+  const location = useLocation()
   const EXAMINATION = getExamination(lang)
-  const [expanded, setExpanded] = useState(null)
+
+  // Coming back from the Holy Spirit prayer, the page reopens where it
+  // was left: the commandment in ?open= and the offset in ?y=. Arriving
+  // any other way finds neither and starts at the top, collapsed.
+  const params = new URLSearchParams(location.search)
+  const openParam = params.get('open')
+  const [expanded, setExpanded] = useState(
+    openParam != null && openParam !== '' ? Number(openParam) : null
+  )
+
+  useLayoutEffect(() => {
+    const y = new URLSearchParams(location.search).get('y')
+    if (!y) return
+    const el = document.querySelector('.page-content')
+    if (el) el.scrollTop = Number(y)
+  }, [])
 
   function toggleExpanded(index) {
     setExpanded(expanded === index ? null : index)
+  }
+
+  // Out to the prayer, carrying the way back: which commandment was
+  // open and how far down the page the reader had got.
+  function openHolySpiritPrayer() {
+    const el = document.querySelector('.page-content')
+    const back = '/examination?open=' + (expanded == null ? '' : expanded)
+      + '&y=' + Math.round(el ? el.scrollTop : 0)
+    navigate('/prayers', { state: { openPrayerId: HOLY_SPIRIT_PRAYER, returnTo: back } })
   }
 
   return (
@@ -40,13 +72,47 @@ function ExaminationOfConscience() {
         <h1 className="examination-title">{t('exam.title')}</h1>
       </div>
       <div className="page-content examination-page">
-        <p className="examination-subtitle">{t('exam.instructions')}</p>
-        <p className="examination-intro-text">{t('exam.opening')}</p>
+        {/* Three stages of one sitting, not three screens: the page
+            runs straight through from the prayer before to the prayer
+            after, and nothing here has to be completed to reach the
+            next part. */}
+        <section className="examination-stage">
+          <h2 className="learn-head">
+            <span className="learn-head-name">{t('exam.stage.preparation')}</span>
+            <span className="learn-head-rule" aria-hidden="true" />
+          </h2>
+          <h3 className="examination-sub">{t('exam.invoke')}</h3>
+          <p className="examination-intro-text">{t('exam.opening')}</p>
+          <button
+            type="button"
+            className="examination-prayer-link"
+            onClick={openHolySpiritPrayer}
+          >
+            <span className="examination-prayer-book" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"
+                   stroke="currentColor" strokeWidth="1.7"
+                   strokeLinecap="round" strokeLinejoin="round">
+                <path d="M12 6.5S10 5 6.5 5H3v12.5h3.5c3.5 0 5.5 1.5 5.5 1.5s2-1.5 5.5-1.5H21V5h-3.5C14 5 12 6.5 12 6.5z" />
+                <line x1="12" y1="6.5" x2="12" y2="19" />
+              </svg>
+            </span>
+            <span className="examination-prayer-name">{t('exam.openPrayer')}</span>
+            <span className="examination-prayer-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                   stroke="currentColor" strokeWidth="1.8"
+                   strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </span>
+          </button>
+        </section>
 
-        <h2 className="learn-head examination-head">
-          <span className="learn-head-name">{t('exam.commandments')}</span>
-          <span className="learn-head-rule" aria-hidden="true" />
-        </h2>
+        <section className="examination-stage">
+          <h2 className="learn-head">
+            <span className="learn-head-name">{t('exam.stage.examination')}</span>
+            <span className="learn-head-rule" aria-hidden="true" />
+          </h2>
+          <p className="examination-subtitle">{t('exam.instructions')}</p>
 
         <div className="examination-list">
           {EXAMINATION.map((item, index) => {
@@ -87,13 +153,15 @@ function ExaminationOfConscience() {
           })}
         </div>
 
-        <p className="examination-closing-text">{t('exam.closing')}</p>
+        </section>
 
-        <section className="examination-act">
+        <section className="examination-stage examination-act">
           <h2 className="learn-head">
-            <span className="learn-head-name">{t('exam.contrition')}</span>
+            <span className="learn-head-name">{t('exam.stage.contrition')}</span>
             <span className="learn-head-rule" aria-hidden="true" />
           </h2>
+          <p className="examination-closing-text">{t('exam.closing')}</p>
+          <h3 className="examination-sub">{t('exam.contrition')}</h3>
           <p className="examination-act-text">
             {lang === 'es' ? ACT_OF_CONTRITION_ES : ACT_OF_CONTRITION}
           </p>

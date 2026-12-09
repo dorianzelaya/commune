@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
 import { getPrayers, categoryLabelKey, normalizeSavedList } from '../data/prayerIndex'
@@ -36,15 +37,26 @@ function isShortPrayer(text, categoryKey) {
 
 function Prayers() {
   const { t, lang } = useLang()
+  const navigate = useNavigate()
+  const location = useLocation()
   const PRAYERS = getPrayers(lang)
+
+  // Another page can send the reader straight to one prayer and say
+  // where to put them afterwards. The examination does this for the
+  // Holy Spirit prayer it tells them to begin with.
+  const sentTo = location.state?.openPrayerId || null
+  const returnTo = location.state?.returnTo || null
+  const sentToCategory = sentTo
+    ? Object.keys(PRAYERS).find(c => PRAYERS[c].some(p => p.id === sentTo)) || null
+    : null
 
   // The category open in the directory. There is no separate category page
   // any more: a category opens in place, so reaching a prayer is two taps
   // rather than three and the directory never leaves the screen.
-  const [expanded, setExpanded] = useState(null)
+  const [expanded, setExpanded] = useState(sentToCategory)
   // The id, not the prayer object: the object would go stale the moment
   // the language changed underneath it.
-  const [selectedId, setSelectedId] = useState(null)
+  const [selectedId, setSelectedId] = useState(sentTo)
   const [savedIds, setSavedIds_] = useState(getSavedIds)
 
   // Where the directory was scrolled to when a prayer was opened, so Back
@@ -102,7 +114,14 @@ function Prayers() {
     return (
       <div className="page">
         <div className="page-header">
-          <BackButton onClick={() => setSelectedId(null)} />
+          {/* Sent here from somewhere else, the way back is to where
+              the reader came from, not to a directory they never saw. */}
+          <BackButton
+            onClick={() => {
+              if (returnTo && selectedId === sentTo) navigate(returnTo)
+              else setSelectedId(null)
+            }}
+          />
           <p className="readings-eyebrow">{t(categoryLabelKey(expanded))}</p>
           <div className="prayer-header-row">
             <h1 className="struggle-category-title">{selected.name}</h1>

@@ -176,6 +176,11 @@ export const STRINGS = {
     'exam.opening': 'Begin with a prayer to the Holy Spirit, asking for the grace to know your sins clearly and to be truly sorry for them.',
     'exam.contrition': 'Act of Contrition',
     'exam.commandments': 'The Ten Commandments',
+    'exam.stage.preparation': 'I. Preparation',
+    'exam.stage.examination': 'II. Examination',
+    'exam.stage.contrition': 'III. Contrition',
+    'exam.invoke': 'Invoke the Holy Spirit',
+    'exam.openPrayer': 'Prayer to the Holy Spirit',
 
     // seek
     'seek.title': 'Seek',
@@ -522,6 +527,11 @@ export const STRINGS = {
     'exam.opening': 'Comienza con una oración al Espíritu Santo, pidiendo la gracia de conocer tus pecados con claridad y de arrepentirte de verdad.',
     'exam.contrition': 'Acto de contrición',
     'exam.commandments': 'Los Diez Mandamientos',
+    'exam.stage.preparation': 'I. Preparación',
+    'exam.stage.examination': 'II. Examen',
+    'exam.stage.contrition': 'III. Contrición',
+    'exam.invoke': 'Invoca al Espíritu Santo',
+    'exam.openPrayer': 'Oración al Espíritu Santo',
 
     // seek
     'seek.title': 'Busca',

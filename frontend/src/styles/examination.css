@@ -40,12 +40,69 @@
   color: var(--brown-mid);
 }
 
-.examination-page .examination-head {
-  margin-top: 26px;
+/* ---------- the three stages ---------- */
+
+.examination-page .examination-stage + .examination-stage {
+  margin-top: 30px;
+}
+
+/* Named under the stage heading, in the reader's own language rather
+   than as a second tracked-out label: one small-caps line per stage is
+   enough, and the subheading says what to do in it. */
+.examination-page .examination-sub {
+  margin: 12px 0 8px;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--brown-dark);
+}
+
+/* ---------- out to the prayer ---------- */
+
+/* A line of text with a book and a chevron, not a button: it points at
+   a prayer that already exists elsewhere in the app, and the page has
+   no other controls on it. */
+.examination-page .examination-prayer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 4px 0;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  cursor: pointer;
+}
+
+.examination-page .examination-prayer-book,
+.examination-page .examination-prayer-chevron {
+  flex: none;
+  display: flex;
+}
+
+.examination-page .examination-prayer-chevron {
+  opacity: 0.7;
+}
+
+.examination-page .examination-prayer-name {
+  font-family: var(--font-ui);
+  font-size: 14.5px;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+  opacity: 0.95;
+}
+
+.examination-page .examination-prayer-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
 }
 
 .examination-page .examination-list {
   display: block;
+  margin-top: 4px;
 }
 
 /* Parted by a rule, like entries on a page, instead of each one
@@ -66,17 +123,22 @@
   display: flex;
   align-items: baseline;
   justify-content: flex-start;
-  gap: 12px;
+  /* Tight: the numeral and the words it introduces are one line, and
+     the wide gap had them reading as two columns of a table. */
+  gap: 4px;
   width: 100%;
   min-height: 56px;
-  padding: 15px 0;
+  padding: 14px 0;
   background: none;
   border: 0;
   color: var(--brown-dark);
-  font-family: var(--font-serif);
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.45;
+  /* Inter at a normal weight. The decalogue set in bold serif was the
+     heaviest thing on a page meant to be read quietly, and it shouted
+     over the reflections on either side of it. */
+  font-family: var(--font-ui);
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.5;
   text-align: left;
   cursor: pointer;
   -webkit-appearance: none;
@@ -95,13 +157,16 @@
 
 /* A column of its own, wide enough for VIII, so every commandment
    begins at the same place however long its numeral. */
+/* Still a column, still aligned, just a narrower one: wide enough for
+   VIII and no wider, so the words start beside the numeral rather than
+   across a gap from it. */
 .examination-page .examination-numeral {
   flex: none;
-  width: 2.6em;
-  font-family: var(--font-serif);
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  width: 2.1em;
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
   color: var(--gold);
 }
 
@@ -172,7 +237,7 @@
 /* ---------- closing, and the prayer ---------- */
 
 .examination-page .examination-closing-text {
-  margin: 24px 0 0;
+  margin: 12px 0 0;
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 16px;
@@ -180,16 +245,15 @@
   color: var(--brown-mid);
 }
 
+/* The prayer is the last thing on the page and the navigation bar
+   floats over it, so the page ends well below the final Amen. */
 .examination-page .examination-act {
-  margin-top: 26px;
-  /* The prayer is the last thing on the page and the navigation bar
-     floats over it, so the page ends well below the final Amen. */
   padding-bottom: 40px;
 }
 
 /* Set like the prayers: on the page, in serif, with room to breathe. */
 .examination-page .examination-act-text {
-  margin: 12px 0 0;
+  margin: 4px 0 0;
   font-family: var(--font-serif);
   font-size: 17px;
   line-height: 1.9;
