@@ -9,15 +9,24 @@ import { getMysteries, getRosaryPrayers, setLabelKey } from '../data/rosaryIndex
 // language is current. Only the numbering stays here.
 const HOW_TO_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
+// A prayer short enough to sit in the middle of the screen with nothing
+// to scroll. Measured in characters because that is what the layout
+// actually depends on, and because it has to hold in Spanish too, where
+// the same prayer runs longer. The Sign of the Cross, the Our Father,
+// the Hail Mary, the Glory Be and the Fatima Prayer fall under it in
+// both languages; the Creed and the Hail Holy Queen do not, and stay
+// left-aligned and scrollable, as do the mystery meditations.
+const CENTER_MAX_CHARS = 340
+
 // Where you were, so an interrupted rosary can be picked up. Only the
 // mystery name and step index are stored; the steps themselves are rebuilt,
 // so a change to the step data can never leave someone resuming into a
 // position that no longer exists.
-function readSaved() {
+function readSaved(mysteries) {
   try {
     const name = localStorage.getItem('rosary_mystery')
     const step = parseInt(localStorage.getItem('rosary_step'), 10)
-    if (!name || !MYSTERIES[name] || Number.isNaN(step)) return null
+    if (!name || !mysteries[name] || Number.isNaN(step)) return null
     return { name, step }
   } catch {
     return null
@@ -33,6 +42,35 @@ function clearSaved() {
   }
 }
 
+// Which of the seven stages of the rosary a step belongs to: 0 for the
+// opening prayers, 1..5 for the five decades, 6 for the closing prayers.
+//
+// Read off the sequence buildRosarySteps actually produced rather than
+// assumed from step numbers, so adding or removing a prayer inside a
+// decade moves the markers with it. A decade begins at its mystery step;
+// the closing begins at the Hail Holy Queen after the last one.
+function buildStageMap(steps) {
+  const map = new Array(steps.length).fill(0)
+  let stage = 0
+  let lastMystery = -1
+
+  steps.forEach((step, i) => {
+    if (step.type === 'mystery') {
+      stage = Math.min(stage + 1, 5)
+      lastMystery = i
+    }
+    map[i] = stage
+  })
+
+  const closing = steps.findIndex(
+    (step, i) => i > lastMystery && step.type === 'prayer' && step.prayer === 'hailHolyQueen'
+  )
+  const from = closing === -1 ? Math.max(steps.length - 2, 0) : closing
+  for (let i = from; i < steps.length; i++) map[i] = 6
+
+  return map
+}
+
 function Rosary() {
   const { t, lang } = useLang()
   const MYSTERIES = getMysteries(lang)
@@ -44,6 +82,8 @@ function Rosary() {
   const [currentStep, setCurrentStep] = useState(0)
   const [finished, setFinished] = useState(false)
   const [showGuide, setShowGuide] = useState(false)
+
+  const praying = Boolean(selectedMystery) && !finished
 
   function startRosary(mysteryName, atStep = 0) {
     const mysterySet = { name: mysteryName, ...MYSTERIES[mysteryName] }
@@ -97,6 +137,17 @@ function Rosary() {
     }
   }, [selectedMystery, currentStep, finished])
 
+  // The navbar belongs to the app shell, which has no idea a rosary is
+  // under way: the session is state inside this page, not a route. A class
+  // on <body> is the one channel both can see. It goes on only while
+  // praying and comes off on exit, on completion and on unmount, so no
+  // other section of Commune can ever be left without its navigation.
+  useEffect(() => {
+    if (!praying) return
+    document.body.classList.add('rosary-immersive')
+    return () => document.body.classList.remove('rosary-immersive')
+  }, [praying])
+
   // Each step starts at its top. The step swaps inside the same scroll
   // container, so without this, scrolling down to see the whole of one
   // mystery's image leaves the next step already scrolled past its own
@@ -115,8 +166,9 @@ function Rosary() {
   function renderStep(step) {
     if (step.type === 'prayer') {
       const prayer = PRAYERS[step.prayer]
+      const short = (prayer.text || '').length <= CENTER_MAX_CHARS
       return (
-        <div className="rosary-step">
+        <div className={`rosary-step${short ? ' is-centered' : ''}`}>
           <p className="rosary-step-label">{prayer.name}</p>
           <p className="rosary-step-text">{prayer.text}</p>
         </div>
@@ -125,8 +177,9 @@ function Rosary() {
 
     if (step.type === 'hailMary') {
       const prayer = PRAYERS.hailMary
+      const short = (prayer.text || '').length <= CENTER_MAX_CHARS
       return (
-        <div className="rosary-step">
+        <div className={`rosary-step${short ? ' is-centered' : ''}`}>
           <p className="rosary-step-label">
             {step.total === 3
               ? `Hail Mary — for ${step.intention}`
@@ -166,9 +219,38 @@ function Rosary() {
     }
   }
 
-  function getProgress() {
-    if (steps.length === 0) return 0
-    return Math.round((currentStep / (steps.length - 1)) * 100)
+  // Crucifix, then the five decades as beads on a thread. The thread
+  // before a bead is drawn gold once that decade has been reached, so the
+  // line fills in behind you the way the beads do.
+  function renderBeads(stage) {
+    return (
+      <div className="rosary-beads" aria-hidden="true">
+        <span className="rosary-bead-cross">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="none"
+               stroke="currentColor" strokeWidth="1.9" strokeLinecap="round">
+            <line x1="8" y1="1.8" x2="8" y2="14.2" />
+            <line x1="3.2" y1="5.8" x2="12.8" y2="5.8" />
+          </svg>
+        </span>
+        {[1, 2, 3, 4, 5].map(n => {
+          const done = stage > n || stage === 6
+          const current = stage === n
+          const state = done ? 'is-done' : current ? 'is-current' : 'is-todo'
+          return (
+            <span key={n} className="rosary-bead-pair">
+              <span className={`rosary-bead-thread ${done || current ? 'is-lit' : ''}`} />
+              <span className={`rosary-bead ${state}`} />
+            </span>
+          )
+        })}
+      </div>
+    )
+  }
+
+  function stageLabel(stage) {
+    if (stage === 0) return t('rosary.stage.opening')
+    if (stage === 6) return t('rosary.stage.closing')
+    return t(`rosary.stage.${stage}`)
   }
 
   // How to pray guide
@@ -199,13 +281,17 @@ function Rosary() {
 
   // Mystery selection
   if (!selectedMystery) {
-    const resume = readSaved()
+    const resume = readSaved(MYSTERIES)
     const resumeTotal = resume
       ? buildRosarySteps({ name: resume.name, ...MYSTERIES[resume.name] }).length
       : 0
 
+    // Today's set is already offered above in its own panel. Listing it
+    // again under "Other mysteries" would make the same choice twice.
+    const others = Object.keys(MYSTERIES).filter(name => name !== todaysMysteries.name)
+
     return (
-      <div className="page">
+      <div className="page rosary-page">
         <div className="page-header">
           <BackButton />
           <p className="readings-eyebrow">{t('rosary.title')}</p>
@@ -234,35 +320,65 @@ function Rosary() {
 
           <div className="rosary-today">
             <p className="rosary-today-label">{t('rosary.suggested')}</p>
+            <p className="rosary-today-name">{t(setLabelKey(todaysMysteries.name))}</p>
+            <p className="rosary-today-days">
+              {t(`rosary.daysLong.${todaysMysteries.name.toLowerCase()}`)}
+            </p>
             <button
               className="rosary-today-btn"
               onClick={() => startRosary(todaysMysteries.name)}
             >
-              {t(setLabelKey(todaysMysteries.name))}
+              {`${t('rosary.begin')} →`}
             </button>
           </div>
 
-          <p className="rosary-or">{t('rosary.or')}</p>
+          <div className="learn-head rosary-other-head">
+            <span className="learn-head-name">{t('rosary.other')}</span>
+            <span className="learn-head-rule" />
+          </div>
 
           <div className="rosary-mystery-list">
-            {Object.keys(MYSTERIES).map(name => (
+            {others.map(name => (
               <button
                 key={name}
                 className="rosary-mystery-btn"
                 onClick={() => startRosary(name)}
               >
                 <span className="rosary-mystery-name">{t(setLabelKey(name))}</span>
-                <span className="rosary-mystery-days">
-                  {t(`rosary.days.${name.toLowerCase()}`)}
+                <span className="rosary-mystery-right">
+                  <span className="rosary-mystery-days">
+                    {t(`rosary.days.${name.toLowerCase()}`)}
+                  </span>
+                  <span className="rosary-mystery-chevron">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
+                         stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
+                         strokeLinejoin="round">
+                      <polyline points="9 5 16 12 9 19" />
+                    </svg>
+                  </span>
                 </span>
               </button>
             ))}
           </div>
 
-          <button
-            className="rosary-guide-btn"
-            onClick={() => setShowGuide(true)}
-          >{t('rosary.howToLink')}</button>
+          <button className="rosary-guide-link" onClick={() => setShowGuide(true)}>
+            <span className="rosary-guide-book">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"
+                   stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"
+                   strokeLinejoin="round">
+                <path d="M2 6s1.5-2 5-2 5 2 5 2v14s-1.5-1-5-1-5 1-5 1V6z" />
+                <path d="M12 6s1.5-2 5-2 5 2 5 2v14s-1.5-1-5-1-5 1-5 1V6z" />
+              </svg>
+            </span>
+            <span className="rosary-guide-link-name">{t('rosary.howToLink')}</span>
+            <span className="rosary-guide-chevron">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none"
+                   stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
+                   strokeLinejoin="round">
+                <polyline points="9 5 16 12 9 19" />
+              </svg>
+            </span>
+          </button>
         </div>
       </div>
     )
@@ -271,14 +387,14 @@ function Rosary() {
   // Finished
   if (finished) {
     return (
-      <div className="page">
+      <div className="page rosary-page">
         <div className="page-header">
           <BackButton onClick={() => setSelectedMystery(null)} />
           <p className="readings-eyebrow">{t('rosary.title')}</p>
           <h1 className="rosary-title">{t(setLabelKey(selectedMystery.name))}</h1>
         </div>
 
-        <div className="page-content">
+        <div className="page-content rosary-finished-content">
           <div className="rosary-finished">
             {/* An SVG rather than U+271D. macOS renders that character as a
                 text glyph, iOS substitutes Apple Color Emoji and you get a
@@ -290,11 +406,12 @@ function Rosary() {
                 <line x1="6" y1="8" x2="18" y2="8" />
               </svg>
             </div>
+            <h2 className="rosary-finished-heading">{t('rosary.completeHeading')}</h2>
             <p className="rosary-finished-text">
               {t('rosary.completed', { set: t(setLabelKey(selectedMystery.name)) })}
             </p>
             <p className="rosary-finished-sub">{t('rosary.closing')}</p>
-            <button className="rosary-restart-btn" onClick={startOver}>{t('rosary.again')}</button>
+            <button className="rosary-restart-btn" onClick={startOver}>{t('rosary.back')}</button>
           </div>
         </div>
       </div>
@@ -302,19 +419,17 @@ function Rosary() {
   }
 
   const step = steps[currentStep]
-  const progress = getProgress()
+  const stage = buildStageMap(steps)[currentStep]
 
   return (
-    <div className="page">
+    <div className="page rosary-page rosary-session">
       <div className="page-header">
         <div className="rosary-header-row">
           <p className="readings-eyebrow">{t(setLabelKey(selectedMystery.name))}</p>
-          <button className="rosary-exit-btn" onClick={exitToMenu}>{`\u2715 ${t('rosary.exit')}`}</button>
+          <button className="rosary-exit-btn" onClick={exitToMenu}>{`✕ ${t('rosary.exit')}`}</button>
         </div>
-        <div className="rosary-progress-bar">
-          <div className="rosary-progress-fill" style={{ width: `${progress}%` }} />
-        </div>
-        <p className="rosary-progress-text">{currentStep + 1} of {steps.length}</p>
+        {renderBeads(stage)}
+        <p className="rosary-stage-label">{stageLabel(stage)}</p>
       </div>
 
       <div className="page-content">
@@ -323,16 +438,21 @@ function Rosary() {
 
       <div className="rosary-next-container">
         <div className="rosary-btn-row">
-          {currentStep > 0 && (
-            <button className="rosary-prev-btn" onClick={() => setCurrentStep(currentStep - 1)}>
-              {`\u2190 ${t('rosary.prev')}`}
+          <p className="rosary-progress-text">
+            {t('rosary.stepOf', { n: currentStep + 1, total: steps.length })}
+          </p>
+          <div className="rosary-btn-group">
+            {currentStep > 0 && (
+              <button className="rosary-prev-btn" onClick={() => setCurrentStep(currentStep - 1)}>
+                {`← ${t('rosary.prev')}`}
+              </button>
+            )}
+            <button className="rosary-next-btn" onClick={handleNext}>
+              {currentStep < steps.length - 1
+                ? `${t('rosary.next')} →`
+                : `${t('rosary.complete')} ✝`}
             </button>
-          )}
-          <button className="rosary-next-btn" onClick={handleNext}>
-            {currentStep < steps.length - 1
-              ? `${t('rosary.next')} \u2192`
-              : `${t('rosary.complete')} \u271d`}
-          </button>
+          </div>
         </div>
       </div>
     </div>

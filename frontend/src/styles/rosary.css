@@ -6,21 +6,43 @@
   color: var(--brown-dark);
 }
 
+/* ---------- Mystery selection ---------- */
+
+/* Today's set, given the weight of a recommendation: one quiet panel
+   with a hairline border rather than a card competing with the rows
+   underneath it. */
 .rosary-today {
   background-color: var(--cream-dark);
   border-radius: 14px;
   border: 0.5px solid var(--cream-border);
   padding: 16px;
-  margin-bottom: 16px;
-  text-align: center;
+  margin-bottom: 26px;
+  text-align: left;
 }
 
 .rosary-today-label {
-  font-size: 11px;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--brown-light);
+  letter-spacing: 0.12em;
+  color: var(--gold);
   margin-bottom: 10px;
+}
+
+.rosary-today-name {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--brown-dark);
+}
+
+.rosary-today-days {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--brown-light);
+  margin-top: 3px;
 }
 
 .rosary-today-btn {
@@ -28,75 +50,213 @@
   color: var(--cream);
   border: none;
   border-radius: 12px;
-  padding: 12px 24px;
+  padding: 13px 24px;
+  margin-top: 16px;
   font-family: var(--font-ui);
   font-size: 15px;
   font-weight: 500;
   cursor: pointer;
   width: 100%;
+  min-height: 48px;
 }
 
-.rosary-or {
-  text-align: center;
-  font-size: 12px;
-  color: var(--brown-light);
-  margin: 16px 0;
+.rosary-page .rosary-other-head {
+  margin-bottom: 2px;
 }
 
 .rosary-mystery-list {
   display: flex;
   flex-direction: column;
-  gap: 8px;
 }
 
-.rosary-mystery-btn {
-  background-color: #ffffff;
-  border: 0.5px solid var(--cream-border);
-  border-radius: 12px;
-  padding: 14px 16px;
+/* Open rows parted by a hairline, not a stack of cards. theme-red gives
+   every card a glass fill and a border; this list opts out of both, so
+   the override has to be specific enough to beat it. */
+.rosary-page .rosary-mystery-btn {
+  background-color: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--cream-border);
+  border-radius: 0;
+  padding: 16px 0;
+  min-height: 56px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   cursor: pointer;
   width: 100%;
+  text-align: left;
+}
+
+.rosary-page .rosary-mystery-btn:active {
+  background-color: transparent;
+  transform: none;
+  opacity: 0.6;
 }
 
 .rosary-mystery-name {
   font-family: var(--font-ui);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   color: var(--brown-dark);
 }
 
+.rosary-mystery-right {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .rosary-mystery-days {
+  font-size: 13px;
+  color: var(--brown-light);
+}
+
+.rosary-mystery-chevron {
+  display: flex;
+  color: var(--gold);
+  opacity: 0.8;
+}
+
+/* The guide, as a line of text rather than a button the size of the
+   choices above it. */
+.rosary-guide-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 26px;
+  padding: 4px 0;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  cursor: pointer;
+}
+
+.rosary-guide-book,
+.rosary-guide-chevron {
+  flex: none;
+  display: flex;
+}
+
+.rosary-guide-chevron {
+  opacity: 0.7;
+}
+
+.rosary-guide-link-name {
+  font-family: var(--font-ui);
+  font-size: 15px;
+}
+
+.rosary-guide-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* ---------- Progress: a decade of beads on a thread ---------- */
+
+.rosary-beads {
+  display: flex;
+  align-items: center;
+  margin: 12px 0 6px;
+}
+
+.rosary-bead-cross {
+  flex: none;
+  display: flex;
+  color: var(--gold);
+}
+
+.rosary-bead-pair {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.rosary-bead-thread {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 1px;
+  background-color: var(--cream-border);
+}
+
+.rosary-bead-thread.is-lit {
+  background-color: var(--gold);
+  opacity: 0.75;
+}
+
+.rosary-bead {
+  position: relative;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid var(--cream-border);
+  background-color: transparent;
+}
+
+.rosary-bead.is-done {
+  border-color: var(--gold);
+  background-color: var(--gold);
+}
+
+/* A ring with its own centre, so where you are now reads differently
+   from where you have been. */
+.rosary-bead.is-current {
+  border-color: var(--gold);
+  background-color: transparent;
+}
+
+.rosary-bead.is-current::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4px;
+  height: 4px;
+  margin: -2px 0 0 -2px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+.rosary-stage-label {
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  text-align: center;
+  color: var(--brown-light);
+}
+
+.rosary-progress-text {
+  font-family: var(--font-ui);
   font-size: 12px;
   color: var(--brown-light);
 }
 
-.rosary-progress-bar {
-  height: 4px;
-  background-color: var(--cream-border);
-  border-radius: 2px;
-  margin: 10px 0 6px;
-  overflow: hidden;
-}
-
-.rosary-progress-fill {
-  height: 100%;
-  background-color: var(--gold);
-  border-radius: 2px;
-  transition: width 0.3s ease;
-}
-
-.rosary-progress-text {
-  font-size: 11px;
-  color: var(--brown-light);
-}
+/* ---------- A step of the rosary ---------- */
 
 .rosary-step {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+/* Short prayers sit in the middle of the screen with nothing else on
+   it. Long ones keep their natural place at the top and scroll. */
+.rosary-session .page-content {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 16px;
+}
+
+.rosary-step.is-centered {
+  margin: auto 0;
+  align-items: center;
+  text-align: center;
 }
 
 .rosary-step-label {
@@ -143,6 +303,8 @@
   margin-top: 10px;
 }
 
+/* ---------- Controls ---------- */
+
 /* Button bar — raised above the floating navbar */
 .rosary-next-container {
   padding: 12px 20px;
@@ -152,44 +314,70 @@
   margin-bottom: 92px;
 }
 
+/* During a session the navbar is gone, so the bar sits on the bottom
+   edge and only has to clear the home indicator. */
+.rosary-session .rosary-next-container {
+  margin-bottom: 0;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+}
+
 .rosary-btn-row {
   display: flex;
-  gap: 10px;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rosary-btn-group {
+  flex: none;
+  display: flex;
+  gap: 6px;
   align-items: center;
 }
 
-.rosary-prev-btn {
-  background-color: var(--cream-dark);
-  border: 0.5px solid var(--cream-border);
-  border-radius: 12px;
-  padding: 14px 20px;
+/* Previous is a way back, not an equal choice: text, no box. */
+.rosary-page .rosary-prev-btn {
+  flex: none;
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 10px;
+  min-height: 44px;
   font-family: var(--font-ui);
-  font-size: 15px;
-  font-weight: 500;
-  color: var(--brown-dark);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--brown-light);
   cursor: pointer;
-  flex-shrink: 0;
 }
 
-.rosary-next-btn {
-  flex: 1;
+.rosary-page .rosary-next-btn {
+  flex: none;
   background-color: var(--gold);
   color: var(--cream);
   border: none;
   border-radius: 12px;
-  padding: 14px;
+  padding: 12px 22px;
+  min-height: 44px;
   font-family: var(--font-ui);
   font-size: 15px;
   font-weight: 500;
   cursor: pointer;
+}
+
+/* ---------- Completion ---------- */
+
+.rosary-finished-content {
+  display: flex;
+  flex-direction: column;
 }
 
 .rosary-finished {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
-  padding: 40px 0;
+  gap: 14px;
+  margin: auto 0;
+  padding: 24px 0;
   text-align: center;
 }
 
@@ -197,6 +385,13 @@
   display: flex;
   justify-content: center;
   color: var(--gold);
+}
+
+.rosary-finished-heading {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--brown-dark);
 }
 
 .rosary-finished-text {
@@ -226,6 +421,8 @@
   margin-top: 8px;
 }
 
+/* ---------- Session header ---------- */
+
 .rosary-header-row {
   display: flex;
   justify-content: space-between;
@@ -237,11 +434,21 @@
   background: none;
   border: none;
   font-family: var(--font-ui);
-  font-size: 12px;
+  font-size: 13px;
   color: var(--brown-light);
   cursor: pointer;
-  padding: 0;
+  padding: 6px 0 6px 12px;
+  min-height: 36px;
 }
+
+/* The crystal-glass navigation is hidden for the length of a rosary and
+   for nothing else. Rosary.jsx puts this class on <body> while a session
+   is running and takes it off on exit, on completion and on unmount. */
+body.rosary-immersive .navbar {
+  display: none;
+}
+
+/* ---------- Mystery artwork ---------- */
 
 .rosary-mystery-image-block {
   margin-top: 20px;
@@ -255,27 +462,15 @@
 }
 
 .rosary-mystery-image-caption {
-  font-size: 11px;
-  color: var(--brown-light);
+  font-size: 11.5px;
+  color: var(--brown-mid);
   font-style: italic;
   text-align: center;
-  margin-top: 6px;
+  margin-top: 8px;
+  line-height: 1.5;
 }
 
-.rosary-guide-btn {
-  display: block;
-  width: 100%;
-  margin-top: 24px;
-  background: none;
-  border: 0.5px solid var(--cream-border);
-  border-radius: 12px;
-  padding: 14px;
-  font-family: var(--font-ui);
-  font-size: 14px;
-  color: var(--brown-light);
-  cursor: pointer;
-  text-align: center;
-}
+/* ---------- How to pray guide ---------- */
 
 .rosary-guide-list {
   display: flex;
