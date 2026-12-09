@@ -12,110 +12,196 @@
   color: var(--brown-light);
 }
 
-.examination-intro {
-  background-color: var(--cream-dark);
-  border-radius: 12px;
-  border: 0.5px solid var(--cream-border);
-  padding: 14px 16px;
-  margin-bottom: 8px;
-}
+/* A page of a prayer book, not a stack of cards.
+   ------------------------------------------------------------
+   Everything below is scoped to .examination-page, which only
+   this view carries. The three ruled gold headings are the
+   .learn-head the dogmas, the pope pages and the prayers
+   already use, so there is one of those rather than a fourth.
+   ------------------------------------------------------------ */
 
-.examination-intro-text {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--brown-mid);
-}
-
-.examination-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.examination-item {
-  background-color: #ffffff;
-  border-radius: 12px;
-  border: 0.5px solid var(--cream-border);
-  overflow: hidden;
-}
-
-.examination-commandment {
-  width: 100%;
-  background: none;
-  border: none;
-  padding: 14px 16px;
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
-  cursor: pointer;
+/* Out of the header and into the page, where it is read once. */
+.examination-page .examination-subtitle {
+  margin: 0 0 14px;
   font-family: var(--font-ui);
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--brown-dark);
-  text-align: left;
+  font-size: 13.5px;
   line-height: 1.5;
+  color: var(--brown-light);
 }
 
-.examination-chevron {
-  font-size: 18px;
-  color: var(--gold);
-  flex-shrink: 0;
-  margin-top: -2px;
-}
-
-.examination-questions {
-  padding: 0 16px 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  border-top: 0.5px solid var(--cream-border);
-  padding-top: 12px;
-}
-
-.examination-question {
-  font-size: 15px;
-  color: var(--brown-mid);
-  line-height: 1.6;
-}
-
-.examination-closing {
-  background-color: var(--cream-dark);
-  border-radius: 12px;
-  border: 0.5px solid var(--cream-border);
-  padding: 14px 16px;
-  margin-top: 8px;
-}
-
-.examination-closing-text {
+/* The opening reflection: no box, and set to be read rather than
+   skimmed past. */
+.examination-page .examination-intro-text {
+  margin: 0;
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 14px;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.8;
   color: var(--brown-mid);
 }
 
-.examination-act-of-contrition {
-  background-color: var(--cream-dark);
-  border-left: 3px solid var(--gold-light);
-  border-radius: 0 12px 12px 0;
-  padding: 16px 16px 16px 20px;
-  margin-top: 16px;
+.examination-page .examination-head {
+  margin-top: 26px;
 }
 
-.examination-act-label {
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--brown-light);
-  margin-bottom: 8px;
+.examination-page .examination-list {
+  display: block;
 }
 
-.examination-act-text {
+/* Parted by a rule, like entries on a page, instead of each one
+   sitting in a white card of its own. */
+.examination-page .examination-item {
+  /* theme-red gives every card --glass-card; this page has no cards. */
+  background-color: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--cream-border);
+  border-radius: 0;
+  overflow: visible;
+}
+
+/* The whole reset, not just the parts being changed: this replaced the
+   rule that used to carry it, and without it the row falls back to a
+   native button, grey box and all. */
+.examination-page .examination-commandment {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 15px 0;
+  background: none;
+  border: 0;
+  color: var(--brown-dark);
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: left;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* No fill on press either: the page has none to deepen. */
+.examination-page .examination-commandment:active {
+  background: none;
+  transform: none;
+}
+
+.examination-page .examination-commandment:active .examination-words {
+  opacity: 0.7;
+}
+
+/* A column of its own, wide enough for VIII, so every commandment
+   begins at the same place however long its numeral. */
+.examination-page .examination-numeral {
+  flex: none;
+  width: 2.6em;
   font-family: var(--font-serif);
   font-size: 15px;
-  line-height: 1.8;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+}
+
+.examination-page .examination-words {
+  flex: 1 1 auto;
+  min-width: 0;
   color: var(--brown-dark);
+}
+
+.examination-page .examination-item.is-open .examination-words {
+  color: var(--gold-light);
+}
+
+/* A chevron rather than a plus and a minus: the row opens downward,
+   and the turn says so without swapping one glyph for another. */
+.examination-page .examination-chevron {
+  flex: none;
+  display: flex;
+  align-self: center;
+  margin: 0;
+  color: var(--gold);
+  font-size: inherit;
+  transition: transform 160ms ease;
+}
+
+.examination-page .examination-item.is-open .examination-chevron {
+  transform: rotate(180deg);
+}
+
+/* ---------- the questions ---------- */
+
+/* One gold rule down the whole opened block, indented behind it. No
+   second card: these are the commandment above them, asked. */
+.examination-page .examination-questions {
+  margin: 0 0 16px;
+  padding: 2px 0 2px 18px;
+  list-style: none;
+  border-top: 0;
+  border-left: 1px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.examination-page .examination-question {
+  position: relative;
+  padding-left: 15px;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--brown-mid);
+}
+
+/* The bullet drawn rather than typed, so a question that wraps
+   lines up under its own first word instead of under the dot. */
+.examination-page .examination-question::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background-color: var(--gold);
+  opacity: 0.8;
+}
+
+/* ---------- closing, and the prayer ---------- */
+
+.examination-page .examination-closing-text {
+  margin: 24px 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--brown-mid);
+}
+
+.examination-page .examination-act {
+  margin-top: 26px;
+  /* The prayer is the last thing on the page and the navigation bar
+     floats over it, so the page ends well below the final Amen. */
+  padding-bottom: 40px;
+}
+
+/* Set like the prayers: on the page, in serif, with room to breathe. */
+.examination-page .examination-act-text {
+  margin: 12px 0 0;
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.9;
+  color: var(--brown-dark);
+}
+
+.examination-page .examination-commandment:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .examination-page .examination-chevron { transition: none; }
 }

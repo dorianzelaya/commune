@@ -9,6 +9,17 @@ const ACT_OF_CONTRITION = "O My God, I am heartily sorry for having offended you
 // so the examination and the prayer page never disagree.
 const ACT_OF_CONTRITION_ES = "Dios mío, me arrepiento de todo corazón de todos mis pecados y los aborrezco, por el castigo que merecen, pero sobre todo porque te ofenden a ti, que eres todo bondad y digno de todo mi amor. Propongo firmemente, con el auxilio de tu gracia, no volver a pecar y evitar las ocasiones próximas de pecado. Amén."
 
+// The numeral and the words it introduces. Both languages store them in
+// one string, "I. ...", because that is how a decalogue is written out;
+// the page needs them apart so the numerals can line up in a column of
+// their own. The id is the same numeral and stands in if the prefix is
+// ever dropped from the text.
+function splitNumeral(text, id) {
+  const m = /^([IVXLC]+)\.\s*(.*)$/s.exec((text || '').trim())
+  if (m) return [m[1], m[2]]
+  return [(id || '').toUpperCase(), text || '']
+}
+
 function ExaminationOfConscience() {
   const { t, lang } = useLang()
   const EXAMINATION = getExamination(lang)
@@ -20,49 +31,73 @@ function ExaminationOfConscience() {
 
   return (
     <div className="page">
+      {/* The instruction has left the header. It is read once, at the
+          start, and does not need to follow the reader down ten
+          commandments from a bar fixed to the top of the screen. */}
       <div className="page-header">
         <BackButton />
         <p className="readings-eyebrow">{t('exam.eyebrow')}</p>
         <h1 className="examination-title">{t('exam.title')}</h1>
-        <p className="examination-subtitle">{t('exam.instructions')}</p>
       </div>
-      <div className="page-content">
-        <div className="examination-intro">
-          <p className="examination-intro-text">{t('exam.opening')}</p>
-        </div>
+      <div className="page-content examination-page">
+        <p className="examination-subtitle">{t('exam.instructions')}</p>
+        <p className="examination-intro-text">{t('exam.opening')}</p>
+
+        <h2 className="learn-head examination-head">
+          <span className="learn-head-name">{t('exam.commandments')}</span>
+          <span className="learn-head-rule" aria-hidden="true" />
+        </h2>
+
         <div className="examination-list">
-          {EXAMINATION.map((item, index) => (
-            <div key={index} className="examination-item">
-              <button
-                className="examination-commandment"
-                onClick={() => toggleExpanded(index)}
+          {EXAMINATION.map((item, index) => {
+            const [numeral, words] = splitNumeral(item.commandment, item.id)
+            const open = expanded === index
+            return (
+              <div
+                key={item.id || index}
+                className={'examination-item' + (open ? ' is-open' : '')}
               >
-                <span>{item.commandment}</span>
-                <span className="examination-chevron">
-                  {expanded === index ? '−' : '+'}
-                </span>
-              </button>
-              {expanded === index && (
-                <div className="examination-questions">
-                  {item.questions.map((q, qi) => (
-                    <p key={qi} className="examination-question">• {q}</p>
-                  ))}
-                </div>
-              )}
-            </div>
-          ))}
+                <button
+                  className="examination-commandment"
+                  onClick={() => toggleExpanded(index)}
+                  aria-expanded={open}
+                >
+                  <span className="examination-numeral">{numeral}.</span>
+                  <span className="examination-words">{words}</span>
+                  <span className="examination-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none"
+                         stroke="currentColor" strokeWidth="1.8"
+                         strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </span>
+                </button>
+                {open && (
+                  /* In the flow, under its own commandment, behind one
+                     gold rule: the questions belong to the line above
+                     them and not to a panel of their own. */
+                  <ul className="examination-questions">
+                    {item.questions.map((q, qi) => (
+                      <li key={qi} className="examination-question">{q}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            )
+          })}
         </div>
-        <div className="examination-closing">
-          <p className="examination-closing-text">
-            {t('exam.closing')}
-          </p>
-        </div>
-        <div className="examination-act-of-contrition">
-          <p className="examination-act-label">{t('exam.contrition')}</p>
+
+        <p className="examination-closing-text">{t('exam.closing')}</p>
+
+        <section className="examination-act">
+          <h2 className="learn-head">
+            <span className="learn-head-name">{t('exam.contrition')}</span>
+            <span className="learn-head-rule" aria-hidden="true" />
+          </h2>
           <p className="examination-act-text">
             {lang === 'es' ? ACT_OF_CONTRITION_ES : ACT_OF_CONTRITION}
           </p>
-        </div>
+        </section>
       </div>
     </div>
   )

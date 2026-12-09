@@ -175,6 +175,7 @@ export const STRINGS = {
     'exam.instructions': 'Reflect quietly on each commandment. Tap to expand.',
     'exam.opening': 'Begin with a prayer to the Holy Spirit, asking for the grace to know your sins clearly and to be truly sorry for them.',
     'exam.contrition': 'Act of Contrition',
+    'exam.commandments': 'The Ten Commandments',
 
     // seek
     'seek.title': 'Seek',
@@ -520,6 +521,7 @@ export const STRINGS = {
     'exam.instructions': 'Reflexiona en silencio sobre cada mandamiento. Toca para desplegar.',
     'exam.opening': 'Comienza con una oración al Espíritu Santo, pidiendo la gracia de conocer tus pecados con claridad y de arrepentirte de verdad.',
     'exam.contrition': 'Acto de contrición',
+    'exam.commandments': 'Los Diez Mandamientos',
 
     // seek
     'seek.title': 'Busca',
