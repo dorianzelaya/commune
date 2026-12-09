@@ -1,13 +1,19 @@
 import { useState, useEffect } from 'react'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
+import RosaryDiagram from '../components/RosaryDiagram'
 import { getTodaysMysteries, buildRosarySteps } from '../data/rosary'
 import { getMysteries, getRosaryPrayers, setLabelKey } from '../data/rosaryIndex'
 
-// The ten steps are numbered 1..10 and their text lives in the string
-// table as rosary.how.N.title / .desc, so the guide reads in whichever
-// language is current. Only the numbering stays here.
-const HOW_TO_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+// The ten steps keep their own numbers, which run unbroken across the
+// three parts of the rosary they are grouped into. Their text lives in
+// the string table as rosary.how.N.title / .desc, so the guide reads in
+// whichever language is current.
+const HOW_TO_SECTIONS = [
+  { key: 'rosary.stage.opening', steps: [1, 2, 3, 4] },
+  { key: 'rosary.guide.decades', steps: [5, 6, 7, 8, 9] },
+  { key: 'rosary.stage.closing', steps: [10] },
+]
 
 // A prayer short enough to sit in the middle of the screen with nothing
 // to scroll. Measured in characters because that is what the layout
@@ -82,6 +88,7 @@ function Rosary() {
   const [currentStep, setCurrentStep] = useState(0)
   const [finished, setFinished] = useState(false)
   const [showGuide, setShowGuide] = useState(false)
+  const [showDiagram, setShowDiagram] = useState(false)
 
   const praying = Boolean(selectedMystery) && !finished
 
@@ -256,24 +263,57 @@ function Rosary() {
   // How to pray guide
   if (showGuide) {
     return (
-      <div className="page">
+      <div className="page rosary-page">
         <div className="page-header">
           <BackButton onClick={() => setShowGuide(false)} />
           <p className="readings-eyebrow">{t('rosary.title')}</p>
           <h1 className="rosary-title">{t('rosary.howToTitle')}</h1>
         </div>
         <div className="page-content">
-          <div className="rosary-guide-list">
-            {HOW_TO_KEYS.map(n => (
-              <div key={n} className="rosary-guide-item">
-                <div className="rosary-guide-step-num">{n}</div>
-                <div className="rosary-guide-step-body">
-                  <p className="rosary-guide-step-title">{t(`rosary.how.${n}.title`)}</p>
-                  <p className="rosary-guide-step-desc">{t(`rosary.how.${n}.desc`)}</p>
-                </div>
+          {/* The diagram is for anyone holding a rosary for the first
+              time. It stays shut so that everyone else meets the
+              instructions straight away. */}
+          <button
+            className="rosary-diagram-toggle"
+            onClick={() => setShowDiagram(!showDiagram)}
+            aria-expanded={showDiagram}
+          >
+            <span className="rosary-diagram-toggle-name">{t('rosary.diagram.toggle')}</span>
+            <span className="rosary-diagram-toggle-chevron">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
+                   stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
+                   strokeLinejoin="round">
+                <polyline points={showDiagram ? '5 15 12 8 19 15' : '5 9 12 16 19 9'} />
+              </svg>
+            </span>
+          </button>
+
+          {showDiagram && (
+            <div className="rosary-diagram">
+              <RosaryDiagram t={t} />
+              <p className="rosary-diagram-caption">{t('rosary.diagram.caption')}</p>
+            </div>
+          )}
+
+          {HOW_TO_SECTIONS.map(section => (
+            <section key={section.key} className="rosary-guide-section">
+              <div className="learn-head">
+                <span className="learn-head-name">{t(section.key)}</span>
+                <span className="learn-head-rule" />
               </div>
-            ))}
-          </div>
+              <div className="rosary-guide-list">
+                {section.steps.map(n => (
+                  <div key={n} className="rosary-guide-item">
+                    <div className="rosary-guide-step-num">{n}</div>
+                    <div className="rosary-guide-step-body">
+                      <p className="rosary-guide-step-title">{t(`rosary.how.${n}.title`)}</p>
+                      <p className="rosary-guide-step-desc">{t(`rosary.how.${n}.desc`)}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ))}
         </div>
       </div>
     )
