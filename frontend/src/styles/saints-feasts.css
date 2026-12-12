@@ -752,3 +752,11 @@
 .sf-profile-identity-note { margin-top: 18px; padding-inline-start: 12px; border-inline-start: 2px solid var(--cream-border); }
 .sf-profile-identity-note .sf-section-label { margin-bottom: 2px; }
 .sf-profile-identity-note .sf-editorial-link + .sf-editorial-link { border-top: 1px solid var(--cream-border); }
+
+/* Never show a partially hydrated featured celebration. */
+.sf-landing-loading {
+  padding: 36px 0;
+  text-align: center;
+  color: var(--brown-mid);
+  font: 400 13px/1.5 var(--font-ui);
+}

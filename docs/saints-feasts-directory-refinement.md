@@ -36,3 +36,7 @@ User approved the editorial profile treatment. The title appears once in the art
 ## Saint identity and celebration distinction
 
 Secondary saint celebrations retain their own approved article and calendar dates. The approved read API now exposes primary biography links when a primary subject has a matching approved biography with that same primary subject. The directory labels celebration articles, and profile pages distinguish celebration history from biography and display direct links to the corresponding approved biography. No data or release changes. Added a synthetic bilingual Joseph/Worker regression, including the missing-approved-biography case; execution of backend tests and visual verification remain pending. This change builds on the profile review branch.
+
+## Landing loading consistency
+
+On-device screenshots showed the calendar name and Explore links before the featured article completed, then a title/description layout jump. The landing resource now resolves the day and featured article as one snapshot, validates article ID and release, retries one release mismatch, and prefetches that same snapshot from Home with the stored profile. Pending requests show a localized loading message rather than a title-only feature; article failures use existing retry feedback. Five asynchronous helper checks passed during implementation; the checked-in landing script includes an additional wrong-ID assertion. Full build and real-device verification remain pending. No approved content changed.

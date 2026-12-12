@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import API_URL from './config'
 import { loadDirectoryPages } from './utils/saintsDirectory'
+import { loadLandingSnapshot } from './utils/saintsLanding'
 
 export const SAINTS_PATH = '/saints-feasts'
 export const SUNDAY = 'us_ascension_sunday'
@@ -53,13 +54,25 @@ async function saintsFetch(path, lang, signal) {
   }
 }
 
+function saintsLandingFetch(path, lang, signal) {
+  const profile = new URLSearchParams(path.split('?')[1]).get('profile') ?? SUNDAY
+  return loadLandingSnapshot(
+    () => saintsFetch(path, lang, signal),
+    id => saintsFetch(saintsQuery(`/celebrations/${encodeURIComponent(id)}`, { lang, profile }), lang, signal),
+  )
+}
+
 export function prefetchSaintsToday(date, lang) {
-  const path = saintsDayPath(date, lang)
+  let profile = SUNDAY
+  try {
+    if (localStorage.getItem('saints_calendar_profile') === THURSDAY) profile = THURSDAY
+  } catch { /* Storage may be unavailable. */ }
+  const path = saintsDayPath(date, lang, profile)
   if (prefetchedToday?.path === path && (prefetchedToday.pending || prefetchedToday.expires > Date.now())) return
 
   const entry = { path, expires: 0 }
   prefetchedToday = entry
-  entry.pending = saintsFetch(path, lang).then(data => {
+  entry.pending = saintsLandingFetch(path, lang).then(data => {
     entry.data = data
     entry.expires = Date.now() + PREFETCH_TTL
     return data
@@ -68,7 +81,7 @@ export function prefetchSaintsToday(date, lang) {
   entry.pending.catch(() => {})
 }
 
-export function useSaintsResource(path, lang, allPages = false) {
+export function useSaintsResource(path, lang, allPages = false, landing = false) {
   const [request, setRequest] = useState(PENDING)
   const [attempt, setAttempt] = useState(0)
   const retry = useCallback(() => setAttempt(value => value + 1), [])
@@ -76,7 +89,7 @@ export function useSaintsResource(path, lang, allPages = false) {
   useEffect(() => {
     if (!path) return
     const controller = new AbortController()
-    const entry = prefetchedToday?.path === path ? prefetchedToday : null
+    const entry = landing && prefetchedToday?.path === path ? prefetchedToday : null
     const pending = allPages ? loadDirectoryPages((offset, token) => {
       const [route, query] = path.split('?')
       const fields = new URLSearchParams(query)
@@ -84,7 +97,7 @@ export function useSaintsResource(path, lang, allPages = false) {
       if (token) fields.set('page_token', token)
       else fields.delete('page_token')
       return saintsFetch(`${route}?${fields}`, lang, controller.signal)
-    }) : entry?.pending ?? saintsFetch(path, lang, controller.signal)
+    }) : landing ? entry?.pending ?? saintsLandingFetch(path, lang, controller.signal) : saintsFetch(path, lang, controller.signal)
     pending.then(data => {
       if (controller.signal.aborted) return
       if (entry && prefetchedToday === entry) {
@@ -93,15 +106,16 @@ export function useSaintsResource(path, lang, allPages = false) {
       } else if (prefetchedToday?.data && prefetchedToday.data.meta.release_id !== data.meta.release_id) {
         prefetchedToday = undefined
       }
-      setRequest({ path, phase: 'ready', data })
+      if (landing) prefetchedToday = { path, data, expires: Date.now() + PREFETCH_TTL }
+      setRequest({ path, landing, phase: 'ready', data })
     }).catch(error => {
       if (!controller.signal.aborted) {
         if (error.status === 503 || (entry && prefetchedToday === entry)) prefetchedToday = undefined
-        setRequest({ path, phase: 'error', status: error.status ?? 0 })
+        setRequest({ path, landing, phase: 'error', status: error.status ?? 0 })
       }
     })
     return () => controller.abort()
-  }, [path, lang, attempt, allPages])
+  }, [path, lang, attempt, allPages, landing])
 
   useEffect(() => {
     function onVisible() {
@@ -115,10 +129,10 @@ export function useSaintsResource(path, lang, allPages = false) {
     }
   }, [retry])
 
-  const warm = prefetchedToday?.path === path && prefetchedToday.expires > Date.now()
+  const warm = landing && prefetchedToday?.path === path && prefetchedToday.expires > Date.now()
     ? { phase: 'ready', data: prefetchedToday.data }
     : PENDING
-  return { ...(request.path === path ? request : warm), retry }
+  return { ...(request.path === path && request.landing === landing ? request : warm), retry }
 }
 
 function civilValue(day) {

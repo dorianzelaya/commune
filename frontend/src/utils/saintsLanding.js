@@ -27,3 +27,17 @@ export function landingIntroduction(article,lang){
   }
   return null;
 }
+
+export async function loadLandingSnapshot(fetchDay,fetchArticle){
+  // Publish a complete view only when both responses belong to the same release.
+  for(let attempt=0;attempt<2;attempt++){
+    const day=await fetchDay();
+    const {featured}=landingObservances(day);
+    if(!featured)return {...day,featured_article:null};
+    const article=await fetchArticle(featured.celebration_id);
+    if(article.id===featured.celebration_id && article.meta.release_id===day.meta.release_id){
+      return {...day,featured_article:article};
+    }
+  }
+  throw Object.assign(new Error('Featured article does not match calendar release'),{status:502});
+}

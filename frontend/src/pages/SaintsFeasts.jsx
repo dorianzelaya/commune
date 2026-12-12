@@ -105,12 +105,10 @@ function ScreenFeedback({ response, calendar }) {
   )
 }
 
-function Landing({ today, data, href, profile }) {
+function Landing({ today, data, href, response }) {
   const { t, lang } = useLang()
   const { featured, additional } = landingObservances(data)
-  const endpoint = featured ? saintsQuery(`/celebrations/${featured.celebration_id}`, { lang, profile }) : null
-  const article = useSaintsResource(endpoint, lang).data
-  const publishedArticle = article?.meta.release_id === data?.meta.release_id ? article : null
+  const publishedArticle = data?.featured_article ?? null
   const introduction = landingIntroduction(publishedArticle, lang)
   const dateLabel = formatCivilDate(today, lang, { weekday: 'long', month: 'long', day: 'numeric' })
 
@@ -120,14 +118,17 @@ function Landing({ today, data, href, profile }) {
         <time dateTime={today}>{dateLabel}</time>
         {data?.season_label && <span className="sf-landing-season">{data.season_label}</span>}
       </div>
-      {featured && (
+      {response.phase === 'loading' && (
+        <p className="sf-landing-loading" role="status">{t('common.loading')}</p>
+      )}
+      {featured && publishedArticle && (
         <section className="sf-feature" key={featured.celebration_id}>
           <Artwork artwork={publishedArticle?.artwork} />
           <Cross className="sf-feature-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
           <p className="readings-eyebrow">
             {observanceRank(featured, today, t) || t(featured.role === 'optional' ? 'saints.optionalSingle' : 'saints.featured')}
           </p>
-          <h2>{publishedArticle?.name ?? featured.name}</h2>
+          <h2>{publishedArticle.name}</h2>
           {publishedArticle?.subtitle && <p className="sf-feature-subtitle">{publishedArticle.subtitle}</p>}
           <svg className="sf-feature-ornament" viewBox="0 0 144 12" aria-hidden="true">
             <path d="M2 6 H61 M83 6 H142" fill="none" stroke="currentColor" strokeWidth=".7" />
@@ -207,7 +208,7 @@ function SaintsScreen() {
     endpoint = saintsDayPath(today, lang, profile)
   }
 
-  const response = useSaintsResource(endpoint, lang, screen === 'directory')
+  const response = useSaintsResource(endpoint, lang, screen === 'directory', screen === 'landing')
   const restart = screen !== 'directory' && response.phase === 'error' && response.status === 409 && offset > 0
   const busy = Boolean(endpoint && response.phase === 'loading') || restart
   const scroll = useScrollRestore(location, screen, busy)
@@ -274,7 +275,7 @@ function SaintsScreen() {
       </header>
       <div className={'page-content sf-content' + (screen === 'directory' && category && !search.trim() ? ' glossary-page sf-directory-index' : '')}
            aria-busy={busy} {...scroll}>
-        {screen === 'landing' && <Landing today={today} data={data} href={href} profile={profile} />}
+        {screen === 'landing' && <Landing today={today} data={data} href={href} response={response} />}
         {screen === 'calendar' && (
           <CalendarView data={data} today={today} day={day} profile={profile} href={href}
                         onPick={date => update({ date }, { replace: true, state: location.state })} onProfile={changeProfile} />
