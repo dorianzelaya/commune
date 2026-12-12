@@ -1,4 +1,4 @@
-name: Saints artwork Commons review (research only)
+name: Saints artwork follow-up clearance (research only)
 on:
   push:
     branches: [research/saints-artwork]
@@ -10,8 +10,9 @@ permissions:
   actions: read
 jobs:
   review:
+    if: github.ref == 'refs/heads/research/saints-artwork'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,37 +21,21 @@ jobs:
       - run: python -m pip install 'Pillow==11.3.0'
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-review
-          run-id: 49027635970
-          github-token: ${{ github.token }}
-          path: original-review
-      - uses: actions/download-artifact@v4
-        with:
-          name: commune-saints-artwork-refined-review
-          run-id: 49029476307
-          github-token: ${{ github.token }}
-          path: refined-review
-      - uses: actions/download-artifact@v4
-        with:
           name: commune-saints-artwork-clearance-review
           run-id: 49032154703
           github-token: ${{ github.token }}
           path: clearance-review
-      - name: Install cleared files and prepare next contact sheets
-        run: python tools/saints-artwork/commons_review.py original-review refined-review clearance-review final-review
-      - uses: actions/upload-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           name: commune-saints-artwork-commons-review
-          path: final-review/
-          retention-days: 14
-      - name: Persist assets and evidence
+          run-id: 49034295088
+          github-token: ${{ github.token }}
+          path: final-review
+      - run: python tools/saints-artwork/followup_clearance.py clearance-review final-review
+      - name: Commit hash-verified files and attribution
         run: |
-          mkdir -p docs/saints-artwork-research/followup-contact
-          cp final-review/contact/* docs/saints-artwork-research/followup-contact/
-          cp final-review/exact-results.json docs/saints-artwork-research/
-          cp final-review/summary.json docs/saints-artwork-research/commons-review-summary.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Store reviewed Commons artwork and next review sheets'
+          git commit -m 'Store reviewed follow-up artwork and attribution'
           git push origin HEAD:research/saints-artwork

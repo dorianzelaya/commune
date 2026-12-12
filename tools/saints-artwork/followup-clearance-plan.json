@@ -1,0 +1,1447 @@
+{
+  "source_report_commit": "27831fd478715472c52078bc1bf922d600e64f29",
+  "prior_cleared_count": 129,
+  "new_cleared": [
+    {
+      "id": "agatha",
+      "title": "Santa Agueda - Zurbarán (detalle).png",
+      "artist": "Francisco de Zurbarán",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Agueda_-_Zurbar%C3%A1n_(detalle).png",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:1630s paintings in France",
+        "Category:1633 paintings in France",
+        "Category:17th-century paintings of Agatha of Sicily",
+        "Category:17th-century religious paintings in France",
+        "Category:17th-century women looking at viewer in art",
+        "Category:Artworks digital representation of 2D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with accession number from Wikidata",
+        "Category:Artworks with known accession number",
+        "Category:Baroque paintings in France",
+        "Category:Baroque paintings of saints",
+        "Category:Baroque religious paintings",
+        "Category:CC-PD-Mark",
+        "Category:Details of paintings by Francisco de Zurbarán",
+        "Category:Extracted images",
+        "Category:Female people with long hair in art",
+        "Category:Images from Web Gallery of Art",
+        "Category:PD-Art (PD-old-100-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Pages with non-numeric formatnum arguments",
+        "Category:Paintings lacking painting technique information",
+        "Category:Paintings of Agatha of Sicily in France",
+        "Category:Paintings of female saints by Zurbarán",
+        "Category:Religious paintings in the Musée Fabre",
+        "Category:Saint Agatha's removed breasts",
+        "Category:Silver plates in art"
+      ],
+      "credit": "Web Gallery of Art : Image Info about artwork wga QS:P11807,\"z/zurbaran/1/agatha\"",
+      "description": "This image has been extracted from another file",
+      "artifact": "clearance",
+      "artifact_path": "discovery-images/agatha-2.webp",
+      "sha256": "63e91baf38944cec59a068aa81852e9dfd7477a9a8a8fe9b34f0a1ef5d807c7f",
+      "discovery_subject": {
+        "article": "Agatha of Sicily",
+        "wikidata": "Q200895"
+      },
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "Identified Saint Agatha by source and depicted-person metadata; exact file page has PD-Art and explicit US pre-1931 publication.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Santa_Agueda_-_Zurbar%C3%A1n_(detalle).png",
+      "provider": "commons",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/agatha.webp",
+      "url": "/saints-artwork/agatha.webp"
+    },
+    {
+      "id": "john-henry-newman",
+      "title": "John Henry Newman 1887 Portrait Photograph (3x4 cropped).jpg",
+      "artist": "Herbert Rose Barraud",
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Henry_Newman_1887_Portrait_Photograph_(3x4_cropped).jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:Extracted images",
+        "Category:Herbert Rose Barraud",
+        "Category:John Henry Newman",
+        "Category:PD-US missing SDC copyright status",
+        "Category:PD-old missing SDC copyright status",
+        "Category:PD Old auto: no death date",
+        "Category:PD US expired"
+      ],
+      "credit": "https://www.bonhams.com/auction/19386/lot/370/newman-john-henry-1801-1890-cardinal-leader-of-the-oxford-movement-saint/",
+      "description": "1887 portrait photograph of John Henry Newman",
+      "artifact": "clearance",
+      "artifact_path": "discovery-images/john-henry-newman-2.webp",
+      "sha256": "bb6d7f2f4a58ed3e43944d89b2e30d8f97d7007861dcd5f491d3e69c2cc3165f",
+      "discovery_subject": {
+        "article": "John Henry Newman",
+        "wikidata": "Q44490"
+      },
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "Dated 1887 photograph, Bonhams provenance, explicit US pre-1931 publication. Photographer died 1896 according to Oxford Dictionary of National Biography; UK copyright expired.",
+      "evidence_url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579536824",
+      "provider": "commons",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/john-henry-newman.webp",
+      "url": "/saints-artwork/john-henry-newman.webp"
+    },
+    {
+      "id": "albert-the-great",
+      "title": "Vicente salvador gomez-san alberto.jpg",
+      "artist": "Vicente Salvador Gómez",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vicente_salvador_gomez-san_alberto.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:1660s paintings in Spain",
+        "Category:17th-century paintings in the Museu de Belles Arts de València",
+        "Category:17th-century paintings of Virgin Mary",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:Images with extracted images",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Paintings of Albertus Magnus",
+        "Category:Paintings of Virgin Mary in Spain",
+        "Category:Paintings without Wikidata item",
+        "Category:Vicente Salvador Gómez"
+      ],
+      "credit": "[2]",
+      "description": "La obra representa a la Virgen María apareciéndose a San Alberto Magno.",
+      "artifact": "clearance",
+      "artifact_path": "discovery-images/albert-the-great-3.webp",
+      "sha256": "fe9b0febf11089f50742f490336445f5c0a71bf6aa31c62731019414a4e752ba",
+      "discovery_subject": {
+        "article": "Albertus Magnus",
+        "wikidata": "Q60059"
+      },
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "Museum of Fine Arts Valencia painting of the Virgin appearing to Albert the Great, circa 1660; creator died 1678; file records PD-Art and PD-old-100-expired.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Vicente_salvador_gomez-san_alberto.jpg",
+      "provider": "commons",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/albert-the-great.webp",
+      "url": "/saints-artwork/albert-the-great.webp"
+    },
+    {
+      "id": "holy-saturday",
+      "title": "Hosios Loukas (narthex) - East wall, right (Harrowing of Hell) 03.jpg",
+      "artist": "Anonymous Byzantine artist",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(narthex)_-_East_wall,_right_(Harrowing_of_Hell)_03.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:Byzantine chlamys",
+        "Category:CC-PD-Mark",
+        "Category:Eastern Orthodox crosses",
+        "Category:Hosios Loukas - Harrowing of Hell mosaic",
+        "Category:Mosaics of Adam and Eve",
+        "Category:PD-Art (PD-old-100-expired)",
+        "Category:PD-old-100-expired"
+      ],
+      "credit": "[1]",
+      "description": "Harrowing of Hell (Hosios Loukas)",
+      "artifact": "clearance",
+      "artifact_path": "discovery-images/holy-saturday-1.webp",
+      "sha256": "6f5f5db25e89e76ddcf82615906f8dd9ef96439026992432f52e7faec2cd00b3",
+      "discovery_subject": {
+        "article": "Holy Saturday",
+        "wikidata": "Q186206"
+      },
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "11th-century mosaic of Christ's descent to the dead; precise Holy Saturday theme. Source explicitly records PD-Art and US pre-1931 publication.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(narthex)_-_East_wall,_right_(Harrowing_of_Hell)_03.jpg",
+      "provider": "commons",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/holy-saturday.webp",
+      "url": "/saints-artwork/holy-saturday.webp"
+    },
+    {
+      "id": "bede-the-venerable",
+      "title": "The Venerable Bede translates John 1902.jpg",
+      "artist": "James Doyle Penrose",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Venerable_Bede_translates_John_1902.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:Bede",
+        "Category:CC-PD-Mark",
+        "Category:James Doyle Penrose",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-Art missing SDC copyright status",
+        "Category:PD-old-80-expired",
+        "Category:PD-old missing SDC copyright status"
+      ],
+      "credit": "Transferred from en.wikipedia to Commons.",
+      "description": "\"The Venerable Bede Translates John\" by James Doyle Penrose (1862-1932) Inset from \"The last chapter (Bede)\", exhibited at the Royal Academy (1902) Details:",
+      "artifact": "clearance",
+      "artifact_path": "discovery-images/bede-the-venerable-1.webp",
+      "sha256": "a9d2cd954f33c0a947d2bd29c3f9f8352f8deae0f19b43884494542fec5eb338",
+      "discovery_subject": {
+        "article": "Bede",
+        "wikidata": "Q154938"
+      },
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "Painting exhibited at Royal Academy in 1902, artist died 1932; file explicitly records US pre-1931 publication and source-country copyright expired.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:The_Venerable_Bede_translates_John_1902.jpg",
+      "provider": "commons",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/bede-the-venerable.webp",
+      "url": "/saints-artwork/bede-the-venerable.webp"
+    },
+    {
+      "id": "scholastica",
+      "title": "Andrea Mantegna 019.jpg",
+      "artist": "Andrea Mantegna",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_019.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:15th-century paintings of Christian saints",
+        "Category:15th-century paintings of standing women at full length",
+        "Category:Artworks digital representation of both 2D and 3D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with accession number from Wikidata",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:Feathers in art",
+        "Category:Females with black dresses in art",
+        "Category:Females with black headgear in art",
+        "Category:PD-Art (Yorck Project)",
+        "Category:PD-old-100-expired",
+        "Category:Paintings of Christian saints in Italy",
+        "Category:Paintings of Saint Scholastica",
+        "Category:Paintings of women holding open books",
+        "Category:People with feathers",
+        "Category:Renaissance paintings of saints",
+        "Category:Saint Luke altarpiece by Andrea Mantegna (Milan) - Details",
+        "Category:Yorck Project paintings missing described by source"
+      ],
+      "credit": "The Yorck Project (2002) 10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH. ISBN : 3936122202 .",
+      "description": "detail: St. Scholastica",
+      "artifact": "clearance",
+      "artifact_path": "discovery-images/scholastica-2.webp",
+      "sha256": "ff4808222499ada1998538c61b8e5a724d50ce292b9268fc988b5bb18bd06460",
+      "discovery_subject": {
+        "article": "Scholastica",
+        "wikidata": "Q231300"
+      },
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "1453–54 altarpiece detail explicitly identified as Scholastica; file source Yorck Project PD reproduction and PD-old-100-expired.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_019.jpg",
+      "provider": "commons",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/scholastica.webp",
+      "url": "/saints-artwork/scholastica.webp"
+    },
+    {
+      "id": "ansgar",
+      "title": "Bendixen Ansgar.jpg",
+      "artist": "Siegfried Detlev Bendixen, after Hans Bornemann",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bendixen_Ansgar.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:1826 paintings in Hamburg",
+        "Category:Artworks digital representation of 2D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with Wikidata item missing genre",
+        "Category:Artworks with Wikidata item missing institution",
+        "Category:Artworks with digital representation of different depicts",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-100-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Paintings of Saint Ansgar",
+        "Category:Religious paintings in Hamburg",
+        "Category:Siegfried Detlev Bendixen",
+        "Category:St. Trinitatis (Altona)"
+      ],
+      "credit": "Own work , Uwe Barghaan",
+      "description": "After a painting of Ansgars of Hans Bornemann dated 1457.",
+      "artifact": "clearance",
+      "artifact_path": "discovery-images/ansgar-2.webp",
+      "sha256": "2c474695e9d844a8e64e564e8eca9931b34c2bd549428669502ee9c8e4ce500e",
+      "discovery_subject": {
+        "article": "Ansgar",
+        "wikidata": "Q110299"
+      },
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "Historic painting of Ansgar; file explicitly records PD-Art and US pre-1931 publication.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Bendixen_Ansgar.jpg",
+      "provider": "commons",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/ansgar.webp",
+      "url": "/saints-artwork/ansgar.webp"
+    },
+    {
+      "id": "catherine-of-alexandria",
+      "title": "Saint Catherine of Alexandria by Raphael.jpg",
+      "artist": "Raphael",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_by_Raphael.jpg",
+      "credit": "[1]",
+      "rights_categories": [
+        "Category:1508 paintings",
+        "Category:16th-century paintings of Saint Catherine of Alexandria",
+        "Category:Artworks missing digital representation of for 2D work",
+        "Category:Artworks with SDC link missing",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-Art missing SDC copyright status",
+        "Category:PD-old-100-expired",
+        "Category:PD-old missing SDC copyright status",
+        "Category:Saint Catherine of Alexandria by Raphael"
+      ],
+      "source_evidence": "National Gallery NG168; source records artist died 1520 and US pre-1931 publication; faithful PD-art reproduction.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/catherine-of-alexandria-101.webp",
+      "sha256": "4501f12229228fafdd94265750e216b85096f4e19b964c8308fa5de78ab60fb7",
+      "production_approved": false,
+      "rights_evidence": "National Gallery NG168; source records artist died 1520 and US pre-1931 publication; faithful PD-art reproduction.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_by_Raphael.jpg",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/catherine-of-alexandria.webp",
+      "url": "/saints-artwork/catherine-of-alexandria.webp"
+    },
+    {
+      "id": "anthony-of-padua",
+      "title": "Bartolomé Esteban Murillo (1617 - 1682) - Saint Anthony of Padua with Christ as a child - 414 - Gemäldegalerie.jpg",
+      "artist": "Bartolomé Esteban Murillo",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_(1617_-_1682)_-_Saint_Anthony_of_Padua_with_Christ_as_a_child_-_414_-_Gem%C3%A4ldegalerie.jpg",
+      "credit": "Staatliche Museen zu Berlin",
+      "rights_categories": [
+        "Category:Artworks digital representation of 2D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with Wikidata item missing genre",
+        "Category:Artworks with accession number from Wikidata",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Paintings by Bartolomé Esteban Murillo",
+        "Category:Paintings in the Gemäldegalerie, Berlin"
+      ],
+      "source_evidence": "Gemäldegalerie object 414; source explicitly documents PD-art and US pre-1931 publication.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/anthony-of-padua-102.webp",
+      "sha256": "7d42c2fd854793e44e0639778a0dd28f9165217c8c1a28fcf02fec8c54c1f9ba",
+      "production_approved": false,
+      "rights_evidence": "Gemäldegalerie object 414; source explicitly documents PD-art and US pre-1931 publication.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_(1617_-_1682)_-_Saint_Anthony_of_Padua_with_Christ_as_a_child_-_414_-_Gem%C3%A4ldegalerie.jpg",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/anthony-of-padua.webp",
+      "url": "/saints-artwork/anthony-of-padua.webp"
+    },
+    {
+      "id": "bernardine-of-siena",
+      "title": "Saint Bernardino of Siena sc1110.jpg",
+      "artist": "Vincenzo Foppa",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Bernardino_of_Siena_sc1110.jpg",
+      "credit": "http://www.nga.gov/content/ngaweb/Collection/art-object-page.46171.html",
+      "rights_categories": [
+        "Category:Artworks digital representation of 2D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with Wikidata item missing medium",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Paintings by Vincenzo Foppa in the National Gallery of Art",
+        "Category:Religious paintings by Vincenzo Foppa",
+        "Category:Religious paintings in the National Gallery of Art",
+        "Category:Uploaded with VicuñaUploader"
+      ],
+      "source_evidence": "Catalog subject and explicit PD-art, artist death 1516 and US pre-1931 publication; confirm artist name in catalog.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/bernardine-of-siena-103.webp",
+      "sha256": "012202b7a4df653ca8c9e7ed82f9a81c8b72bd76d0980715a8578ffa4874653c",
+      "production_approved": false,
+      "rights_evidence": "Catalog subject and explicit PD-art, artist death 1516 and US pre-1931 publication; confirm artist name in catalog. NGA confirms Vincenzo Foppa, c.1495/1500, and public-domain image rights.",
+      "evidence_url": "https://www.nga.gov/artworks/46171-saint-bernardino-siena",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/bernardine-of-siena.webp",
+      "url": "/saints-artwork/bernardine-of-siena.webp"
+    },
+    {
+      "id": "all-saints",
+      "title": "All-Saints.jpg",
+      "artist": "Fra Angelico (attributed)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:All-Saints.jpg",
+      "credit": "Originally from en.wikipedia ; description page is/was here . Transfer was stated to be made by User:richardprins , Original uploader was Sampo Torgo at en.wikipedia https://www.wga.hu/html/a/angelico/00/11fieso2.html",
+      "rights_categories": [
+        "Category:Artworks digital representation of 2D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with Wikidata item missing medium",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-100-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Pala di Fiesole predella (Angelico)"
+      ],
+      "source_evidence": "National Gallery NG 663.3, Forerunners of Christ with Saints and Martyrs; PD-art and US pre-1931 publication explicit.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/all-saints-105.webp",
+      "sha256": "93563d261c230a38f32cdbe52f7bdb98d7e8f3aa6ff385d6a0da0b712da49639",
+      "production_approved": false,
+      "rights_evidence": "National Gallery NG 663.3, Forerunners of Christ with Saints and Martyrs; PD-art and US pre-1931 publication explicit.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:All-Saints.jpg",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/all-saints.webp",
+      "url": "/saints-artwork/all-saints.webp"
+    },
+    {
+      "id": "john-of-kanty",
+      "title": "Tadeusz Kuntze - Miracle of St Jan Kanty - MNK II-a-448 (377412).jpg",
+      "artist": "Tadeusz Kuntze",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadeusz_Kuntze_-_Miracle_of_St_Jan_Kanty_-_MNK_II-a-448_(377412).jpg",
+      "credit": "This file comes from The National Museum in Kraków Digital Collection and is available under the digital ID 377412",
+      "rights_categories": [
+        "Category:1760s religious paintings",
+        "Category:18th-century paintings in the National Museum in Kraków",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:Dixit MNK",
+        "Category:John Cantius",
+        "Category:Media contributed by the National Museum in Kraków",
+        "Category:PD-old-100-expired",
+        "Category:Paintings of Christian saints in Poland",
+        "Category:Paintings without Wikidata item",
+        "Category:Polish paintings in the National Museum in Kraków",
+        "Category:Tadeusz Kuntze"
+      ],
+      "source_evidence": "National Museum Kraków collection 377412; artist died 1793 and US pre-1931 publication explicitly documented. Corrects previous incomplete metadata hold.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/john-of-kanty-106.webp",
+      "sha256": "475d762c61df333c3f3bf6ed12b5af827fe71fecce376ce827683c03b4b8d4c7",
+      "production_approved": false,
+      "rights_evidence": "National Museum Kraków collection 377412; artist died 1793 and US pre-1931 publication explicitly documented. Corrects previous incomplete metadata hold.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Tadeusz_Kuntze_-_Miracle_of_St_Jan_Kanty_-_MNK_II-a-448_(377412).jpg",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/john-of-kanty.webp",
+      "url": "/saints-artwork/john-of-kanty.webp"
+    },
+    {
+      "id": "bonaventure",
+      "title": "Francisco de Zurbarán (1598 - 1664) - Saint Bonaventure refers Saint Thomas Aquinas to the crucified Christ as the source of all knowledge - 404A - Gemäldegalerie.jpg",
+      "artist": "Francisco de Zurbarán",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_(1598_-_1664)_-_Saint_Bonaventure_refers_Saint_Thomas_Aquinas_to_the_crucified_Christ_as_the_source_of_all_knowledge_-_404A_-_Gem%C3%A4ldegalerie.jpg",
+      "credit": "Staatliche Museen zu Berlin",
+      "rights_categories": [
+        "Category:Artworks digital representation of 2D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with accession number from Wikidata",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Pages with non-numeric formatnum arguments",
+        "Category:Paintings in the Gemäldegalerie, Berlin",
+        "Category:Saint Bonaventure and Saint Thomas Aquinas in Front of the Crucifix by Francisco de Zurbarán (destroyed)"
+      ],
+      "source_evidence": "Gemäldegalerie object 404A; original non-colorized work. Explicit PD-art and US pre-1931 publication.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/bonaventure-108.webp",
+      "sha256": "192401060651d53553c5a6c8182cd1425808973c61a113554276a8c769c26df7",
+      "production_approved": false,
+      "rights_evidence": "Gemäldegalerie object 404A; original non-colorized work. Explicit PD-art and US pre-1931 publication.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_(1598_-_1664)_-_Saint_Bonaventure_refers_Saint_Thomas_Aquinas_to_the_crucified_Christ_as_the_source_of_all_knowledge_-_404A_-_Gem%C3%A4ldegalerie.jpg",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/bonaventure.webp",
+      "url": "/saints-artwork/bonaventure.webp"
+    },
+    {
+      "id": "cosmas-and-damian",
+      "title": "Saint Cosmas and Saint Damian attributed to Bonifacio Bembo.png",
+      "artist": "Attributed to Bonifacio Bembo",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Cosmas_and_Saint_Damian_attributed_to_Bonifacio_Bembo.png",
+      "credit": "M.S. Rau Antiques",
+      "rights_categories": [
+        "Category:Artworks without Wikidata item",
+        "Category:Bonifacio Bembo",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-old-100-expired",
+        "Category:Paintings of Saints Cosmas and Damian",
+        "Category:Sold at M.S. Rau Antiques"
+      ],
+      "source_evidence": "Both named saints, Cremona altarpiece c.1454–1458; artist died 1480 and US pre-1931 publication stated.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/cosmas-and-damian-109.webp",
+      "sha256": "3d41a0ba42026262dceae5c7e313fc604da13a3ec4d054afdd2b2f21fe5bb068",
+      "production_approved": false,
+      "rights_evidence": "Both named saints, Cremona altarpiece c.1454–1458; artist died 1480 and US pre-1931 publication stated.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Saint_Cosmas_and_Saint_Damian_attributed_to_Bonifacio_Bembo.png",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/cosmas-and-damian.webp",
+      "url": "/saints-artwork/cosmas-and-damian.webp"
+    },
+    {
+      "id": "monica-of-hippo",
+      "title": "Luis Tristán de Escamilla - St Monica - WGA23069.jpg",
+      "artist": "Luis Tristán",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Luis_Trist%C3%A1n_de_Escamilla_-_St_Monica_-_WGA23069.jpg",
+      "credit": "[2]",
+      "rights_categories": [
+        "Category:1610s oil on canvas paintings in Spain",
+        "Category:1610s paintings from Spain",
+        "Category:1610s paintings in the Museo del Prado",
+        "Category:1610s religious paintings",
+        "Category:1616 paintings in Spain",
+        "Category:17th-century paintings of Saint Monica of Hippo",
+        "Category:17th-century religious paintings in the Museo del Prado",
+        "Category:Artworks digital representation of 2D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with known accession number",
+        "Category:CC-PD-Mark",
+        "Category:PD-Art (PD-old-auto-expired)",
+        "Category:PD-Art missing SDC copyright status",
+        "Category:PD-old-100-expired",
+        "Category:PD-old missing SDC copyright status",
+        "Category:Paintings by Luis Tristán de Escamilla in the Museo del Prado",
+        "Category:Paintings of Saint Monica of Hippo in Spain",
+        "Category:Paintings of praying women",
+        "Category:Spanish Baroque paintings in the Museo del Prado",
+        "Category:Women facing right in art"
+      ],
+      "source_evidence": "Prado P02836, 1616 painting. Explicit PD-art, death 1624 and US pre-1931 publication.",
+      "artifact": "exact",
+      "artifact_path": "exact-images/monica-of-hippo-110.webp",
+      "sha256": "776e0261b0302ac753644ae1dd3f7d1413ad15767429896eab9bba6bf823980b",
+      "production_approved": false,
+      "rights_evidence": "Prado P02836, 1616 painting. Explicit PD-art, death 1624 and US pre-1931 publication.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Luis_Trist%C3%A1n_de_Escamilla_-_St_Monica_-_WGA23069.jpg",
+      "provider": "commons",
+      "research_status": "cleared",
+      "visual_review": "Exact hash-bound contact sheet inspected; subject and composition appropriate; historic depictions not asserted to be eyewitness portraits.",
+      "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/monica-of-hippo.webp",
+      "url": "/saints-artwork/monica-of-hippo.webp"
+    }
+  ],
+  "new_shared": [
+    {
+      "id": "commune:bvm-on-saturday",
+      "source_id": "mary-mother-of-god",
+      "reason": "Traditional Virgin and Child image for Saturday memorial of the Blessed Virgin Mary, same person, no distinct event implied."
+    }
+  ],
+  "remaining": [
+    {
+      "id": "mary-mother-of-the-church",
+      "query": "mary mother of the church"
+    },
+    {
+      "id": "barnabas",
+      "query": "barnabas"
+    },
+    {
+      "id": "our-lady-of-lourdes",
+      "query": "our lady of lourdes"
+    },
+    {
+      "id": "our-lady-of-fatima",
+      "query": "our lady of fatima"
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary"
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen"
+    },
+    {
+      "id": "alphonsus-liguori",
+      "query": "alphonsus liguori"
+    },
+    {
+      "id": "isidore-of-seville",
+      "query": "isidore of seville"
+    },
+    {
+      "id": "john-bosco",
+      "query": "john bosco"
+    },
+    {
+      "id": "elizabeth-ann-seton",
+      "query": "elizabeth ann seton"
+    },
+    {
+      "id": "pius-x",
+      "query": "pius x"
+    },
+    {
+      "id": "john-damascene",
+      "query": "john damascene"
+    },
+    {
+      "id": "francis-de-sales",
+      "query": "Saint Francis de Sales"
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "query": "Saints Perpetua and Felicity"
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis"
+    },
+    {
+      "id": "corpus-christi",
+      "query": "Most Holy Body and Blood of Christ"
+    },
+    {
+      "id": "christ-the-king-sunday",
+      "query": "Our Lord Jesus Christ, King of the Universe"
+    },
+    {
+      "id": "divine-mercy-sunday",
+      "query": "Divine Mercy Sunday"
+    },
+    {
+      "id": "chair-of-saint-peter",
+      "query": "Chair of Saint Peter"
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "query": "Dedication of the Basilicas of Saints Peter and Paul"
+    },
+    {
+      "id": "martha-mary-lazarus",
+      "query": "Saints Martha, Mary and Lazarus"
+    },
+    {
+      "id": "simon-and-jude",
+      "query": "Saints Simon and Jude"
+    },
+    {
+      "id": "timothy-and-titus",
+      "query": "Saints Timothy and Titus"
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "query": "Saint Irenaeus"
+    },
+    {
+      "id": "athanasius-of-alexandria",
+      "query": "Saint Athanasius"
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen"
+    },
+    {
+      "id": "cyril-of-alexandria",
+      "query": "Saint Cyril of Alexandria"
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian"
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus"
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church"
+    },
+    {
+      "id": "blaise",
+      "query": "Saint Blaise"
+    },
+    {
+      "id": "hilary-of-poitiers",
+      "query": "Saint Hilary of Poitiers"
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "query": "Saint Anselm of Canterbury"
+    },
+    {
+      "id": "therese-of-lisieux",
+      "query": "Saint Thérèse of Lisieux"
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "query": "Saint Lawrence of Brindisi"
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek"
+    },
+    {
+      "id": "peter-chrysologus",
+      "query": "Saint Peter Chrysologus"
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici"
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle"
+    },
+    {
+      "id": "patrick",
+      "query": "Saint Patrick"
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross"
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret"
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban"
+    },
+    {
+      "id": "norbert",
+      "query": "Saint Norbert"
+    },
+    {
+      "id": "romuald",
+      "query": "Saint Romuald"
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes"
+    },
+    {
+      "id": "peter-julian-eymard",
+      "query": "Saint Peter Julian Eymard"
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres"
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini"
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel"
+    },
+    {
+      "id": "john-neumann",
+      "query": "Saint John Neumann"
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions"
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro"
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope"
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne"
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos"
+    },
+    {
+      "id": "north-american-martyrs",
+      "query": "Saints John de Brébeuf, Isaac Jogues and Companions"
+    },
+    {
+      "id": "peter-claver",
+      "query": "Saint Peter Claver"
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "query": "Saint Turibius of Mogrovejo"
+    },
+    {
+      "id": "andre-bessette",
+      "query": "Saint André Bessette"
+    },
+    {
+      "id": "marie-rose-durocher",
+      "query": "Blessed Marie-Rose Durocher"
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina"
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska"
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe"
+    },
+    {
+      "id": "teresa-of-calcutta",
+      "query": "Saint Teresa of Calcutta"
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita"
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross"
+    },
+    {
+      "id": "john-vianney",
+      "query": "Saint John Mary Vianney"
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti"
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf"
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort"
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia"
+    },
+    {
+      "id": "john-paul-ii",
+      "query": "Saint John Paul II"
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII"
+    },
+    {
+      "id": "paul-vi",
+      "query": "Saint Paul VI"
+    },
+    {
+      "id": "gregory-vii",
+      "query": "Saint Gregory VII"
+    },
+    {
+      "id": "sylvester-i",
+      "query": "Saint Sylvester I"
+    },
+    {
+      "id": "callistus-i",
+      "query": "Saint Callistus I"
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions"
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli"
+    },
+    {
+      "id": "paulinus-of-nola",
+      "query": "Saint Paulinus of Nola"
+    },
+    {
+      "id": "adalbert-of-prague",
+      "query": "Saint Adalbert of Prague"
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna"
+    },
+    {
+      "id": "januarius",
+      "query": "Saint Januarius"
+    },
+    {
+      "id": "josaphat-kuntsevych",
+      "query": "Saint Josaphat Kuntsevych"
+    },
+    {
+      "id": "denis-and-companions",
+      "query": "Saint Denis and Companions"
+    },
+    {
+      "id": "john-fisher-and-thomas-more",
+      "query": "Saints John Fisher and Thomas More"
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria"
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "query": "Saint Cajetan"
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "query": "Saint Fidelis of Sigmaringen"
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "query": "Saint Hedwig of Silesia"
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer"
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani"
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi"
+    },
+    {
+      "id": "john-of-capistrano",
+      "query": "Saint John of Capistrano"
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras"
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "query": "Saint Stephen of Hungary"
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions"
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions"
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions"
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions"
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions"
+    },
+    {
+      "id": "nereus-and-achilleus",
+      "query": "Saints Nereus and Achilleus"
+    },
+    {
+      "id": "paul-miki-and-companions",
+      "query": "Saint Paul Miki and Companions"
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order"
+    },
+    {
+      "id": "all-souls",
+      "query": "Commemoration of All the Faithful Departed"
+    },
+    {
+      "id": "day-of-prayer-legal-protection-unborn",
+      "query": "Day of Prayer for the Legal Protection of Unborn Children"
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "query": "Dedication anniversary of churches with an unknown date"
+    },
+    {
+      "id": "dedication-of-the-basilica-of-saint-mary-major",
+      "query": "Dedication of the Basilica of Saint Mary Major"
+    },
+    {
+      "id": "dedication-of-the-lateran-basilica",
+      "query": "Dedication of the Lateran Basilica"
+    },
+    {
+      "id": "sunday-of-the-word-of-god",
+      "query": "Sunday of the Word of God"
+    },
+    {
+      "id": "usa-independence-day",
+      "query": "Independence Day (United States)"
+    },
+    {
+      "id": "usa-thanksgiving-day",
+      "query": "Thanksgiving Day (United States)"
+    }
+  ],
+  "held_discovery": [
+    {
+      "id": "barnabas",
+      "title": "San Barnaba.jpg",
+      "sha256": "179b84a573b61e9b64c8bf50a6e88c6f63a803f5fafd38d89f5a75b1061c9f8e",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "barnabas",
+      "title": "Galería Uffizi, Florencia, Italia, 2022 09 18, DD 42 (1) (cropped).jpg",
+      "sha256": "8da57b86987f9b647845b6990422f2e7c580c685da0e9aa1f1d94e9cc880bf5e",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "agatha",
+      "title": "IcoonAgatha.jpg",
+      "sha256": "a192e6610a9b5307c114b67801b4e8adece2b0fad85c7cbe9984a5ede48b365f",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "bernardine-of-siena",
+      "title": "Spanzotti SanBernardino Ivrea.jpg",
+      "sha256": "c9e72d164acdd25534f0f9cac01990c8191e5a28cc612b7e866fd18a167f22cb",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "john-henry-newman",
+      "title": "Cardinal Newman Portrait (cropped).jpg",
+      "sha256": "2c98ddf5e9143928960dfb324fd9cd9ede65531c46113efa9c17ddb6983a0335",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Hildegard von Bingen.jpg",
+      "sha256": "851fb2997932aa78186deddeaed7e1467455aefd44cb09e2b9d2c9c51b96df61",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "john-damascene",
+      "title": "Athonite Fresco Icon of Saint John of Damascus.jpg",
+      "sha256": "853050d76ab21960128c64d5528696a2219f9a320c0e39eafbf9cd1e85bfffa3",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "francis-de-sales",
+      "title": "Château de Bussy-Rabutin - Saint François de Sales, évêque de Genève (bgw19 0375) (cropped).jpg",
+      "sha256": "355e674ea54e03f9a3b053349c015a9ae8f79873b205ec1c555d4a4166979b68",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "corpus-christi",
+      "title": "Blessed Sacrament procession, First Annual Southeastern Eucharistic Congress, Charlotte, North Carolina - 20050924-01.jpg",
+      "sha256": "170e12da4af39e456cff6bee8f1157e1db4f4881568a8046f29bc5cfceffe3cb",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "divine-mercy-sunday",
+      "title": "True Original Painting Divina Misericordia Jesus Trust Faustina Painter Eugeniusz Kazimirowski 1934.jpg",
+      "sha256": "f2101f05622c3a9c7dfb0605c6f616ecc6e2fccd50039314131d062a39ed25c2",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "martha-mary-lazarus",
+      "title": "Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project (cropped2).jpg",
+      "sha256": "e42fd0e1acc61ecb4f94213b4f2f09f42b0de0cff62f5472f57131bab5fab0ff",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "simon-and-jude",
+      "title": "SimonZilot.jpg",
+      "sha256": "80c0ac1e61a2273a60ca3b1c926911d7bbf2f7529367b751d106905e631e1cdd",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "Saint Timothy.jpg",
+      "sha256": "216fd7a436e035e01614035279154742fc237853adecbdbdeda8a1e5c28ae7d3",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "End of 1 Timothy and beginning of 2 Timothy in Sinaiticus.jpg",
+      "sha256": "5358a5fa4930d341777e07cf36693c325e88eb0be702a053d65280fa402af95b",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "title": "San Ireneo, vitral (cropped).jpg",
+      "sha256": "7cd19fae184496c9fb38bd4c708d5b934209ea7287f932a0b618a66c262478a5",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "title": "Saint irenee saint irenee.jpg",
+      "sha256": "27f9c1815622f9909428e6b16721bae26f24f800d1d116e37ad65022c925334e",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "athanasius-of-alexandria",
+      "title": "Athanasius I.jpg",
+      "sha256": "3fab271b5ef8f7a26687c60532db926a26daba9e7085f4d54439b18323366e36",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Basil of Caesarea.jpg",
+      "sha256": "e1f5a309db3bb0aa004685307aa1204a0bf82ec8845e8949afb918c348a6d613",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Heiliger Cornelius.jpg",
+      "sha256": "77a46d3f0801ddbb1414957df9a520309f1c566fa52d0a763fd5741bb06eb97b",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "18-St.Pontian.jpg",
+      "sha256": "43a1035b7d6fe5efcf2e6b9f2b13bb2717b8e9844dc24e876bcbb21eb1f2bc71",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "blaise",
+      "title": "Saint Blaise Louvre OAR504.jpg",
+      "sha256": "9e8a2d603227987a5643b4fe9e144c0ce40e2b7cccf2ea2a48260ef3e41ed38a",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "hilary-of-poitiers",
+      "title": "Hilaryofpoitiers.jpg",
+      "sha256": "490f2b1eecef81dd6cbe33de738be4363e2314101d52fe56daedc6b5109282af",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "bede-the-venerable",
+      "title": "Man writing Corpus Christi College Cambridge MS. 389.jpg",
+      "sha256": "479e602cbc04b9284752ca4655cbe9617e7fe9b01d75da8a02d652de05a947f7",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "bede-the-venerable",
+      "title": "E-codices bke-0047 001v medium (cropped).jpg",
+      "sha256": "3a0a3c49d33ef1c5312fcc322b24e1db78d20998479508df28f342798a29a910",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "title": "Anselm of Canterbury.jpg",
+      "sha256": "c2b5fb09f765a2efb24eb39a0cb2d71b91fcd07295b3e30dd862c72246a303b6",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "title": "Anselm-CanterburyVit.jpg",
+      "sha256": "05db6fbfea59431953ae3aa9357df576196e6846b0747d8341968817d061f2cb",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "title": "Anselm of Canterbury, seal.svg",
+      "sha256": "166a01822cdd115591be823b5b555511c5d5de8516da07441ccae24273e15ce3",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "therese-of-lisieux",
+      "title": "Teresa-de-Lisieux.jpg",
+      "sha256": "84ebfedaa3cad16f474d2b4afca5447bd68ba540c71d58b42019ec2b649e44ca",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "title": "Slorenzo5.jpg",
+      "sha256": "ee49d7904e78c8f92e591bc96d5eae6ff90ead9141b278269260eb38cfafd005",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "Grigor Narekatsi 1.jpg",
+      "sha256": "7ffd614aa57f76f360412011161e7b18dff9ed7c0c533fea3ea799a09c2409d4",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "scholastica",
+      "title": "Beuron Mauruskapelle Fassadengemälde Scholastica.jpg",
+      "sha256": "70796fe395547a46ed7210f85d882ebb5d68edec12b02be7526ad1c87660804d",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Saint Angela Merici.jpg",
+      "sha256": "a252deb49ab6af0d1ed95acd71609dd398121226a6126338019d55cb3a84b021",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "DeLasalle Leger.jpg",
+      "sha256": "7d5acd4496d7b57d7dd6d591723399528d6c670cc374525ebcf7ee0f6e94c8b9",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "John baptist de la salle 1.jpg",
+      "sha256": "122ddf367cca7769823c0f8422390d2b0d62a067a5358b71a0912446d34b9739",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Paul de la croix.jpg",
+      "sha256": "d5067e529339b83a83a7e1e07d836c7af5caee353eb1424c9062c071689158b6",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "columban",
+      "title": "San Colombano.jpg",
+      "sha256": "81d4187b0433a247c40779379eb943a4b16b08f3d5900f8a498eb5b28f3ca27c",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "john-eudes",
+      "title": "JeanEudes.png",
+      "sha256": "7793c5da9cdd2c94cc7ad5ade2511985589bfdcc7df8cb008649449f8560c754",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "Francesca Cabrini.JPG",
+      "sha256": "51abf6a47d0b9b0896a17e85c4a4e6bf185350a00f2915c5fab8896aca4e27da",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Katharine Drexel.jpg",
+      "sha256": "4da2123f01f4bc3fbf4c866fb238eefc8ecb199de63afd1c2f91f820b47046d8",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "title": "DuchesneRSCJ.jpg",
+      "sha256": "f9fb496638b569ceb08285d71cce6156acbc31fe017f01203d3ffde3f73bb91d",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Blessed Francis Xavier Seelos.jpg",
+      "sha256": "563f7f19623d4b167ee28637fec8e977ea5c3578d55140e65b59de3cd2149c49",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "title": "Eulalie Durocher (painting).jpg",
+      "sha256": "546f92394214b243df92a689c7f79ad47d8fdeaf4be749101403bb5ae642b749",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Photograph of Saint Maria Goretti, 1902.jpg",
+      "sha256": "d8dedde49f985dd47bccd46f5427c600b32cba041364bd0d8abaf6c203b1481f",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti.jpg",
+      "sha256": "46630954a33f58b7f651c2a6ee1f54e5b1d56d4d627a38ae0616c876859c6cad",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Charbel.jpg",
+      "sha256": "48a3a0101b9ae3e4f773d3b86593ea498e43b7af5964987808fee7e05a66926d",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Людовик Мария Гриньон де Монфор.jpg",
+      "sha256": "5c0d8afe56584f8345339108d119354c9099e126704a19e3bb20eb9d2c3905db",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "S.Rita da Cascia.jpg",
+      "sha256": "8dd349b62a06660f88542bb4e845d419b07f41d3dc804971d2d7e23f20038b1c",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "gregory-vii",
+      "title": "Gregorius (Vita Gregorii VII).jpg",
+      "sha256": "a5285117a8e7d7969abe0f306c24bb66dce5342dd39ec0b1208fc0946f56beff",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "gregory-vii",
+      "title": "Exultet Rolls of Southern Italy, detail of Pope Gregory VII.jpg",
+      "sha256": "b343482bccbac6ae6a6de39f1611ee20a707ab1005630ccc778c65f7461db0bf",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "callistus-i",
+      "title": "Fresco of Pope Callixtus I - Basilica of Saint Paul Outside the Walls (Before 1823).jpg",
+      "sha256": "babe05dd01b274abfb677743318078e7404d3e2c23068490f3bef65abaffb063",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Eusebius von Vercelli.jpg",
+      "sha256": "87351cd37e11a85b28f9dfa944bc6cfb51ce0cb8ce2473e0a018895427888113",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "paulinus-of-nola",
+      "title": "Linz Dom Fenster 09 img03.jpg",
+      "sha256": "93422714e5106c4cbf73ecd947625356274ef8ac6c4735cf2210c85af0b2ffe0",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "adalbert-of-prague",
+      "title": "Votivni obraz Ocko - Vojtech inverse.jpg",
+      "sha256": "273423d140199737eece111deed6d6ac96e4accc1d1a7f9760b5b10cbdb14fa5",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "ZaccariaVatican.JPG",
+      "sha256": "504e84c5c1da7f3f5ff23ea1bdc462adf4e808523ae408bb64d80ab789e0b033",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "San Antonio Maria Zaccaria.jpg",
+      "sha256": "06f32c12e5299ea93ea85384a9beb2e0dbde41c8188a24f00360003dd0d8b468",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "title": "Pfärrenbach Wandmalerei Fidelis von Sigmaringen.jpg",
+      "sha256": "e30230c380c20d460b5912a1f697dcdd052af5e14ab5f0fa5f934a5176a6795a",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "title": "Habsthal Figur Fidelis von Sigmaringen.jpg",
+      "sha256": "9be6f86a7cd8df7b95fa757cd1e6d1bea4260456e977b95a603030c973b8481f",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Ca' Rezzonico - Cappella di Zianigo - San Girolamo Miani - Giandomenico Tiepolo.jpg",
+      "sha256": "f74c4cae615b45798c3afd721443fa04ec3a0a7f1a9daac83f7a32c2232535dd",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "SaintJeanLeonardi02.jpg",
+      "sha256": "b6afea74dc5ef7ca99f3894d3795d992333085b999707766ce5fa3bce9a0077b",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "john-of-capistrano",
+      "title": "82Johannes von Capestrano.jpg",
+      "sha256": "ff9fd3be01d856fb4155eeeae56df8690b9d16c5d1fa1a316132d192a0a9a119",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "title": "StefanIHongarije.jpeg",
+      "sha256": "f70de03d6c5635bf1d41ee6c89aa8227da10a7a26e64fa0c1bc54011e09ff9eb",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "title": "St. Stephen, Esztergom.jpg",
+      "sha256": "6a74074faf8a633a74163c41a64684a8ae98c20944fbbeb58b9e2edced10a99a",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "korean-martyrs",
+      "title": "7645Shrine of Saint Andrew Kim Bulacan 22 (hq).jpg",
+      "sha256": "3875432875c97ed9248e75b2bc9936c142ec16ba6e1140eb94b7374c9f9a5f2b",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "cosmas-and-damian",
+      "title": "Косма и Дамиан.jpg",
+      "sha256": "c23f465dbfe7b7b009d5445b2d72d7238a7c34f221ded8d512956f0e495fff71",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "title": "03973jfCubao Cathedral Interior Quezon Cityfvf 09 (cropped).jpg",
+      "sha256": "4a58f03b73b815c5d78a4135aede661fe270e9a7f8253172db5fc97cb2032056",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "title": "0237jfSan Lorenzo Ruiz Parish Church Diocese Pampangafvf 35 (cropped).JPG",
+      "sha256": "1366a20c21d5e3457292941fb6a836f796a3d385937ba6da00ddbac145c3450e",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "nereus-and-achilleus",
+      "title": "Vèrrinne églyise dé Saint Thomas Jèrri 33.jpg",
+      "sha256": "5b528d6bde1b71e861eaad5c51431df7b75772127afa3d6f8aa971fe4691ab08",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "SetServitesFondatori.jpg",
+      "sha256": "6b292ad41ab569411a8798dc5160a659114b8f0231c6f99bfa884eed8ef1bfb5",
+      "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
+    }
+  ],
+  "production_approved": false
+}
