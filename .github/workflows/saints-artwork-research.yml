@@ -1,4 +1,4 @@
-name: Saints artwork institutional catalog research
+name: Saints artwork institutional clearance and targeted follow-up
 on:
   push:
     branches: [research/saints-artwork]
@@ -20,29 +20,33 @@ jobs:
       - run: python -m pip install 'Pillow==11.3.0'
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-review
-          run-id: 49027635970
-          github-token: ${{ github.token }}
-          path: original-review
-      - name: Fetch Met open access catalog
-        run: |
-          curl --fail --location --retry 2 --max-time 180 --output MetObjects.csv https://media.githubusercontent.com/media/metmuseum/openaccess/master/MetObjects.csv || true
-      - name: Install resolved holds and search institutional records
-        run: python tools/saints-artwork/institutional.py original-review institutional-review MetObjects.csv
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
           name: commune-saints-artwork-institutional-review
-          path: institutional-review/
-          retention-days: 14
-      - name: Persist cleared assets and review evidence
+          run-id: 49035153819
+          github-token: ${{ github.token }}
+          path: institutional-review
+      - name: Install reviewed assets and validate inventory
+        run: python tools/saints-artwork/institutional_clearance.py institutional-review targeted-review --install-only
+      - name: Persist validated installation before further research
         run: |
-          mkdir -p docs/saints-artwork-research/institutional-contact
-          cp institutional-review/contact/* docs/saints-artwork-research/institutional-contact/ || true
-          cp institutional-review/report.json docs/saints-artwork-research/institutional-report.json
-          cp institutional-review/summary.json docs/saints-artwork-research/institutional-summary.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Record institutional artwork research and resolved rights holds'
+          git commit -m 'Install 28 visually reviewed institutional assets'
+          git push origin HEAD:research/saints-artwork
+      - name: Stage further exact-source candidates
+        run: python tools/saints-artwork/targeted_research.py targeted-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: commune-saints-artwork-targeted-review
+          path: targeted-review/
+          retention-days: 14
+      - name: Persist targeted candidate evidence
+        run: |
+          mkdir -p docs/saints-artwork-research/targeted-contact
+          cp targeted-review/contact/* docs/saints-artwork-research/targeted-contact/ || true
+          cp targeted-review/report.json docs/saints-artwork-research/targeted-report.json
+          cp targeted-review/summary.json docs/saints-artwork-research/targeted-summary.json
+          git add docs/saints-artwork-research
+          git commit -m 'Record targeted artwork research evidence'
           git push origin HEAD:research/saints-artwork
