@@ -1417,5 +1417,170 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "modification": "Resized proportionally and converted to WebP; no crop by Commune.",
     "sha256": "302e8f0917726a25850f8c75a5a11e618509efac24ff674884bc9faf9a858111"
+  },
+  {
+    "asset": "/saints-artwork/agatha.webp",
+    "title": "Santa Agueda - Zurbarán (detalle).png",
+    "creator": "Francisco de Zurbarán",
+    "credit": "Web Gallery of Art : Image Info about artwork wga QS:P11807,\"z/zurbaran/1/agatha\"",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Agueda_-_Zurbar%C3%A1n_(detalle).png",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "63e91baf38944cec59a068aa81852e9dfd7477a9a8a8fe9b34f0a1ef5d807c7f"
+  },
+  {
+    "asset": "/saints-artwork/john-henry-newman.webp",
+    "title": "John Henry Newman 1887 Portrait Photograph (3x4 cropped).jpg",
+    "creator": "Herbert Rose Barraud",
+    "credit": "https://www.bonhams.com/auction/19386/lot/370/newman-john-henry-1801-1890-cardinal-leader-of-the-oxford-movement-saint/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Henry_Newman_1887_Portrait_Photograph_(3x4_cropped).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "bb6d7f2f4a58ed3e43944d89b2e30d8f97d7007861dcd5f491d3e69c2cc3165f"
+  },
+  {
+    "asset": "/saints-artwork/albert-the-great.webp",
+    "title": "Vicente salvador gomez-san alberto.jpg",
+    "creator": "Vicente Salvador Gómez",
+    "credit": "[2]",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vicente_salvador_gomez-san_alberto.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "fe9b0febf11089f50742f490336445f5c0a71bf6aa31c62731019414a4e752ba"
+  },
+  {
+    "asset": "/saints-artwork/holy-saturday.webp",
+    "title": "Hosios Loukas (narthex) - East wall, right (Harrowing of Hell) 03.jpg",
+    "creator": "Anonymous Byzantine artist",
+    "credit": "[1]",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(narthex)_-_East_wall,_right_(Harrowing_of_Hell)_03.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "6f5f5db25e89e76ddcf82615906f8dd9ef96439026992432f52e7faec2cd00b3"
+  },
+  {
+    "asset": "/saints-artwork/bede-the-venerable.webp",
+    "title": "The Venerable Bede translates John 1902.jpg",
+    "creator": "James Doyle Penrose",
+    "credit": "Transferred from en.wikipedia to Commons.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Venerable_Bede_translates_John_1902.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "a9d2cd954f33c0a947d2bd29c3f9f8352f8deae0f19b43884494542fec5eb338"
+  },
+  {
+    "asset": "/saints-artwork/scholastica.webp",
+    "title": "Andrea Mantegna 019.jpg",
+    "creator": "Andrea Mantegna",
+    "credit": "The Yorck Project (2002) 10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH. ISBN : 3936122202 .",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_019.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "ff4808222499ada1998538c61b8e5a724d50ce292b9268fc988b5bb18bd06460"
+  },
+  {
+    "asset": "/saints-artwork/ansgar.webp",
+    "title": "Bendixen Ansgar.jpg",
+    "creator": "Siegfried Detlev Bendixen, after Hans Bornemann",
+    "credit": "Own work , Uwe Barghaan",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bendixen_Ansgar.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "2c474695e9d844a8e64e564e8eca9931b34c2bd549428669502ee9c8e4ce500e"
+  },
+  {
+    "asset": "/saints-artwork/catherine-of-alexandria.webp",
+    "title": "Saint Catherine of Alexandria by Raphael.jpg",
+    "creator": "Raphael",
+    "credit": "[1]",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_by_Raphael.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "4501f12229228fafdd94265750e216b85096f4e19b964c8308fa5de78ab60fb7"
+  },
+  {
+    "asset": "/saints-artwork/anthony-of-padua.webp",
+    "title": "Bartolomé Esteban Murillo (1617 - 1682) - Saint Anthony of Padua with Christ as a child - 414 - Gemäldegalerie.jpg",
+    "creator": "Bartolomé Esteban Murillo",
+    "credit": "Staatliche Museen zu Berlin",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_(1617_-_1682)_-_Saint_Anthony_of_Padua_with_Christ_as_a_child_-_414_-_Gem%C3%A4ldegalerie.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "7d42c2fd854793e44e0639778a0dd28f9165217c8c1a28fcf02fec8c54c1f9ba"
+  },
+  {
+    "asset": "/saints-artwork/bernardine-of-siena.webp",
+    "title": "Saint Bernardino of Siena sc1110.jpg",
+    "creator": "Vincenzo Foppa",
+    "credit": "http://www.nga.gov/content/ngaweb/Collection/art-object-page.46171.html",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Bernardino_of_Siena_sc1110.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "012202b7a4df653ca8c9e7ed82f9a81c8b72bd76d0980715a8578ffa4874653c"
+  },
+  {
+    "asset": "/saints-artwork/all-saints.webp",
+    "title": "All-Saints.jpg",
+    "creator": "Fra Angelico (attributed)",
+    "credit": "Originally from en.wikipedia ; description page is/was here . Transfer was stated to be made by User:richardprins , Original uploader was Sampo Torgo at en.wikipedia https://www.wga.hu/html/a/angelico/00/11fieso2.html",
+    "source_url": "https://commons.wikimedia.org/wiki/File:All-Saints.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "93563d261c230a38f32cdbe52f7bdb98d7e8f3aa6ff385d6a0da0b712da49639"
+  },
+  {
+    "asset": "/saints-artwork/john-of-kanty.webp",
+    "title": "Tadeusz Kuntze - Miracle of St Jan Kanty - MNK II-a-448 (377412).jpg",
+    "creator": "Tadeusz Kuntze",
+    "credit": "This file comes from The National Museum in Kraków Digital Collection and is available under the digital ID 377412",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tadeusz_Kuntze_-_Miracle_of_St_Jan_Kanty_-_MNK_II-a-448_(377412).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "475d762c61df333c3f3bf6ed12b5af827fe71fecce376ce827683c03b4b8d4c7"
+  },
+  {
+    "asset": "/saints-artwork/bonaventure.webp",
+    "title": "Francisco de Zurbarán (1598 - 1664) - Saint Bonaventure refers Saint Thomas Aquinas to the crucified Christ as the source of all knowledge - 404A - Gemäldegalerie.jpg",
+    "creator": "Francisco de Zurbarán",
+    "credit": "Staatliche Museen zu Berlin",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_(1598_-_1664)_-_Saint_Bonaventure_refers_Saint_Thomas_Aquinas_to_the_crucified_Christ_as_the_source_of_all_knowledge_-_404A_-_Gem%C3%A4ldegalerie.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "192401060651d53553c5a6c8182cd1425808973c61a113554276a8c769c26df7"
+  },
+  {
+    "asset": "/saints-artwork/cosmas-and-damian.webp",
+    "title": "Saint Cosmas and Saint Damian attributed to Bonifacio Bembo.png",
+    "creator": "Attributed to Bonifacio Bembo",
+    "credit": "M.S. Rau Antiques",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Cosmas_and_Saint_Damian_attributed_to_Bonifacio_Bembo.png",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "3d41a0ba42026262dceae5c7e313fc604da13a3ec4d054afdd2b2f21fe5bb068"
+  },
+  {
+    "asset": "/saints-artwork/monica-of-hippo.webp",
+    "title": "Luis Tristán de Escamilla - St Monica - WGA23069.jpg",
+    "creator": "Luis Tristán",
+    "credit": "[2]",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Luis_Trist%C3%A1n_de_Escamilla_-_St_Monica_-_WGA23069.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
+    "sha256": "776e0261b0302ac753644ae1dd3f7d1413ad15767429896eab9bba6bf823980b"
   }
 ]
