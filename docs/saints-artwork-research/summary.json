@@ -1,0 +1,10 @@
+{
+  "expected": 264,
+  "processed": 264,
+  "entries_with_staged_image": 221,
+  "unresolved": 43,
+  "staged_images": 308,
+  "source_claims_screened": 346,
+  "production_approved": 0,
+  "entries_with_errors": 43
+}
