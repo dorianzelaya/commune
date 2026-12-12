@@ -8,7 +8,7 @@ import {
   SAINTS_PATH, SUNDAY, THURSDAY, saintsDayPath, saintsQuery, validCivilDate, formatCivilDate, useSaintsResource,
 } from '../saintsFeasts'
 import { CalendarView, DayObservances, ReadingsRow, observanceRank } from './saintsFeasts/Calendar'
-import { CATEGORIES, DirectoryView, EditorialLink } from './saintsFeasts/Directory'
+import { CATEGORIES, DirectoryView, DirectoryRail, EditorialLink } from './saintsFeasts/Directory'
 import { Artwork, CelebrationDetail, IdentityDetail, Members } from './saintsFeasts/Detail'
 
 const LIMIT = 20
@@ -266,7 +266,8 @@ function SaintsScreen() {
         <p className="readings-eyebrow">{t(screen === 'landing' ? 'saints.liturgicalYear' : 'saints.title')}</p>
         <h1 className="struggle-category-title">{detailTitle ?? t(titleKey)}</h1>
       </header>
-      <div className="page-content sf-content" aria-busy={busy} {...scroll}>
+      <div className={'page-content sf-content' + (screen === 'directory' && category && !search.trim() ? ' glossary-page sf-directory-index' : '')}
+           aria-busy={busy} {...scroll}>
         {screen === 'landing' && <Landing today={today} data={data} href={href} profile={profile} />}
         {screen === 'calendar' && (
           <CalendarView data={data} today={today} day={day} profile={profile} href={href}
@@ -284,6 +285,7 @@ function SaintsScreen() {
             : <CelebrationDetail data={data} day={day} href={href} returnTo={location.pathname + location.search} />)}
         {!restart && <ScreenFeedback response={response} calendar={screen === 'calendar' || screen === 'landing'} />}
       </div>
+      {screen === 'directory' && <DirectoryRail data={data} category={category} search={search} />}
     </div>
   )
 }

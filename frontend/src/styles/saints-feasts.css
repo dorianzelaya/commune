@@ -528,36 +528,11 @@
   cursor: pointer;
 }
 
-/* A continuous category index: sticky search and letter navigation, no
-   pagination controls. Reuse the active liturgical theme and editorial rows. */
-.sf-index-controls {
-  position: sticky;
-  top: 0;
-  z-index: 1;
-  padding: 0 0 8px;
-  background: var(--page-deep);
-  border-bottom: 1px solid var(--cream-border);
-  margin-bottom: 12px;
+/* Share Learn's search, letter headings and rail styles; reserve space
+   for the fixed rail only when the alphabetical index is visible. */
+.sf-page .sf-directory-index {
+  padding-right: 42px;
 }
 
-.sf-index-controls .sf-search { margin-bottom: 4px; }
-.sf-letter-nav {
-  display: grid;
-  grid-template-columns: repeat(9, minmax(0, 1fr));
-  gap: 2px;
-}
-.sf-letter-nav button {
-  min-height: 32px;
-  padding: 0;
-  border: 0;
-  border-radius: 5px;
-  background: transparent;
-  color: var(--gold);
-  font: 600 13px/1 var(--font-ui);
-  cursor: pointer;
-}
-.sf-letter-nav button:disabled { color: var(--brown-mid); opacity: .5; cursor: default; }
-.sf-letter-nav button:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
-.sf-letter-nav button:active:not(:disabled) { background: var(--glass-card); }
 .sf-index-group h2:focus { outline: none; }
 .sf-index-group .sf-editorial-link { min-height: 48px; }

@@ -10,6 +10,8 @@ import { useLocation } from 'react-router-dom'
 import { useNavigate } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
+import AlphabetRail from '../components/AlphabetRail'
+import ReferenceSearch from '../components/ReferenceSearch'
 import { searchGlossary } from '../data/glossaryIndex'
 import { getTopics } from '../data/learn'
 import BIBLE_BOOKS from '../data/bible'
@@ -564,29 +566,7 @@ function Learn() {
           <h1 className="struggle-category-title">{t('profile.glossary')}</h1>
         </div>
         <div className="page-content glossary-page">
-          <div className="learn-find">
-            <div className="learn-search">
-              <span className="learn-search-glass" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="17" height="17" fill="none"
-                     stroke="currentColor" strokeWidth="1.8"
-                     strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="11" cy="11" r="7" />
-                  <line x1="16.5" y1="16.5" x2="21" y2="21" />
-                </svg>
-              </span>
-              <input
-                className="parable-search learn-search-input"
-                type="search"
-                value={query}
-                onChange={e => setQuery(e.target.value)}
-                placeholder={t('learn.searchTerms')}
-                aria-label={t('learn.searchTerms')}
-                autoComplete="off"
-                autoCorrect="off"
-                spellCheck={false}
-              />
-            </div>
-          </div>
+          <ReferenceSearch value={query} onChange={setQuery} label={t('learn.searchTerms')} />
           {results.length === 0 ? (
             <p className="profile-empty-text">{t('profile.noTerms', { query })}</p>
           ) : searching ? (
@@ -608,8 +588,9 @@ function Learn() {
                   className="glossary-letter-group"
                   key={group.letter}
                   id={'letter-' + group.letter}
+                   data-index-letter={group.letter}
                 >
-                  <h2 className="glossary-letter">
+                  <h2 className="glossary-letter" tabIndex={-1}>
                     <span className="glossary-letter-mark">{group.letter}</span>
                     <span className="glossary-letter-rule" aria-hidden="true" />
                   </h2>
@@ -625,7 +606,7 @@ function Learn() {
           )}
         </div>
         {!searching && results.length > 0 && (
-          <GlossaryIndex alphabet={alphabetFor(lang)} present={present} />
+          <AlphabetRail alphabet={alphabetFor(lang)} present={present} label={t('saints.jumpToLetter')} />
         )}
       </div>
     )
@@ -1178,131 +1159,6 @@ export default Learn
 // Genesis, Malachi and 2 Machabees to the testament picker instead.
 function testamentFor(slug) {
   return BIBLE_BOOKS.OT.some(b => b.slug === slug) ? 'OT' : 'NT'
-}
-
-/**
- * The alphabet down the right edge.
- *
- * A rail rather than a control panel: no box around it, nothing to
- * open. Pressing a letter goes to it, and so does sliding a finger
- * down the rail, which is the whole point of the thing on a list this
- * long. The letter you are reading lights up as you scroll.
- *
- * It lives outside .page-content, fixed between the header and the
- * floating bar, because it has to stay put while the glossary moves
- * underneath it.
- */
-// Where a letter comes to rest under the header, and how far past it a
-// heading may drift and still count as the one being read. The second
-// has to be the larger of the two, or a letter you have just jumped to
-// reports the letter above it.
-const LETTER_REST = 10
-const LETTER_REACH = 18
-
-function GlossaryIndex({ alphabet, present }) {
-  const [active, setActive] = useState(null)
-  const railRef = useRef(null)
-
-  // Which letter is being read. The heading that has most recently
-  // passed under the header is the one you are in.
-  useEffect(() => {
-    const box = document.querySelector('.page-content')
-    if (!box) return
-    const read = () => {
-      const page = document.querySelector('.page')
-      const headerH = parseFloat(
-        page ? getComputedStyle(page).getPropertyValue('--header-h') : ''
-      ) || 96
-      let current = null
-      for (const h of document.querySelectorAll('.glossary-letter-group')) {
-        if (h.getBoundingClientRect().top - headerH <= LETTER_REACH) current = h.id.slice(7)
-        else break
-      }
-      setActive(current || (alphabet.find(l => present.has(l)) ?? null))
-    }
-    read()
-    box.addEventListener('scroll', read, { passive: true })
-    return () => box.removeEventListener('scroll', read)
-  }, [alphabet, present])
-
-  function jumpTo(letter) {
-    if (!present.has(letter)) return
-    const box = document.querySelector('.page-content')
-    const head = document.getElementById('letter-' + letter)
-    if (!box || !head) return
-    const page = document.querySelector('.page')
-    const headerH = parseFloat(
-      page ? getComputedStyle(page).getPropertyValue('--header-h') : ''
-    ) || 96
-    const top = head.getBoundingClientRect().top - box.getBoundingClientRect().top
-      + box.scrollTop - headerH - LETTER_REST
-    // A jump, not a glide. Sliding down the rail fires this many times
-    // a second, and an animation for each would fight every one after
-    // it; it also costs nothing under reduced motion, there being no
-    // motion to reduce.
-    box.scrollTo({ top: Math.max(0, top), behavior: 'auto' })
-    setActive(letter)
-  }
-
-  // Dragging: the finger leaves the button it started on almost at
-  // once, so the rail follows the pointer itself rather than waiting
-  // for each letter to be pressed in turn.
-  // By offsetTop, not by the painted box. The letter being read is
-  // scaled up to mark it, and a transform grows the rect it reports,
-  // so measuring that way let the marked letter swallow part of its
-  // neighbour and a finger sliding past landed one letter short.
-  function letterAt(clientY) {
-    const rail = railRef.current
-    if (!rail) return null
-    const y = clientY - rail.getBoundingClientRect().top
-    for (const el of rail.querySelectorAll('.glossary-rail-letter')) {
-      if (y >= el.offsetTop && y <= el.offsetTop + el.offsetHeight) return el.dataset.letter
-    }
-    return null
-  }
-  function onPointerDown(e) {
-    railRef.current?.setPointerCapture?.(e.pointerId)
-    const l = letterAt(e.clientY)
-    if (l) jumpTo(l)
-  }
-  function onPointerMove(e) {
-    if (e.buttons === 0) return
-    const l = letterAt(e.clientY)
-    if (l && l !== active) jumpTo(l)
-  }
-
-  return (
-    <nav
-      className="glossary-rail"
-      ref={railRef}
-      aria-label="A to Z"
-      onPointerDown={onPointerDown}
-      onPointerMove={onPointerMove}
-      // The rail swallows vertical panning so a drag down it scrolls
-      // the glossary to a letter instead of scrolling the page.
-      style={{ touchAction: 'none' }}
-    >
-      {alphabet.map(letter => {
-        const has = present.has(letter)
-        return (
-          <button
-            type="button"
-            key={letter}
-            data-letter={letter}
-            className={'glossary-rail-letter'
-              + (has ? '' : ' is-empty')
-              + (active === letter ? ' is-active' : '')}
-            tabIndex={has ? 0 : -1}
-            disabled={!has}
-            aria-current={active === letter ? 'true' : undefined}
-            onClick={() => jumpTo(letter)}
-          >
-            {letter}
-          </button>
-        )
-      })}
-    </nav>
-  )
 }
 
 function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel, searchLabel, initialQuery, onQueryChange, sortLabels, initialNewestFirst, onSortChange }) {

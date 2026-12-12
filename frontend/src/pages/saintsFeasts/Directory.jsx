@@ -1,8 +1,9 @@
-import { useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { ChevronLeft, ChevronRight, Church, Cross, Flower2, Search, UsersRound } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Church, Cross, Flower2, UsersRound } from 'lucide-react'
 import { useLang } from '../../i18n/LanguageContext'
 import { directoryGroups } from '../../utils/saintsDirectory'
+import AlphabetRail from '../../components/AlphabetRail'
+import ReferenceSearch from '../../components/ReferenceSearch'
 
 export const CATEGORIES = ['saints', 'lord', 'marian', 'other']
 const ICONS = { saints: UsersRound, lord: Cross, marian: Flower2, other: Church }
@@ -36,9 +37,12 @@ export function RecordList({ items, href }) {
 
 function AlphabeticalIndex({ groups, href }) {
   return groups.map(([letter, entries]) => (
-    <section className="sf-index-group" key={letter}>
-      <h2 className="learn-section-title" id={`sf-letter-${letter}`} tabIndex={-1}
-          data-sf-focus={`letter-${letter}`}>{letter}</h2>
+    <section className="sf-index-group glossary-letter-group" key={letter} data-index-letter={letter}>
+      <h2 className="glossary-letter" id={`sf-letter-${letter}`} tabIndex={-1}
+          data-sf-focus={`letter-${letter}`}>
+        <span className="glossary-letter-mark">{letter}</span>
+        <span className="glossary-letter-rule" aria-hidden="true" />
+      </h2>
       <RecordList items={entries} href={href} />
     </section>
   ))
@@ -68,44 +72,24 @@ export function Results({ data, offset, token, limit, onPage, href, alphabetical
   )
 }
 
+// The rail is rendered beside the scrollport, just like the Glossary.
+export function DirectoryRail({ data, category, search }) {
+  const { t, lang } = useLang()
+  if (!category || search.trim() || !data?.items.length) return null
+  const present = new Set(directoryGroups(data.items, lang).map(([letter]) => letter))
+  const alphabet = Array.from(lang === 'es' ? 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ' : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')
+  if (present.has('#')) alphabet.push('#')
+  return <AlphabetRail alphabet={alphabet} present={present} label={t('saints.jumpToLetter')} />
+}
+
 export function DirectoryView({ data, category, search, onSearch, href }) {
   const { t, lang } = useLang()
-  const controls = useRef(null)
   const groups = category && data ? directoryGroups(data.items, lang) : []
-  const available = new Set(groups.map(([letter]) => letter))
-  const letters = Array.from(lang === 'es' ? 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ' : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')
-  if (available.has('#')) letters.push('#')
-
-  function jump(letter) {
-    const heading = document.getElementById(`sf-letter-${letter}`)
-    const scroller = controls.current?.closest('.sf-content')
-    if (!heading || !scroller) return
-    const top = scroller.scrollTop + heading.getBoundingClientRect().top -
-      scroller.getBoundingClientRect().top - controls.current.getBoundingClientRect().height - 12
-    scroller.scrollTo({ top: Math.max(0, top) })
-    heading.focus({ preventScroll: true })
-  }
-
   const searchLabel = category ? t(`saints.searchCategory.${category}`) : t('saints.search')
   const showCategories = !category && !search.trim()
   return (
     <>
-      <div className={category ? 'sf-index-controls' : undefined} ref={controls}>
-        <label className="sf-search">
-          <Search size={17} aria-hidden="true" />
-          <input type="search" aria-label={searchLabel} placeholder={searchLabel}
-                 value={search} maxLength={120} onChange={event => onSearch(event.target.value)} />
-        </label>
-        {category && (
-          <nav className="sf-letter-nav" aria-label={t('saints.jumpToLetter')}>
-            {letters.map(letter => (
-              <button type="button" key={letter} disabled={!available.has(letter)}
-                      aria-label={`${t('saints.jumpToLetter')}: ${letter}`}
-                      onClick={() => jump(letter)}>{letter}</button>
-            ))}
-          </nav>
-        )}
-      </div>
+      <ReferenceSearch value={search} onChange={onSearch} label={searchLabel} maxLength={120} />
       {showCategories ? (
         <nav className="sf-destinations" aria-label={t('saints.directoryTitle')}>
           {CATEGORIES.map(key => (
@@ -115,7 +99,7 @@ export function DirectoryView({ data, category, search, onSearch, href }) {
         </nav>
       ) : data && (data.items.length ? (
         <div data-sf-results tabIndex={-1}>
-          {category ? <AlphabeticalIndex groups={groups} href={href} /> : <RecordList items={data.items} href={href} />}
+          {category && !search.trim() ? <AlphabeticalIndex groups={groups} href={href} /> : <RecordList items={data.items} href={href} />}
         </div>
       ) : <p role="status" className="sf-muted">{t('saints.empty')}</p>)}
     </>
