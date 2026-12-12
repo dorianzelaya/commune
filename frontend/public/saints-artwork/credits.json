@@ -1604,5 +1604,537 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "modification": "Proportional resizing and WebP conversion; no crop by Commune.",
     "sha256": "7a92b4264a5862d2b5b4090ca1a5762a004ca30ab87de372bd4a3c7430627e60"
+  },
+  {
+    "asset": "/saints-artwork/mary-mother-of-the-church.webp",
+    "title": "La Pentecôte (The Pentecost), scene 6 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Bequest of Edwin De T. Bechtel, 1957",
+    "source_url": "https://www.metmuseum.org/art/collection/search/420676",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "347df44c0cb0950f2a34488c054090f4c67b867ba22f8f0524bea2b0aec657ba",
+    "caption": {
+      "en": "Mary among the apostles at Pentecost; contextual depiction, not the institution of the memorial.",
+      "es": "María entre los apóstoles en Pentecostés; imagen contextual, no de la institución de la memoria."
+    },
+    "credit_bilingual": {
+      "en": "La Pentecôte (The Pentecost), scene 6 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Bequest of Edwin De T. Bechtel, 1957",
+      "es": "La Pentecôte (The Pentecost), scene 6 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Bequest of Edwin De T. Bechtel, 1957"
+    }
+  },
+  {
+    "asset": "/saints-artwork/barnabas.webp",
+    "title": "S. Barnabé, apôtre (St. Barnabus, Apostle), June 11th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/419752",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "41fe61459dff7ca0b83f8e6b5cc9aaed02294d80dba6ba3e50c12907a77a3937",
+    "caption": {
+      "en": "Historical devotional print of Saint Barnabas.",
+      "es": "Grabado devocional histórico de san Bernabé."
+    },
+    "credit_bilingual": {
+      "en": "S. Barnabé, apôtre (St. Barnabus, Apostle), June 11th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "S. Barnabé, apôtre (St. Barnabus, Apostle), June 11th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/pius-x.webp",
+    "title": "PiusX, Bain.jpg",
+    "creator": "Bain News Service",
+    "credit": "Library of Congress, Prints and Photographs Division, ggbain.12994",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PiusX,_Bain.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "15e9dff7fcf7c9a79dc9e5ebf59f23440e2af5a157d811f28f278f67b61329e6",
+    "caption": {
+      "en": "Historical photograph of Pope Pius X.",
+      "es": "Fotografía histórica del papa san Pío X."
+    },
+    "credit_bilingual": {
+      "en": "PiusX, Bain.jpg — Bain News Service. Public domain. Library of Congress, Prints and Photographs Division, ggbain.12994",
+      "es": "PiusX, Bain.jpg — Bain News Service. Dominio público. Library of Congress, Prints and Photographs Division, ggbain.12994"
+    }
+  },
+  {
+    "asset": "/saints-artwork/john-damascene.webp",
+    "title": "S. Jean Damascène (St. John of Damascus), May 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/419652",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "40eb5242325e461eb41e96654ba6776133c2cd7ce111ea1232a784f02e51b7b6",
+    "caption": {
+      "en": "Historical devotional print of Saint John of Damascus.",
+      "es": "Grabado devocional histórico de san Juan Damasceno."
+    },
+    "credit_bilingual": {
+      "en": "S. Jean Damascène (St. John of Damascus), May 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "S. Jean Damascène (St. John of Damascus), May 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/francis-de-sales.webp",
+    "title": "Saint Francis de Sales",
+    "creator": "Anonymous, 18th century",
+    "credit": "Gift of Mrs. Richard Riddell, 1977",
+    "source_url": "https://www.metmuseum.org/art/collection/search/785996",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "bdc0a270dab12a527fdd440e12a11d6b86cef403902971062ab8da8826004320",
+    "caption": {
+      "en": "Historical devotional image of Saint Francis de Sales.",
+      "es": "Imagen devocional histórica de san Francisco de Sales."
+    },
+    "credit_bilingual": {
+      "en": "Saint Francis de Sales — Anonymous, 18th century. CC0 1.0. Gift of Mrs. Richard Riddell, 1977",
+      "es": "Saint Francis de Sales — Anonymous, 18th century. CC0 1.0. Gift of Mrs. Richard Riddell, 1977"
+    }
+  },
+  {
+    "asset": "/saints-artwork/corpus-christi.webp",
+    "title": "Le Saint-Sacrement de l'autel (The Holy Sacrament of the Altar), Feast of Corpus Christi, scene 8 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Bequest of Edwin De T. Bechtel, 1957",
+    "source_url": "https://www.metmuseum.org/art/collection/search/420678",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "0ac47b5b2dd740381e0b32e1e91a266fd48e3b3ded7289d09a9b0f78c647d3ef",
+    "caption": {
+      "en": "Historical depiction of Corpus Christi.",
+      "es": "Representación histórica del Corpus Christi."
+    },
+    "credit_bilingual": {
+      "en": "Le Saint-Sacrement de l'autel (The Holy Sacrament of the Altar), Feast of Corpus Christi, scene 8 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Bequest of Edwin De T. Bechtel, 1957",
+      "es": "Le Saint-Sacrement de l'autel (The Holy Sacrament of the Altar), Feast of Corpus Christi, scene 8 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Bequest of Edwin De T. Bechtel, 1957"
+    }
+  },
+  {
+    "asset": "/saints-artwork/christ-the-king-sunday.webp",
+    "title": "Christ Enthroned with Saints",
+    "creator": "Bernardo Daddi",
+    "credit": "Bequest of Harriet H. Jonas, 1974",
+    "source_url": "https://www.metmuseum.org/art/collection/search/436068",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "716b41d830b5606defbbb4b1d5b1955f0e03a61bc3d2bb9af39ffb4ba30d8956",
+    "caption": {
+      "en": "Christ enthroned with saints; contextual imagery for Christ the King.",
+      "es": "Cristo entronizado con santos; imagen contextual de Cristo Rey."
+    },
+    "credit_bilingual": {
+      "en": "Christ Enthroned with Saints — Bernardo Daddi. CC0 1.0. Bequest of Harriet H. Jonas, 1974",
+      "es": "Christ Enthroned with Saints — Bernardo Daddi. CC0 1.0. Bequest of Harriet H. Jonas, 1974"
+    }
+  },
+  {
+    "asset": "/saints-artwork/divine-mercy-sunday.webp",
+    "title": "The Doubting Thomas, from \"The Small Passion\"",
+    "creator": "Albrecht Dürer",
+    "credit": "The George Khuner Collection, Gift of Mrs. George Khuner, 1975",
+    "source_url": "https://www.metmuseum.org/art/collection/search/388069",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "edcbd880fadbd94cf94a449e17de971ff8901c3173d1e10219902a6610a29205",
+    "caption": {
+      "en": "The risen Christ encounters Thomas, the Gospel scene for Divine Mercy Sunday; not the Divine Mercy icon.",
+      "es": "Cristo resucitado encuentra a Tomás, escena evangélica del Domingo de la Divina Misericordia; no es la imagen de la Divina Misericordia."
+    },
+    "credit_bilingual": {
+      "en": "The Doubting Thomas, from \"The Small Passion\" — Albrecht Dürer. CC0 1.0. The George Khuner Collection, Gift of Mrs. George Khuner, 1975",
+      "es": "The Doubting Thomas, from \"The Small Passion\" — Albrecht Dürer. CC0 1.0. The George Khuner Collection, Gift of Mrs. George Khuner, 1975"
+    }
+  },
+  {
+    "asset": "/saints-artwork/martha-mary-lazarus.webp",
+    "title": "Christ in the House of Martha and Mary",
+    "creator": "Anonymous, French, 18th century",
+    "credit": "Gift of Jamie Mulherron, 2015",
+    "source_url": "https://www.metmuseum.org/art/collection/search/663122",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "190eeec1e561f97003b82711f59c24093a9acac57cc8ff8882cd91053b2c90ab",
+    "caption": {
+      "en": "Christ with Martha and Mary; Lazarus is not identified.",
+      "es": "Cristo con Marta y María; no se identifica a Lázaro."
+    },
+    "credit_bilingual": {
+      "en": "Christ in the House of Martha and Mary — Anonymous, French, 18th century. CC0 1.0. Gift of Jamie Mulherron, 2015",
+      "es": "Christ in the House of Martha and Mary — Anonymous, French, 18th century. CC0 1.0. Gift of Jamie Mulherron, 2015"
+    }
+  },
+  {
+    "asset": "/saints-artwork/simon-and-jude.webp",
+    "title": "Saints Matthias, Simon, and Judas Thadeus, from the series The Apostles",
+    "creator": "Anthonie Blocklandt",
+    "credit": "Harris Brisbane Dick Fund, 1953",
+    "source_url": "https://www.metmuseum.org/art/collection/search/359657",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "428ed45b53897242b75b9d22cb1d134cee1d0d1b3919564793afcc861e23e488",
+    "caption": {
+      "en": "Saints Simon and Jude Thaddeus, with Matthias also depicted.",
+      "es": "Santos Simón y Judas Tadeo; también aparece Matías."
+    },
+    "credit_bilingual": {
+      "en": "Saints Matthias, Simon, and Judas Thadeus, from the series The Apostles — Anthonie Blocklandt. CC0 1.0. Harris Brisbane Dick Fund, 1953",
+      "es": "Saints Matthias, Simon, and Judas Thadeus, from the series The Apostles — Anthonie Blocklandt. CC0 1.0. Harris Brisbane Dick Fund, 1953"
+    }
+  },
+  {
+    "asset": "/saints-artwork/athanasius-of-alexandria.webp",
+    "title": "S. Athanase, évêque (St. Athanasius, Bishop), May 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/419635",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "841158002b057130338e3989dfdd52cd8895e3049a673f29efc25e05b067b28a",
+    "caption": {
+      "en": "Saint Athanasius, bishop, in a historical May 2 print.",
+      "es": "San Atanasio, obispo, en un grabado histórico del 2 de mayo."
+    },
+    "credit_bilingual": {
+      "en": "S. Athanase, évêque (St. Athanasius, Bishop), May 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "S. Athanase, évêque (St. Athanasius, Bishop), May 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/cyril-of-alexandria.webp",
+    "title": "S. Cyrille d'Alexandrie (St. Cyril of Alexandria), January 28th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/420238",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "1ec8f9f290815f4b64f4c7a49fb1c4f1db8c870a7370773842e89551599443a1",
+    "caption": {
+      "en": "Historical devotional print of Saint Cyril of Alexandria.",
+      "es": "Grabado devocional histórico de san Cirilo de Alejandría."
+    },
+    "credit_bilingual": {
+      "en": "S. Cyrille d'Alexandrie (St. Cyril of Alexandria), January 28th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "S. Cyrille d'Alexandrie (St. Cyril of Alexandria), January 28th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/blaise.webp",
+    "title": "St. Blaise, February 3rd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/420267",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "5b8295fec7214b9e9c1ab0b388f8bf7c9d5eb03e4a7d27e1ca1aa34abdeb1b50",
+    "caption": {
+      "en": "Historical devotional print of Saint Blaise.",
+      "es": "Grabado devocional histórico de san Blas."
+    },
+    "credit_bilingual": {
+      "en": "St. Blaise, February 3rd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "St. Blaise, February 3rd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/hilary-of-poitiers.webp",
+    "title": "S. Hilaire, évêque et confesseur (St. Hilary, Bishop and Confessor), January 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/420197",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "836652ae9e82d093f9ba5f16b0716c0f01676bccb686403a514e7b90297a8600",
+    "caption": {
+      "en": "Saint Hilary, bishop and confessor, in a January 13 print.",
+      "es": "San Hilario, obispo y confesor, en un grabado del 13 de enero."
+    },
+    "credit_bilingual": {
+      "en": "S. Hilaire, évêque et confesseur (St. Hilary, Bishop and Confessor), January 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "S. Hilaire, évêque et confesseur (St. Hilary, Bishop and Confessor), January 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/peter-chrysologus.webp",
+    "title": "S. Pierre Chrysologe, eveque (St. Peter Chrysologus, Bishop), December 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/419574",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "e8cf9f7791fb6274091ee3fc34daaec974b7de17634d050b7ba3d8bc9c43d469",
+    "caption": {
+      "en": "Historical devotional print of Saint Peter Chrysologus.",
+      "es": "Grabado devocional histórico de san Pedro Crisólogo."
+    },
+    "credit_bilingual": {
+      "en": "S. Pierre Chrysologe, eveque (St. Peter Chrysologus, Bishop), December 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "S. Pierre Chrysologe, eveque (St. Peter Chrysologus, Bishop), December 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/patrick.webp",
+    "title": "Ste. Patrice, évêque d'Irelande (St. Patrick, Bishop of Ireland), March 17th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/420362",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "33dcf915de184bc8719cb6f62b0256a902b9b78466c27eb015058c9aaaa1e016",
+    "caption": {
+      "en": "Historical devotional print of Saint Patrick, bishop of Ireland.",
+      "es": "Grabado devocional histórico de san Patricio, obispo de Irlanda."
+    },
+    "credit_bilingual": {
+      "en": "Ste. Patrice, évêque d'Irelande (St. Patrick, Bishop of Ireland), March 17th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "Ste. Patrice, évêque d'Irelande (St. Patrick, Bishop of Ireland), March 17th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/norbert.webp",
+    "title": "S. Norbert, archevêque (St. Norbert, Archbishop), June 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+    "creator": "Jacques Callot",
+    "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+    "source_url": "https://www.metmuseum.org/art/collection/search/419745",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "de7a1f6a3f76dea641f3c47221e94432214157c3b0abefa17ab0dc89db1b836b",
+    "caption": {
+      "en": "Historical devotional print of Saint Norbert.",
+      "es": "Grabado devocional histórico de san Norberto."
+    },
+    "credit_bilingual": {
+      "en": "S. Norbert, archevêque (St. Norbert, Archbishop), June 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917",
+      "es": "S. Norbert, archevêque (St. Norbert, Archbishop), June 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Purchase, Joseph Pulitzer Bequest, 1917"
+    }
+  },
+  {
+    "asset": "/saints-artwork/romuald.webp",
+    "title": "Saint Romuald",
+    "creator": "Pseudo-Palmeruccio",
+    "credit": "The Jack and Belle Linsky Collection, 1982",
+    "source_url": "https://www.metmuseum.org/art/collection/search/437243",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "d22d9308f4d2ccb46a70b99ea593c33e061781cac016e0fb9e5b60e68a04f7cf",
+    "caption": {
+      "en": "Historical painting of Saint Romuald.",
+      "es": "Pintura histórica de san Romualdo."
+    },
+    "credit_bilingual": {
+      "en": "Saint Romuald — Pseudo-Palmeruccio. CC0 1.0. The Jack and Belle Linsky Collection, 1982",
+      "es": "Saint Romuald — Pseudo-Palmeruccio. CC0 1.0. The Jack and Belle Linsky Collection, 1982"
+    }
+  },
+  {
+    "asset": "/saints-artwork/teresa-of-calcutta.webp",
+    "title": "Photograph of The Reagans presenting Mother Teresa with the Medal of Freedom at a White House Ceremony - NARA - 198564.jpg",
+    "creator": "Reagan White House Photographic Office",
+    "credit": "U.S. National Archives and Records Administration, 198564",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_The_Reagans_presenting_Mother_Teresa_with_the_Medal_of_Freedom_at_a_White_House_Ceremony_-_NARA_-_198564.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "c64665bef7a5a8954c7030f9b326d8d66ccb99bed2355f0c69123407b94708ec",
+    "caption": {
+      "en": "Mother Teresa receives the Presidential Medal of Freedom with Ronald and Nancy Reagan, June 20, 1985.",
+      "es": "Madre Teresa recibe la Medalla Presidencial de la Libertad junto a Ronald y Nancy Reagan, el 20 de junio de 1985."
+    },
+    "credit_bilingual": {
+      "en": "Photograph of The Reagans presenting Mother Teresa with the Medal of Freedom at a White House Ceremony - NARA - 198564.jpg — Reagan White House Photographic Office. Public domain. U.S. National Archives and Records Administration, 198564",
+      "es": "Photograph of The Reagans presenting Mother Teresa with the Medal of Freedom at a White House Ceremony - NARA - 198564.jpg — Reagan White House Photographic Office. Dominio público. U.S. National Archives and Records Administration, 198564"
+    }
+  },
+  {
+    "asset": "/saints-artwork/john-paul-ii.webp",
+    "title": "Pope John Paul II (1987).jpg",
+    "creator": "Reagan White House Photographic Office",
+    "credit": "U.S. National Archives and Records Administration, 75855481",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pope_John_Paul_II_(1987).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Existing source crop; proportional resizing and WebP conversion by Commune.",
+    "sha256": "972086343ffbe618b1412190a3231359a61200a09af7b258af23281a9f8c9135",
+    "caption": {
+      "en": "Pope John Paul II in the Vatican, June 6, 1987; existing crop of a White House photograph.",
+      "es": "El papa san Juan Pablo II en el Vaticano, el 6 de junio de 1987; recorte preexistente de una fotografía de la Casa Blanca."
+    },
+    "credit_bilingual": {
+      "en": "Pope John Paul II (1987).jpg — Reagan White House Photographic Office. Public domain. U.S. National Archives and Records Administration, 75855481",
+      "es": "Pope John Paul II (1987).jpg — Reagan White House Photographic Office. Dominio público. U.S. National Archives and Records Administration, 75855481"
+    }
+  },
+  {
+    "asset": "/saints-artwork/nereus-and-achilleus.webp",
+    "title": "Leaf from the Hours of Duke Louis of Savoy: Saints Nereus and Achilleus",
+    "creator": "Unknown",
+    "credit": "Purchase from the J. H. Wade Fund",
+    "source_url": "https://clevelandart.org/art/1952.4",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "8c66d2bc50d1ed37995117a2fbf3e9ca222fffbec21ee9b0410279b9d348389b",
+    "caption": {
+      "en": "Saints Nereus and Achilleus in a medieval illuminated manuscript.",
+      "es": "Santos Nereo y Aquileo en un manuscrito iluminado medieval."
+    },
+    "credit_bilingual": {
+      "en": "Leaf from the Hours of Duke Louis of Savoy: Saints Nereus and Achilleus — Unknown. CC0 1.0. Purchase from the J. H. Wade Fund",
+      "es": "Leaf from the Hours of Duke Louis of Savoy: Saints Nereus and Achilleus — Unknown. CC0 1.0. Purchase from the J. H. Wade Fund"
+    }
+  },
+  {
+    "asset": "/saints-artwork/paul-miki-and-companions.webp",
+    "title": "The Martyrs of Japan",
+    "creator": "Jacques Callot (French, 1592–1635)",
+    "credit": "Gift of Mrs. Henry Trenkamp Jr., in memory of her husband Henry Trenkamp Jr.",
+    "source_url": "https://clevelandart.org/art/1990.106",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "edbb0f31b613873eb8cc77f8c4fc1db824612f55960012e09056a4e295df4abb",
+    "caption": {
+      "en": "Historical depiction of the 1597 martyrs of Japan; individuals are not identified.",
+      "es": "Representación histórica de los mártires de Japón de 1597; no se identifican las figuras individualmente."
+    },
+    "credit_bilingual": {
+      "en": "The Martyrs of Japan — Jacques Callot (French, 1592–1635). CC0 1.0. Gift of Mrs. Henry Trenkamp Jr., in memory of her husband Henry Trenkamp Jr.",
+      "es": "The Martyrs of Japan — Jacques Callot (French, 1592–1635). CC0 1.0. Gift of Mrs. Henry Trenkamp Jr., in memory of her husband Henry Trenkamp Jr."
+    }
+  },
+  {
+    "asset": "/saints-artwork/day-of-prayer-legal-protection-unborn.webp",
+    "title": "Leaf from a Book of Hours: The Visitation",
+    "creator": "Boucicaut Master (French, Paris, active about 1410–25)",
+    "credit": "Purchase from the J. H. Wade Fund",
+    "source_url": "https://clevelandart.org/art/1953.366.1",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "ee0e0f2ad644cc71ace61e4fdea2f34d57658bfe1d3d1372e967b74eac0cda20",
+    "caption": {
+      "en": "The Visitation of Mary to Elizabeth; contextual Gospel imagery of their pregnancies.",
+      "es": "La Visitación de María a Isabel; imagen evangélica contextual de sus embarazos."
+    },
+    "credit_bilingual": {
+      "en": "Leaf from a Book of Hours: The Visitation — Boucicaut Master (French, Paris, active about 1410–25). CC0 1.0. Purchase from the J. H. Wade Fund",
+      "es": "Leaf from a Book of Hours: The Visitation — Boucicaut Master (French, Paris, active about 1410–25). CC0 1.0. Purchase from the J. H. Wade Fund"
+    }
+  },
+  {
+    "asset": "/saints-artwork/dedication-of-the-basilica-of-saint-mary-major.webp",
+    "title": "Eighteen Views of Rome: The Basilica of Santa Maria Maggiore",
+    "creator": "Lievin Cruyl (Flemish, c. 1640-c. 1720)",
+    "credit": "Dudley P. Allen Fund",
+    "source_url": "https://clevelandart.org/art/1943.259",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "748158c770d621666e17c2bc7438381526a5e33c3f35a3514e077a6aa533b67f",
+    "caption": {
+      "en": "Historical view of Saint Mary Major in Rome, not the dedication ceremony.",
+      "es": "Vista histórica de Santa María la Mayor en Roma, no de la ceremonia de dedicación."
+    },
+    "credit_bilingual": {
+      "en": "Eighteen Views of Rome: The Basilica of Santa Maria Maggiore — Lievin Cruyl (Flemish, c. 1640-c. 1720). CC0 1.0. Dudley P. Allen Fund",
+      "es": "Eighteen Views of Rome: The Basilica of Santa Maria Maggiore — Lievin Cruyl (Flemish, c. 1640-c. 1720). CC0 1.0. Dudley P. Allen Fund"
+    }
+  },
+  {
+    "asset": "/saints-artwork/dedication-of-the-lateran-basilica.webp",
+    "title": "Album with Views of Rome and Surroundings, Landscape Studies, page 18a: Saint John Lateran, Rome",
+    "creator": "Franz Johann Heinrich Nadorp (German, 1794–1876)",
+    "credit": "Andrew R. and Martha Holden Jennings Fund",
+    "source_url": "https://clevelandart.org/art/1989.13.v",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "e45ff7bc4cd1141cbbf1171df2b33b1355a93b5e9c106b518960f893434b6f82",
+    "caption": {
+      "en": "Historical drawing of Saint John Lateran, not the dedication ceremony.",
+      "es": "Dibujo histórico de San Juan de Letrán, no de la ceremonia de dedicación."
+    },
+    "credit_bilingual": {
+      "en": "Album with Views of Rome and Surroundings, Landscape Studies, page 18a: Saint John Lateran, Rome — Franz Johann Heinrich Nadorp (German, 1794–1876). CC0 1.0. Andrew R. and Martha Holden Jennings Fund",
+      "es": "Album with Views of Rome and Surroundings, Landscape Studies, page 18a: Saint John Lateran, Rome — Franz Johann Heinrich Nadorp (German, 1794–1876). CC0 1.0. Andrew R. and Martha Holden Jennings Fund"
+    }
+  },
+  {
+    "asset": "/saints-artwork/sunday-of-the-word-of-god.webp",
+    "title": "Miniature Excised from a Psalter: Christ in Majesty with Symbols of the Four Evangelists",
+    "creator": "Unknown",
+    "credit": "Mr. and Mrs. William H. Marlatt Fund",
+    "source_url": "https://clevelandart.org/art/1945.132",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "de37e9f039b318a978edc9209bccee825e0207bd1de231b529c4cfcd816e949f",
+    "caption": {
+      "en": "Christ in Majesty with the four Evangelists' symbols; contextual psalter image.",
+      "es": "Cristo en majestad con los símbolos de los cuatro evangelistas; imagen contextual de un salterio."
+    },
+    "credit_bilingual": {
+      "en": "Miniature Excised from a Psalter: Christ in Majesty with Symbols of the Four Evangelists — Unknown. CC0 1.0. Mr. and Mrs. William H. Marlatt Fund",
+      "es": "Miniature Excised from a Psalter: Christ in Majesty with Symbols of the Four Evangelists — Unknown. CC0 1.0. Mr. and Mrs. William H. Marlatt Fund"
+    }
+  },
+  {
+    "asset": "/saints-artwork/usa-independence-day.webp",
+    "title": "Signing the Declaration of Independence",
+    "creator": "Asher B. Durand (American, 1796–1886)",
+    "credit": "Gift of George A. Goddard",
+    "source_url": "https://clevelandart.org/art/1919.675",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "6a12943daefbaf92a58192acbe9c7c7dad4b5b9398ab35d7cc4a3d425b562e80",
+    "caption": {
+      "en": "Historical artwork of the signing of the Declaration of Independence; contextual civic observance.",
+      "es": "Obra histórica de la firma de la Declaración de Independencia; imagen contextual de la celebración civil."
+    },
+    "credit_bilingual": {
+      "en": "Signing the Declaration of Independence — Asher B. Durand (American, 1796–1886). CC0 1.0. Gift of George A. Goddard",
+      "es": "Signing the Declaration of Independence — Asher B. Durand (American, 1796–1886). CC0 1.0. Gift of George A. Goddard"
+    }
+  },
+  {
+    "asset": "/saints-artwork/usa-thanksgiving-day.webp",
+    "title": "Thanksgiving in Camp",
+    "creator": "Winslow Homer (American, 1836–1910)",
+    "credit": "Purchase from the J. H. Wade Fund",
+    "source_url": "https://clevelandart.org/art/1942.1264",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "d1fbc08fcd8ad53f0b74e89bb7e6978b0a0030decf0838872fa3e525f82f50d2",
+    "caption": {
+      "en": "Thanksgiving in a Civil War camp; contextual historical depiction.",
+      "es": "Día de Acción de Gracias en un campamento de la Guerra Civil; representación histórica contextual."
+    },
+    "credit_bilingual": {
+      "en": "Thanksgiving in Camp — Winslow Homer (American, 1836–1910). CC0 1.0. Purchase from the J. H. Wade Fund",
+      "es": "Thanksgiving in Camp — Winslow Homer (American, 1836–1910). CC0 1.0. Purchase from the J. H. Wade Fund"
+    }
   }
 ]
