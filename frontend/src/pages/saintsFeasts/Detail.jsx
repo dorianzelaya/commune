@@ -88,7 +88,7 @@ export function CelebrationDetail({ data, href, returnTo }) {
       <p className="sf-muted">{data.subtitle}</p>
       <Artwork artwork={data.artwork} />
       {['overview', 'significance', 'reflection'].map(field => (
-        <section className="sf-section" key={field}>
+        <section className={field === 'reflection' ? 'sf-section sf-panel' : 'sf-section'} key={field}>
           <h2>{t(`saints.${field}`)}</h2>
           <p className="sf-prose">{data[field]}</p>
         </section>

@@ -1,6 +1,6 @@
 # Commune — Master Development Checkpoint
 
-**Checkpoint version:** 1.12
+**Checkpoint version:** 1.13
 
 **Consolidated:** December 11, 2026 (Pacific time)
 
@@ -8,7 +8,7 @@
 
 **Active feature:** Saints and Feasts — implementation handoff
 
-**Next action:** Verify the authorized Saints & Feasts layout deployment in Railway.
+**Next action:** Verify the authorized reference-aligned Saints & Feasts layout deployment in Railway.
 
 > This is a cumulative development reference, not a new product specification or a certification that all described features are deployed. Preserve completed work. Reconcile this file against the latest verified repository before modifying code. Update this document at every meaningful development checkpoint.
 
@@ -30,7 +30,7 @@ Sources: current project instructions; December 9 continuation conversation exce
 
 ## 1. Current resume point (read first)
 
-The user approved the exact December candidate on December 12, 2026 UTC. Railway reported successful frontend and backend deployments for `dcf3d92a2fa04599e640da172e97d9182b7a8572`. A subsequent local Codex completion screenshot reported that production activation succeeded and the live API returned the approved revision in English and Spanish. The user's phone screenshots showed the live layouts and exposed a clipped date control and inconsistent type hierarchy. The layout correction has passed local browser verification and awaits deployment approval.
+The December release is active per the user's local Codex verification. Railway deployed the first layout correction at `e8a09ba0a04c95599cd2fbe6a61c50e19dbf7d0f`. The user reported that its title panel was still too short and the layout differed from earlier previews. The user authorized deployment of the tested revision that matches the Prayers header structure and uses the boxed navigation and grouped content in the archived offline preview.
 
 | Item | Verified status |
 |---|---|
@@ -42,14 +42,14 @@ The user approved the exact December candidate on December 12, 2026 UTC. Railway
 | API | FastAPI routes are mounted at `/api/v1/saints-feasts`. The feature defaults to disabled. Enabled routes read an explicitly sealed active publication snapshot. The real candidate archive remains private. |
 | Frontend | Home replaces its Saint of the Day shortcut with Saints & Feasts when an active release covers the phone's current date. The gated feature includes Today, Calendar, Directory, celebration and identity details, and paginated group members. |
 | Review candidate | December 2026, both U.S. Ascension profiles, six celebrations, five identities, and 124 localized calendar rows. Review revision SHA-256 `f18bf6b1cd503c317cc5b506f7bf56231ca6e3551575916491b1dcac21b3e58d`. |
-| Approval | User approved the exact December candidate and authorized its initial deployment and activation. Production activation was reported by local Codex. The layout update awaits separate deployment approval and production acceptance remains pending. The archive records 90 prior consolidation checks and 176 historical prototype checks. The final baseline has 96 artwork candidates, 168 proposed unsourced slots and zero approved assets. |
+| Approval | User approved the exact December candidate and authorized its initial deployment and activation. Production activation was reported by local Codex. The user also approved the deployed layout update. Production acceptance remains pending. The archive records 90 prior consolidation checks and 176 historical prototype checks. The final baseline has 96 artwork candidates, 168 proposed unsourced slots and zero approved assets. |
 | Scripture | The uploaded `commune-english-bible.csv` matches the handoff SHA-256. All 246 archived passage digests matched both edition datasets, including all eight Matthew 5 associations. Five devotional associations remain held. Live edition verification is pending. |
 
 Use `READ-ME-FIRST.md`, `HANDOFF-INDEX.json`, `ACCEPTANCE.json` and `current/commune-open-issues-12.json`. The top-level archive has `CLAUDE-START.md` in place of the earlier resume files. Its quoted handoff remains historical with Codex now implementing under the current user's request. Use final `current/` data with its 13 already incorporated draft prose edits, four unapplied Scripture proposals and calendar manifest 06. Keep `baseline/` immutable. The loose `reference/` prototypes target the earlier 263-entry model.
 
 ### Remaining implementation sequence
 
-1. The user authorized deployment of the frontend layout correction. Verify the Railway deployment for that commit. The same approved publication revision supplies the calendar data.
+1. Verify Railway reports successful deployment of the authorized reference-aligned layout.
 2. Complete the open source checks in [the editorial review](docs/saints-feasts-december-2026-editorial-review.md) and production acceptance checks as access permits. Preserve the five devotional Scripture holds. A release for dates after December needs additional approved calendar coverage.
 
 ## 2. Product purpose and feature map
@@ -441,7 +441,15 @@ At each substantial milestone, update sections 1–2 and 12, plus the affected d
 
 - The user's local Codex screenshot reported the December revision active and verified bilingual live API responses. Phone screenshots showed an overlaid header hiding the tops of the Today controls and outsized parallel headings on detail pages.
 - Updated the Saints & Feasts header, calendar controls, detail markup and scoped stylesheet on `work` at base `dcf3d92`. The scroller now begins below the entire header, and the page uses Commune's existing Readings navigation, date controls and reference-page type hierarchy. The celebrated observance now comes before the jurisdiction selector. Each detail uses its record name as its primary title. Content, API, routing and publication logic are unchanged.
-- Reproduced a 13px overlap in the deployed build at 320px, 390px and 430px. Verified a 20px clearance with the new build and checked Today, Calendar, Directory, Holy Family and Mary in English and Spanish at the same widths with Lora and Inter loaded. Verified that the last source link can scroll above the bottom navigation. All eight December browser scenarios, both frontend Scripture checks and the Vite production build passed. The layout fix remains local.
+- Reproduced a 13px overlap in the deployed build at 320px, 390px and 430px. Verified a 20px clearance with the new build and checked Today, Calendar, Directory, Holy Family and Mary in English and Spanish at the same widths with Lora and Inter loaded. Verified that the last source link can scroll above the bottom navigation. All eight December browser scenarios, both frontend Scripture checks and the Vite production build passed.
+- The user approved deployment. Pushed `e8a09ba0a04c95599cd2fbe6a61c50e19dbf7d0f` to `main`. Railway deployment `8487155560` reported success for both services at 00:56:36 UTC. The production build for the deployed commit passed locally with the existing bundle-size warning. Direct public service checks are blocked by this workspace's network policy. No production calendar writes or configuration changes were performed for this deployment.
+
+### 2026-12-12 UTC — v1.13: title panel and archived preview alignment
+
+- The previous title panel measured 113px on the main views and 68px on the short Damasus detail. The Prayers panel measured 146px. Replaced the compact Saints & Feasts header with the common stacked back arrow, eyebrow and title layout, while keeping the header in flow to prevent clipping. Moved the section links below the header into their own row.
+- Inspected the archived `reference/commune-saints-preview.html` on mobile. Restored its boxed section navigation, grouped Today and Calendar panels, Directory scope buttons and Reflection panel using Commune's colors and typography. Existing approved records, artwork gating, navigation and publication controls are preserved.
+- Verified the 146px height and title placement against Prayers for Today, Calendar, Directory and the short Damasus detail at 320px, 390px and 430px in both languages. Longer titles wrap using the same flow. Confirmed Directory scope and rank filters, checked for horizontal overflow, and reran the eight December browser scenarios. The production build and both Scripture check scripts passed.
+- Prepared the reviewed changes on `work` at `e8a09ba`. The user authorized the frontend rollout.
 
 ### Template for next milestone
 
@@ -460,4 +468,4 @@ Single next action:
 Superseded decisions or earlier reports:
 ```
 
-**End of checkpoint v1.12. Resume at section 1.**
+**End of checkpoint v1.13. Resume at section 1.**

@@ -213,25 +213,20 @@ function SaintsContent({ release, refresh }) {
   return (
     <div className="page sf-page">
       <header className="page-header sf-header">
-        <div className="sf-header-line">
-          <BackButton onClick={onBack} />
-          <div>
-            {detailTitle && <p className="readings-eyebrow">{t('saints.title')}</p>}
-            <h1 className="struggle-category-title">{detailTitle ?? t('saints.title')}</h1>
-          </div>
-        </div>
-        {!validDetail && (
-          <nav className="sf-tabs" aria-label={t('saints.sections')}>
-            {VIEWS.map(tab => (
-              <Link key={tab} className={`readings-jump-item${tab === view ? ' is-active' : ''}`}
-                    to={url(SAINTS_PATH, { view: tab === 'today' ? '' : tab })}
-                    aria-current={tab === view ? 'page' : undefined}>
-                {t(`saints.${tab}`)}
-              </Link>
-            ))}
-          </nav>
-        )}
+        <BackButton onClick={onBack} />
+        <p className="readings-eyebrow">{t(detailTitle ? 'saints.title' : 'saints.liturgicalYear')}</p>
+        <h1 className="struggle-category-title">{detailTitle ?? t('saints.title')}</h1>
       </header>
+      {!validDetail && (
+        <nav className="sf-tabs sf-choices" aria-label={t('saints.sections')}>
+          {VIEWS.map(tab => (
+            <Link key={tab} className="sf-choice" to={url(SAINTS_PATH, { view: tab === 'today' ? '' : tab })}
+                  aria-current={tab === view ? 'page' : undefined}>
+              {t(`saints.${tab}`)}
+            </Link>
+          ))}
+        </nav>
+      )}
       <div className="page-content sf-content" {...scroll}>
         {validDetail && data && (isMembers ? <Members data={data} paging={paging} href={href} />
           : detail.kind === 'identities' ? <IdentityDetail data={data} href={href} />
@@ -245,14 +240,25 @@ function SaintsContent({ release, refresh }) {
         )}
         {!validDetail && view !== 'directory' && (
           <>
-            <DateControls day={day} today={today} month={view === 'calendar'} onPick={onPick} />
-            {view === 'calendar' && data && (
+            {view === 'calendar' ? (
               <>
-                <CalendarGrid days={data.days} day={day} today={today} onPick={onPick} />
-                <h2 className="sf-selected-date">{formatCivilDate(day, lang, { month: 'long', day: 'numeric', weekday: 'long' })}</h2>
+                <div className="sf-panel sf-month">
+                  <DateControls day={day} today={today} month onPick={onPick} />
+                  {data && <CalendarGrid days={data.days} day={day} today={today} onPick={onPick} />}
+                </div>
+                {shownDay && (
+                  <div className="sf-panel sf-day">
+                    <h2 className="sf-selected-date">{formatCivilDate(day, lang, { month: 'long', day: 'numeric', weekday: 'long' })}</h2>
+                    <DayObservances day={shownDay} href={href} />
+                  </div>
+                )}
               </>
+            ) : (
+              <div className="sf-panel sf-day">
+                <DateControls day={day} today={today} onPick={onPick} />
+                {shownDay && <DayObservances day={shownDay} href={href} />}
+              </div>
             )}
-            {shownDay && <DayObservances day={shownDay} href={href} />}
             <div className="sf-calendar-profile">
               <ProfileSelect profile={profile} onChange={next => navigate(url(SAINTS_PATH, { profile: next }))} />
               <p className="sf-muted">{t('saints.profileNote')}</p>

@@ -15,7 +15,7 @@ export function DirectoryFilters({ filters, profile, change, clear }) {
   const { t } = useLang()
   const { q, scope, kind, date, rank, role, patronage } = filters
   return (
-    <div className="sf-filters">
+    <div className="sf-panel sf-filters">
       <label className="sf-field">
         <span>{t('saints.search')}</span>
         <span className="sf-search-input">
@@ -24,16 +24,19 @@ export function DirectoryFilters({ filters, profile, change, clear }) {
                  onChange={event => change({ q: event.target.value })} />
         </span>
       </label>
-      <label className="sf-field">
-        <span>{t('saints.scope')}</span>
-        <select value={scope} onChange={event => change({
-          scope: event.target.value, kind: '', filterDate: '', rank: '', role: '', patronage: '',
-        })}>
+      <fieldset className="sf-search-scope">
+        <legend className="sf-field">{t('saints.scope')}</legend>
+        <div className="sf-choices">
           {['all', 'identity', 'celebration'].map(value => (
-            <option key={value} value={value}>{t(`saints.${value}`)}</option>
+            <button key={value} type="button" className="sf-choice" aria-pressed={scope === value}
+                    onClick={() => {
+                      if (value !== scope) change({ scope: value, kind: '', filterDate: '', rank: '', role: '', patronage: '' })
+                    }}>
+              {t(`saints.${value}`)}
+            </button>
           ))}
-        </select>
-      </label>
+        </div>
+      </fieldset>
       {scope !== 'all' && (
         <details className="sf-filter-details" open={Boolean(kind || date || rank || role || patronage) || undefined}>
           <summary>{t('saints.filters')}</summary>
