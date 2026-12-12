@@ -20,3 +20,7 @@ User approved a devotional editorial landing with artwork-free treatment, date/s
 ## Calendar refinement
 
 The user approved larger, brighter 7px markers; a meaning-only visible legend; compact month controls; month-level season labels derived from the approved dates; and a clearer selected date/obligation section. The legend retains hidden accessible color names. The marker edges provide contrast on themes with similar fills. Pure helper checks for localized seasons, legend/grid agreement and empty data passed in the implementation session; `node frontend/scripts/check-saints-calendar.mjs` reproduces them. Calculated fill contrast at all seven theme gradient stops showed some same-color pairs below 3:1, so a light/dark double edge is included; real-device and all-theme visual validation remain pending. No calendar records, releases or data were changed.
+
+## Selected-day hierarchy
+
+User approved compact date/season context, one dominant principal celebration, a separate Mass-obligation panel and ruled secondary observances. SelectedDay reuses DayObservances with a scoped presentation variant; landing and profile behavior remain unchanged. The selected color is the actual approved day color, not a presumed season color. The obligation note appears only for an explicit obligatory status; a dispensation is labeled without the note. Single confirmed optional memorials avoid repeating the rank. Five pure obligation-key cases passed; full build and mobile visual review remain pending. No calendar or publication data changed.
