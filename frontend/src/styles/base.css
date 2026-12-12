@@ -34,6 +34,11 @@
   --red-text-dim: #d9a8ae;
 }
 
+:root[data-font-fallback] {
+  --font-ui: system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+}
+
 /* Reset */
 *, *::before, *::after {
   box-sizing: border-box;

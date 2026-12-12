@@ -1,6 +1,6 @@
 # Commune — Master Development Checkpoint
 
-**Checkpoint version:** 1.15
+**Checkpoint version:** 1.16
 
 **Consolidated:** December 11, 2026 (Pacific time)
 
@@ -8,7 +8,7 @@
 
 **Active feature:** Saints and Feasts — implementation handoff
 
-**Next action:** Verify Railway deployment of the app startup fix.
+**Next action:** Verify Railway deployment of the stable launch typography.
 
 > This is a cumulative development reference, not a new product specification or a certification that all described features are deployed. Preserve completed work. Reconcile this file against the latest verified repository before modifying code. Update this document at every meaningful development checkpoint.
 
@@ -30,7 +30,7 @@ Sources: current project instructions; December 9 continuation conversation exce
 
 ## 1. Current resume point (read first)
 
-The December release is active per the user's local Codex verification. Railway deployed the permanent Saints & Feasts shortcut and immediate section at `74aeb0847c6a6c5173d56a99ccb9ca9e76d9dd13`. The user then reported a black cold-open frame followed by navigation with no Home content. The current startup fix renders the Home layout and navigation together, defers account work that Home can start without, and limits the wait for a cached installed app shell. The user gave standing approval for routine frontend fixes through GitHub and Railway.
+The December release is active per the user's local Codex verification. Railway deployed the startup fix at `d40180b0da40b28790ca36bb8bf20dce79171e88`. The user then reported that the Home title rows changed size when fonts arrived. The typography fix serves Inter and Lora with the app and keeps the first rendered Home layout stable. The user gave standing approval for routine frontend fixes through GitHub and Railway.
 
 | Item | Verified status |
 |---|---|
@@ -465,6 +465,12 @@ At each substantial milestone, update sections 1–2 and 12, plus the affected d
 - Added an initial themed launch view before React loads. Font downloads no longer block the layout. The installed service worker gives a usable network response priority for 800ms, falls back to a complete cached shell on a slow connection, and prepares the online update in the background. Its cache includes the HTML and its fingerprinted entry files.
 - Under delayed JavaScript, profile validation and sync, mobile Chromium showed Home, daily Scripture, shortcuts and navigation together. An installed browser test with a 2.5-second HTML response opened the cached build in about one second and used the refreshed build on the next offline opening. Native iOS launch behavior before the web app receives a document was not measured.
 - The production build, both Scripture check scripts, and all 14 bilingual Saints & Feasts browser checks passed. This rollout is covered by the user's standing frontend deployment approval.
+- Pushed `d40180b0da40b28790ca36bb8bf20dce79171e88` to `main`. Railway deployment `8490761778` reported success for both services at 05:57:36 UTC. The workspace blocks direct public service checks.
+
+### 2026-12-12 UTC — v1.16: stable launch typography
+
+- Reproduced Examination of Conscience at one line (25px) in the fallback font and two lines (50px) in Lora at 390px. Self-hosted Inter and Lora in Latin and Latin Extended, with the SIL Open Font License notices. The initial HTML preloads the three faces used by Home, and its service worker caches those fingerprinted files with the rest of the shell. Removed the deferred Google Fonts stylesheet. Its Playfair declaration was only referenced by unused tile styling.
+- Home mounts with the loaded fonts. If the initial download times out after 1.2 seconds, the app keeps the same fallback for that opening. Mobile Chromium checks compared the first visible Home frame and the later layout in both languages, and verified that a late font response cannot change the fallback row or panel height. The installed-app test also confirmed a cached offline open uses Lora and Inter. The production build and both Scripture check scripts passed.
 
 ### Template for next milestone
 
@@ -483,4 +489,4 @@ Single next action:
 Superseded decisions or earlier reports:
 ```
 
-**End of checkpoint v1.15. Resume at section 1.**
+**End of checkpoint v1.16. Resume at section 1.**
