@@ -12,6 +12,19 @@ export function createLandingCache(now = Date.now, ttl = LANDING_TTL, maxEntries
     entries.set(key, entry)
     return entry.data
   }
+  function trim(protect) {
+    while (entries.size > maxEntries) {
+      const oldest = [...entries].find(([k, v]) => k !== protect && !v.pending)
+      if (!oldest) break
+      entries.delete(oldest[0])
+    }
+  }
+  function seed(key, data) {
+    if (entries.get(key)?.pending) return
+    entries.delete(key)
+    entries.set(key, { data, expires: now() + (data.artwork_unavailable ? Math.min(ttl, 15000) : ttl) })
+    trim(key)
+  }
   function load(key, fetchSnapshot) {
     const ready = peek(key)
     if (ready) return Promise.resolve(ready)
@@ -20,11 +33,7 @@ export function createLandingCache(now = Date.now, ttl = LANDING_TTL, maxEntries
     const entry = {}
     entries.delete(key)
     entries.set(key, entry)
-    while (entries.size > maxEntries) {
-      const oldest = [...entries].find(([k, v]) => k !== key && !v.pending)
-      if (!oldest) break
-      entries.delete(oldest[0])
-    }
+    trim(key)
     entry.pending = Promise.resolve().then(fetchSnapshot).then(data => {
       entry.data = data
       // Failed artwork stays a consistent cross fallback for this opening,
@@ -34,7 +43,7 @@ export function createLandingCache(now = Date.now, ttl = LANDING_TTL, maxEntries
     }).catch(error => {
       if (entries.get(key) === entry) entries.delete(key)
       throw error
-    }).finally(() => { entry.pending = null })
+    }).finally(() => { entry.pending = null; trim(key) })
     return entry.pending
   }
   function invalidateRelease(release) {
@@ -42,7 +51,7 @@ export function createLandingCache(now = Date.now, ttl = LANDING_TTL, maxEntries
       if (entry.data && entry.data.meta.release_id !== release) entries.delete(key)
     }
   }
-  return { peek, load, invalidateRelease, forget: key => entries.delete(key), clear: () => entries.clear() }
+  return { peek, load, seed, invalidateRelease, forget: key => entries.delete(key), clear: () => entries.clear() }
 }
 
 // Prepare the same local asset that the figure renders, including intrinsic

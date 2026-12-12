@@ -63,8 +63,8 @@ function saintsLandingFetch(path, lang) {
       const key = celebrationEndpoint(data.featured_article.id, lang, profile)
       // The already validated featured article and decoded painting are also
       // a complete profile; reuse them when the full-profile link is opened.
-      await profileCache.load(key, async () => ({ ...data.featured_article,
-        prepared_artwork: prepared.featured_artwork, artwork_unavailable: prepared.artwork_unavailable }))
+      profileCache.seed(key, { ...data.featured_article,
+        prepared_artwork: prepared.featured_artwork, artwork_unavailable: prepared.artwork_unavailable })
     }
     return prepared
   })
