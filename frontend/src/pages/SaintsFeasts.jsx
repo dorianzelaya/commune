@@ -11,6 +11,7 @@ import {
 import { CalendarView, DayObservances, observanceRank } from './saintsFeasts/Calendar'
 import { CATEGORIES, DirectoryView, DirectoryRail, EditorialLink } from './saintsFeasts/Directory'
 import { Artwork, CelebrationDetail, IdentityDetail, Members } from './saintsFeasts/Detail'
+import { approvedCelebrationArtwork } from '../utils/saintsArtwork'
 
 const LIMIT = 20
 const restore = new Map()
@@ -139,7 +140,7 @@ function Landing({ today, data, href, response }) {
       )}
       {featured && publishedArticle && (
         <section className="sf-feature" key={featured.celebration_id}>
-          <Artwork artwork={publishedArticle?.artwork} />
+          <Artwork artwork={approvedCelebrationArtwork(publishedArticle, lang)} />
           <Cross className="sf-feature-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
           <p className="readings-eyebrow">
             {observanceRank(featured, today, t) || t(featured.role === 'optional' ? 'saints.optionalSingle' : 'saints.featured')}
