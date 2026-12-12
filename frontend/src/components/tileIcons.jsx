@@ -17,7 +17,7 @@ const wrap = {
   xmlns: 'http://www.w3.org/2000/svg',
 }
 
-// Saint of the Day — angel
+// Saints & Feasts — angel
 export function SaintIcon() {
   return (
     <svg {...wrap} viewBox="0 0 512 512">

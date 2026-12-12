@@ -6,6 +6,8 @@ export const SUNDAY = 'us_ascension_sunday'
 export const THURSDAY = 'us_ascension_thursday'
 const API_PATH = '/api/v1/saints-feasts'
 const PENDING = { phase: 'loading' }
+const PREFETCH_TTL = 15000
+let prefetchedToday
 
 class SaintsRequestError extends Error {
   constructor(status) {
@@ -22,10 +24,14 @@ export function saintsQuery(path, fields) {
   return `${path}?${params}`
 }
 
-async function saintsFetch(path, signal) {
+export function saintsDayPath(date, lang, profile = SUNDAY) {
+  return saintsQuery(`/calendar/day/${date}`, { lang, profile })
+}
+
+async function saintsFetch(path, lang, signal) {
   const controller = new AbortController()
   const cancel = () => controller.abort()
-  signal.addEventListener('abort', cancel, { once: true })
+  signal?.addEventListener('abort', cancel, { once: true })
   const timeout = setTimeout(cancel, 8000)
   try {
     // The release API is public and never needs the signed-in user's token.
@@ -34,62 +40,76 @@ async function saintsFetch(path, signal) {
       cache: 'no-store',
     })
     if (!response.ok) throw new SaintsRequestError(response.status)
-    return await response.json()
+    const data = await response.json()
+    if (data.meta?.lang !== lang || data.meta?.visibility !== 'approved') {
+      throw new SaintsRequestError(502)
+    }
+    return data
   } finally {
     clearTimeout(timeout)
-    signal.removeEventListener('abort', cancel)
+    signal?.removeEventListener('abort', cancel)
   }
 }
 
-export function useSaintsResource(path, { lang, release } = {}) {
-  const [request, setRequest] = useState({ key: '', phase: 'loading' })
+export function prefetchSaintsToday(date, lang) {
+  const path = saintsDayPath(date, lang)
+  if (prefetchedToday?.path === path && (prefetchedToday.pending || prefetchedToday.expires > Date.now())) return
+
+  const entry = { path, expires: 0 }
+  prefetchedToday = entry
+  entry.pending = saintsFetch(path, lang).then(data => {
+    entry.data = data
+    entry.expires = Date.now() + PREFETCH_TTL
+    return data
+  }).finally(() => { entry.pending = null })
+  // A speculative request can fail while the user is still on Home.
+  entry.pending.catch(() => {})
+}
+
+export function useSaintsResource(path, lang) {
+  const [request, setRequest] = useState(PENDING)
   const [attempt, setAttempt] = useState(0)
-  const key = path ? JSON.stringify([path, lang, release, attempt]) : ''
   const retry = useCallback(() => setAttempt(value => value + 1), [])
 
   useEffect(() => {
     if (!path) return
     const controller = new AbortController()
-    saintsFetch(path, controller.signal).then(data => {
+    const entry = prefetchedToday?.path === path ? prefetchedToday : null
+    const pending = entry?.pending ?? saintsFetch(path, lang, controller.signal)
+    pending.then(data => {
       if (controller.signal.aborted) return
-      if (release && (data.meta?.release_id !== release || data.meta?.lang !== lang)) {
-        setRequest({ key, phase: 'error', status: 409 })
-      } else {
-        setRequest({ key, phase: 'ready', data })
+      if (entry && prefetchedToday === entry) {
+        entry.data = data
+        entry.expires = Date.now() + PREFETCH_TTL
+      } else if (prefetchedToday?.data && prefetchedToday.data.meta.release_id !== data.meta.release_id) {
+        prefetchedToday = undefined
       }
+      setRequest({ path, phase: 'ready', data })
     }).catch(error => {
       if (!controller.signal.aborted) {
-        setRequest({ key, phase: 'error', status: error.status ?? 0 })
+        if (error.status === 503 || (entry && prefetchedToday === entry)) prefetchedToday = undefined
+        setRequest({ path, phase: 'error', status: error.status ?? 0 })
       }
     })
     return () => controller.abort()
-  }, [key, path, release, lang])
-
-  return { ...(request.key === key ? request : PENDING), retry }
-}
-
-export function useSaintsRelease(lang, date) {
-  const status = useSaintsResource(saintsQuery('/status', { lang, date }))
-  const refresh = status.retry
+  }, [path, lang, attempt])
 
   useEffect(() => {
     function onVisible() {
-      if (document.visibilityState === 'visible') refresh()
+      if (document.visibilityState === 'visible') retry()
     }
-    window.addEventListener('online', refresh)
+    window.addEventListener('online', retry)
     document.addEventListener('visibilitychange', onVisible)
     return () => {
-      window.removeEventListener('online', refresh)
+      window.removeEventListener('online', retry)
       document.removeEventListener('visibilitychange', onVisible)
     }
-  }, [refresh])
+  }, [retry])
 
-  const id = status.data?.active_release_id
-  return {
-    loading: status.phase === 'loading',
-    release: status.data?.state === 'available' && /^[a-f0-9]{64}$/.test(id ?? '') ? id : null,
-    refresh,
-  }
+  const warm = prefetchedToday?.path === path && prefetchedToday.expires > Date.now()
+    ? { phase: 'ready', data: prefetchedToday.data }
+    : PENDING
+  return { ...(request.path === path ? request : warm), retry }
 }
 
 function civilValue(day) {

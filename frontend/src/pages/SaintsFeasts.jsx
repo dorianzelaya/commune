@@ -4,7 +4,7 @@ import BackButton from '../components/BackButton'
 import { useLang } from '../i18n/LanguageContext'
 import { getLocalDateKey } from '../utils/dateKey'
 import {
-  SAINTS_PATH, SUNDAY, THURSDAY, saintsQuery, validCivilDate, formatCivilDate, useSaintsRelease, useSaintsResource,
+  SAINTS_PATH, SUNDAY, THURSDAY, saintsDayPath, saintsQuery, validCivilDate, formatCivilDate, useSaintsResource,
 } from '../saintsFeasts'
 import { CalendarGrid, DateControls, DayObservances, ProfileSelect } from './saintsFeasts/Calendar'
 import { DirectoryFilters, KINDS, RANKS, ROLES, Results } from './saintsFeasts/Directory'
@@ -107,19 +107,19 @@ function useScrollRestore(location, view, pending) {
 
 function ScreenFeedback({ response, calendar }) {
   const { t } = useLang()
-  if (response.phase === 'loading') return <p className="readings-loading" role="status">{t('common.loading')}</p>
   if (response.phase !== 'error') return null
   const absent = response.status === 404
+  const message = absent ? (calendar ? 'saints.dateUnavailable' : 'saints.notFound')
+    : response.status === 503 ? 'saints.unavailable' : 'saints.loadError'
   return (
     <div className="sf-feedback" role="status">
-      <p>{t(absent ? calendar ? 'saints.dateUnavailable' : 'saints.notFound' : 'saints.loadError')}</p>
+      <p>{t(message)}</p>
       {!absent && <button className="sf-text-button" type="button" onClick={response.retry}>{t('saints.retry')}</button>}
-      {calendar && <Link className="sf-text-button" to="/saint">{t('saints.legacy')}</Link>}
     </div>
   )
 }
 
-function SaintsContent({ release, refresh }) {
+export default function SaintsFeasts() {
   const { t, lang } = useLang()
   const location = useLocation()
   const navigate = useNavigate()
@@ -153,12 +153,13 @@ function SaintsContent({ release, refresh }) {
       if (settled) endpoint = saintsQuery('/search', { ...filters, ...pagingQuery, profile, lang })
     } else {
       const month = `/calendar/month/${day.slice(0, 4)}/${day.slice(5, 7)}`
-      endpoint = saintsQuery(view === 'today' ? `/calendar/day/${day}` : month, { lang, profile })
+      endpoint = view === 'today' ? saintsDayPath(day, lang, profile) : saintsQuery(month, { lang, profile })
     }
   }
-  const response = useSaintsResource(endpoint, { lang, release })
-  const scroll = useScrollRestore(location, view, response.phase === 'loading')
-  const restart = response.phase === 'error' && response.status === 409
+  const response = useSaintsResource(endpoint, lang)
+  const restart = response.phase === 'error' && response.status === 409 && offset > 0
+  const busy = response.phase === 'loading' || restart
+  const scroll = useScrollRestore(location, view, busy)
 
   function url(path, changes = {}) {
     const next = new URLSearchParams(location.search)
@@ -185,16 +186,12 @@ function SaintsContent({ release, refresh }) {
 
   useEffect(() => {
     if (!restart) return
-    if (offset) {
-      const next = new URLSearchParams(location.search)
-      next.delete(offsetKey)
-      next.delete(tokenKey)
-      navigate({ pathname: location.pathname, search: next.toString() }, { replace: true, state: location.state })
-    }
-    refresh()
-  }, [restart, offset, offsetKey, tokenKey, location, navigate, refresh])
+    const next = new URLSearchParams(location.search)
+    next.delete(offsetKey)
+    next.delete(tokenKey)
+    navigate({ pathname: location.pathname, search: next.toString() }, { replace: true, state: location.state })
+  }, [restart, offsetKey, tokenKey, location, navigate])
 
-  if (response.status === 503) return <Navigate to="/saint" replace />
   if (!validDetail && !endpoint && (view !== 'directory' || settled)) {
     return <Navigate to={SAINTS_PATH} replace />
   }
@@ -227,7 +224,7 @@ function SaintsContent({ release, refresh }) {
           ))}
         </nav>
       )}
-      <div className="page-content sf-content" {...scroll}>
+      <div className="page-content sf-content" aria-busy={busy} {...scroll}>
         {validDetail && data && (isMembers ? <Members data={data} paging={paging} href={href} />
           : detail.kind === 'identities' ? <IdentityDetail data={data} href={href} />
             : <CelebrationDetail data={data} href={href} returnTo={location.pathname + location.search} />)}
@@ -265,17 +262,8 @@ function SaintsContent({ release, refresh }) {
             </div>
           </>
         )}
-        <ScreenFeedback response={restart ? { phase: 'loading' } : response}
-                        calendar={!validDetail && view !== 'directory'} />
+        {!restart && <ScreenFeedback response={response} calendar={!validDetail && view !== 'directory'} />}
       </div>
     </div>
   )
-}
-
-export default function SaintsFeasts() {
-  const { lang, t } = useLang()
-  const gate = useSaintsRelease(lang)
-  if (gate.loading) return <main className="page"><p className="readings-loading" role="status">{t('common.loading')}</p></main>
-  if (!gate.release) return <Navigate to="/saint" replace />
-  return <SaintsContent release={gate.release} refresh={gate.refresh} />
 }

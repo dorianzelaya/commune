@@ -1,6 +1,6 @@
 // Single source of truth for "what day is it, locally."
 //
-// Both the readings/saint cache keys AND the ?date= param sent to the
+// Both the readings cache keys AND the ?date= param sent to the
 // backend come from here, so the client and server can never disagree
 // about which liturgical day is being requested. That disagreement was
 // the root of the stale-cache / wrong-saint bug: the cache keyed on local

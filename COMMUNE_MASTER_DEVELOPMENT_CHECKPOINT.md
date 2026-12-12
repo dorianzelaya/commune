@@ -1,6 +1,6 @@
 # Commune — Master Development Checkpoint
 
-**Checkpoint version:** 1.13
+**Checkpoint version:** 1.14
 
 **Consolidated:** December 11, 2026 (Pacific time)
 
@@ -8,7 +8,7 @@
 
 **Active feature:** Saints and Feasts — implementation handoff
 
-**Next action:** Verify the authorized reference-aligned Saints & Feasts layout deployment in Railway.
+**Next action:** Verify the Saints & Feasts entry rollout in Railway.
 
 > This is a cumulative development reference, not a new product specification or a certification that all described features are deployed. Preserve completed work. Reconcile this file against the latest verified repository before modifying code. Update this document at every meaningful development checkpoint.
 
@@ -30,7 +30,7 @@ Sources: current project instructions; December 9 continuation conversation exce
 
 ## 1. Current resume point (read first)
 
-The December release is active per the user's local Codex verification. Railway deployed the first layout correction at `e8a09ba0a04c95599cd2fbe6a61c50e19dbf7d0f`. The user reported that its title panel was still too short and the layout differed from earlier previews. The user authorized deployment of the tested revision that matches the Prayers header structure and uses the boxed navigation and grouped content in the archived offline preview.
+The December release is active per the user's local Codex verification. Railway deployed the layout that matches the Prayers header and archived offline preview at `33a05444760d64decbb5c174b766cdc2c6c97f99`. The user reported a loading flicker and a quick label change on Home, and asked to remove the old screen. The fix uses a permanent Saints & Feasts shortcut and renders the section immediately. The user authorized this rollout and gave standing approval for routine frontend fixes through GitHub and Railway.
 
 | Item | Verified status |
 |---|---|
@@ -40,7 +40,7 @@ The December release is active per the user's local Codex verification. Railway 
 | Calendar | 4,384 localized profile-days across 1,096 dates in 2026–2028. Both U.S. Ascension profiles match reviewed totals of 167 Sunday-transfer and 170 Thursday-retention obligation dates in each language. Manifest 06 is applied in the private projection. |
 | Storage | The importer created and verified a private draft on disposable PostgreSQL 16. Each row is scoped to the archive digest. The schema currently accepts draft releases only. |
 | API | FastAPI routes are mounted at `/api/v1/saints-feasts`. The feature defaults to disabled. Enabled routes read an explicitly sealed active publication snapshot. The real candidate archive remains private. |
-| Frontend | Home replaces its Saint of the Day shortcut with Saints & Feasts when an active release covers the phone's current date. The gated feature includes Today, Calendar, Directory, celebration and identity details, and paginated group members. |
+| Frontend | The local revision always shows Saints & Feasts on Home, redirects old bookmarks and keeps unavailable dates within the section. The backend continues to require an active approved release for content. |
 | Review candidate | December 2026, both U.S. Ascension profiles, six celebrations, five identities, and 124 localized calendar rows. Review revision SHA-256 `f18bf6b1cd503c317cc5b506f7bf56231ca6e3551575916491b1dcac21b3e58d`. |
 | Approval | User approved the exact December candidate and authorized its initial deployment and activation. Production activation was reported by local Codex. The user also approved the deployed layout update. Production acceptance remains pending. The archive records 90 prior consolidation checks and 176 historical prototype checks. The final baseline has 96 artwork candidates, 168 proposed unsourced slots and zero approved assets. |
 | Scripture | The uploaded `commune-english-bible.csv` matches the handoff SHA-256. All 246 archived passage digests matched both edition datasets, including all eight Matthew 5 associations. Five devotional associations remain held. Live edition verification is pending. |
@@ -49,7 +49,7 @@ Use `READ-ME-FIRST.md`, `HANDOFF-INDEX.json`, `ACCEPTANCE.json` and `current/com
 
 ### Remaining implementation sequence
 
-1. Verify Railway reports successful deployment of the authorized reference-aligned layout.
+1. Verify Railway's deployment of the authorized Saints & Feasts entry fix.
 2. Complete the open source checks in [the editorial review](docs/saints-feasts-december-2026-editorial-review.md) and production acceptance checks as access permits. Preserve the five devotional Scripture holds. A release for dates after December needs additional approved calendar coverage.
 
 ## 2. Product purpose and feature map
@@ -450,6 +450,14 @@ At each substantial milestone, update sections 1–2 and 12, plus the affected d
 - Inspected the archived `reference/commune-saints-preview.html` on mobile. Restored its boxed section navigation, grouped Today and Calendar panels, Directory scope buttons and Reflection panel using Commune's colors and typography. Existing approved records, artwork gating, navigation and publication controls are preserved.
 - Verified the 146px height and title placement against Prayers for Today, Calendar, Directory and the short Damasus detail at 320px, 390px and 430px in both languages. Longer titles wrap using the same flow. Confirmed Directory scope and rank filters, checked for horizontal overflow, and reran the eight December browser scenarios. The production build and both Scripture check scripts passed.
 - Prepared the reviewed changes on `work` at `e8a09ba`. The user authorized the frontend rollout.
+- Pushed `33a05444760d64decbb5c174b766cdc2c6c97f99` to `main`. Railway reported success for both services under production deployment `8487429476` at 01:16:42 UTC. The deployed commit's production build passed locally. The workspace blocks a direct frontend HTTP check. This rollout required no calendar or Railway configuration changes.
+
+### 2026-12-12 UTC — v1.14: permanent Saints & Feasts entry and immediate page layout
+
+- Removed the former frontend screen, translations and styles. Home uses the same Saints & Feasts label and route on its first render and on dates outside the approved calendar. `/saint` remains a bookmark redirect. Uncovered dates, outages and an inactive release now show a message inside Saints & Feasts.
+- The section has no preliminary status screen. Home prefetches one day in memory, keyed by date and language. Opening the section shares the in-flight request or shows the recent result while revalidating. The service worker and backend publication guards remain in place. The page keeps its layout during requests and still refreshes when the user returns to it.
+- Verified six mobile browser checks on delayed first entry, warm return, old bookmarks, uncovered dates, inactive releases and retry, plus all eight updated December navigation scenarios against the exact release on disposable PostgreSQL. Checked both languages and confirmed the old label is absent from frontend sources. Both Scripture check scripts and the production build passed.
+- Prepared the fix on `work` at `33a0544`. The user authorized this deployment and requested automatic rollout of future routine frontend fixes. Recorded the standing approval in `AGENTS.md`. No production calendar or service configuration changes were required.
 
 ### Template for next milestone
 
@@ -468,4 +476,4 @@ Single next action:
 Superseded decisions or earlier reports:
 ```
 
-**End of checkpoint v1.13. Resume at section 1.**
+**End of checkpoint v1.14. Resume at section 1.**

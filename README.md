@@ -8,7 +8,7 @@ A Catholic devotional Progressive Web App for daily prayer, scripture, and the l
 
 ## What it is
 
-Commune brings the daily rhythm of Catholic prayer into a single, fast, installable app. Each day it pulls the Mass readings and the saint or feast of the day from the liturgical calendar, pairs them with the full Douay-Rheims scripture text, and presents them alongside the Rosary, traditional prayers, an examination of conscience, and a searchable Bible. It installs to a phone home screen like a native app, with no app store required.
+Commune brings the daily rhythm of Catholic prayer into a single, fast, installable app. It presents daily Mass readings, Saints & Feasts, the Rosary, traditional prayers, an examination of conscience, and a searchable Bible. It installs to a phone home screen like a native app, with no app store required.
 
 It's designed to feel calm and unhurried rather than busy, which is why it leans on a single crimson palette, serif type, and quiet transitions instead of the dense feature-grids common to devotional apps.
 
@@ -28,7 +28,7 @@ paths below will resolve. Suggested captures: Home, Bible reader, Seek
 ## Features
 
 - **Daily Mass readings** — first reading, psalm, second reading, and gospel, each pulled by liturgical reference and rendered with the complete Douay-Rheims text. Handles the awkward citation formats real lectionaries use, including semicolon chapter-jumps and partial-verse letter suffixes (e.g. `Revelation 11:19a; 12:1-6a, 10ab`).
-- **Saint or feast of the day** — sourced from the liturgical calendar, enriched with a biography and image pulled live from Wikipedia through a proxy with an explicit title-mapping layer for the many cases where the liturgical name and the article title don't match.
+- **Saints & Feasts** — browse the published liturgical calendar and approved celebration and directory entries in English or Spanish.
 - **Full Catholic Bible** — all 73 books in the Douay-Rheims translation, with chapter caching, swipe navigation, saved verses, mark-as-read, and reading-position persistence.
 - **The Rosary** — a guided, mystery-by-mystery walkthrough with sacred art for each mystery and progress tracking through all decades.
 - **Seek** — scripture curated by life situation. Pick what you're facing (family conflict, anxiety, hope) and get relevant verses plus a saint who lived it.

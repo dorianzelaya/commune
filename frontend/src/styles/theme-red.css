@@ -51,7 +51,6 @@
 
 /* ---------- Cards that hardcoded #ffffff ---------- */
 .feature-card,
-.saint-wiki-block,
 .struggle-pill,
 .struggle-passage,
 .struggle-prayer,
@@ -177,8 +176,7 @@
   background-color: rgba(255, 255, 255, 0.14);
 }
 
-.profile-divider,
-.saint-card-divider {
+.profile-divider {
   background-color: var(--cream-border);
 }
 
@@ -762,7 +760,6 @@ button {
 /* Unify card accents on --gold. These used --gold-light, which reads
    cream or gray depending on the card background. */
 .home-header-verse,
-.saint-summary-card,
 .struggle-prayer,
 .examination-act-of-contrition {
   border-left-color: var(--gold);

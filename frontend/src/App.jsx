@@ -14,7 +14,6 @@ import Register from './pages/Register'
 import Login from './pages/Login'
 import ForgotPassword from './pages/ForgotPassword'
 import ResetPassword from './pages/ResetPassword'
-import Saint from './pages/Saint'
 import SaintsFeasts from './pages/SaintsFeasts'
 import { SAINTS_PATH } from './saintsFeasts'
 import ExaminationOfConscience from './pages/ExaminationOfConscience'
@@ -58,9 +57,7 @@ function AnimatedRoutes() {
         <Route path="/struggle" element={
           <ProtectedRoute><PageTransition><Struggle /></PageTransition></ProtectedRoute>
         } />
-        <Route path="/saint" element={
-          <ProtectedRoute><PageTransition><Saint /></PageTransition></ProtectedRoute>
-        } />
+        <Route path="/saint" element={<Navigate to={SAINTS_PATH} replace />} />
         <Route path={`${SAINTS_PATH}/*`} element={
           <ProtectedRoute><PageTransition><SaintsFeasts /></PageTransition></ProtectedRoute>
         } />

@@ -46,7 +46,6 @@ export const STRINGS = {
     'home.readings': "Today's Readings",
     'home.today': 'Today',
     'home.practice': 'Prayer and study',
-    'home.saintToday': 'Saint of the Day',
 
     // readings
     'readings.eyebrow': 'Daily Mass Readings',
@@ -55,15 +54,6 @@ export const STRINGS = {
     'readings.psalm': 'Psalm',
     'readings.second': 'Second Reading',
     'readings.gospel': 'Gospel',
-
-    // saint of the day
-    'saint.title': 'Saint of the Day',
-    'saint.fromWikipedia': 'From Wikipedia',
-    'saint.noSaint': 'This day is not yet dedicated to a Saint recognized by the Catholic Church.',
-    'saint.resurrectionCaption': 'The Resurrection of Christ — Titian, c. 1542–1544',
-    'saint.resurrectionVerse': 'Psalm 117:24',
-    'saint.christCaption': 'Figure of Christ · Heinrich Hofmann',
-    'saint.perfectVerse': 'Matthew 5:48',
 
     // bible
     'bible.edition': 'Douay-Rheims Bible',
@@ -240,8 +230,6 @@ export const STRINGS = {
     'seek.crisisNote': 'If you are in crisis or experiencing thoughts of self-harm, please reach out to the 988 Suicide and Crisis Lifeline by calling or texting 988. You may also speak with a priest or trusted person in your life.',
     'home.tile.bible': 'Bible',
     'home.tile.bible.sub': 'Douay-Rheims Catholic Bible',
-    'home.tile.saint': 'Saint of the Day',
-    'home.tile.saint.sub': "Meet today's saint",
     'saints.title': "Saints & Feasts",
     'saints.liturgicalYear': "Liturgical year",
     'saints.homeDescription': "Today, calendar and directory",
@@ -287,9 +275,9 @@ export const STRINGS = {
     'saints.nextPage': "Next results",
     'saints.notFound': "This entry is unavailable.",
     'saints.dateUnavailable': "This date is outside the available calendar.",
+    'saints.unavailable': "Saints & Feasts is currently unavailable.",
     'saints.loadError': "Saints & Feasts could not load.",
     'saints.retry': "Try again",
-    'saints.legacy': "Open Saint of the Day",
     'saints.related': "Related celebrations",
     'saints.subjects': "People and groups",
     'saints.groups': "Groups",
@@ -504,7 +492,6 @@ export const STRINGS = {
     'home.readings': 'Lecturas de hoy',
     'home.today': 'Hoy',
     'home.practice': 'Oración y estudio',
-    'home.saintToday': 'Santo del día',
 
     // readings
     'readings.eyebrow': 'Lecturas de la Misa diaria',
@@ -513,15 +500,6 @@ export const STRINGS = {
     'readings.psalm': 'Salmo',
     'readings.second': 'Segunda lectura',
     'readings.gospel': 'Evangelio',
-
-    // saint of the day
-    'saint.title': 'Santo del día',
-    'saint.fromWikipedia': 'De Wikipedia',
-    'saint.noSaint': 'Este día aún no está dedicado a un santo reconocido por la Iglesia católica.',
-    'saint.resurrectionCaption': 'La Resurrección de Cristo — Tiziano, c. 1542–1544',
-    'saint.resurrectionVerse': 'Salmo 117:24',
-    'saint.christCaption': 'Figura de Cristo · Heinrich Hofmann',
-    'saint.perfectVerse': 'Mateo 5:48',
 
     // bible
     'bible.edition': 'Biblia Torres Amat',
@@ -698,8 +676,6 @@ export const STRINGS = {
     'seek.crisisNote': 'Si estás en crisis o tienes pensamientos de hacerte daño, comunícate con la Línea 988 de Prevención del Suicidio y Crisis llamando o enviando un mensaje de texto al 988. También puedes hablar con un sacerdote o con una persona de confianza en tu vida.',
     'home.tile.bible': 'Biblia',
     'home.tile.bible.sub': 'Biblia católica Torres Amat',
-    'home.tile.saint': 'Santo del día',
-    'home.tile.saint.sub': 'Conoce al santo de hoy',
     'saints.title': "Santos y fiestas",
     'saints.liturgicalYear': "Año litúrgico",
     'saints.homeDescription': "Hoy, calendario y directorio",
@@ -745,9 +721,9 @@ export const STRINGS = {
     'saints.nextPage': "Resultados siguientes",
     'saints.notFound': "Esta entrada no está disponible.",
     'saints.dateUnavailable': "Esta fecha está fuera del calendario disponible.",
+    'saints.unavailable': "Santos y fiestas no está disponible en este momento.",
     'saints.loadError': "No se pudo cargar Santos y fiestas.",
     'saints.retry': "Volver a intentar",
-    'saints.legacy': "Abrir Santo del día",
     'saints.related': "Celebraciones relacionadas",
     'saints.subjects': "Personas y grupos",
     'saints.groups': "Grupos",
