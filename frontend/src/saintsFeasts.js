@@ -97,6 +97,7 @@ export function useSaintsResource(path, lang, allPages = false, landing = false)
       setRequest({ path, landing, phase: 'ready', data })
     }).catch(error => {
       if (!controller.signal.aborted) {
+        if (error.status === 503) landingCache.clear()
         setRequest({ path, landing, phase: 'error', status: error.status ?? 0 })
       }
     })

@@ -34,7 +34,7 @@ export function createLandingCache(now = Date.now, ttl = LANDING_TTL) {
       if (entry.data && entry.data.meta.release_id !== release) entries.delete(key)
     }
   }
-  return { peek, load, invalidateRelease }
+  return { peek, load, invalidateRelease, clear: () => entries.clear() }
 }
 
 // Prepare the same local asset that the figure renders, including intrinsic

@@ -47,4 +47,6 @@ assert.equal(broken.artwork_unavailable,true)
 await cache.load('broken',async()=>broken)
 clock+=15001
 assert.equal(cache.peek('broken'),null)
+cache.clear()
+assert.equal(cache.peek('failed'),null)
 console.log('Daily snapshot reuse, key isolation, expiry, release invalidation, image decode and bounded fallback passed')
