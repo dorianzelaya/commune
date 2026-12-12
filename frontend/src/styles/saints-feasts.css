@@ -63,7 +63,30 @@
 }
 
 .sf-feature .sf-artwork {
-  margin: 0 auto 18px;
+  max-width: 300px;
+  margin: 20px auto 5px;
+}
+
+.sf-feature .sf-artwork img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 200px);
+  max-height: 220px;
+  margin: 0 auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.sf-feature .sf-artwork figcaption {
+  justify-content: center;
+  margin-top: 8px;
+  gap: 3px 10px;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.sf-feature .sf-artwork figcaption > span {
+  flex-basis: 100%;
 }
 
 .sf-feature-cross {

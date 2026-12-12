@@ -140,7 +140,6 @@ function Landing({ today, data, href, response }) {
       )}
       {featured && publishedArticle && (
         <section className="sf-feature" key={featured.celebration_id}>
-          <Artwork artwork={approvedCelebrationArtwork(publishedArticle, lang)} />
           <Cross className="sf-feature-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
           <p className="readings-eyebrow">
             {observanceRank(featured, today, t) || t(featured.role === 'optional' ? 'saints.optionalSingle' : 'saints.featured')}
@@ -152,6 +151,7 @@ function Landing({ today, data, href, response }) {
             <path d="M72 2 L76 6 L72 10 L68 6 Z" fill="currentColor" />
           </svg>
           {introduction && <p className="sf-prose">{introduction}</p>}
+          <Artwork artwork={approvedCelebrationArtwork(publishedArticle, lang)} />
           <Link className="sf-feature-link" to={href('celebrations', featured.celebration_id)}
                 state={{ saintsBack: true }} data-sf-focus="featured-profile">
             {t('saints.fullProfile')}<ArrowRight size={16} aria-hidden="true" />
