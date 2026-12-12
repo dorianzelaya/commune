@@ -1,0 +1,49 @@
+name: Validate and publish approved artwork
+on:
+  push:
+    branches: [review/saints-artwork-release-2026-12-12]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '333abd45857753826305f3f16a4e90b88e88f255'
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci
+      - name: Verify exact assets and approval rules
+        working-directory: frontend
+        run: node scripts/check-saints-artwork.mjs
+      - name: Build production frontend
+        working-directory: frontend
+        run: npm run build
+      - name: Check built artwork files
+        working-directory: frontend
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          root=Path('dist')
+          rows=json.loads((root/'saints-artwork/credits.json').read_text())
+          assert len(rows)==146
+          for row in rows:
+              path=root/row['asset'].lstrip('/')
+              assert hashlib.sha256(path.read_bytes()).hexdigest()==row['sha256'],str(path)
+          print('All 146 production build images match reviewed hashes')
+          PY
+      - name: Fast-forward main to the validated release only
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = 'ca45a78cc65435b5dd835c2ead32b8ee8c398fa4'
+          test "$(git rev-parse HEAD)" = '333abd45857753826305f3f16a4e90b88e88f255'
+          git push origin '333abd45857753826305f3f16a4e90b88e88f255:refs/heads/main'
