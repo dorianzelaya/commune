@@ -46,9 +46,25 @@ function useScrollRestore(location, view, pending) {
 
   useLayoutEffect(() => {
     const element = content.current
-    if (!element || pending || restored.current?.key === key) return
+    if (!element || restored.current?.key === key) return
     const saved = restore.get(key)
     const previous = restored.current
+
+    // The landing page always opens at the beginning, including browser
+    // Back from Calendar, Directory or a featured celebration. Reset before
+    // loading finishes, and again when the complete landing snapshot arrives.
+    // Other views still restore their saved scroll position and focused item.
+    if (view === 'landing' && !location.hash) {
+      restore.delete(key)
+      if (!pending) {
+        restored.current = { key, path: location.pathname, view }
+        if (previous || saved) element.focus({ preventScroll: true })
+      }
+      element.scrollTop = 0
+      return
+    }
+
+    if (pending) return
     restored.current = { key, path: location.pathname, view }
     if (location.hash) {
       const anchor = document.getElementById(location.hash.slice(1))

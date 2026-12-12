@@ -44,3 +44,7 @@ On-device screenshots showed the calendar name and Explore links before the feat
 ## iPhone external reference return viewport
 
 User reported the global navigation bar remaining raised after dismissing an external saint reference. The app shell height was based solely on 100dvh; the navbar is positioned relative to it. This matches WebKit bug 244264 (external links changing the standalone app viewport). External references and artwork links now open in a separate browsing context. A standalone iPhone/iPod-only guard captures the usable shell height before external navigation, preserves it for the same screen geometry, and rechecks on resume/resize without changing the navigation design. It suspends the override while editing and drops the baseline on orientation/width change. Six pure retention checks passed. Actual iOS WebKit behavior, including any OS-level clipping outside the DOM, requires real-device verification; full build pending. No content or database changes.
+
+## Landing scroll reset
+
+On returning from Calendar or Directory the history-based scroll restoration reused the landing's saved Explore position. The landing now bypasses saved position/focus restoration on re-entry, resets immediately even while loading and once the complete snapshot is ready, and discards that history entry's old saved offset. Calendar, directory and detail restoration and explicit anchors retain their existing behavior. Source checks passed; full frontend build and iPhone back-navigation testing remain pending.
