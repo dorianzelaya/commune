@@ -1,0 +1,43 @@
+name: Validate Saints landing preloading
+on:
+  push:
+    branches: [review/saints-landing-preload]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '7d39c821af091a1b52bb9190f36ca3dcbc7a83a1'
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Verify snapshot cache, image decode and publication boundaries
+        working-directory: frontend
+        run: |
+          node scripts/check-saints-landing-cache.mjs
+          node scripts/check-saints-landing.mjs
+          node scripts/check-saints-landing-artwork.mjs
+          node scripts/check-saints-profile-artwork.mjs
+          node scripts/check-saints-artwork.mjs
+          node scripts/check-saints-calendar.mjs
+          node scripts/check-saints-directory.mjs
+          node scripts/check-saints-profile.mjs
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci
+      - name: Production build
+        working-directory: frontend
+        run: npm run build
+      - name: Promote validated release
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = 'd2416f0711bca1f1f5532bcd079b8e8a82b0975f'
+          test "$(git rev-parse HEAD)" = '7d39c821af091a1b52bb9190f36ca3dcbc7a83a1'
+          git push origin '7d39c821af091a1b52bb9190f36ca3dcbc7a83a1:refs/heads/main'
