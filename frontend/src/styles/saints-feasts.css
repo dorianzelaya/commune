@@ -748,3 +748,7 @@
 }
 .sf-profile-reflection-label { display: flex; align-items: center; gap: 7px; margin-bottom: 8px; }
 .sf-profile-reflection-label svg { flex: none; }
+
+.sf-profile-identity-note { margin-top: 18px; padding-inline-start: 12px; border-inline-start: 2px solid var(--cream-border); }
+.sf-profile-identity-note .sf-section-label { margin-bottom: 2px; }
+.sf-profile-identity-note .sf-editorial-link + .sf-editorial-link { border-top: 1px solid var(--cream-border); }

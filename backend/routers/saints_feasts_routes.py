@@ -202,6 +202,25 @@ def celebration_link(record_id, record, lang):
                           name=record.text.at(lang).name)
 
 
+def primary_biographies(celebration_id, record, directory, lang):
+    """Link secondary celebrations to approved biographies, never inferred names."""
+    if record.kind not in {'individual_saint', 'blessed', 'saint_group', 'saint_related_celebration'}:
+        return []
+    links = {}
+    for subject in record.subjects:
+        if subject.role != 'primary_subject':
+            continue
+        identity = directory.identities.get(subject.id)
+        biography_id = identity.biography_id if identity else None
+        if not biography_id or biography_id == celebration_id:
+            continue
+        biography = directory.celebrations.get(biography_id)
+        if biography and biography.kind in {'individual_saint', 'blessed'} and any(
+                entry.id == subject.id and entry.role == 'primary_subject' for entry in biography.subjects):
+            links[biography_id] = celebration_link(biography_id, biography, lang)
+    return list(links.values())
+
+
 def related(link, role):
     return published.Related(**link.model_dump(), role=role)
 
@@ -295,7 +314,8 @@ def editorial_search(query, directory):
             article = directory.celebrations.get(link.id) if link.type == 'celebration' else None
             subtitle = article.text.at(query.lang).subtitle if article else None
             results[key] = (score, published.SearchItem(**link.model_dump(), matched_text=label,
-                                                       matched_language=lang, subtitle=subtitle))
+                                                       matched_language=lang, subtitle=subtitle,
+                                                       primary_biographies=primary_biographies(link.id, article, directory, query.lang) if article else []))
 
     for key, record in directory.celebrations.items():
         if key not in eligible:
@@ -416,6 +436,7 @@ def celebration(celebration_id: published.RecordId, query: Annotated[CalendarQue
         **celebration_link(celebration_id, record, lang).model_dump(),
         **record.text.at(lang).model_dump(exclude={'name'}), meta=published.Meta(release_id=release, lang=lang),
         subjects=subjects, related_people=related_people,
+        primary_biographies=primary_biographies(celebration_id, record, directory, lang),
         sources=record.sources, scripture=record.scripture.at(lang) if record.scripture else [],
         artwork=record.artwork.at(lang) if record.artwork else published.Placeholder(),
         life_dates=record.life_dates.at(lang) if record.life_dates else None, prayer_ids=record.prayer_ids,

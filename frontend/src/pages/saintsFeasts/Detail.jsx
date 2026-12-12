@@ -170,7 +170,9 @@ export function CelebrationDetail({ data, day, href, returnTo }) {
   const observance = profileObservance(data.observances, day)
   const rank = observance && (observanceRank({ ...observance, celebration_id: data.id }, observance.date, t) ||
     (observance.role === 'optional' ? t('saints.optionalSingle') : ''))
-  const biography = ['individual_saint', 'blessed'].includes(data.kind)
+  const primaryBiographies = data.primary_biographies ?? []
+  const secondaryCelebration = data.kind === 'saint_related_celebration' || primaryBiographies.length > 0
+  const biography = ['individual_saint', 'blessed'].includes(data.kind) && !secondaryCelebration
   const papalKey = data.papacy_record_key ?? PAPAL_KEYS[data.id]
   // The published Damasus biography gives the year of death. The draft does
   // not supply a structured birth date for this record.
@@ -179,10 +181,17 @@ export function CelebrationDetail({ data, day, href, returnTo }) {
   return (
     <article className="sf-detail sf-celebration-profile">
       <ProfileFrontispiece data={data} dates={dates} observance={observance} rank={rank} href={href} />
+      {secondaryCelebration && (
+        <section className="sf-profile-identity-note" aria-label={t('saints.celebrationArticle')}>
+          <p className="sf-section-label">{t('saints.celebrationArticle')}</p>
+          {primaryBiographies.map(link => <EditorialLink key={link.id} to={href('celebrations', link.id)}
+            name={link.name} note={t('saints.readBiography')} focus={`biography-${link.id}`} />)}
+        </section>
+      )}
       {['overview', 'significance', 'reflection'].map(field => {
         const paragraphs = profileParagraphs(data[field])
         if (!paragraphs.length) return null
-        const label = t(field === 'overview' && biography ? 'saints.life' : `saints.${field}`)
+        const label = t(field === 'overview' && biography ? 'saints.life' : field === 'overview' && secondaryCelebration ? 'saints.celebrationHistory' : `saints.${field}`)
         return (
           <section className={`sf-section${field === 'reflection' ? ' sf-reflection' : ''}`} key={field}>
             {field === 'reflection' ? (
@@ -205,7 +214,7 @@ export function CelebrationDetail({ data, day, href, returnTo }) {
                                              state={{ openPrayerId: prayer.id, returnTo }} />)}
       </section>}
       <ListSection label={t('saints.relatedPeople')} items={data.related_people} href={href} />
-      <ListSection label={t('saints.related')} items={data.related_celebrations} href={href} />
+      <ListSection label={t('saints.related')} items={data.related_celebrations?.filter(link => !primaryBiographies.some(bio => bio.id === link.id))} href={href} />
       <RelatedLearn papalKey={papalKey} jesus={data.subjects.some(subject => subject.id === JESUS)} />
       {observance && !profileIsSaint(data.kind) && ['solemnity', 'feast', 'triduum', 'holy_week', 'sunday'].includes(observance.rank) && (
         <section className="sf-section sf-navigation-section">

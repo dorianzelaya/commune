@@ -68,6 +68,7 @@ class Page(Model):
 
 class SearchItem(Link):
     subtitle: str | None = None
+    primary_biographies: list[Link] = Field(default_factory=list)
     matched_text: str | None = None
     matched_language: Lang | None = None
     provisional_match: Literal[False] = False
@@ -208,6 +209,7 @@ class CelebrationDetail(Link):
     papacy_record_key: str | None = None
     subjects: list[Related]
     related_people: list[Related] = Field(default_factory=list)
+    primary_biographies: list[Link] = Field(default_factory=list)
     sources: list[Source]
     artwork: Artwork | Placeholder
     scripture: list[ScriptureLink]

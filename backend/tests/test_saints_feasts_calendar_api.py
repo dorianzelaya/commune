@@ -351,3 +351,34 @@ def test_activation_requires_a_sealed_immutable_snapshot(pg, projections):
     ):
         with pytest.raises(IntegrityError), pg.begin() as connection:
             connection.execute(text(statement), {'id': RELEASE})
+
+
+
+def test_secondary_saint_celebrations_link_only_to_approved_primary_biographies():
+    from saints_feasts.publication import Directory
+
+    def article(kind, en, es, subject='saint:joseph', role='primary_subject'):
+        return dict(kind=kind, text={
+            lang: dict(name=name, subtitle='Subtitle', overview='Overview',
+                       significance='Significance', reflection='Reflection')
+            for lang, name in [('en', en), ('es', es)]
+        }, subjects=[dict(id=subject, role=role)])
+
+    directory = Directory.model_validate({
+        'identities': {'saint:joseph': dict(kind='saint',
+            names={'en': 'Saint Joseph', 'es': 'San José'}, biography_id='joseph')},
+        'celebrations': {
+            'joseph': article('individual_saint', 'Saint Joseph', 'San José'),
+            'joseph-worker': article('saint_related_celebration', 'Saint Joseph the Worker', 'San José Obrero'),
+            'unrelated': article('christ_or_mystery', 'Other', 'Otro'),
+        },
+    })
+    for lang, name in [('en', 'Saint Joseph'), ('es', 'San José')]:
+        results = routes.editorial_search(routes.SearchQuery(lang=lang, category='saints'), directory)
+        by_id = {item.id: item for item in results}
+        assert set(by_id) == {'joseph', 'joseph-worker'}
+        assert by_id['joseph'].primary_biographies == []
+        assert [(link.id, link.name) for link in by_id['joseph-worker'].primary_biographies] == [('joseph', name)]
+        assert routes.primary_biographies('unrelated', directory.celebrations['unrelated'], directory, lang) == []
+    directory.celebrations.pop('joseph')
+    assert routes.primary_biographies('joseph-worker', directory.celebrations['joseph-worker'], directory, 'en') == []

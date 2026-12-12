@@ -24,12 +24,15 @@ export function EditorialLink({ to, name, note, icon: Icon, focus, id, state = {
 }
 
 export function RecordList({ items, href }) {
+  const { t } = useLang()
   return (
     <ul className="sf-editorial-list">
       {items.map(item => {
         const path = item.type === 'identity' ? 'identities' : 'celebrations'
         const key = `${path}-${item.id}`
-        return <li key={key}><EditorialLink to={href(path, item.id)} name={item.name} note={item.subtitle} focus={key} /></li>
+        const secondary = item.type === 'celebration' && (item.kind === 'saint_related_celebration' || item.primary_biographies?.length > 0)
+        const note = secondary ? [t('saints.celebrationArticle'), item.subtitle].filter(Boolean).join(' · ') : item.subtitle
+        return <li key={key}><EditorialLink to={href(path, item.id)} name={item.name} note={note} focus={key} /></li>
       })}
     </ul>
   )
