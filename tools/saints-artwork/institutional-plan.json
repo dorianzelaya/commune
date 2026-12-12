@@ -1,0 +1,1020 @@
+{
+  "source_report_commit": "da3237bb0111ea975739e786eb7131990a34faae",
+  "prior_cleared_count": 144,
+  "clear": [
+    {
+      "id": "elizabeth-ann-seton",
+      "title": "Elizabeth Ann Seton portrait by Amabilia Filicchi.jpg",
+      "provider": "commons",
+      "artist": "Amabilia Filicchi",
+      "credit": "https://setonshrine.org/elizabeth-ann-seton/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Ann_Seton_portrait_by_Amabilia_Filicchi.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:CC-PD-Mark",
+        "Category:Elizabeth Ann Seton",
+        "Category:Elizabeth Ann Seton in art",
+        "Category:Images with extracted images",
+        "Category:PD-old-70-expired",
+        "Category:PD-old missing SDC copyright status"
+      ],
+      "description": "This portrait of Elizabeth Ann Seton is a reproduction of a portrait painted by Amabilia Filicchi. The reproduction was sent to the Daughters of Charity by Patrizio Filicchi in 1888. It's based on an engraving by Ceroni from the 1860s, which in turn was based on a 1797 engraving by Charles Balthazar Julien Fevret de Saint-Mémin.",
+      "artifact": "original",
+      "artifact_path": "images/elizabeth-ann-seton-1.webp",
+      "sha256": "6c28a68999569cb17d873abaa852f0796ec313711d1ea178d5d80ffbdd071fd3",
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "1888 reproduction documented by Daughters of Charity Archives, and Commons file explicitly gives life+70 and US pre-1931 public domain. Catholic University of America independently credits this image as PD.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Ann_Seton_portrait_by_Amabilia_Filicchi.jpg",
+      "visual_review": "Previously viewed exact hash-bound Commons contact sheet; correct subject, good mobile composition. Prior rights hold resolved.",
+      "modification": "Proportional resizing and WebP conversion; no crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/elizabeth-ann-seton.webp",
+      "url": "/saints-artwork/elizabeth-ann-seton.webp"
+    },
+    {
+      "id": "john-bosco",
+      "title": "John bosco old photo.jpg",
+      "provider": "commons",
+      "artist": "Unknown historical photographer",
+      "credit": "here",
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_bosco_old_photo.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_categories": [
+        "Category:PD-US missing SDC copyright status",
+        "Category:PD Italy (20 years after creation)",
+        "Category:PD US expired",
+        "Category:Photos of Don Bosco",
+        "Category:Template Unknown (author)"
+      ],
+      "description": "Bosco in his old age",
+      "artifact": "original",
+      "artifact_path": "images/john-bosco-1.webp",
+      "sha256": "7a92b4264a5862d2b5b4090ca1a5762a004ca30ab87de372bd4a3c7430627e60",
+      "research_status": "cleared",
+      "production_approved": false,
+      "rights_evidence": "Exact Commons file identifies 1880s photograph, sourced from Salesian infoANS, with Italian expired-photo rights and explicit US pre-1931 publication tag.",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:John_bosco_old_photo.jpg",
+      "visual_review": "Previously viewed exact hash-bound Commons contact sheet; correct subject, good mobile composition. Prior rights hold resolved.",
+      "modification": "Proportional resizing and WebP conversion; no crop by Commune.",
+      "asset_path": "frontend/public/saints-artwork/john-bosco.webp",
+      "url": "/saints-artwork/john-bosco.webp"
+    }
+  ],
+  "exact": [
+    {
+      "id": "barnabas",
+      "provider": "met",
+      "object": 419752,
+      "title_contains": "St. Barnabus, Apostle"
+    },
+    {
+      "id": "norbert",
+      "provider": "met",
+      "object": 419745,
+      "title_contains": "St. Norbert, Archbishop"
+    },
+    {
+      "id": "francis-de-sales",
+      "provider": "met",
+      "object": 785996,
+      "title_contains": "Saint Francis de Sales"
+    },
+    {
+      "id": "francis-de-sales",
+      "provider": "met",
+      "object": 369138,
+      "title_contains": "Saint Francois de Sales"
+    },
+    {
+      "id": "john-paul-ii",
+      "provider": "commons",
+      "file": "Pope John Paul II (1987).jpg",
+      "artist": "Reagan White House Photographic Office",
+      "evidence": "NARA White House official photograph, existing crop, explicit US government public-domain tag."
+    },
+    {
+      "id": "teresa-of-calcutta",
+      "provider": "commons",
+      "file": "Photograph of The Reagans presenting Mother Teresa with the Medal of Freedom at a White House Ceremony - NARA - 198564.jpg",
+      "artist": "Reagan White House Photographic Office",
+      "evidence": "NARA 198564, official US government photograph, 1985. Contextual photograph, caption must identify ceremony."
+    },
+    {
+      "id": "pius-x",
+      "provider": "commons",
+      "file": "PiusX, Bain.jpg",
+      "artist": "Bain News Service / Library of Congress",
+      "evidence": "LOC LC-B2-2690-4, no known restrictions, PD-Bain, high-resolution historical portrait."
+    }
+  ],
+  "remaining": [
+    {
+      "id": "mary-mother-of-the-church",
+      "query": "mary mother of the church",
+      "terms": [
+        "Pentecost",
+        "Virgin and Apostles",
+        "Virgin Mary and Apostles"
+      ]
+    },
+    {
+      "id": "barnabas",
+      "query": "barnabas",
+      "terms": [
+        "Saint Barnabas",
+        "St. Barnabus",
+        "Barnabé"
+      ]
+    },
+    {
+      "id": "our-lady-of-lourdes",
+      "query": "our lady of lourdes",
+      "terms": [
+        "Our Lady of Lourdes",
+        "Lourdes apparition",
+        "Virgin of Lourdes"
+      ]
+    },
+    {
+      "id": "our-lady-of-fatima",
+      "query": "our lady of fatima",
+      "terms": [
+        "Our Lady of Fatima",
+        "Virgin of Fatima"
+      ]
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "terms": [
+        "Name of Mary",
+        "Marian monogram"
+      ]
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen",
+      "terms": [
+        "hildegard of bingen",
+        "hildegard of bingen"
+      ]
+    },
+    {
+      "id": "alphonsus-liguori",
+      "query": "alphonsus liguori",
+      "terms": [
+        "Alphonsus Liguori",
+        "Alfonso de Liguori",
+        "Alfonso Maria de Liguori"
+      ]
+    },
+    {
+      "id": "isidore-of-seville",
+      "query": "isidore of seville",
+      "terms": [
+        "Isidore of Seville",
+        "Isidore Bishop of Seville"
+      ]
+    },
+    {
+      "id": "pius-x",
+      "query": "pius x",
+      "terms": [
+        "Pope Pius X",
+        "Giuseppe Sarto"
+      ]
+    },
+    {
+      "id": "john-damascene",
+      "query": "john damascene",
+      "terms": [
+        "John of Damascus",
+        "John Damascene"
+      ]
+    },
+    {
+      "id": "francis-de-sales",
+      "query": "Saint Francis de Sales",
+      "terms": [
+        "Francis de Sales",
+        "Francois de Sales"
+      ]
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "query": "Saints Perpetua and Felicity",
+      "terms": [
+        "Perpetua and Felicity",
+        "Perpetua and Felicitas"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "terms": [
+        "Carlo Acutis",
+        "Saint Carlo Acutis"
+      ]
+    },
+    {
+      "id": "corpus-christi",
+      "query": "Most Holy Body and Blood of Christ",
+      "terms": [
+        "Adoration of the Eucharist",
+        "Adoration of the Host",
+        "Corpus Christi",
+        "Holy Sacrament"
+      ]
+    },
+    {
+      "id": "christ-the-king-sunday",
+      "query": "Our Lord Jesus Christ, King of the Universe",
+      "terms": [
+        "Christ in Majesty",
+        "Christ the King",
+        "Christ Enthroned"
+      ]
+    },
+    {
+      "id": "divine-mercy-sunday",
+      "query": "Divine Mercy Sunday",
+      "terms": [
+        "Incredulity of Saint Thomas",
+        "Doubting Thomas"
+      ]
+    },
+    {
+      "id": "chair-of-saint-peter",
+      "query": "Chair of Saint Peter",
+      "terms": [
+        "Chair of Saint Peter",
+        "Cathedra Petri"
+      ]
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "query": "Dedication of the Basilicas of Saints Peter and Paul",
+      "terms": [
+        "Saint Peter's Basilica",
+        "Saint Paul Outside the Walls"
+      ]
+    },
+    {
+      "id": "martha-mary-lazarus",
+      "query": "Saints Martha, Mary and Lazarus",
+      "terms": [
+        "Martha Mary and Lazarus",
+        "Raising of Lazarus",
+        "Christ in the House of Martha and Mary"
+      ]
+    },
+    {
+      "id": "simon-and-jude",
+      "query": "Saints Simon and Jude",
+      "terms": [
+        "Simon and Jude",
+        "Simon and Judas"
+      ]
+    },
+    {
+      "id": "timothy-and-titus",
+      "query": "Saints Timothy and Titus",
+      "terms": [
+        "Timothy and Titus"
+      ]
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "query": "Saint Irenaeus",
+      "terms": [
+        "Irenaeus",
+        "Saint Irenaeus"
+      ]
+    },
+    {
+      "id": "athanasius-of-alexandria",
+      "query": "Saint Athanasius",
+      "terms": [
+        "Athanasius",
+        "Saint Athanasius"
+      ]
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "terms": [
+        "Basil and Gregory",
+        "Three Holy Hierarchs"
+      ]
+    },
+    {
+      "id": "cyril-of-alexandria",
+      "query": "Saint Cyril of Alexandria",
+      "terms": [
+        "Cyril of Alexandria",
+        "Saint Cyril of Alexandria"
+      ]
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "terms": [
+        "Cornelius and Cyprian"
+      ]
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "terms": [
+        "Pontian and Hippolytus"
+      ]
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "terms": [
+        "Martyrs of Rome",
+        "First Martyrs of Rome"
+      ]
+    },
+    {
+      "id": "blaise",
+      "query": "Saint Blaise",
+      "terms": [
+        "Saint Blaise",
+        "St. Blaise",
+        "Saint Blasius"
+      ]
+    },
+    {
+      "id": "hilary-of-poitiers",
+      "query": "Saint Hilary of Poitiers",
+      "terms": [
+        "Hilary of Poitiers",
+        "St. Hilary",
+        "Saint Hilary"
+      ]
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "query": "Saint Anselm of Canterbury",
+      "terms": [
+        "Anselm of Canterbury",
+        "Saint Anselm"
+      ]
+    },
+    {
+      "id": "therese-of-lisieux",
+      "query": "Saint Thérèse of Lisieux",
+      "terms": [
+        "Thérèse of Lisieux",
+        "Therese of Lisieux"
+      ]
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "query": "Saint Lawrence of Brindisi",
+      "terms": [
+        "Lawrence of Brindisi",
+        "Saint Lawrence of Brindisi"
+      ]
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "terms": [
+        "Gregory of Narek",
+        "Grigor Narekatsi"
+      ]
+    },
+    {
+      "id": "peter-chrysologus",
+      "query": "Saint Peter Chrysologus",
+      "terms": [
+        "Peter Chrysologus",
+        "Peter Chrysologue"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "terms": [
+        "Angela Merici",
+        "Saint Angela Merici"
+      ]
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle",
+      "terms": [
+        "Jean Baptiste de La Salle",
+        "John Baptist de La Salle"
+      ]
+    },
+    {
+      "id": "patrick",
+      "query": "Saint Patrick",
+      "terms": [
+        "Saint Patrick",
+        "St. Patrick",
+        "Patrick of Ireland"
+      ]
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "terms": [
+        "Paul of the Cross",
+        "Saint Paul of the Cross"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "terms": [
+        "Anthony Mary Claret",
+        "Saint Anthony Mary Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "terms": [
+        "Columban",
+        "Saint Columban"
+      ]
+    },
+    {
+      "id": "norbert",
+      "query": "Saint Norbert",
+      "terms": [
+        "Norbert",
+        "Saint Norbert"
+      ]
+    },
+    {
+      "id": "romuald",
+      "query": "Saint Romuald",
+      "terms": [
+        "Saint Romuald",
+        "St. Romuald"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "terms": [
+        "John Eudes",
+        "Saint John Eudes"
+      ]
+    },
+    {
+      "id": "peter-julian-eymard",
+      "query": "Saint Peter Julian Eymard",
+      "terms": [
+        "Peter Julian Eymard",
+        "Pierre Julien Eymard"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "terms": [
+        "Martin de Porres",
+        "Martin of Porres"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "terms": [
+        "Frances Xavier Cabrini",
+        "Saint Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "terms": [
+        "Katharine Drexel",
+        "Saint Katharine Drexel"
+      ]
+    },
+    {
+      "id": "john-neumann",
+      "query": "Saint John Neumann",
+      "terms": [
+        "John Neumann",
+        "John Nepomucene Neumann"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "terms": [
+        "Christopher Magallanes and Companions",
+        "Saint Christopher Magallanes and Companions"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "terms": [
+        "Miguel Agustín Pro",
+        "Blessed Miguel Agustín Pro"
+      ]
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "terms": [
+        "Marianne Cope",
+        "Saint Marianne Cope"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "terms": [
+        "Rose Philippine Duchesne",
+        "Saint Rose Philippine Duchesne"
+      ]
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "terms": [
+        "Francis Xavier Seelos",
+        "Blessed Francis Xavier Seelos"
+      ]
+    },
+    {
+      "id": "north-american-martyrs",
+      "query": "Saints John de Brébeuf, Isaac Jogues and Companions",
+      "terms": [
+        "Canadian Martyrs",
+        "North American Martyrs",
+        "Jesuit Martyrs of Canada"
+      ]
+    },
+    {
+      "id": "peter-claver",
+      "query": "Saint Peter Claver",
+      "terms": [
+        "Peter Claver",
+        "Saint Peter Claver"
+      ]
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "query": "Saint Turibius of Mogrovejo",
+      "terms": [
+        "Turibius of Mogrovejo",
+        "Saint Turibius of Mogrovejo"
+      ]
+    },
+    {
+      "id": "andre-bessette",
+      "query": "Saint André Bessette",
+      "terms": [
+        "André Bessette",
+        "Saint André Bessette"
+      ]
+    },
+    {
+      "id": "marie-rose-durocher",
+      "query": "Blessed Marie-Rose Durocher",
+      "terms": [
+        "Marie-Rose Durocher",
+        "Blessed Marie-Rose Durocher"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "terms": [
+        "Padre Pio",
+        "Pio of Pietrelcina"
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "terms": [
+        "Faustina Kowalska",
+        "Saint Faustina Kowalska"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "terms": [
+        "Maximilian Mary Kolbe",
+        "Saint Maximilian Mary Kolbe"
+      ]
+    },
+    {
+      "id": "teresa-of-calcutta",
+      "query": "Saint Teresa of Calcutta",
+      "terms": [
+        "Teresa of Calcutta",
+        "Saint Teresa of Calcutta"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "terms": [
+        "Josephine Bakhita",
+        "Saint Josephine Bakhita"
+      ]
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "terms": [
+        "Edith Stein",
+        "Teresa Benedicta"
+      ]
+    },
+    {
+      "id": "john-vianney",
+      "query": "Saint John Mary Vianney",
+      "terms": [
+        "John Vianney",
+        "Jean Marie Vianney",
+        "Curé d'Ars"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "terms": [
+        "Maria Goretti",
+        "Saint Maria Goretti"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "terms": [
+        "Charbel Makhlouf",
+        "Saint Charbel Makhlouf"
+      ]
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "terms": [
+        "Louis Mary Grignion de Montfort",
+        "Saint Louis Mary Grignion de Montfort"
+      ]
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "terms": [
+        "Rita of Cascia",
+        "Saint Rita of Cascia"
+      ]
+    },
+    {
+      "id": "john-paul-ii",
+      "query": "Saint John Paul II",
+      "terms": [
+        "John Paul II",
+        "Saint John Paul II"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "terms": [
+        "Pope John XXIII",
+        "Angelo Roncalli"
+      ]
+    },
+    {
+      "id": "paul-vi",
+      "query": "Saint Paul VI",
+      "terms": [
+        "Pope Paul VI",
+        "Giovanni Battista Montini"
+      ]
+    },
+    {
+      "id": "gregory-vii",
+      "query": "Saint Gregory VII",
+      "terms": [
+        "Gregory VII",
+        "Saint Gregory VII"
+      ]
+    },
+    {
+      "id": "sylvester-i",
+      "query": "Saint Sylvester I",
+      "terms": [
+        "Sylvester I",
+        "Silvester I",
+        "Saint Sylvester"
+      ]
+    },
+    {
+      "id": "callistus-i",
+      "query": "Saint Callistus I",
+      "terms": [
+        "Callistus I",
+        "Callixtus I"
+      ]
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions",
+      "terms": [
+        "Sixtus II and Companions",
+        "Saint Sixtus II and Companions"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusebius Bishop of Vercelli"
+      ]
+    },
+    {
+      "id": "paulinus-of-nola",
+      "query": "Saint Paulinus of Nola",
+      "terms": [
+        "Paulinus of Nola",
+        "Saint Paulinus of Nola"
+      ]
+    },
+    {
+      "id": "adalbert-of-prague",
+      "query": "Saint Adalbert of Prague",
+      "terms": [
+        "Adalbert of Prague",
+        "Saint Adalbert of Prague"
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "terms": [
+        "Apollinaris of Ravenna",
+        "Saint Apollinaris of Ravenna"
+      ]
+    },
+    {
+      "id": "januarius",
+      "query": "Saint Januarius",
+      "terms": [
+        "Saint Januarius",
+        "San Gennaro",
+        "Saint Janvier"
+      ]
+    },
+    {
+      "id": "josaphat-kuntsevych",
+      "query": "Saint Josaphat Kuntsevych",
+      "terms": [
+        "Josaphat Kuntsevych",
+        "Saint Josaphat Kuntsevych"
+      ]
+    },
+    {
+      "id": "denis-and-companions",
+      "query": "Saint Denis and Companions",
+      "terms": [
+        "Denis and Companions",
+        "Saint Denis and Companions"
+      ]
+    },
+    {
+      "id": "john-fisher-and-thomas-more",
+      "query": "Saints John Fisher and Thomas More",
+      "terms": [
+        "John Fisher and Thomas More",
+        "Thomas More and John Fisher"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "terms": [
+        "Anthony Mary Zaccaria",
+        "Saint Anthony Mary Zaccaria"
+      ]
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "query": "Saint Cajetan",
+      "terms": [
+        "Cajetan",
+        "Saint Cajetan"
+      ]
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "query": "Saint Fidelis of Sigmaringen",
+      "terms": [
+        "Fidelis of Sigmaringen",
+        "Saint Fidelis of Sigmaringen"
+      ]
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "query": "Saint Hedwig of Silesia",
+      "terms": [
+        "Hedwig of Silesia",
+        "Saint Hedwig"
+      ]
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer",
+      "terms": [
+        "Isidore the Farmer",
+        "Isidore the Laborer",
+        "Isidro Labrador"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "terms": [
+        "Jerome Emiliani",
+        "Saint Jerome Emiliani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "terms": [
+        "John Leonardi",
+        "Saint John Leonardi"
+      ]
+    },
+    {
+      "id": "john-of-capistrano",
+      "query": "Saint John of Capistrano",
+      "terms": [
+        "John of Capistrano",
+        "John Capistran",
+        "Giovanni da Capestrano"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "terms": [
+        "Saint Pancras",
+        "St. Pancras",
+        "Pancratius"
+      ]
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "query": "Saint Stephen of Hungary",
+      "terms": [
+        "Stephen of Hungary",
+        "Saint Stephen of Hungary"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "terms": [
+        "Vietnamese Martyrs",
+        "Martyrs of Vietnam"
+      ]
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "terms": [
+        "Korean Martyrs",
+        "Martyrs of Korea"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "terms": [
+        "Chinese Martyrs",
+        "Martyrs of China"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "terms": [
+        "Uganda Martyrs",
+        "Martyrs of Uganda"
+      ]
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "terms": [
+        "Lorenzo Ruiz",
+        "Lawrence Ruiz"
+      ]
+    },
+    {
+      "id": "nereus-and-achilleus",
+      "query": "Saints Nereus and Achilleus",
+      "terms": [
+        "Nereus and Achilleus",
+        "Saints Nereus and Achilleus"
+      ]
+    },
+    {
+      "id": "paul-miki-and-companions",
+      "query": "Saint Paul Miki and Companions",
+      "terms": [
+        "Martyrs of Japan",
+        "Paul Miki"
+      ]
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "terms": [
+        "Seven Founders",
+        "Seven Holy Founders",
+        "Servite Founders"
+      ]
+    },
+    {
+      "id": "all-souls",
+      "query": "Commemoration of All the Faithful Departed",
+      "terms": [
+        "All Souls",
+        "Day of the Dead",
+        "Prayer for the Dead"
+      ]
+    },
+    {
+      "id": "day-of-prayer-legal-protection-unborn",
+      "query": "Day of Prayer for the Legal Protection of Unborn Children",
+      "terms": [
+        "Visitation",
+        "Virgin of the Expectation"
+      ]
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "query": "Dedication anniversary of churches with an unknown date",
+      "terms": [
+        "Consecration of a Church",
+        "Dedication of a Church"
+      ]
+    },
+    {
+      "id": "dedication-of-the-basilica-of-saint-mary-major",
+      "query": "Dedication of the Basilica of Saint Mary Major",
+      "terms": [
+        "Santa Maria Maggiore",
+        "Saint Mary Major"
+      ]
+    },
+    {
+      "id": "dedication-of-the-lateran-basilica",
+      "query": "Dedication of the Lateran Basilica",
+      "terms": [
+        "Saint John Lateran",
+        "San Giovanni in Laterano"
+      ]
+    },
+    {
+      "id": "sunday-of-the-word-of-god",
+      "query": "Sunday of the Word of God",
+      "terms": [
+        "Four Evangelists",
+        "Christ Teaching",
+        "Christ Reading"
+      ]
+    },
+    {
+      "id": "usa-independence-day",
+      "query": "Independence Day (United States)",
+      "terms": [
+        "Declaration of Independence"
+      ]
+    },
+    {
+      "id": "usa-thanksgiving-day",
+      "query": "Thanksgiving Day (United States)",
+      "terms": [
+        "Thanksgiving",
+        "Prayer of Thanksgiving"
+      ]
+    }
+  ],
+  "production_approved": false
+}
