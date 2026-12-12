@@ -9,10 +9,9 @@
 // WHY THE PAGES DON'T KNOW ABOUT ANY OF THIS
 //
 // Every page still reads and writes plain localStorage exactly as before.
-// Hydration happens inside the window AuthProvider already blocks on
-// (ProtectedRoute renders null while `loading` is true), so by the time a
-// page mounts, localStorage is already correct and its useState
-// initialisers see the right values. Not one page file changed.
+// Protected pages with personal state wait for hydration so that their
+// useState initializers read the reconciled values. Home uses its local
+// snapshot and renders while account sync runs.
 //
 // WHY VALUES STAY AS RAW STRINGS
 //
@@ -95,8 +94,7 @@ function snapshot() {
   return out
 }
 
-// Abort rather than hang. Hydration sits in front of the whole app, so a
-// stalled request here would leave the user staring at a blank screen.
+// Abort rather than hold pages with personal state on the launch screen.
 async function withTimeout(path, options = {}) {
   const controller = new AbortController()
   const id = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)

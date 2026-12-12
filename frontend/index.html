@@ -20,8 +20,26 @@
         }
       })()
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
     <meta charset="UTF-8" />
+    <style>
+      html { background-color: var(--page-deep, var(--launch-color, #2a0a12)); }
+      html[data-color="green"] { --launch-color: #0b2217; }
+      html[data-color="violet"] { --launch-color: #170c24; }
+      html[data-color="white"] { --launch-color: #171310; }
+      html[data-color="red"] { --launch-color: #2c0c0c; }
+      html[data-color="rose"] { --launch-color: #2d1821; }
+      html[data-color="blue"] { --launch-color: #0c1826; }
+      body { margin: 0; }
+      .app-launch {
+        display: grid;
+        place-items: center;
+        min-height: 100dvh;
+        width: 100%;
+        color: var(--brown-dark, #fdf8f0);
+        font: 500 24px/1.4 var(--font-serif, Georgia, serif);
+      }
+    </style>
+    <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;family=Playfair+Display:wght@400;600&amp;display=swap" />
     <link rel="icon" type="image/png" href="/icon-192-v3.png" />
     <link rel="manifest" href="/manifest.json" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
@@ -34,7 +52,7 @@
     <title>Commune: Daily Readings & Prayer</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="app-launch" role="status">Commune</div></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

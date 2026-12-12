@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
-import { AuthProvider } from './context/AuthContext'
+import { AuthProvider, useAuth } from './context/AuthContext'
 import { LanguageProvider } from './i18n/LanguageContext'
 import ProtectedRoute from './components/ProtectedRoute'
 import NavBar from './components/NavBar'
@@ -23,16 +23,18 @@ import Learn from './pages/Learn'
 import Profile from './pages/Profile'
 
 const AUTH_ROUTES = ['/login', '/register', '/forgot-password', '/reset-password']
+const isSaintsRoute = path => path === SAINTS_PATH || path.startsWith(SAINTS_PATH + '/')
 
 function AnimatedRoutes() {
   const location = useLocation()
   const bibleKey = location.state?.bibleKey ?? 'bible'
-  const withinSaints = location.pathname === SAINTS_PATH || location.pathname.startsWith(SAINTS_PATH + '/')
+  const withinSaints = isSaintsRoute(location.pathname)
+  const home = <ProtectedRoute waitForSync={false}><PageTransition><Home /></PageTransition></ProtectedRoute>
 
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={withinSaints ? SAINTS_PATH : location.pathname}>
-        <Route path="/" element={<Navigate to="/home" />} />
+        <Route path="/" element={home} />
         <Route path="/register" element={
           <PageTransition><Register /></PageTransition>
         } />
@@ -45,9 +47,7 @@ function AnimatedRoutes() {
         <Route path="/reset-password" element={
           <PageTransition><ResetPassword /></PageTransition>
         } />
-        <Route path="/home" element={
-          <ProtectedRoute><PageTransition><Home /></PageTransition></ProtectedRoute>
-        } />
+        <Route path="/home" element={home} />
         <Route path="/readings" element={
           <ProtectedRoute><PageTransition><Readings /></PageTransition></ProtectedRoute>
         } />
@@ -59,7 +59,7 @@ function AnimatedRoutes() {
         } />
         <Route path="/saint" element={<Navigate to={SAINTS_PATH} replace />} />
         <Route path={`${SAINTS_PATH}/*`} element={
-          <ProtectedRoute><PageTransition><SaintsFeasts /></PageTransition></ProtectedRoute>
+          <ProtectedRoute waitForSync={false}><PageTransition><SaintsFeasts /></PageTransition></ProtectedRoute>
         } />
         <Route path="/examination" element={
           <ProtectedRoute><PageTransition><ExaminationOfConscience /></PageTransition></ProtectedRoute>
@@ -87,7 +87,10 @@ function AnimatedRoutes() {
 
 function AppShell() {
   const location = useLocation()
-  const hideNav = AUTH_ROUTES.includes(location.pathname)
+  const { token, loading } = useAuth()
+  const isHome = location.pathname === '/' || location.pathname === '/home'
+  const hideNav = !token || AUTH_ROUTES.includes(location.pathname) ||
+    (loading && !isHome && !isSaintsRoute(location.pathname))
 
   return (
     <div className="app-shell">

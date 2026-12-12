@@ -1,6 +1,6 @@
 import { useNavigate, useLocation } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
-import { useEffect, useRef, useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 
 const ICONS = {
   Home: (
@@ -41,6 +41,7 @@ function NavBar() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
   const location = useLocation()
+  const pathname = location.pathname === '/' ? '/home' : location.pathname
   const [indicatorStyle, setIndicatorStyle] = useState({ opacity: 0 })
   const [ready, setReady] = useState(false)
   const tabRefs = useRef([])
@@ -53,9 +54,9 @@ function NavBar() {
     { label: 'Profile',  path: '/profile'  },
   ]
 
-  const activeIndex = tabs.findIndex(tab => tab.path === location.pathname)
+  const activeIndex = tabs.findIndex(tab => tab.path === pathname)
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const activeTab = tabRefs.current[activeIndex]
     if (activeTab) {
       const { offsetLeft, offsetWidth } = activeTab
@@ -64,7 +65,8 @@ function NavBar() {
         width: `${offsetWidth}px`,
         opacity: 1,
       })
-      requestAnimationFrame(() => setReady(true))
+      const frame = requestAnimationFrame(() => setReady(true))
+      return () => cancelAnimationFrame(frame)
     } else {
       setIndicatorStyle(prev => ({ ...prev, opacity: 0 }))
     }
@@ -96,7 +98,7 @@ function NavBar() {
     }
 
     // Any other same-tab tap — do nothing
-    if (tab.path === location.pathname) return
+    if (tab.path === pathname) return
 
     navigate(tab.path)
   }
@@ -109,7 +111,7 @@ function NavBar() {
       />
       <div className="nav-sheen" />
       {tabs.map((tab, i) => {
-        const isActive = location.pathname === tab.path
+        const isActive = pathname === tab.path
         return (
           <button
             key={tab.path}

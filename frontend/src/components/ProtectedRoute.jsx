@@ -1,16 +1,14 @@
 import { Navigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 
-function ProtectedRoute({ children }) {
+function ProtectedRoute({ children, waitForSync = true }) {
   const { token, loading } = useAuth()
 
-  if (loading) {
-    return null
+  if (!token) {
+    return <Navigate to="/login" replace />
   }
 
-  if (!token) {
-    return <Navigate to="/login" />
-  }
+  if (loading && waitForSync) return <div className="app-launch" role="status">Commune</div>
 
   return children
 }

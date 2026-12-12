@@ -14,6 +14,7 @@ export function AuthProvider({ children }) {
   // fell back to a placeholder name.
   useEffect(() => {
     let cancelled = false
+    const controller = new AbortController()
 
     async function loadUser() {
       const saved = localStorage.getItem('token')
@@ -27,25 +28,25 @@ export function AuthProvider({ children }) {
         return
       }
 
+      const timeout = setTimeout(() => controller.abort(), 8000)
       try {
         const res = await fetch(`${API_URL}/auth/me`, {
           headers: { Authorization: `Bearer ${saved}` },
+          signal: controller.signal,
         })
 
         if (cancelled) return
 
         if (res.ok) {
-          setUser(await res.json())
+          const profile = await res.json()
+          if (cancelled) return
+          setUser(profile)
           setToken(saved)
 
-          // Pull this user's cross-device state down BEFORE loading
-          // finishes. ProtectedRoute renders null while loading, so every
-          // page mounts afterwards and its useState initialisers read
-          // localStorage once it is already correct. hydrate() never
-          // throws and times itself out, so a sync problem cannot leave
-          // the app stuck on a blank screen.
+          // Pages that initialize from synced personal state wait here.
+          // Home uses the device's theme, date and verse while sync runs.
           await syncedState.hydrate()
-          syncedState.start()
+          if (!cancelled) syncedState.start()
         } else if (res.status === 401) {
           // Token expired or invalid — clear it so the user is sent to login
           localStorage.removeItem('token')
@@ -57,12 +58,16 @@ export function AuthProvider({ children }) {
       } catch {
         // Network failure: keep the token, just leave user unresolved
       } finally {
+        clearTimeout(timeout)
         if (!cancelled) setLoading(false)
       }
     }
 
     loadUser()
-    return () => { cancelled = true }
+    return () => {
+      cancelled = true
+      controller.abort()
+    }
   }, [token])
 
   function login(newToken) {

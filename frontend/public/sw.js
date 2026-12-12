@@ -19,9 +19,9 @@
 // Requests are split by what they are, because HTML and hashed assets
 // have opposite correct answers:
 //
-//   navigations (HTML)  network-first, cache as fallback.
-//                       A new deploy is always picked up when online;
-//                       offline falls back to the last good shell.
+//   navigations (HTML)  Give the network a short head start. On a slow
+//                       connection, open the last complete shell and
+//                       prepare any update for the next navigation.
 //
 //   /assets/*           cache-first. Vite fingerprints these filenames,
 //                       so a given URL's contents never change. A new
@@ -42,21 +42,21 @@
 // correctness no longer depends on remembering to bump the version below.
 // It only controls when old caches are discarded.
 
-const CACHE_NAME = 'catholic-companion-v21'
+const CACHE_NAME = 'catholic-companion-v22'
+const SHELL_WAIT_MS = 800
 
 // The shell. Enough to render offline; hashed assets join the cache as
 // they are requested, which happens on the first online load.
 const STATIC_ASSETS = [
-  '/',
-  '/index.html',
   '/manifest.json',
   '/favicon.svg',
 ]
 
 self.addEventListener('install', event => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(STATIC_ASSETS))
-  )
+  event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
+    const shell = await fetch('/index.html', { cache: 'reload' })
+    await Promise.all([cache.addAll(STATIC_ASSETS), cacheShell(cache, shell)])
+  }))
   self.skipWaiting()
 })
 
@@ -80,26 +80,37 @@ async function putInCache(request, response) {
   await cache.put(request, response)
 }
 
-// HTML: try the network, fall back to whatever shell we have.
-async function networkFirst(request) {
-  try {
-    const response = await fetch(request)
-    if (isCacheable(response)) putInCache(request, response.clone())
-    return response
-  } catch {
-    const cached = await caches.match(request)
-    if (cached) return cached
+// Store the HTML only after its fingerprinted entry files are ready.
+// Otherwise the next offline open could have new HTML and missing JS.
+async function cacheShell(cache, response) {
+  if (!isCacheable(response) || !response.headers.get('Content-Type')?.includes('text/html')) return
+  const html = await response.clone().text()
+  const assets = [...new Set([...html.matchAll(/(?:src|href)="(\/assets\/[^" ]+)"/g)].map(match => match[1]))]
+  if (!assets.length) return
+  await Promise.all(assets.map(async asset => {
+    if (!await cache.match(asset)) await cache.add(asset)
+  }))
+  await cache.put('/index.html', response)
+}
 
-    // A deep link while offline: the requested path was never cached, but
-    // the SPA shell can still boot and route client-side.
-    const shell = await caches.match('/index.html')
-    if (shell) return shell
+function navigate(event) {
+  const cache = caches.open(CACHE_NAME)
+  const network = fetch(event.request, { cache: 'no-cache' }).catch(() => null)
+  event.waitUntil(Promise.all([network, cache]).then(([response, store]) => {
+    if (response) return cacheShell(store, response.clone())
+  }).catch(() => {}))
 
-    return new Response('Offline', {
-      status: 503,
-      headers: { 'Content-Type': 'text/plain' },
+  return cache.then(async store => {
+    const shell = await store.match('/index.html')
+    const online = network.then(response => {
+      if (response?.ok) return response
+      return shell || response || new Response('Offline', { status: 503 })
     })
-  }
+    if (!shell) return online
+    let timeout
+    const deadline = new Promise(resolve => { timeout = setTimeout(() => resolve(shell), SHELL_WAIT_MS) })
+    return Promise.race([online, deadline]).finally(() => clearTimeout(timeout))
+  })
 }
 
 // Fingerprinted assets: the URL identifies the contents, so a hit is
@@ -169,7 +180,7 @@ self.addEventListener('fetch', event => {
     request.mode === 'navigate' || request.destination === 'document'
 
   if (isNavigation) {
-    event.respondWith(networkFirst(request))
+    event.respondWith(navigate(event))
     return
   }
 
