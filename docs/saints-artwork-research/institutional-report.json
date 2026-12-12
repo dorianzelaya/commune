@@ -1,0 +1,3193 @@
+[
+  {
+    "id": "mary-mother-of-the-church",
+    "terms": [
+      "Pentecost",
+      "Virgin and Apostles",
+      "Virgin Mary and Apostles"
+    ],
+    "catalog_matches": 24,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "La Vierge et l'Enfant Jésus apparaissent au milieu d'un nuage sur un autel au pied duquel un reine est agenouillée en prières, au bas à droite (The Virgin and Christ Child Seated Amidst Clouds on an Altar, beneath which a Queen Kneels in Prayer at Lower Right), Third Sunday after Pentecost, scene 9 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "ca. 1632",
+        "credit": "Bequest of Edwin De T. Bechtel, 1957",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420702",
+        "object_id": 420702,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP891283.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891283.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/mary-mother-of-the-church-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891283.jpg",
+        "downloaded_sha256": "2830005e26769936e40bd3132ceaba97ef0e70dedeeee8635feec484278c37af",
+        "optimized_sha256": "ede9f7f825b66af8f29fcf8386fed71b0b44b15d9d588100ced88bd068b01d27",
+        "width": 378,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "La Pentecôte (The Pentecost), scene 6 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "ca. 1632",
+        "credit": "Bequest of Edwin De T. Bechtel, 1957",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420676",
+        "object_id": 420676,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP891298.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891298.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/mary-mother-of-the-church-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891298.jpg",
+        "downloaded_sha256": "9642e4e38da3afbe0eeb6bf062a2202e6540e826f65458580ffb57114436b467",
+        "optimized_sha256": "347df44c0cb0950f2a34488c054090f4c67b867ba22f8f0524bea2b0aec657ba",
+        "width": 380,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "barnabas",
+    "terms": [
+      "Saint Barnabas",
+      "St. Barnabus",
+      "Barnabé"
+    ],
+    "catalog_matches": 2,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Barnabé, apôtre (St. Barnabus, Apostle), June 11th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419752",
+        "object_id": 419752,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890994.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890994.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/barnabas-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890994.jpg",
+        "downloaded_sha256": "37d429c3084be183432bf39c680dd64d4e1035f9614a11457233d0d6f935273e",
+        "optimized_sha256": "41fe61459dff7ca0b83f8e6b5cc9aaed02294d80dba6ba3e50c12907a77a3937",
+        "width": 471,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Martyrdom of Saint Barnabas, from \"The Little Apostles\" (Les Petits Apôtres)",
+        "artist": "Jacques Callot",
+        "date": "ca. 1632",
+        "credit": "Bequest of Phyllis Massar, 2011",
+        "source_url": "https://www.metmuseum.org/art/collection/search/410295",
+        "object_id": 410295,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP833439.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP833439.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/barnabas-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP833439.jpg",
+        "downloaded_sha256": "b00c35c08a9a7b6329cdf217e37460e5f1a263cbb07a1254b37356a11f978cf7",
+        "optimized_sha256": "71b622c97b997954363d043abe1b0d87f291b7dd45fbc9496539a06654ba8309",
+        "width": 422,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "our-lady-of-lourdes",
+    "terms": [
+      "Our Lady of Lourdes",
+      "Lourdes apparition",
+      "Virgin of Lourdes"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "our-lady-of-fatima",
+    "terms": [
+      "Our Lady of Fatima",
+      "Virgin of Fatima"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "most-holy-name-of-mary",
+    "terms": [
+      "Name of Mary",
+      "Marian monogram"
+    ],
+    "catalog_matches": 0,
+    "candidates": [
+      {
+        "provider": "artic",
+        "title": "View of Two Churches, One Called 1. S. Maria di Loreto, the other 2. The Name of Mary, near 3. Trajan's Column. 4. The ascent to the Quirinal, from Views of Rome",
+        "artist": "Giovanni Battista Piranesi\nItalian, 1720-1778",
+        "source_url": "https://www.artic.edu/artworks/48172",
+        "image_url": "https://www.artic.edu/iiif/2/e284f46d-c3a0-9827-5b2d-3a74cea9a639/full/843,/0/default.jpg",
+        "credit": "The Charles Deering Collection",
+        "date": "1762",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "asset_status": "download_failed",
+        "download_error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "hildegard-of-bingen",
+    "terms": [
+      "hildegard of bingen",
+      "hildegard of bingen"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "alphonsus-liguori",
+    "terms": [
+      "Alphonsus Liguori",
+      "Alfonso de Liguori",
+      "Alfonso Maria de Liguori"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "isidore-of-seville",
+    "terms": [
+      "Isidore of Seville",
+      "Isidore Bishop of Seville"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "pius-x",
+    "terms": [
+      "Pope Pius X",
+      "Giuseppe Sarto"
+    ],
+    "catalog_matches": 0,
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "PiusX, Bain.jpg",
+        "artist": "Bain News Service / Library of Congress",
+        "description": "Pope Pius X 1 negative : glass ; 5 x 7 in. or smaller.",
+        "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID ggbain.12994 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PiusX,_Bain.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/PiusX%2C_Bain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/1280px-PiusX%2C_Bain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "f197eeb24e36b83be1b825bc97bacf236faeee41",
+        "original_width": 3614,
+        "original_height": 5296,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Files with derivative versions",
+          "Category:Flickr images missing SDC inception",
+          "Category:Flickr images missing SDC source of file",
+          "Category:Flickr images reviewed by File Upload Bot (Magnus Manske)",
+          "Category:Images from the Library of Congress",
+          "Category:Library of Congress-no known copyright restrictions",
+          "Category:PD-Bain",
+          "Category:Papal pectoral crosses",
+          "Category:Popes wearing a tabarro",
+          "Category:Portrait photographs of Pius X"
+        ],
+        "rights_screen": "exact_archive_record_reviewed",
+        "approval": "not_approved",
+        "hold_reason": "PD claim without visible supporting category",
+        "source_evidence": "LOC LC-B2-2690-4, no known restrictions, PD-Bain, high-resolution historical portrait.",
+        "local_image": "images/pius-x-1.webp",
+        "downloaded_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/1280px-PiusX%2C_Bain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "downloaded_sha256": "2872b4eaafb66f18151e7625658471442b3d6ebf1700b1c9dbbdaf88acb1a8a4",
+        "optimized_sha256": "15e9dff7fcf7c9a79dc9e5ebf59f23440e2af5a157d811f28f278f67b61329e6",
+        "width": 819,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-damascene",
+    "terms": [
+      "John of Damascus",
+      "John Damascene"
+    ],
+    "catalog_matches": 1,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Jean Damascène (St. John of Damascus), May 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419652",
+        "object_id": 419652,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890948.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890948.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/john-damascene-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890948.jpg",
+        "downloaded_sha256": "9dfa758769bc8adc840556e0838bf51d28f374f620a57c5a802867820a91f758",
+        "optimized_sha256": "40eb5242325e461eb41e96654ba6776133c2cd7ce111ea1232a784f02e51b7b6",
+        "width": 498,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "francis-de-sales",
+    "terms": [
+      "Francis de Sales",
+      "Francois de Sales"
+    ],
+    "catalog_matches": 7,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Saint Francis de Sales",
+        "artist": "Anonymous, 18th century",
+        "date": "18th century",
+        "credit": "Gift of Mrs. Richard Riddell, 1977",
+        "source_url": "https://www.metmuseum.org/art/collection/search/785996",
+        "object_id": 785996,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP-15607-001.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-15607-001.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/francis-de-sales-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-15607-001.jpg",
+        "downloaded_sha256": "b816c39788b4fca6da75108ff42bff9bed1ce4981121eb7c305bf0c1642c2307",
+        "optimized_sha256": "bdc0a270dab12a527fdd440e12a11d6b86cef403902971062ab8da8826004320",
+        "width": 513,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Saint Francois de Sales, eveque de Geneve",
+        "artist": "Jean Morin",
+        "date": "",
+        "credit": "Harris Brisbane Dick Fund, 1941",
+        "source_url": "https://www.metmuseum.org/art/collection/search/369138",
+        "object_id": 369138,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP819836.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819836.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/francis-de-sales-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819836.jpg",
+        "downloaded_sha256": "5f8a1c6e18d617e38baaf277a80a82101a6f92e3285830e18cdccfc5093f0437",
+        "optimized_sha256": "5843e9438c49f24036ae789ca452115e8a952a392b7541af084a17034454c382",
+        "width": 427,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "perpetua-and-felicity",
+    "terms": [
+      "Perpetua and Felicity",
+      "Perpetua and Felicitas"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "carlo-acutis",
+    "terms": [
+      "Carlo Acutis",
+      "Saint Carlo Acutis"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "corpus-christi",
+    "terms": [
+      "Adoration of the Eucharist",
+      "Adoration of the Host",
+      "Corpus Christi",
+      "Holy Sacrament"
+    ],
+    "catalog_matches": 9,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Le Saint-Sacrement de l'autel (The Holy Sacrament of the Altar), Feast of Corpus Christi, scene 8 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "ca. 1632",
+        "credit": "Bequest of Edwin De T. Bechtel, 1957",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420678",
+        "object_id": 420678,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP891300.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891300.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/corpus-christi-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891300.jpg",
+        "downloaded_sha256": "28fdf65230c118e635fdcd102d31ca64248ed6961e207f71ebc2de8716016509",
+        "optimized_sha256": "0ac47b5b2dd740381e0b32e1e91a266fd48e3b3ded7289d09a9b0f78c647d3ef",
+        "width": 387,
+        "height": 623,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "The procession of Corpus Christi in the nave of the Church of the monastery of El Escorial, from \"Views of El Escorial\"",
+        "artist": "Manuel Alegre",
+        "date": "ca. 1790–1800",
+        "credit": "Gift of Georgiana W. Sargent, in memory of John Osborne Sargent, 1924",
+        "source_url": "https://www.metmuseum.org/art/collection/search/840898",
+        "object_id": 840898,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890486.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890486.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/corpus-christi-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890486.jpg",
+        "downloaded_sha256": "38fe7bba843b3234ac5e5a9027234f0719a641ac98e00d5eb80261454b58eca1",
+        "optimized_sha256": "829e69f6e8f94046c638ff57bdd5533b06b2e78c300b64b5a73ee955ecc91480",
+        "width": 426,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "christ-the-king-sunday",
+    "terms": [
+      "Christ in Majesty",
+      "Christ the King",
+      "Christ Enthroned"
+    ],
+    "catalog_matches": 27,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Christ Enthroned with Saints",
+        "artist": "Bernardo Daddi",
+        "date": "ca. 1325",
+        "credit": "Bequest of Harriet H. Jonas, 1974",
+        "source_url": "https://www.metmuseum.org/art/collection/search/436068",
+        "object_id": 436068,
+        "original_url": "https://images.metmuseum.org/CRDImages/ep/original/DP261714.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP261714.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/christ-the-king-sunday-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP261714.jpg",
+        "downloaded_sha256": "b206ee1b6bdc1a2e6195fb2c2ec101693c812e99aac43c69dfa850466d8c8aab",
+        "optimized_sha256": "716b41d830b5606defbbb4b1d5b1955f0e03a61bc3d2bb9af39ffb4ba30d8956",
+        "width": 599,
+        "height": 497,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Bifolium with Christ in Majesty in an Initial A, from an Antiphonary",
+        "artist": "Unknown",
+        "date": "ca. 1405",
+        "credit": "The Cloisters Collection and The Rendl Fund, 2013",
+        "source_url": "https://www.metmuseum.org/art/collection/search/479712",
+        "object_id": 479712,
+        "original_url": "https://images.metmuseum.org/CRDImages/cl/original/DP292015.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/cl/web-large/DP292015.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/christ-the-king-sunday-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/cl/web-large/DP292015.jpg",
+        "downloaded_sha256": "9b8327f8fa4ad10e3df15e72cef7f8e6de7fd9f32af7c315c6f412dec96383d3",
+        "optimized_sha256": "ada076daebbfa1494011cc023367127721fe983e8590e5a9d3ad4d013fb250ec",
+        "width": 468,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "divine-mercy-sunday",
+    "terms": [
+      "Incredulity of Saint Thomas",
+      "Doubting Thomas"
+    ],
+    "catalog_matches": 6,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Doubting Thomas, from The Passion of Christ, plate 28",
+        "artist": "Grégoire Huret",
+        "date": "1664",
+        "credit": "Harris Brisbane Dick Fund, 1953",
+        "source_url": "https://www.metmuseum.org/art/collection/search/645329",
+        "object_id": 645329,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP835964.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835964.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/divine-mercy-sunday-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835964.jpg",
+        "downloaded_sha256": "71b684b10bb56205ca697a7bf4a2b5e62dbc796b5d5adf32ba4a43bedf2da208",
+        "optimized_sha256": "4cc9c9af475781b02045fde81802e8b612981fc81bcfc4bf2254b0656c92201e",
+        "width": 453,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "The Doubting Thomas, from \"The Small Passion\"",
+        "artist": "Albrecht Dürer",
+        "date": "ca. 1510",
+        "credit": "The George Khuner Collection, Gift of Mrs. George Khuner, 1975",
+        "source_url": "https://www.metmuseum.org/art/collection/search/388069",
+        "object_id": 388069,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP816018.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP816018.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/divine-mercy-sunday-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP816018.jpg",
+        "downloaded_sha256": "a13966e3066890f748bc4e0d310b8c631613e851f4643f46940ef2c7c1e6214d",
+        "optimized_sha256": "edcbd880fadbd94cf94a449e17de971ff8901c3173d1e10219902a6610a29205",
+        "width": 487,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "chair-of-saint-peter",
+    "terms": [
+      "Chair of Saint Peter",
+      "Cathedra Petri"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "dedication-peter-paul-basilicas",
+    "terms": [
+      "Saint Peter's Basilica",
+      "Saint Paul Outside the Walls"
+    ],
+    "catalog_matches": 10,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Theater in Saint Peter's Basilica for the Canonization of Gaetano Thiene and Francis Borgia on April 12, 1671",
+        "artist": "Giovanni Battista Falda",
+        "date": "1671",
+        "credit": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1967",
+        "source_url": "https://www.metmuseum.org/art/collection/search/815787",
+        "object_id": 815787,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP885741.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885741.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/dedication-peter-paul-basilicas-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885741.jpg",
+        "downloaded_sha256": "3be570a6b39a943c919b5ee3cc3ba55ea6f429c9128726b3c3bb5c7639f67d52",
+        "optimized_sha256": "94d7500899e673aa0a9541ea00cdc5180a4f19f6142746b5a38eee5ed52ab0cc",
+        "width": 600,
+        "height": 430,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Canonization of Five Cardinals in Saint Peter's Basilica, Rome",
+        "artist": "Giuseppe Tiburtio Vergelli",
+        "date": "1690",
+        "credit": "Harris Brisbane Dick Fund, 1953",
+        "source_url": "https://www.metmuseum.org/art/collection/search/414400",
+        "object_id": 414400,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP273756.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP273756.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/dedication-peter-paul-basilicas-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP273756.jpg",
+        "downloaded_sha256": "9d957d846b6e9a1435219bcacaff26d5bdd2773638b5b34d061d5f7fe414ce5f",
+        "optimized_sha256": "cbff36339f372079d4888adfae910c836e25d102991d530fe3c098b8bd933799",
+        "width": 599,
+        "height": 383,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "martha-mary-lazarus",
+    "terms": [
+      "Martha Mary and Lazarus",
+      "Raising of Lazarus",
+      "Christ in the House of Martha and Mary"
+    ],
+    "catalog_matches": 32,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Christ in the House of Martha and Mary",
+        "artist": "Anonymous, French, 18th century",
+        "date": "18th century",
+        "credit": "Gift of Jamie Mulherron, 2015",
+        "source_url": "https://www.metmuseum.org/art/collection/search/663122",
+        "object_id": 663122,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP865813.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP865813.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/martha-mary-lazarus-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP865813.jpg",
+        "downloaded_sha256": "bd006cd2ad535bdd9e0d58677ef7f254b0826e250d40b8a7a49a53047b8bcdc6",
+        "optimized_sha256": "190eeec1e561f97003b82711f59c24093a9acac57cc8ff8882cd91053b2c90ab",
+        "width": 397,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Christ in the House of Martha and Mary (Luke 10:38-42)",
+        "artist": "Paolo Gerolamo Piola",
+        "date": "ca. 1700",
+        "credit": "Harry G. Sperling Fund, 1983",
+        "source_url": "https://www.metmuseum.org/art/collection/search/340489",
+        "object_id": 340489,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP820559.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820559.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/martha-mary-lazarus-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820559.jpg",
+        "downloaded_sha256": "e05b7a38c101012b8daf5c0d7ebefd6808c525525456b2f6396129e410b8f968",
+        "optimized_sha256": "211a922798677cbca59db2d421878d11c8d5ae169397882a596dabc2b4ef7b1d",
+        "width": 599,
+        "height": 462,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "simon-and-jude",
+    "terms": [
+      "Simon and Jude",
+      "Simon and Judas"
+    ],
+    "catalog_matches": 1,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Saints Matthias, Simon, and Judas Thadeus, from the series The Apostles",
+        "artist": "Anthonie Blocklandt",
+        "date": "1577",
+        "credit": "Harris Brisbane Dick Fund, 1953",
+        "source_url": "https://www.metmuseum.org/art/collection/search/359657",
+        "object_id": 359657,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/270012.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/270012.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/simon-and-jude-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/270012.jpg",
+        "downloaded_sha256": "de7640de6f8878d3c3f60d05cc01d2edf1ef3cf7c4f2e4155629638dcd513d0d",
+        "optimized_sha256": "428ed45b53897242b75b9d22cb1d134cee1d0d1b3919564793afcc861e23e488",
+        "width": 458,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "timothy-and-titus",
+    "terms": [
+      "Timothy and Titus"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "irenaeus-of-lyons",
+    "terms": [
+      "Irenaeus",
+      "Saint Irenaeus"
+    ],
+    "catalog_matches": 1,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Irénée et Ses Compagnons (St. Irenaeus and His Companions), December 15th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419596",
+        "object_id": 419596,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP891260.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891260.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/irenaeus-of-lyons-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891260.jpg",
+        "downloaded_sha256": "ef563e7dc602b9e9556f860d2cb0dcee5deb3ba8b7e03ecea892f60ca8f22ec2",
+        "optimized_sha256": "6bbd19bb9e8d8c73261ab6d34f43cb43f1e8d474e39dc649fa07fa29f7cad2ce",
+        "width": 484,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "athanasius-of-alexandria",
+    "terms": [
+      "Athanasius",
+      "Saint Athanasius"
+    ],
+    "catalog_matches": 2,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Athanase, évêque (St. Athanasius, Bishop), May 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419635",
+        "object_id": 419635,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890942.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890942.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/athanasius-of-alexandria-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890942.jpg",
+        "downloaded_sha256": "1f3d0b44d4a358661363dd459bc5f09ca7aaf0b62fb48f1ebe1f7fedbf758224",
+        "optimized_sha256": "841158002b057130338e3989dfdd52cd8895e3049a673f29efc25e05b067b28a",
+        "width": 492,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Ostrakon with a Homily by Athanasius",
+        "artist": "Unknown",
+        "date": "600",
+        "credit": "Rogers Fund, 1914",
+        "source_url": "https://www.metmuseum.org/art/collection/search/474766",
+        "object_id": 474766,
+        "original_url": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-64s1.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/md/web-large/sf14-1-64s1.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/athanasius-of-alexandria-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/md/web-large/sf14-1-64s1.jpg",
+        "downloaded_sha256": "8d52eff25cc72f8ba5a1c576f0dd0cfb212cc3d21c2b328531ef3b71950cfd65",
+        "optimized_sha256": "8c3ce985b48e7798ff348daaa1d66ade94962c349a88ed34902653edd6399c05",
+        "width": 600,
+        "height": 450,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "basil-and-gregory-nazianzen",
+    "terms": [
+      "Basil and Gregory",
+      "Three Holy Hierarchs"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "cyril-of-alexandria",
+    "terms": [
+      "Cyril of Alexandria",
+      "Saint Cyril of Alexandria"
+    ],
+    "catalog_matches": 1,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Cyrille d'Alexandrie (St. Cyril of Alexandria), January 28th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420238",
+        "object_id": 420238,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890819.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890819.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/cyril-of-alexandria-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890819.jpg",
+        "downloaded_sha256": "0c9ee601ca03e4d6c618320d31251d679361dc2d81231d0ce88d43863d84ca6b",
+        "optimized_sha256": "1ec8f9f290815f4b64f4c7a49fb1c4f1db8c870a7370773842e89551599443a1",
+        "width": 481,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "cornelius-and-cyprian",
+    "terms": [
+      "Cornelius and Cyprian"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "pontian-and-hippolytus",
+    "terms": [
+      "Pontian and Hippolytus"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "first-martyrs-of-rome",
+    "terms": [
+      "Martyrs of Rome",
+      "First Martyrs of Rome"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "blaise",
+    "terms": [
+      "Saint Blaise",
+      "St. Blaise",
+      "Saint Blasius"
+    ],
+    "catalog_matches": 2,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "St. Blaise, February 3rd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420267",
+        "object_id": 420267,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890826.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890826.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/blaise-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890826.jpg",
+        "downloaded_sha256": "9c46e3d080d618db3abef03d57afb1686ecf268b047ba772c514e5633e7d875f",
+        "optimized_sha256": "5b8295fec7214b9e9c1ab0b388f8bf7c9d5eb03e4a7d27e1ca1aa34abdeb1b50",
+        "width": 488,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Chalice veil depicting Saint Blaise, patron saint of Dubrovnik.",
+        "artist": "Unknown",
+        "date": "16th century",
+        "credit": "The Nuttall Collection, Gift of Mrs. Magdalena Nuttall, 1908",
+        "source_url": "https://www.metmuseum.org/art/collection/search/215040",
+        "object_id": 215040,
+        "original_url": "https://images.metmuseum.org/CRDImages/es/original/DP264196.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP264196.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/blaise-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP264196.jpg",
+        "downloaded_sha256": "eaf84df84a7f1216f8943aafbbb2be30c0ca7125f92554193f1280df2e8b7018",
+        "optimized_sha256": "c4620e705cd6f7591b1f98b638b8b43d38d61077d0ee649543d56cffee4ee05d",
+        "width": 600,
+        "height": 616,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "hilary-of-poitiers",
+    "terms": [
+      "Hilary of Poitiers",
+      "St. Hilary",
+      "Saint Hilary"
+    ],
+    "catalog_matches": 5,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Hilaire, évêque et confesseur (St. Hilary, Bishop and Confessor), January 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420197",
+        "object_id": 420197,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890802.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890802.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/hilary-of-poitiers-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890802.jpg",
+        "downloaded_sha256": "cc08c8985a66d8f2eb33b69f20814d5f6af5ffa52c7f9159d6d30bafbeb28a8b",
+        "optimized_sha256": "836652ae9e82d093f9ba5f16b0716c0f01676bccb686403a514e7b90297a8600",
+        "width": 492,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "S. Hilaire, évêque (St. Hilary, Bishop), May 5th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419639",
+        "object_id": 419639,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890946.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890946.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/hilary-of-poitiers-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890946.jpg",
+        "downloaded_sha256": "638a97b6be73a6a4126de641338f21ed613d2eb1e95efe71b9d81e1690e679e9",
+        "optimized_sha256": "f221e68db0a233e2d7dcd4a0485ae6639a81c93ab2593e416a0fc46babf39669",
+        "width": 501,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "anselm-of-canterbury",
+    "terms": [
+      "Anselm of Canterbury",
+      "Saint Anselm"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "therese-of-lisieux",
+    "terms": [
+      "Thérèse of Lisieux",
+      "Therese of Lisieux"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "lawrence-of-brindisi",
+    "terms": [
+      "Lawrence of Brindisi",
+      "Saint Lawrence of Brindisi"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "gregory-of-narek",
+    "terms": [
+      "Gregory of Narek",
+      "Grigor Narekatsi"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "peter-chrysologus",
+    "terms": [
+      "Peter Chrysologus",
+      "Peter Chrysologue"
+    ],
+    "catalog_matches": 1,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Pierre Chrysologe, eveque (St. Peter Chrysologus, Bishop), December 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419574",
+        "object_id": 419574,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP891239.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891239.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/peter-chrysologus-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891239.jpg",
+        "downloaded_sha256": "5aab5d369cddf997042e2e00c8781c3cde0d46b9b9e22dae014abec5c6059419",
+        "optimized_sha256": "e8cf9f7791fb6274091ee3fc34daaec974b7de17634d050b7ba3d8bc9c43d469",
+        "width": 501,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "angela-merici",
+    "terms": [
+      "Angela Merici",
+      "Saint Angela Merici"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-baptist-de-la-salle",
+    "terms": [
+      "Jean Baptiste de La Salle",
+      "John Baptist de La Salle"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "patrick",
+    "terms": [
+      "Saint Patrick",
+      "St. Patrick",
+      "Patrick of Ireland"
+    ],
+    "catalog_matches": 7,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Ste. Patrice, évêque d'Irelande (St. Patrick, Bishop of Ireland), March 17th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420362",
+        "object_id": 420362,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890884.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890884.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/patrick-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890884.jpg",
+        "downloaded_sha256": "dc6c51f828bdb117f4e0790a513ed493db02f5767559f38541bead262e24b588",
+        "optimized_sha256": "33dcf915de184bc8719cb6f62b0256a902b9b78466c27eb015058c9aaaa1e016",
+        "width": 488,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Jewel of Order of Saint Patrick, Great Britain, from the World's Decorations series (N44) for Allen & Ginter Cigarettes",
+        "artist": "Allen & Ginter",
+        "date": "1890",
+        "credit": "The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick",
+        "source_url": "https://www.metmuseum.org/art/collection/search/422222",
+        "object_id": 422222,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP839376.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP839376.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/patrick-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP839376.jpg",
+        "downloaded_sha256": "e3ab8590736cf5e02e4747901f3cdad912b05c71b1c5efabc0ec8ca65801a728",
+        "optimized_sha256": "e13eadbaaf3f9836f891e40206ecfd57faaa2c7700038199f57eea409d2983cd",
+        "width": 600,
+        "height": 535,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "paul-of-the-cross",
+    "terms": [
+      "Paul of the Cross",
+      "Saint Paul of the Cross"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-mary-claret",
+    "terms": [
+      "Anthony Mary Claret",
+      "Saint Anthony Mary Claret"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "columban",
+    "terms": [
+      "Columban",
+      "Saint Columban"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "norbert",
+    "terms": [
+      "Norbert",
+      "Saint Norbert"
+    ],
+    "catalog_matches": 3,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Norbert, archevêque (St. Norbert, Archbishop), June 6th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419745",
+        "object_id": 419745,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890987.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890987.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/norbert-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890987.jpg",
+        "downloaded_sha256": "1ae4c3aebf44435e64e1a386360a45a7df42302dfb59137abf2454f1d435a7ee",
+        "optimized_sha256": "de7a1f6a3f76dea641f3c47221e94432214157c3b0abefa17ab0dc89db1b836b",
+        "width": 481,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Portrait of Norbert Goeneutte",
+        "artist": "Marcellin Desboutin",
+        "date": "1876",
+        "credit": "Rogers Fund, 1922",
+        "source_url": "https://www.metmuseum.org/art/collection/search/789413",
+        "object_id": 789413,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP881288.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP881288.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/norbert-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP881288.jpg",
+        "downloaded_sha256": "758e89362efd9e818d74c587a929f275d57d8502786da936c4d3f481c5c19735",
+        "optimized_sha256": "20da5b3cf86eba11a3e1d3ca6e3aaf392c30fcb27c55ea701516b2cadb1704c1",
+        "width": 476,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "romuald",
+    "terms": [
+      "Saint Romuald",
+      "St. Romuald"
+    ],
+    "catalog_matches": 2,
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Romuald, Fondateur des Camaldules (St. Romuald, Founder of the Camaldolese Order), February 7th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Feast Days of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420271",
+        "object_id": 420271,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP890830.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890830.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/romuald-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890830.jpg",
+        "downloaded_sha256": "2cebf3a8ddbfacb804b39cc48cf224431e1afe4e71ffdfac516b2cef7ecef3e7",
+        "optimized_sha256": "5f68f64dacbf35c528ee75c31a3c32e87c5321df4f354be367cf251766de4fd5",
+        "width": 500,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Saint Romuald",
+        "artist": "Pseudo-Palmeruccio",
+        "date": "possibly ca. 1320–30",
+        "credit": "The Jack and Belle Linsky Collection, 1982",
+        "source_url": "https://www.metmuseum.org/art/collection/search/437243",
+        "object_id": 437243,
+        "original_url": "https://images.metmuseum.org/CRDImages/ep/original/DT8824.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT8824.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "local_image": "images/romuald-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT8824.jpg",
+        "downloaded_sha256": "97dfe39b66844776c991222ae3667769a040191a2692ba5a53acf3812959543b",
+        "optimized_sha256": "d22d9308f4d2ccb46a70b99ea593c33e061781cac016e0fb9e5b60e68a04f7cf",
+        "width": 368,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-eudes",
+    "terms": [
+      "John Eudes",
+      "Saint John Eudes"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "peter-julian-eymard",
+    "terms": [
+      "Peter Julian Eymard",
+      "Pierre Julien Eymard"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "martin-de-porres",
+    "terms": [
+      "Martin de Porres",
+      "Martin of Porres"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "frances-xavier-cabrini",
+    "terms": [
+      "Frances Xavier Cabrini",
+      "Saint Frances Xavier Cabrini"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "katharine-drexel",
+    "terms": [
+      "Katharine Drexel",
+      "Saint Katharine Drexel"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-neumann",
+    "terms": [
+      "John Neumann",
+      "John Nepomucene Neumann"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "christopher-magallanes-and-companions",
+    "terms": [
+      "Christopher Magallanes and Companions",
+      "Saint Christopher Magallanes and Companions"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "miguel-agustin-pro",
+    "terms": [
+      "Miguel Agustín Pro",
+      "Blessed Miguel Agustín Pro"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "marianne-cope",
+    "terms": [
+      "Marianne Cope",
+      "Saint Marianne Cope"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "rose-philippine-duchesne",
+    "terms": [
+      "Rose Philippine Duchesne",
+      "Saint Rose Philippine Duchesne"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "francis-xavier-seelos",
+    "terms": [
+      "Francis Xavier Seelos",
+      "Blessed Francis Xavier Seelos"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "north-american-martyrs",
+    "terms": [
+      "Canadian Martyrs",
+      "North American Martyrs",
+      "Jesuit Martyrs of Canada"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "peter-claver",
+    "terms": [
+      "Peter Claver",
+      "Saint Peter Claver"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "turibius-of-mogrovejo",
+    "terms": [
+      "Turibius of Mogrovejo",
+      "Saint Turibius of Mogrovejo"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "andre-bessette",
+    "terms": [
+      "André Bessette",
+      "Saint André Bessette"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "marie-rose-durocher",
+    "terms": [
+      "Marie-Rose Durocher",
+      "Blessed Marie-Rose Durocher"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "padre-pio",
+    "terms": [
+      "Padre Pio",
+      "Pio of Pietrelcina"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "faustina-kowalska",
+    "terms": [
+      "Faustina Kowalska",
+      "Saint Faustina Kowalska"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "maximilian-kolbe",
+    "terms": [
+      "Maximilian Mary Kolbe",
+      "Saint Maximilian Mary Kolbe"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "teresa-of-calcutta",
+    "terms": [
+      "Teresa of Calcutta",
+      "Saint Teresa of Calcutta"
+    ],
+    "catalog_matches": 0,
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Photograph of The Reagans presenting Mother Teresa with the Medal of Freedom at a White House Ceremony - NARA - 198564.jpg",
+        "artist": "Reagan White House Photographic Office",
+        "description": "",
+        "credit": "U.S. National Archives and Records Administration",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_The_Reagans_presenting_Mother_Teresa_with_the_Medal_of_Freedom_at_a_White_House_Ceremony_-_NARA_-_198564.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Photograph_of_The_Reagans_presenting_Mother_Teresa_with_the_Medal_of_Freedom_at_a_White_House_Ceremony_-_NARA_-_198564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Photograph_of_The_Reagans_presenting_Mother_Teresa_with_the_Medal_of_Freedom_at_a_White_House_Ceremony_-_NARA_-_198564.jpg/1280px-Photograph_of_The_Reagans_presenting_Mother_Teresa_with_the_Medal_of_Freedom_at_a_White_House_Ceremony_-_NARA_-_198564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "522f37ecfeb9bc22f9c63ebc1c879e65ee876aca",
+        "original_width": 3000,
+        "original_height": 2028,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Artworks without Wikidata item",
+          "Category:CC-PD-Mark",
+          "Category:Christian figures in 1985",
+          "Category:Digital Public Library of America files missing DPLA-mandated SDC statements",
+          "Category:Digital Public Library of America files missing creator",
+          "Category:Images from the National Archives and Records Administration",
+          "Category:Media contributed by the National Archives and Records Administration",
+          "Category:Mother Teresa",
+          "Category:NARA images of Washington, D.C.",
+          "Category:Nancy Reagan in June 1985",
+          "Category:Nancy and Ronald Reagan in 1985",
+          "Category:Outside of the Oval Office",
+          "Category:PD US Government",
+          "Category:Presidential Medal of Freedom ceremonies",
+          "Category:Ronald Reagan at the White House in June 1985",
+          "Category:Ronald Reagan in the White House Rose Garden",
+          "Category:Template Unknown (author)",
+          "Category:US National Archives series: Reagan White House Photographs, compiled 01/20/1981 - 01/20/1989, documenting the period 1915 - 01/20/1989",
+          "Category:United States photographs taken on 1985-06-20"
+        ],
+        "rights_screen": "exact_archive_record_reviewed",
+        "approval": "not_approved",
+        "hold_reason": "incomplete creator/subject metadata",
+        "source_evidence": "NARA 198564, official US government photograph, 1985. Contextual photograph, caption must identify ceremony.",
+        "local_image": "images/teresa-of-calcutta-1.webp",
+        "downloaded_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Photograph_of_The_Reagans_presenting_Mother_Teresa_with_the_Medal_of_Freedom_at_a_White_House_Ceremony_-_NARA_-_198564.jpg/1280px-Photograph_of_The_Reagans_presenting_Mother_Teresa_with_the_Medal_of_Freedom_at_a_White_House_Ceremony_-_NARA_-_198564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "downloaded_sha256": "b17e4b3da1739d8519886ac75af84b0b8e3c6dd6c86c9378d5bed9a64063116d",
+        "optimized_sha256": "c64665bef7a5a8954c7030f9b326d8d66ccb99bed2355f0c69123407b94708ec",
+        "width": 1200,
+        "height": 811,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "josephine-bakhita",
+    "terms": [
+      "Josephine Bakhita",
+      "Saint Josephine Bakhita"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "edith-stein",
+    "terms": [
+      "Edith Stein",
+      "Teresa Benedicta"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-vianney",
+    "terms": [
+      "John Vianney",
+      "Jean Marie Vianney",
+      "Curé d'Ars"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 410: Gone"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "maria-goretti",
+    "terms": [
+      "Maria Goretti",
+      "Saint Maria Goretti"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "charbel-makhlouf",
+    "terms": [
+      "Charbel Makhlouf",
+      "Saint Charbel Makhlouf"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "louis-de-montfort",
+    "terms": [
+      "Louis Mary Grignion de Montfort",
+      "Saint Louis Mary Grignion de Montfort"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "rita-of-cascia",
+    "terms": [
+      "Rita of Cascia",
+      "Saint Rita of Cascia"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-paul-ii",
+    "terms": [
+      "John Paul II",
+      "Saint John Paul II"
+    ],
+    "catalog_matches": 0,
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Pope John Paul II (1987).jpg",
+        "artist": "Reagan White House Photographic Office",
+        "description": "President Ronald Reagan Nancy Reagan Pope John Paul Ii Trip to Italy Visit and Photo Op with The Pope in The Library of The Vatican Pontifical Palace in Rome Italy, 6/6/1987",
+        "credit": "https://catalog.archives.gov/id/75855481",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pope_John_Paul_II_(1987).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pope_John_Paul_II_%281987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pope_John_Paul_II_%281987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "f9f482e7a66073f282872819b2270fdc487cca63",
+        "original_width": 722,
+        "original_height": 1207,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:Extracted images",
+          "Category:Files uploaded by RandomUserGuy1738",
+          "Category:Ioannes Paulus II in 1987",
+          "Category:PD US Government",
+          "Category:Portrait photographs of Ioannes Paulus II",
+          "Category:Vatican City photographs taken on 1987-06-06"
+        ],
+        "rights_screen": "exact_archive_record_reviewed",
+        "approval": "not_approved",
+        "source_evidence": "NARA White House official photograph, existing crop, explicit US government public-domain tag.",
+        "local_image": "images/john-paul-ii-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pope_John_Paul_II_%281987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "6034fa22154c3f4c759b5e0c6fa14be67f4756452e89532a6b938095440effca",
+        "optimized_sha256": "972086343ffbe618b1412190a3231359a61200a09af7b258af23281a9f8c9135",
+        "width": 718,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-xxiii",
+    "terms": [
+      "Pope John XXIII",
+      "Angelo Roncalli"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "paul-vi",
+    "terms": [
+      "Pope Paul VI",
+      "Giovanni Battista Montini"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "gregory-vii",
+    "terms": [
+      "Gregory VII",
+      "Saint Gregory VII"
+    ],
+    "catalog_matches": 0,
+    "candidates": [
+      {
+        "provider": "artic",
+        "title": "L'Empereur Henry IV aux pieds de Pape Gregoire VII (Emperor Henry IV at the feet of Pope Gregory VII), from Recueil d'estampes d'après les plus beaux tableaux et d'après les plus beaux desseins qui sont en France (Cabinet Crozat)",
+        "artist": "Anne Claude de Caylus (French, 1692-1765) and Nicolas Le Sueur (French, 1691-1764)\nafter Federico Zuccaro (Italian, c. 1540/41-1609)",
+        "source_url": "https://www.artic.edu/artworks/281628",
+        "image_url": "https://www.artic.edu/iiif/2/3ffcffe9-4110-9798-fc50-e4e198dbeaca/full/843,/0/default.jpg",
+        "credit": "Gift of Mrs. Julius Rosenwald",
+        "date": "1742",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "asset_status": "download_failed",
+        "download_error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "sylvester-i",
+    "terms": [
+      "Sylvester I",
+      "Silvester I",
+      "Saint Sylvester"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "callistus-i",
+    "terms": [
+      "Callistus I",
+      "Callixtus I"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "sixtus-ii-and-companions",
+    "terms": [
+      "Sixtus II and Companions",
+      "Saint Sixtus II and Companions"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "eusebius-of-vercelli",
+    "terms": [
+      "Eusebius of Vercelli",
+      "Eusebius Bishop of Vercelli"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "paulinus-of-nola",
+    "terms": [
+      "Paulinus of Nola",
+      "Saint Paulinus of Nola"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "adalbert-of-prague",
+    "terms": [
+      "Adalbert of Prague",
+      "Saint Adalbert of Prague"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "apollinaris-of-ravenna",
+    "terms": [
+      "Apollinaris of Ravenna",
+      "Saint Apollinaris of Ravenna"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "januarius",
+    "terms": [
+      "Saint Januarius",
+      "San Gennaro",
+      "Saint Janvier"
+    ],
+    "catalog_matches": 1,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "josaphat-kuntsevych",
+    "terms": [
+      "Josaphat Kuntsevych",
+      "Saint Josaphat Kuntsevych"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "denis-and-companions",
+    "terms": [
+      "Denis and Companions",
+      "Saint Denis and Companions"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-fisher-and-thomas-more",
+    "terms": [
+      "John Fisher and Thomas More",
+      "Thomas More and John Fisher"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-zaccaria",
+    "terms": [
+      "Anthony Mary Zaccaria",
+      "Saint Anthony Mary Zaccaria"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "cajetan-of-thiene",
+    "terms": [
+      "Cajetan",
+      "Saint Cajetan"
+    ],
+    "catalog_matches": 2,
+    "candidates": [
+      {
+        "provider": "artic",
+        "title": "Virgin and Child Appearing to Saint Cajetan of Thiene",
+        "artist": "Domenico Maria Canuti\nItalian, 1625-1684",
+        "source_url": "https://www.artic.edu/artworks/129765",
+        "image_url": "https://www.artic.edu/iiif/2/59af5f2b-52e1-26fb-9741-74298a724319/full/843,/0/default.jpg",
+        "credit": "Katharine Shea Memorial Fund",
+        "date": "1681/82",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "asset_status": "download_failed",
+        "download_error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "provider": "artic",
+        "title": "Saint Cajetan of Thiene Interceding for Victims of the Plague",
+        "artist": "Style of or after Francesco Solimena\nItalian, 1657-1747",
+        "source_url": "https://www.artic.edu/artworks/84977",
+        "image_url": "https://www.artic.edu/iiif/2/49cf0c2e-2550-c142-b450-e2910255b630/full/843,/0/default.jpg",
+        "credit": "The Leonora Hall Gurley Memorial Collection",
+        "date": "n.d.",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "asset_status": "download_failed",
+        "download_error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "fidelis-of-sigmaringen",
+    "terms": [
+      "Fidelis of Sigmaringen",
+      "Saint Fidelis of Sigmaringen"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "hedwig-of-silesia",
+    "terms": [
+      "Hedwig of Silesia",
+      "Saint Hedwig"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "isidore-the-farmer",
+    "terms": [
+      "Isidore the Farmer",
+      "Isidore the Laborer",
+      "Isidro Labrador"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "jerome-emiliani",
+    "terms": [
+      "Jerome Emiliani",
+      "Saint Jerome Emiliani"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-leonardi",
+    "terms": [
+      "John Leonardi",
+      "Saint John Leonardi"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "john-of-capistrano",
+    "terms": [
+      "John of Capistrano",
+      "John Capistran",
+      "Giovanni da Capestrano"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "pancras-of-rome",
+    "terms": [
+      "Saint Pancras",
+      "St. Pancras",
+      "Pancratius"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "stephen-i-of-hungary",
+    "terms": [
+      "Stephen of Hungary",
+      "Saint Stephen of Hungary"
+    ],
+    "catalog_matches": 1,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "andrew-dung-lac-and-companions",
+    "terms": [
+      "Vietnamese Martyrs",
+      "Martyrs of Vietnam"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "korean-martyrs",
+    "terms": [
+      "Korean Martyrs",
+      "Martyrs of Korea"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "augustine-zhao-rong-and-companions",
+    "terms": [
+      "Chinese Martyrs",
+      "Martyrs of China"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "charles-lwanga-and-companions",
+    "terms": [
+      "Uganda Martyrs",
+      "Martyrs of Uganda"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "lawrence-ruiz-and-companions",
+    "terms": [
+      "Lorenzo Ruiz",
+      "Lawrence Ruiz"
+    ],
+    "catalog_matches": 0,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "nereus-and-achilleus",
+    "terms": [
+      "Nereus and Achilleus",
+      "Saints Nereus and Achilleus"
+    ],
+    "catalog_matches": 0,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "Leaf from the Hours of Duke Louis of Savoy: Saints Nereus and Achilleus",
+        "artist": "Unknown",
+        "source_url": "https://clevelandart.org/art/1952.4",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1952.4/1952.4_web.jpg",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "date": "mid-1400s",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/nereus-and-achilleus-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1952.4/1952.4_web.jpg",
+        "downloaded_sha256": "08608bad8e90f0730aff5c04ab6672d89af294672cd26a3c92aadbd899489db4",
+        "optimized_sha256": "8c66d2bc50d1ed37995117a2fbf3e9ca222fffbec21ee9b0410279b9d348389b",
+        "width": 752,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "paul-miki-and-companions",
+    "terms": [
+      "Martyrs of Japan",
+      "Paul Miki"
+    ],
+    "catalog_matches": 2,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "The Martyrs of Japan",
+        "artist": "Jacques Callot (French, 1592–1635)",
+        "source_url": "https://clevelandart.org/art/1990.106",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1990.106/1990.106_web.jpg",
+        "credit": "Gift of Mrs. Henry Trenkamp Jr., in memory of her husband Henry Trenkamp Jr.",
+        "date": "1627",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/paul-miki-and-companions-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1990.106/1990.106_web.jpg",
+        "downloaded_sha256": "278762399ce073ab17387d8a9cd8f4fd2221ec2299199da85f40a97598b6ee35",
+        "optimized_sha256": "edbb0f31b613873eb8cc77f8c4fc1db824612f55960012e09056a4e295df4abb",
+        "width": 634,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "cleveland",
+        "title": "The Martyrs of Japan",
+        "artist": "Jacques Callot (French, 1592–1635)",
+        "source_url": "https://clevelandart.org/art/2001.31",
+        "image_url": "https://openaccess-cdn.clevelandart.org/2001.31/2001.31_web.jpg",
+        "credit": "Gift of Ann and Richard Gridley",
+        "date": "1600s",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/paul-miki-and-companions-2.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/2001.31/2001.31_web.jpg",
+        "downloaded_sha256": "0d44c538ea7a96f2d2f7501e6bd7fd2162eaa04b050c257ae7b7b745a67bf0ed",
+        "optimized_sha256": "a4a3ee05dd4055802419d3c671ffade951a7c56090f06ccd182c2fec1e37e179",
+        "width": 610,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "seven-holy-founders-servites",
+    "terms": [
+      "Seven Founders",
+      "Seven Holy Founders",
+      "Servite Founders"
+    ],
+    "catalog_matches": 0,
+    "candidates": [
+      {
+        "provider": "artic",
+        "title": "The Madonna with the Seven Founders of the Servite Order",
+        "artist": "Agostino Masucci (Italian, 1690–1768)",
+        "source_url": "https://www.artic.edu/artworks/94125",
+        "image_url": "https://www.artic.edu/iiif/2/7f41bfb7-ea0c-f173-bb1f-19def17f06aa/full/843,/0/default.jpg",
+        "credit": "Purchased with funds provided by the Harold T. Martin Trust",
+        "date": "c. 1728",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "asset_status": "download_failed",
+        "download_error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "all-souls",
+    "terms": [
+      "All Souls",
+      "Day of the Dead",
+      "Prayer for the Dead"
+    ],
+    "catalog_matches": 1,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "day-of-prayer-legal-protection-unborn",
+    "terms": [
+      "Visitation",
+      "Virgin of the Expectation"
+    ],
+    "catalog_matches": 49,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "The Visitation",
+        "artist": "Albrecht Dürer (German, 1471–1528)",
+        "source_url": "https://clevelandart.org/art/1959.99.9",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1959.99.9/1959.99.9_web.jpg",
+        "credit": "Dudley P. Allen Fund",
+        "date": "c. 1504",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/day-of-prayer-legal-protection-unborn-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1959.99.9/1959.99.9_web.jpg",
+        "downloaded_sha256": "e81e2b627060939cd7a762da06f8c3148f8b322bee11989ebb43bd7968ba4ba0",
+        "optimized_sha256": "2f03b5dde96efbe56c3ef7197bb87fc2b262d87a93b4670f2ad7dbe0741b1c7a",
+        "width": 638,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "cleveland",
+        "title": "Leaf from a Book of Hours: The Visitation",
+        "artist": "Boucicaut Master (French, Paris, active about 1410–25)",
+        "source_url": "https://clevelandart.org/art/1953.366.1",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1953.366.1/1953.366.1_web.jpg",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "date": "c. 1415",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/day-of-prayer-legal-protection-unborn-2.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1953.366.1/1953.366.1_web.jpg",
+        "downloaded_sha256": "b4644bcfc3971623a62cef1b5288afbee10c82bf3e3e7574457dddfb1fd30842",
+        "optimized_sha256": "ee0e0f2ad644cc71ace61e4fdea2f34d57658bfe1d3d1372e967b74eac0cda20",
+        "width": 676,
+        "height": 900,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "dedication-of-consecrated-churches-on-october-25",
+    "terms": [
+      "Consecration of a Church",
+      "Dedication of a Church"
+    ],
+    "catalog_matches": 1,
+    "candidates": [],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "dedication-of-the-basilica-of-saint-mary-major",
+    "terms": [
+      "Santa Maria Maggiore",
+      "Saint Mary Major"
+    ],
+    "catalog_matches": 9,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "Eighteen Views of Rome: The Quattro Fontane Looking Toward Santa Maria Maggiore",
+        "artist": "Lievin Cruyl (Flemish, c. 1640-c. 1720)",
+        "source_url": "https://clevelandart.org/art/1943.274",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1943.274/1943.274_web.jpg",
+        "credit": "Dudley P. Allen Fund",
+        "date": "1665",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/dedication-of-the-basilica-of-saint-mary-major-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1943.274/1943.274_web.jpg",
+        "downloaded_sha256": "6826a7bd8efd1c16b18e07ee60e3d23dc57eca499c5003d6b73972749b996067",
+        "optimized_sha256": "191bf313f823e69a2f703bf1dbff62aab034467eab194d44f223470b2842f248",
+        "width": 1119,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "cleveland",
+        "title": "Eighteen Views of Rome: The Basilica of Santa Maria Maggiore",
+        "artist": "Lievin Cruyl (Flemish, c. 1640-c. 1720)",
+        "source_url": "https://clevelandart.org/art/1943.259",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1943.259/1943.259_web.jpg",
+        "credit": "Dudley P. Allen Fund",
+        "date": "1664",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/dedication-of-the-basilica-of-saint-mary-major-2.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1943.259/1943.259_web.jpg",
+        "downloaded_sha256": "e09bf8d0bebc630e06a9b75b12146c8598d791db0e86d0ca148bf9935d92ce47",
+        "optimized_sha256": "748158c770d621666e17c2bc7438381526a5e33c3f35a3514e077a6aa533b67f",
+        "width": 1142,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "dedication-of-the-lateran-basilica",
+    "terms": [
+      "Saint John Lateran",
+      "San Giovanni in Laterano"
+    ],
+    "catalog_matches": 2,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "Album with Views of Rome and Surroundings, Landscape Studies, page 18a: Saint John Lateran, Rome",
+        "artist": "Franz Johann Heinrich Nadorp (German, 1794–1876)",
+        "source_url": "https://clevelandart.org/art/1989.13.v",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1989.13.v/1989.13.v_web.jpg",
+        "credit": "Andrew R. and Martha Holden Jennings Fund",
+        "date": "c. 1830s-70s",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/dedication-of-the-lateran-basilica-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1989.13.v/1989.13.v_web.jpg",
+        "downloaded_sha256": "15494ee353319b124286d5b0f3f12175aa2f61044fddde96c1e29fbdd79b1251",
+        "optimized_sha256": "e45ff7bc4cd1141cbbf1171df2b33b1355a93b5e9c106b518960f893434b6f82",
+        "width": 719,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "sunday-of-the-word-of-god",
+    "terms": [
+      "Four Evangelists",
+      "Christ Teaching",
+      "Christ Reading"
+    ],
+    "catalog_matches": 46,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "The Three Theological Virtures: Faith, Hope, and Charity, Surrounded by the Four Evangelists",
+        "artist": "Pieter I de Jode (Flemish, 1570–1634)",
+        "source_url": "https://clevelandart.org/art/2024.75",
+        "image_url": "https://openaccess-cdn.clevelandart.org/2024.75/2024.75_web.jpg",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "date": "before 1634",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/sunday-of-the-word-of-god-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/2024.75/2024.75_web.jpg",
+        "downloaded_sha256": "2f90c3b27cc173d81606d5d139631ed416deb182f9631258191af76baee1af6a",
+        "optimized_sha256": "0cb060be93312cf9c92673b380b7c2e9bab59707dd4d2ac2b58d9b1d91d1e821",
+        "width": 900,
+        "height": 678,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "cleveland",
+        "title": "Miniature Excised from a Psalter: Christ in Majesty with Symbols of the Four Evangelists",
+        "artist": "Unknown",
+        "source_url": "https://clevelandart.org/art/1945.132",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1945.132/1945.132_web.jpg",
+        "credit": "Mr. and Mrs. William H. Marlatt Fund",
+        "date": "c. 1235",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/sunday-of-the-word-of-god-2.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1945.132/1945.132_web.jpg",
+        "downloaded_sha256": "debe40b83166864e3a817932c39dabf7025945dfcd86bb6b3ee670fb99ff55df",
+        "optimized_sha256": "de37e9f039b318a978edc9209bccee825e0207bd1de231b529c4cfcd816e949f",
+        "width": 665,
+        "height": 893,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "usa-independence-day",
+    "terms": [
+      "Declaration of Independence"
+    ],
+    "catalog_matches": 4,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "Signing the Declaration of Independence",
+        "artist": "Asher B. Durand (American, 1796–1886)",
+        "source_url": "https://clevelandart.org/art/1919.675",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1919.675/1919.675_web.jpg",
+        "credit": "Gift of George A. Goddard",
+        "date": "1823",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/usa-independence-day-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1919.675/1919.675_web.jpg",
+        "downloaded_sha256": "f9522c42861d6797985fe9b9d230bf8fb9a97d582db11df3965c483f62df1214",
+        "optimized_sha256": "6a12943daefbaf92a58192acbe9c7c7dad4b5b9398ab35d7cc4a3d425b562e80",
+        "width": 900,
+        "height": 657,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  },
+  {
+    "id": "usa-thanksgiving-day",
+    "terms": [
+      "Thanksgiving",
+      "Prayer of Thanksgiving"
+    ],
+    "catalog_matches": 14,
+    "candidates": [
+      {
+        "provider": "cleveland",
+        "title": "Thanksgiving in Camp",
+        "artist": "Winslow Homer (American, 1836–1910)",
+        "source_url": "https://clevelandart.org/art/1942.1264",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1942.1264/1942.1264_web.jpg",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "date": "1862",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/usa-thanksgiving-day-1.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1942.1264/1942.1264_web.jpg",
+        "downloaded_sha256": "339a2f9acfdcc481814c4d12f23d3632bd9efb64705b8501e2a3c503e86cd31b",
+        "optimized_sha256": "d1fbc08fcd8ad53f0b74e89bb7e6978b0a0030decf0838872fa3e525f82f50d2",
+        "width": 1200,
+        "height": 809,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "cleveland",
+        "title": "Thanksgiving Day - The Dance",
+        "artist": "Winslow Homer (American, 1836–1910)",
+        "source_url": "https://clevelandart.org/art/1942.1215.b",
+        "image_url": "https://openaccess-cdn.clevelandart.org/1942.1215.b/1942.1215.b_web.jpg",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "date": "1858",
+        "rights_screen": "source_claim_cc0",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "not_approved",
+        "local_image": "images/usa-thanksgiving-day-2.webp",
+        "downloaded_url": "https://openaccess-cdn.clevelandart.org/1942.1215.b/1942.1215.b_web.jpg",
+        "downloaded_sha256": "134503fca31a3865a329e6b46a9cca666550badf5fefdfb13c9cbe8e8edf16a3",
+        "optimized_sha256": "8a74b6f0202eadba18baf3fa3d618808b808bebb9e6f9c1ebd49ccff76e83b42",
+        "width": 1200,
+        "height": 888,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "met",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "production_approved": false
+  }
+]

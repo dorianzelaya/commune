@@ -1,0 +1,24 @@
+[
+  {
+    "provider": "cleveland",
+    "title": "Thanksgiving Day - The Dance",
+    "artist": "Winslow Homer (American, 1836–1910)",
+    "source_url": "https://clevelandart.org/art/1942.1215.b",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1942.1215.b/1942.1215.b_web.jpg",
+    "credit": "Purchase from the J. H. Wade Fund",
+    "date": "1858",
+    "rights_screen": "source_claim_cc0",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "approval": "not_approved",
+    "local_image": "images/usa-thanksgiving-day-2.webp",
+    "downloaded_url": "https://openaccess-cdn.clevelandart.org/1942.1215.b/1942.1215.b_web.jpg",
+    "downloaded_sha256": "134503fca31a3865a329e6b46a9cca666550badf5fefdfb13c9cbe8e8edf16a3",
+    "optimized_sha256": "8a74b6f0202eadba18baf3fa3d618808b808bebb9e6f9c1ebd49ccff76e83b42",
+    "width": 1200,
+    "height": 888,
+    "asset_status": "staged_pending_review",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "id": "usa-thanksgiving-day"
+  }
+]

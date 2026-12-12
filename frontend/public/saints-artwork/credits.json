@@ -1582,5 +1582,27 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "modification": "Resized proportionally and converted to WebP; existing source crop retained where present; no new crop by Commune.",
     "sha256": "776e0261b0302ac753644ae1dd3f7d1413ad15767429896eab9bba6bf823980b"
+  },
+  {
+    "asset": "/saints-artwork/elizabeth-ann-seton.webp",
+    "title": "Elizabeth Ann Seton portrait by Amabilia Filicchi.jpg",
+    "creator": "Amabilia Filicchi",
+    "credit": "https://setonshrine.org/elizabeth-ann-seton/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Ann_Seton_portrait_by_Amabilia_Filicchi.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Proportional resizing and WebP conversion; no crop by Commune.",
+    "sha256": "6c28a68999569cb17d873abaa852f0796ec313711d1ea178d5d80ffbdd071fd3"
+  },
+  {
+    "asset": "/saints-artwork/john-bosco.webp",
+    "title": "John bosco old photo.jpg",
+    "creator": "Unknown historical photographer",
+    "credit": "here",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_bosco_old_photo.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Proportional resizing and WebP conversion; no crop by Commune.",
+    "sha256": "7a92b4264a5862d2b5b4090ca1a5762a004ca30ab87de372bd4a3c7430627e60"
   }
 ]
