@@ -1,0 +1,37 @@
+name: Validate compact Saints landing artwork
+on:
+  push:
+    branches: [review/compact-saints-landing]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'c4627f468ad95e06a77fd062aa3732feb3164a04'
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Check landing order and approved artwork
+        working-directory: frontend
+        run: |
+          node scripts/check-saints-landing-artwork.mjs
+          node scripts/check-saints-artwork.mjs
+      - name: Install dependencies
+        working-directory: frontend
+        run: npm ci
+      - name: Production build
+        working-directory: frontend
+        run: npm run build
+      - name: Promote validated commit
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = '333abd45857753826305f3f16a4e90b88e88f255'
+          test "$(git rev-parse HEAD)" = 'c4627f468ad95e06a77fd062aa3732feb3164a04'
+          git push origin 'c4627f468ad95e06a77fd062aa3732feb3164a04:refs/heads/main'
