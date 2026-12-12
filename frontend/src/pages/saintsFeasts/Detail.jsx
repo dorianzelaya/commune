@@ -1,7 +1,6 @@
 import { BookOpen, ChevronDown, ChevronRight, Cross } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { profileCalendarHref, profileObservance, profileIsSaint, profileParagraphs } from '../../utils/saintsProfile'
-import { approvedCelebrationArtwork } from '../../utils/saintsArtwork'
 import { BIBLE_BOOKS, getBookBySlug } from '../../data/bible'
 import { POPES_TOPIC } from '../../data/popes'
 import { findPrayer } from '../../data/prayerIndex'
@@ -131,7 +130,7 @@ function ProfileFrontispiece({ data, dates, observance, rank, href }) {
         <h1 className="sf-profile-name">{data.name}</h1>
         {data.subtitle && <p className="sf-designation">{data.subtitle}</p>}
         <Cross className="sf-profile-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
-        <Artwork key={data.id} artwork={approvedCelebrationArtwork(data, lang)} />
+        <Artwork key={data.id} artwork={data.prepared_artwork} />
         <svg className="sf-feature-ornament" viewBox="0 0 144 12" aria-hidden="true">
           <path d="M2 6 H61 M83 6 H142" fill="none" stroke="currentColor" strokeWidth=".7" />
           <path d="M72 2 L76 6 L72 10 L68 6 Z" fill="currentColor" />

@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { createLandingCache, prepareLandingArtwork } from '../src/utils/saintsLandingCache.js'
+import { prefetchTarget, celebrationEndpoint, directoryEndpoint, createPrefetchQueue } from '../src/utils/saintsNavigation.js'
+const sunday='us_ascension_sunday', thursday='us_ascension_thursday'
+assert.equal(prefetchTarget('/saints-feasts/celebrations/guadalupe?date=2026-12-12','en',sunday).path, celebrationEndpoint('guadalupe','en',sunday))
+assert.equal(prefetchTarget('/saints-feasts/celebrations/guadalupe?profile='+thursday,'es',sunday).path, celebrationEndpoint('guadalupe','es',thursday))
+assert.equal(prefetchTarget('/saints-feasts/identities/divine_person%3Ajesus','en',sunday).path,'/identities/divine_person%3Ajesus?lang=en')
+assert.equal(prefetchTarget('/saints-feasts/directory/marian','es',sunday).path,directoryEndpoint('marian','','es'))
+for(const href of ['/readings','https://other.example/saints-feasts/celebrations/a','/saints-feasts/identities/a/members','/saints-feasts/celebrations/%2F','/saints-feasts/directory/bad'])assert.equal(prefetchTarget(href,'en',sunday),null)
+let clock=0, requests=0, resolve
+const cache=createLandingCache(()=>clock,300000,40)
+const key=celebrationEndpoint('guadalupe','en',sunday)
+const first=cache.load(key,()=>{requests++;return new Promise(r=>{resolve=r})})
+const click=cache.load(key,()=>{throw Error('duplicate')})
+assert.equal(first,click)
+await Promise.resolve()
+const data={meta:{release_id:'one'},name:'Guadalupe',prepared_artwork:{width:200,height:220}}
+resolve(data)
+assert.equal(await click,data)
+assert.equal(cache.peek(key),data)
+assert.equal(requests,1)
+assert.equal(cache.peek(celebrationEndpoint('guadalupe','es',sunday)),null)
+cache.invalidateRelease('two')
+assert.equal(cache.peek(key),null)
+await cache.load(key,async()=>data)
+cache.forget(key)
+assert.equal(cache.peek(key),null)
+let active=0,max=0,started=[],finish=[]
+const queue=createPrefetchQueue(value=>{active++;max=Math.max(max,active);started.push(value);return new Promise(r=>finish.push(()=>{active--;r()}))})
+for(let i=0;i<6;i++)queue.add(i,i)
+await Promise.resolve()
+assert.deepEqual(started,[0,1])
+queue.remove(2)
+queue.close()
+finish.forEach(f=>f())
+await new Promise(r=>setTimeout(r,0))
+assert.equal(max,2)
+assert.deepEqual(started,[0,1])
+const route=readFileSync(new URL('../src/pages/SaintsFeasts.jsx',import.meta.url),'utf8')
+assert.match(route,/observeSaintsLinks\(scrollRef.current/)
+assert.ok(!route.includes("record?.params.kind === 'celebrations' && Boolean(data)"))
+assert.match(route,/screen === 'detail' && !busy && data/)
+const api=readFileSync(new URL('../src/saintsFeasts.js',import.meta.url),'utf8')
+assert.match(api,/await prepareLandingArtwork\(artwork\)/)
+assert.match(api,/cacheFor\(path, allPages, landing\)\?\.peek\(path\)/)
+console.log('Profile and category prefetch keys, shared in-flight loads, cache isolation, bounded queue and stable route checks passed')

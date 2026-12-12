@@ -85,7 +85,7 @@ export function DirectoryRail({ data, category, search }) {
   return <AlphabetRail alphabet={alphabet} present={present} label={t('saints.jumpToLetter')} />
 }
 
-export function DirectoryView({ data, category, search, onSearch, href }) {
+export function DirectoryView({ data, pending, category, search, onSearch, href }) {
   const { t, lang } = useLang()
   const groups = category && data ? directoryGroups(data.items, lang) : []
   const searchLabel = category ? t(`saints.searchCategory.${category}`) : t('saints.search')
@@ -100,7 +100,7 @@ export function DirectoryView({ data, category, search, onSearch, href }) {
                            note={t(`saints.category.${key}.description`)} icon={ICONS[key]} focus={`category-${key}`} />
           ))}
         </nav>
-      ) : data && (data.items.length ? (
+      ) : pending ? <p role="status" className="sf-muted">{t('common.loading')}</p> : data && (data.items.length ? (
         <div data-sf-results tabIndex={-1}>
           {category && !search.trim() ? <AlphabeticalIndex groups={groups} href={href} /> : <RecordList items={data.items} href={href} />}
         </div>

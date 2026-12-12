@@ -3,7 +3,9 @@ import API_URL from './config'
 import { loadDirectoryPages } from './utils/saintsDirectory'
 import { loadLandingSnapshot } from './utils/saintsLanding'
 import { approvedCelebrationArtwork } from './utils/saintsArtwork'
-import { createLandingCache, prepareLandingSnapshot } from './utils/saintsLandingCache'
+import { createLandingCache, prepareLandingSnapshot, prepareLandingArtwork } from './utils/saintsLandingCache'
+import { saintsQuery, celebrationEndpoint, prefetchTarget, createPrefetchQueue } from './utils/saintsNavigation'
+export { saintsQuery, celebrationEndpoint, directoryEndpoint } from './utils/saintsNavigation'
 
 export const SAINTS_PATH = '/saints-feasts'
 export const SUNDAY = 'us_ascension_sunday'
@@ -11,20 +13,14 @@ export const THURSDAY = 'us_ascension_thursday'
 const API_PATH = '/api/v1/saints-feasts'
 const PENDING = { phase: 'loading' }
 const landingCache = createLandingCache()
+const profileCache = createLandingCache(Date.now, undefined, 40)
+const directoryCache = createLandingCache(Date.now, undefined, 12)
 
 class SaintsRequestError extends Error {
   constructor(status) {
     super('Saints & Feasts request failed')
     this.status = status
   }
-}
-
-export function saintsQuery(path, fields) {
-  const params = new URLSearchParams()
-  for (const [key, value] of Object.entries(fields)) {
-    if (value != null && value !== '') params.set(key, value)
-  }
-  return `${path}?${params}`
 }
 
 export function saintsDayPath(date, lang, profile = SUNDAY) {
@@ -60,9 +56,17 @@ function saintsLandingFetch(path, lang) {
     const profile = new URLSearchParams(path.split('?')[1]).get('profile') ?? SUNDAY
     const data = await loadLandingSnapshot(
       () => saintsFetch(path, lang),
-      id => saintsFetch(saintsQuery(`/celebrations/${encodeURIComponent(id)}`, { lang, profile }), lang),
+      id => saintsFetch(celebrationEndpoint(id, lang, profile), lang),
     )
-    return prepareLandingSnapshot(data, article => approvedCelebrationArtwork(article, lang))
+    const prepared = await prepareLandingSnapshot(data, article => approvedCelebrationArtwork(article, lang))
+    if (data.featured_article) {
+      const key = celebrationEndpoint(data.featured_article.id, lang, profile)
+      // The already validated featured article and decoded painting are also
+      // a complete profile; reuse them when the full-profile link is opened.
+      await profileCache.load(key, async () => ({ ...data.featured_article,
+        prepared_artwork: prepared.featured_artwork, artwork_unavailable: prepared.artwork_unavailable }))
+    }
+    return prepared
   })
 }
 
@@ -75,29 +79,113 @@ export function prefetchSaintsToday(date, lang) {
   return saintsLandingFetch(saintsDayPath(date, lang, profile), lang).catch(() => null)
 }
 
-export function useSaintsResource(path, lang, allPages = false, landing = false) {
-  const [request, setRequest] = useState(PENDING)
-  const [attempt, setAttempt] = useState(0)
-  const retry = useCallback(() => setAttempt(value => value + 1), [])
+function clearCaches() {
+  landingCache.clear()
+  profileCache.clear()
+  directoryCache.clear()
+}
 
-  useEffect(() => {
-    if (!path) return
-    const controller = new AbortController()
-    const pending = allPages ? loadDirectoryPages((offset, token) => {
+function cacheFor(path, allPages, landing) {
+  if (!path) return null
+  if (landing) return landingCache
+  if (allPages) return directoryCache
+  if (/^\/(celebrations|identities)\/[^/?]+\?/.test(path)) return profileCache
+  return null
+}
+
+function loadSaintsPath(path, lang, allPages, landing, signal) {
+  if (landing) return saintsLandingFetch(path, lang)
+  const cache = cacheFor(path, allPages, false)
+  const load = async () => {
+    if (allPages) return loadDirectoryPages((offset, token) => {
       const [route, query] = path.split('?')
       const fields = new URLSearchParams(query)
       fields.set('offset', String(offset))
       if (token) fields.set('page_token', token)
       else fields.delete('page_token')
-      return saintsFetch(`${route}?${fields}`, lang, controller.signal)
-    }) : landing ? saintsLandingFetch(path, lang) : saintsFetch(path, lang, controller.signal)
+      return saintsFetch(`${route}?${fields}`, lang)
+    })
+    const data = await saintsFetch(path, lang, cache ? undefined : signal)
+    if (!path.startsWith('/celebrations/')) return data
+    const artwork = approvedCelebrationArtwork(data, lang)
+    const prepared = await prepareLandingArtwork(artwork)
+    return { ...data, prepared_artwork: prepared,
+      artwork_unavailable: artwork?.state === 'approved_asset' && !prepared }
+  }
+  return cache ? cache.load(path, load) : load()
+}
+
+export function prefetchSaintsLink(to, lang, profile) {
+  const target = prefetchTarget(to, lang, profile)
+  if (!target) return Promise.resolve(null)
+  return loadSaintsPath(target.path, lang, target.allPages, false).then(async data => {
+    if (data.biography?.id && target.path.startsWith('/identities/')) {
+      await loadSaintsPath(celebrationEndpoint(data.biography.id, lang, target.profile), lang, false, false)
+    }
+    return data
+  }).catch(error => {
+    if (error.status === 503) clearCaches()
+    return null
+  })
+}
+
+// The scrollport is already shared by directory, calendar and profile
+// links. Observe only visible/nearby anchors; focus/touch gets priority.
+export function observeSaintsLinks(root, lang, profile) {
+  if (!root) return () => {}
+  const queue = createPrefetchQueue(to => prefetchSaintsLink(to, lang, profile))
+  function target(anchor) {
+    const to = anchor?.getAttribute('href')
+    const entry = prefetchTarget(to, lang, profile)
+    return entry ? { to, key: entry.path } : null
+  }
+  const observer = typeof IntersectionObserver === 'function'
+    ? new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const item = target(entry.target)
+        if (!item) continue
+        if (entry.isIntersecting) queue.add(item.key, item.to)
+        else queue.remove(item.key)
+      }
+    }, { root, rootMargin: '120px 0px' }) : null
+  for (const anchor of root.querySelectorAll('a[href]')) {
+    if (target(anchor)) observer?.observe(anchor)
+  }
+  function intent(event) {
+    const item = target(event.target.closest?.('a[href]'))
+    if (item) prefetchSaintsLink(item.to, lang, profile)
+  }
+  root.addEventListener('pointerdown', intent, { passive: true })
+  root.addEventListener('focusin', intent)
+  root.addEventListener('pointerover', intent, { passive: true })
+  return () => {
+    observer?.disconnect()
+    queue.close()
+    root.removeEventListener('pointerdown', intent)
+    root.removeEventListener('focusin', intent)
+    root.removeEventListener('pointerover', intent)
+  }
+}
+
+export function useSaintsResource(path, lang, allPages = false, landing = false) {
+  const [request, setRequest] = useState(PENDING)
+  const [attempt, setAttempt] = useState(0)
+  const retry = useCallback(() => {
+    cacheFor(path, allPages, landing)?.forget(path)
+    setAttempt(value => value + 1)
+  }, [path, allPages, landing])
+
+  useEffect(() => {
+    if (!path) return
+    const controller = new AbortController()
+    const pending = loadSaintsPath(path, lang, allPages, landing, controller.signal)
     pending.then(data => {
       if (controller.signal.aborted) return
-      if (!landing) landingCache.invalidateRelease(data.meta.release_id)
+      for (const cache of [landingCache, profileCache, directoryCache]) cache.invalidateRelease(data.meta.release_id)
       setRequest({ path, landing, phase: 'ready', data })
     }).catch(error => {
       if (!controller.signal.aborted) {
-        if (error.status === 503) landingCache.clear()
+        if (error.status === 503) clearCaches()
         setRequest({ path, landing, phase: 'error', status: error.status ?? 0 })
       }
     })
@@ -116,7 +204,7 @@ export function useSaintsResource(path, lang, allPages = false, landing = false)
     }
   }, [retry])
 
-  const cached = landing ? landingCache.peek(path) : null
+  const cached = cacheFor(path, allPages, landing)?.peek(path)
   const warm = cached ? { phase: 'ready', data: cached } : PENDING
   // Read synchronously on first render; a completed prefetch must not flash
   // the loading view while an effect catches up.

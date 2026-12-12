@@ -2,11 +2,15 @@
 // language and calendar preference. Nothing is persisted across app launches.
 export const LANDING_TTL = 5 * 60 * 1000
 
-export function createLandingCache(now = Date.now, ttl = LANDING_TTL) {
+export function createLandingCache(now = Date.now, ttl = LANDING_TTL, maxEntries = 4) {
   const entries = new Map()
   function peek(key) {
     const entry = entries.get(key)
-    return entry?.data && entry.expires > now() ? entry.data : null
+    if (!entry?.data || entry.expires <= now()) return null
+    // Retain recently visited entries when scrolling through long lists.
+    entries.delete(key)
+    entries.set(key, entry)
+    return entry.data
   }
   function load(key, fetchSnapshot) {
     const ready = peek(key)
@@ -16,7 +20,11 @@ export function createLandingCache(now = Date.now, ttl = LANDING_TTL) {
     const entry = {}
     entries.delete(key)
     entries.set(key, entry)
-    if (entries.size > 4) entries.delete(entries.keys().next().value)
+    while (entries.size > maxEntries) {
+      const oldest = [...entries].find(([k, v]) => k !== key && !v.pending)
+      if (!oldest) break
+      entries.delete(oldest[0])
+    }
     entry.pending = Promise.resolve().then(fetchSnapshot).then(data => {
       entry.data = data
       // Failed artwork stays a consistent cross fallback for this opening,
@@ -34,7 +42,7 @@ export function createLandingCache(now = Date.now, ttl = LANDING_TTL) {
       if (entry.data && entry.data.meta.release_id !== release) entries.delete(key)
     }
   }
-  return { peek, load, invalidateRelease, clear: () => entries.clear() }
+  return { peek, load, invalidateRelease, forget: key => entries.delete(key), clear: () => entries.clear() }
 }
 
 // Prepare the same local asset that the figure renders, including intrinsic

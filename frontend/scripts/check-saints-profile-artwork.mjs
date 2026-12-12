@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 const source=readFileSync(new URL('../src/pages/saintsFeasts/Detail.jsx',import.meta.url),'utf8')
 const profile=source.slice(source.indexOf('function ProfileFrontispiece('),source.indexOf('export function CelebrationDetail('))
-const order=['<h1 className="sf-profile-name">','sf-designation','sf-profile-cross','<Artwork key={data.id} artwork={approvedCelebrationArtwork(data, lang)} />','sf-feature-ornament','sf-profile-facts']
+const order=['<h1 className="sf-profile-name">','sf-designation','sf-profile-cross','<Artwork key={data.id} artwork={data.prepared_artwork} />','sf-feature-ornament','sf-profile-facts']
 let previous=-1
 for(const item of order){const index=profile.indexOf(item);assert.ok(index>previous,'Profile content out of order: '+item);previous=index}
 const css=readFileSync(new URL('../src/styles/saints-feasts.css',import.meta.url),'utf8')

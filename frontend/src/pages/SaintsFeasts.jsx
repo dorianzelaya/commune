@@ -7,6 +7,7 @@ import { useLang } from '../i18n/LanguageContext'
 import { getLocalDateKey } from '../utils/dateKey'
 import {
   SAINTS_PATH, SUNDAY, THURSDAY, saintsDayPath, saintsQuery, validCivilDate, formatCivilDate, useSaintsResource,
+  celebrationEndpoint, directoryEndpoint, observeSaintsLinks,
 } from '../saintsFeasts'
 import { CalendarView, DayObservances, observanceRank } from './saintsFeasts/Calendar'
 import { CATEGORIES, DirectoryView, DirectoryRail, EditorialLink } from './saintsFeasts/Directory'
@@ -214,14 +215,15 @@ function SaintsScreen() {
   let endpoint = null
   if (screen === 'detail') {
     const kind = members ? 'identities' : record.params.kind
-    endpoint = saintsQuery(`/${kind}/${encodeURIComponent(recordId)}${members ? '/members' : ''}`, {
-      lang, ...(members ? pagingQuery : kind === 'celebrations' ? { profile } : {}),
-    })
+    endpoint = kind === 'celebrations' && !members ? celebrationEndpoint(recordId, lang, profile)
+      : saintsQuery(`/${kind}/${encodeURIComponent(recordId)}${members ? '/members' : ''}`, {
+        lang, ...(members ? pagingQuery : {}),
+      })
   } else if (screen === 'calendar') {
     endpoint = saintsQuery(`/calendar/month/${day.slice(0, 4)}/${day.slice(5, 7)}`, { lang, profile })
   } else if (screen === 'directory') {
     if (settled && (category || search.trim())) {
-      endpoint = saintsQuery('/search', { editorial: true, category, q: search.trim(), lang, limit: 100, offset: 0 })
+      endpoint = directoryEndpoint(category, search, lang)
     }
   } else {
     endpoint = saintsDayPath(today, lang, profile)
@@ -231,6 +233,9 @@ function SaintsScreen() {
   const restart = screen !== 'directory' && response.phase === 'error' && response.status === 409 && offset > 0
   const busy = Boolean(endpoint && response.phase === 'loading') || restart
   const scroll = useScrollRestore(location, screen, busy)
+  const scrollRef = scroll.ref
+  useEffect(() => observeSaintsLinks(scrollRef.current, lang, profile),
+    [scrollRef, lang, profile, location.key, response.data, search])
 
   function href(section, id, memberPage = false) {
     const target = new URLSearchParams()
@@ -283,7 +288,7 @@ function SaintsScreen() {
   const titleKey = screen === 'calendar' ? 'saints.calendarTitle' : screen === 'directory'
     ? category ? `saints.category.${category}` : 'saints.directory' : 'saints.title'
   const paging = { offset, limit: LIMIT, token, onPage }
-  const celebrationProfile = screen === 'detail' && !members && record?.params.kind === 'celebrations' && Boolean(data)
+  const celebrationProfile = screen === 'detail' && !members && record?.params.kind === 'celebrations'
 
   return (
     <div className="page sf-page">
@@ -300,13 +305,14 @@ function SaintsScreen() {
                         onPick={date => update({ date }, { replace: true, state: location.state })} onProfile={changeProfile} />
         )}
         {screen === 'directory' && (
-          <DirectoryView data={data} category={category} search={search} href={href}
+          <DirectoryView data={data} pending={busy || !settled} category={category} search={search} href={href}
                          onSearch={q => {
                            scroll.ref.current?.scrollTo({ top: 0 })
                            update({ q, offset: '', pageToken: '' }, { replace: true, state: location.state })
                          }} />
         )}
-        {screen === 'detail' && data && (members ? <Members data={data} paging={paging} href={href} />
+        {screen === 'detail' && busy && <p className="sf-landing-loading" role="status">{t('common.loading')}</p>}
+        {screen === 'detail' && !busy && data && (members ? <Members data={data} paging={paging} href={href} />
           : record.params.kind === 'identities' ? <IdentityDetail data={data} href={href} />
             : <CelebrationDetail data={data} day={day} href={href} returnTo={location.pathname + location.search} />)}
         {!restart && <ScreenFeedback response={response} calendar={screen === 'calendar' || screen === 'landing'} />}
