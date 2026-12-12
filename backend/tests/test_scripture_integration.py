@@ -2017,3 +2017,30 @@ def test_matthew_5_cached_english_reading_serves_only_light_passage(scripture_db
     assert location['verse'] == 15
     assert location['scripture_verified']
     assert 'stale' in day.gospel_text
+
+
+def test_guadalupe_cached_psalm_uses_verified_shared_addresses(scripture_db):
+    from types import SimpleNamespace
+    from sqlalchemy import text as sql
+    from routers.readings_routes import english_reading_fields, reading_locations
+
+    # Synthetic marker text verifies exactly which stored addresses are read,
+    # independently of transcription spelling. Roll back the test rows.
+    try:
+        for verse in (18, 19, 23, 24, 25):
+            scripture_db.execute(sql('insert into bible_verses values (:s, :t, 13, :v, :x)'),
+                dict(s='judith', t='Judith', v=verse, x=f'Fixture verse {verse}.'))
+        day = SimpleNamespace(first_reading_ref=None, first_reading_text=None,
+                              psalm_ref='Judith 13:18bcde, 19', psalm_text='Fixture verse 18. Fixture verse 19.',
+                              second_reading_ref=None, second_reading_text=None,
+                              gospel_ref=None, gospel_text=None)
+        texts = english_reading_fields(scripture_db, day)
+        assert texts[1] == 'Fixture verse 23. Fixture verse 24. Fixture verse 25.'
+        assert day.psalm_text == 'Fixture verse 18. Fixture verse 19.'
+        [location] = reading_locations(scripture_db, day, texts)
+        assert (location['book_slug'], location['chapter'], location['verse'], location['verse_end']) == ('judith', 13, 23, 25)
+        assert location['scripture_verified']
+        scripture_db.execute(sql("delete from bible_verses where book_slug='judith' and chapter_num=13 and verse_num=25"))
+        assert english_reading_fields(scripture_db, day)[1] == 'This Scripture passage could not be loaded.'
+    finally:
+        scripture_db.rollback()

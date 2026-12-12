@@ -8,6 +8,7 @@ import { liturgicalDay } from '../data/liturgicalWeek'
 import { parsePsalmRef, vulgateFor } from '../data/psalmStanzas'
 import { authFetch } from '../api'
 import { getLocalDateKey } from '../utils/dateKey'
+import { currentReadingSnapshot, resolvedReadingLocation, guadalupeJudithSelection } from '../utils/readingsSnapshot'
 
 // Liturgical colours are the Church's, not the user's theme: they stay
 // the same whichever palette the app is set to.
@@ -51,7 +52,7 @@ function Readings() {
   const [readings, setReadings] = useState(() => {
     try {
       const saved = JSON.parse(localStorage.getItem('cached_home_data') || 'null')
-      return saved && saved.date === day ? saved : null
+      return saved && saved.date === day && currentReadingSnapshot(saved) ? saved : null
     } catch {
       return null
     }
@@ -69,10 +70,11 @@ function Readings() {
       setError('')
       setLoading(true)
       try {
-        const response = await authFetch(`/readings/today?date=${day}&lang=${lang}`)
+        const response = await authFetch(`/readings/today?date=${day}&lang=${lang}`, { cache: 'no-store' })
         if (!response.ok) throw new Error(t('readings.loadError'))
         const data = await response.json()
         if (id !== seq.current) return
+        if (!currentReadingSnapshot(data)) throw new Error(t('readings.loadError'))
         setReadings(data)
         // Only today's goes in the shared cache: the home screen and the
         // theme read the same key and must not pick up another date.
@@ -98,8 +100,15 @@ function Readings() {
     setParams(value === today ? {} : { date: value }, { replace: true })
   }
 
-  function openInBible(ref) {
-    const loc = refLocation(ref)
+  function locationFor(block) {
+    // The displayed citation uses lectionary numbering, not necessarily the
+    // shared Bible addresses. Prefer the backend's resolved location.
+    const resolved = resolvedReadingLocation(readings?.locations, block.id, block.ref, BIBLE_BOOKS)
+    return resolved ?? (guadalupeJudithSelection(block.ref) ? null : refLocation(block.ref))
+  }
+
+  function openInBible(block) {
+    const loc = locationFor(block)
     if (!loc) return
     navigate('/bible', {
       state: {
@@ -319,8 +328,8 @@ function Readings() {
               ) : (
                 <p className="reading-text">{b.text}</p>
               )}
-              {refLocation(b.ref) && (
-                <button className="reading-open" onClick={() => openInBible(b.ref)}>
+              {locationFor(b) && (
+                <button className="reading-open" onClick={() => openInBible(b)}>
                   <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M3 5a2 2 0 012-2h5v18H5a2 2 0 01-2-2z" />
                     <path d="M21 5a2 2 0 00-2-2h-5v18h5a2 2 0 002-2z" />

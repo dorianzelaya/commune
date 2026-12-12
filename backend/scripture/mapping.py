@@ -8,6 +8,7 @@ is never mapped automatically; callers get `verified=False` and decide.
 """
 import json
 import os
+import re
 from dataclasses import dataclass
 
 _HERE = os.path.dirname(__file__)
@@ -239,6 +240,18 @@ def _psalms(chapter, verses, notes, convention) -> Resolved:
 # chapter-wide rule would claim far more than was looked at, and an opening
 # phrase on its own only shows where a passage starts.
 CHECKED_AGAINST_THE_LECTIONARY = {
+    # https://bible.usccb.org/bible/readings/121226.cfm
+    # https://scriptura.fsspx.org/en/challoner/jdt/13
+    # The blessing of Judith in NABRE 13:18 corresponds to Douay 13:23-24;
+    # NABRE 13:19 corresponds to Douay 13:25. This confirms the generated
+    # table's anchors for these two verses, not the remainder of Judith.
+    # As elsewhere, the selection uses complete shared Douay verse addresses,
+    # not a newly composed liturgical text or an invented subverse boundary.
+    'nabre|Judith 13:18bcde, 19': {
+        'segments': [[13, [23, 24, 25]]],
+        'note': 'Guadalupe: USCCB 2026-12-12 selection checked against '
+                'Douay Judith 13:23-25. Only this selection is verified.',
+    },
     # https://bible.usccb.org/bible/readings/110826.cfm
     # NABRE 6:12 "Resplendent and unfading" is our 6:13; 6:13 "She hastens
     # to make herself known" is our 6:14 ("She preventeth them that covet
@@ -421,6 +434,11 @@ CHECKED_AGAINST_THE_LECTIONARY = {
     },
 }
 
+def guadalupe_judith_selection(raw):
+    """Exact lectionary selection, allowing only typographic variants."""
+    return bool(re.fullmatch(r'Judith\s+13\s*:\s*18\s*bcde\s*,\s*19\.?', (raw or '').strip(), re.IGNORECASE))
+
+
 def citation_key(raw):
     """A citation as written, with only the dash and the spacing settled.
 
@@ -430,6 +448,8 @@ def citation_key(raw):
     touched: the book name, the numbers and the letter suffixes all have to
     agree, because this table is the one place a citation is taken on trust.
     """
+    if guadalupe_judith_selection(raw):
+        return 'judith 13:18bcde, 19'
     s = (raw or '')
     for dash in ('\u2014', '\u2013', '\u2212'):
         s = s.replace(dash, '-')

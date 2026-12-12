@@ -2199,3 +2199,18 @@ def test_matthew_5_first_reading_request_serves_spanish(
     [location] = result['locations']
     assert (location['book_slug'], location['chapter'], location['verse']) == ('matthew', 5, 15)
     assert len(saved) == response.commits == bool(english_gospel)
+
+
+def test_guadalupe_spanish_bypasses_stale_readings_cache(es_db, monkeypatch):
+    from routers import readings_routes as rr
+    from scripture.resolver import resolve
+    es_db.migrated = {'seek': 1, 'readings': 1}
+    row = _reading_row('Judith 13:18bcde, 19', es='texto incorrecto en caché')
+    def resolve_spanish(db, reference, source='daily_readings'):
+        result = resolve(reference, source)
+        assert result.verified and result.segments == [(13, [23, 24, 25])]
+        return 'Texto de prueba de los versículos correctos.', [], [], []
+    import services
+    monkeypatch.setattr(services, 'spanish_reading_text', resolve_spanish)
+    assert rr.spanish_reading_fields(es_db, row)[0] == 'Texto de prueba de los versículos correctos.'
+    assert row.first_reading_text_es == 'texto incorrecto en caché'

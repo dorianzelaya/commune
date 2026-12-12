@@ -528,3 +528,7 @@ Superseded decisions or earlier reports:
 ```
 
 **End of checkpoint v1.16. Resume at section 1.**
+
+## December 12, 2026 — Guadalupe reading correction (repository change)
+
+User screenshot showed wrong cached Judith verses beneath the correct USCCB citation. USCCB 2026-12-12 (https://bible.usccb.org/bible/readings/121226.cfm) and Douay 13 (https://scriptura.fsspx.org/en/challoner/jdt/13) establish shared addresses 23–25 for NABRE 13:18bcde, 19. Added the selection to the reviewed resolver table, bypassed affected English/Spanish cached reading text at response time (no database migration), added response revision and frontend stale-cache guard, and used server-resolved Bible locations. Five frontend helper cases executed successfully; backend regression tests added but not run in this environment because the repository and dependencies cannot be cloned here. Full build, real database verse presence, Spanish resolution, deployment and wider audit of unverified lectionary references remain to be verified. The exact selection is corrected without changing native Bible addresses, other selections, or publication records.

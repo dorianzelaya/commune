@@ -12,6 +12,7 @@ from services import (resolved_segments, verified_scripture_flags,
                       spanish_reading_text, spanish_scripture,
                       spanish_cache_trusted, fetch_daily_content)
 from scripture import spanish as sp
+from scripture.mapping import guadalupe_judith_selection
 from auth import get_current_user
 from saint_titles import lookup_title
 import models
@@ -144,6 +145,7 @@ def reading_locations(db, row, english_texts=None):
             "book_slug": slug,
             "chapter": chapter,
             "verse": verse,
+            "verse_end": ranges[0][1] if ranges else verse,
             # See the Seek route: false means served but not confirmed.
             "scripture_verified": verified.get(slot, False),
         })
@@ -156,11 +158,15 @@ def english_reading_fields(db: Session, row):
     affected = []
     for slot, ref_key, _ in READING_SLOTS:
         ref = getattr(row, ref_key)
-        if matthew_5_selects(ref, (13, 14, 35)):
+        if matthew_5_selects(ref, (13, 14, 35)) or guadalupe_judith_selection(ref):
             affected.append((slot, ref, "daily_readings"))
     fresh = verified_scripture_texts(db, affected)
-    return tuple(fresh.get(slot, getattr(row, text_key))
-                 for slot, _, text_key in READING_SLOTS)
+    # Never fall back to the known-wrong cached Judith passage if an
+    # expected Bible verse is missing from the database.
+    return tuple(fresh.get(slot, 'This Scripture passage could not be loaded.'
+                           if guadalupe_judith_selection(getattr(row, ref_key))
+                           else getattr(row, text_key))
+                 for slot, ref_key, text_key in READING_SLOTS)
 
 
 def spanish_reading_fields(db: Session, row, *, persist=True):
@@ -207,7 +213,7 @@ def spanish_reading_fields(db: Session, row, *, persist=True):
             continue
         es_key = en_key + '_es'
         have = getattr(row, es_key)
-        affected = spanish_matthew_5_affected(ref)
+        affected = spanish_matthew_5_affected(ref) or guadalupe_judith_selection(ref)
         if have and trusted and not affected:
             out.append(have)
             continue
@@ -257,12 +263,15 @@ def reading_response(db, row, lang, *, persist=True):
     if lang.lower() == "es":
         desc, quote = spanish_saint_fields(db, row, persist=persist)
         r1, psalm, r2, gospel = spanish_reading_fields(db, row, persist=persist)
+        if any(guadalupe_judith_selection(getattr(row, ref_key)) for _, ref_key, _ in READING_SLOTS):
+            english_texts = english_reading_fields(db, row)
     else:
         desc, quote = row.saint_description, row.saint_quote
         english_texts = english_reading_fields(db, row)
         r1, psalm, r2, gospel = english_texts
     return {
         "date": row.date,
+        "scripture_revision": 2,
         "liturgical_season": row.liturgical_season,
         "liturgical_color": row.liturgical_color,
         "first_reading_ref": row.first_reading_ref,
@@ -350,6 +359,8 @@ async def get_today_readings(
         spanish_matthew_5_affected(content.get(ref_key))
         for _, ref_key, _ in READING_SLOTS
     )
+    corrected_selection = any(guadalupe_judith_selection(content.get(ref_key))
+                              for _, ref_key, _ in READING_SLOTS)
     if unresolved:
         print(
             f"[readings] not caching {content['date']}, "
@@ -357,13 +368,13 @@ async def get_today_readings(
             flush=True,
         )
         return (reading_response(db, db_content, lang, persist=False)
-                if affected_spanish else content)
+                if affected_spanish or corrected_selection else content)
 
     db.add(db_content)
     db.commit()
     db.refresh(db_content)
 
-    return reading_response(db, db_content, lang) if affected_spanish else content
+    return reading_response(db, db_content, lang) if affected_spanish or corrected_selection else content
 
 
 def clean_saint_name(name: str) -> str:

@@ -432,3 +432,13 @@ def test_matthew_5_modern_boundaries(reference, shared):
 @pytest.mark.parametrize('source', ['bible_reader', 'saved_verse', 'seek_curated'])
 def test_matthew_5_shared_addresses_stay_stable(source):
     assert douay('Matthew 5:14-16', source) == [(5, [14, 15, 16])]
+
+
+@pytest.mark.parametrize('reference', ['Judith 13:18bcde, 19', 'Judith 13:18BCDE,19', 'Judith 13:18 bcde, 19.'])
+def test_guadalupe_judith_matches_verified_douay_addresses(reference):
+    assert douay(reference) == [(13, [23, 24, 25])]
+    assert douay(reference, 'bible_reader') == [(13, [18, 19])]
+
+
+def test_other_judith_selections_do_not_inherit_the_guadalupe_review():
+    assert not resolve('Judith 13:17-20', 'daily_readings').verified

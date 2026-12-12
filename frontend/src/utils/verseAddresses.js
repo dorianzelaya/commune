@@ -208,6 +208,7 @@ export function bySharedAddress(blocks) {
 export const SCRIPTURE_NOTICES = [
   'Este pasaje no está incluido en esta edición de la Biblia.',
   'No se pudo cargar este pasaje.',
+  'This Scripture passage could not be loaded.',
 ]
 
 export function isScriptureNotice(text) {
