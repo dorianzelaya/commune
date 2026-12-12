@@ -1,0 +1,36 @@
+name: Validate Saints calendar preloading
+on:
+  push:
+    branches: [review/saints-calendar-preload]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '5566e74540bcea598d27ea11bab769bf4d373b29'
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Check calendar preloading and Saints regressions
+        working-directory: frontend
+        run: |
+          for test in scripts/check-saints-*.mjs; do node "$test" || exit 1; done
+      - name: Install dependencies
+        working-directory: frontend
+        run: npm ci
+      - name: Build frontend
+        working-directory: frontend
+        run: npm run build
+      - name: Promote validated release
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = '6bbd9361cf4af63911d5ea47b0bd00dcacdabfe3'
+          test "$(git rev-parse HEAD)" = '5566e74540bcea598d27ea11bab769bf4d373b29'
+          git push origin '5566e74540bcea598d27ea11bab769bf4d373b29:refs/heads/main'
