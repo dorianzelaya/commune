@@ -1,13 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, Navigate, matchPath, useLocation, useNavigate, useNavigationType } from 'react-router-dom'
-import { CalendarDays, Library } from 'lucide-react'
+import { ArrowRight, CalendarDays, Cross, Library } from 'lucide-react'
+import { landingObservances, landingIntroduction } from '../utils/saintsLanding'
 import BackButton from '../components/BackButton'
 import { useLang } from '../i18n/LanguageContext'
 import { getLocalDateKey } from '../utils/dateKey'
 import {
   SAINTS_PATH, SUNDAY, THURSDAY, saintsDayPath, saintsQuery, validCivilDate, formatCivilDate, useSaintsResource,
 } from '../saintsFeasts'
-import { CalendarView, DayObservances, ReadingsRow, observanceRank } from './saintsFeasts/Calendar'
+import { CalendarView, DayObservances, observanceRank } from './saintsFeasts/Calendar'
 import { CATEGORIES, DirectoryView, DirectoryRail, EditorialLink } from './saintsFeasts/Directory'
 import { Artwork, CelebrationDetail, IdentityDetail, Members } from './saintsFeasts/Detail'
 
@@ -106,49 +107,53 @@ function ScreenFeedback({ response, calendar }) {
 
 function Landing({ today, data, href, profile }) {
   const { t, lang } = useLang()
-  const principal = data?.occurrences.find(item => item.role === 'primary')
-  const featured = principal?.celebration_id ? principal : data?.occurrences.find(item =>
-    item.role === 'optional' && item.celebration_id)
+  const { featured, additional } = landingObservances(data)
   const endpoint = featured ? saintsQuery(`/celebrations/${featured.celebration_id}`, { lang, profile }) : null
   const article = useSaintsResource(endpoint, lang).data
   const publishedArticle = article?.meta.release_id === data?.meta.release_id ? article : null
-  const featureUrl = featured ? href('celebrations', featured.celebration_id) : null
-  const calendarUrl = href('calendar')
+  const introduction = landingIntroduction(publishedArticle, lang)
   const dateLabel = formatCivilDate(today, lang, { weekday: 'long', month: 'long', day: 'numeric' })
-  const significance = publishedArticle?.significance
-  const introduction = publishedArticle?.introduction ?? (significance?.length <= 240 ? significance : null)
 
   return (
-    <>
-      <Link className="sf-landing-date" to={calendarUrl} state={{ saintsBack: true }}
-            aria-label={`${dateLabel}, ${t('saints.calendarTitle')}`}>
+    <div className="sf-landing">
+      <div className="sf-landing-date">
         <time dateTime={today}>{dateLabel}</time>
-        <CalendarDays size={18} aria-hidden="true" />
-      </Link>
+        {data?.season_label && <span className="sf-landing-season">{data.season_label}</span>}
+      </div>
       {featured && (
-        <section className="sf-feature">
+        <section className="sf-feature" key={featured.celebration_id}>
           <Artwork artwork={publishedArticle?.artwork} />
+          <Cross className="sf-feature-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
           <p className="readings-eyebrow">
             {observanceRank(featured, today, t) || t(featured.role === 'optional' ? 'saints.optionalSingle' : 'saints.featured')}
           </p>
           <h2>{publishedArticle?.name ?? featured.name}</h2>
-          {publishedArticle?.subtitle && <p className="sf-muted">{publishedArticle.subtitle}</p>}
+          {publishedArticle?.subtitle && <p className="sf-feature-subtitle">{publishedArticle.subtitle}</p>}
+          <svg className="sf-feature-ornament" viewBox="0 0 144 12" aria-hidden="true">
+            <path d="M2 6 H61 M83 6 H142" fill="none" stroke="currentColor" strokeWidth=".7" />
+            <path d="M72 2 L76 6 L72 10 L68 6 Z" fill="currentColor" />
+          </svg>
           {introduction && <p className="sf-prose">{introduction}</p>}
-          <EditorialLink to={featureUrl} name={t('saints.fullProfile')} />
+          <Link className="sf-feature-link" to={href('celebrations', featured.celebration_id)}
+                state={{ saintsBack: true }} data-sf-focus="featured-profile">
+            {t('saints.fullProfile')}<ArrowRight size={16} aria-hidden="true" />
+          </Link>
         </section>
       )}
-      {data && (
+      {additional && (
         <section className="sf-landing-liturgy">
           <h2 className="sf-section-label">{t('saints.todayLiturgy')}</h2>
-          <DayObservances day={data} href={href} featured={featured?.role === 'optional' ? featured.celebration_id : null} landing />
-          <ReadingsRow day={today} />
+          <DayObservances day={additional} href={href} showSeason={false} />
         </section>
       )}
-      <nav className="sf-destinations" aria-label={t('saints.sections')}>
-        <EditorialLink icon={CalendarDays} to={calendarUrl} name={t('saints.calendarTitle')} />
-        <EditorialLink icon={Library} to={href('directory')} name={t('saints.directoryTitle')} />
+      <nav className="sf-destinations sf-landing-explore" aria-label={t('saints.explore')}>
+        <h2 className="sf-section-label">{t('saints.explore')}</h2>
+        <EditorialLink icon={CalendarDays} to={href('calendar')} name={t('saints.calendarTitle')}
+                       note={t('saints.calendarDescription')} focus="landing-calendar" />
+        <EditorialLink icon={Library} to={href('directory')} name={t('saints.directoryTitle')}
+                       note={t('saints.directoryDescription')} focus="landing-directory" />
       </nav>
-    </>
+    </div>
   )
 }
 

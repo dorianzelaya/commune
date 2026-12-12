@@ -115,12 +115,12 @@ function Observance({ item, day, href }) {
   ) : <div className="sf-record-label">{content}</div>
 }
 
-export function DayObservances({ day, href, featured, landing = false }) {
+export function DayObservances({ day, href, featured, landing = false, showSeason = true }) {
   const { t } = useLang()
   const sunday = new Date(`${day.date}T12:00:00Z`).getUTCDay() === 0
   return (
     <div className="sf-observances">
-      <p className="sf-muted">{day.season_label}</p>
+      {showSeason && <p className="sf-muted">{day.season_label}</p>}
       {['obligatory', 'dispensed'].includes(day.obligation) && (
         <p className="sf-obligation">{t(day.obligation === 'obligatory' && sunday ? 'saints.sundayObligation' : `saints.${day.obligation}`)}</p>
       )}

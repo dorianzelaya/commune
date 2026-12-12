@@ -25,7 +25,6 @@
   overflow-wrap: anywhere;
 }
 
-.sf-landing-date,
 .sf-editorial-link {
   display: flex;
   align-items: center;
@@ -37,8 +36,18 @@
 }
 
 .sf-landing-date {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
   color: var(--gold);
   font: 500 14px/1.4 var(--font-ui);
+}
+
+.sf-landing-season {
+  color: var(--brown-mid);
+  font: 400 12px/1.4 var(--font-ui);
 }
 
 .sf-landing-date time::first-letter,
@@ -49,27 +58,84 @@
 }
 
 .sf-feature {
-  padding: 10px 0 2px;
+  padding: 26px 0 22px;
+  text-align: center;
+}
+
+.sf-feature .sf-artwork {
+  margin: 0 auto 18px;
+}
+
+.sf-feature-cross {
+  display: block;
+  margin: 0 auto 16px;
+  color: var(--gold);
+}
+
+.sf-feature:has(.sf-artwork:not([hidden])) .sf-feature-cross {
+  display: none;
+}
+
+.sf-feature .readings-eyebrow {
+  margin: 0 0 8px;
 }
 
 .sf-feature h2 {
-  margin: 4px 0;
-  font: 500 25px/1.23 var(--font-serif);
+  margin: 0;
+  font: 500 clamp(26px, 7.7vw, 32px)/1.2 var(--font-serif);
+  text-wrap: balance;
 }
 
-.sf-feature .sf-editorial-link {
+.sf-feature-subtitle {
+  margin: 7px 0 0;
+  color: var(--brown-mid);
+  font: 400 14px/1.5 var(--font-ui);
+}
+
+.sf-feature-ornament {
+  display: block;
+  width: 118px;
+  height: 12px;
+  margin: 19px auto 15px;
   color: var(--gold);
-  width: fit-content;
-  min-height: 44px;
-  margin-top: 2px;
-}
-
-.sf-feature .sf-editorial-link strong {
-  font: 500 13px/1.4 var(--font-ui);
+  opacity: .8;
 }
 
 .sf-feature .sf-prose {
-  margin-top: 12px;
+  margin: 0 auto;
+  max-width: 35ch;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.sf-feature-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 9px;
+  margin-top: 8px;
+  color: var(--gold);
+  font: 500 13px/1.4 var(--font-ui);
+  text-decoration: none;
+}
+
+.sf-landing-explore {
+  margin-top: 9px;
+  padding-top: 17px;
+  border-top: 1px solid var(--cream-border);
+}
+
+.sf-landing-explore .sf-section-label {
+  margin: 0 0 7px;
+}
+
+.sf-landing-explore .sf-section-label + .sf-editorial-link {
+  border-top: 0;
+}
+
+.sf-landing-explore .sf-editorial-link {
+  min-height: 64px;
+  padding: 13px 0;
 }
 
 .sf-landing-liturgy,
