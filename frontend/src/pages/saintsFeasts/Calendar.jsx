@@ -5,10 +5,11 @@ import { useLang } from '../../i18n/LanguageContext'
 import { rankName } from '../../data/ranks'
 import { SUNDAY, THURSDAY, formatCivilDate, shiftCivilDay, shiftCivilMonth } from '../../saintsFeasts'
 import { EditorialLink } from './Directory'
+import { calendarMonthSeasons, calendarDayColor, calendarLegendColors } from '../../utils/saintsCalendar'
 
 const ROLES = ['primary', 'optional', 'restricted', 'remembered']
 const DATE_LABEL = { weekday: 'long', month: 'long', day: 'numeric' }
-const COLORS = ['violet', 'white', 'red', 'green', 'rose', 'black']
+
 
 export function calendarRank(rank, t) {
   if (['weekday', 'commemoration', 'unspecified'].includes(rank)) return t(`saints.${rank}`)
@@ -71,7 +72,7 @@ function CalendarGrid({ days, today, day, onPick }) {
       {days.map(current => {
         const primary = current.occurrences.find(item => item.role === 'primary')
         const label = formatCivilDate(current.date, lang, DATE_LABEL)
-        const color = current.colors.find(value => COLORS.includes(value))
+        const color = calendarDayColor(current)
         return (
           <button key={current.date} type="button" className="sf-calendar-day"
                   aria-pressed={current.date === day} aria-current={current.date === today ? 'date' : undefined}
@@ -88,14 +89,14 @@ function CalendarGrid({ days, today, day, onPick }) {
 
 function ColorLegend({ days }) {
   const { t } = useLang()
-  const used = new Set(days.flatMap(day => day.colors.find(color => COLORS.includes(color)) || []))
-  if (!used.size) return null
+  const used = calendarLegendColors(days)
+  if (!used.length) return null
   return (
     <ul className="sf-color-legend" aria-label={t('saints.colorLegend')}>
-      {COLORS.filter(color => used.has(color)).map(color => (
+      {used.map(color => (
         <li key={color}>
           <span className={`sf-color-dot sf-color-${color}`} aria-hidden="true" />
-          <span>{t(`saints.color.${color}`)} <span className="sf-color-use">· {t(`saints.colorUse.${color}`)}</span></span>
+          <span className="sf-color-use"><span className="sf-visually-hidden">{t(`saints.color.${color}`)}: </span>{t(`saints.colorUse.${color}`)}</span>
         </li>
       ))}
     </ul>
@@ -153,6 +154,7 @@ export function DayObservances({ day, href, featured, landing = false, showSeaso
 export function CalendarView({ data, today, day, profile, href, onPick, onProfile }) {
   const { t, lang } = useLang()
   const shown = data?.days.find(value => value.date === day)
+  const seasons = calendarMonthSeasons(data?.days)
   return (
     <>
       <div className="sf-calendar-controls">
@@ -163,6 +165,7 @@ export function CalendarView({ data, today, day, profile, href, onPick, onProfil
                 onClick={() => onPick(shiftCivilMonth(day, 1))}><ChevronRight size={20} aria-hidden="true" /></button>
       </div>
       <div className="sf-calendar-tools">
+        <span className="sf-month-seasons">{seasons.join(' · ')}</span>
         <button className="sf-today-control" type="button" disabled={day === today}
                 onClick={() => onPick(today)}>{t('saints.todayControl')}</button>
         <CalendarSettings profile={profile} onProfile={onProfile} />
@@ -173,6 +176,7 @@ export function CalendarView({ data, today, day, profile, href, onPick, onProfil
       </>}
       {shown && (
         <section className="sf-day-selection">
+          <p className="sf-section-label sf-selected-label">{t(day === today ? 'saints.todayControl' : 'saints.selectedDate')}</p>
           <h2 className="sf-date-label">{formatCivilDate(day, lang, DATE_LABEL)}</h2>
           <DayObservances day={shown} href={href} />
           <ReadingsRow day={day} />

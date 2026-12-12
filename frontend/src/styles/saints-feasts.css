@@ -212,14 +212,20 @@
 
 .sf-calendar-controls {
   justify-content: space-between;
-  margin-bottom: 6px;
+  margin-bottom: 0;
 }
 
 .sf-calendar-tools {
-  align-items: flex-start;
-  justify-content: flex-end;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+.sf-month-seasons {
+  flex: 1;
+  min-width: 0;
+  color: var(--brown-mid);
+  font: 400 12px/1.4 var(--font-ui);
 }
 
 .sf-settings {
@@ -354,8 +360,8 @@
 
 .sf-calendar-day > span:first-child {
   display: grid;
-  width: 29px;
-  height: 29px;
+  width: 30px;
+  height: 30px;
   place-items: center;
   border: 1px solid transparent;
   border-radius: 50%;
@@ -375,48 +381,85 @@
 }
 
 .sf-color-dot {
-  width: 4px;
-  height: 4px;
+  display: inline-block;
+  flex: none;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: var(--sf-day-color);
+  /* The double edge keeps markers distinguishable even where their
+     fill matches a seasonal background (e.g. red on a red theme). */
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .65), 0 0 0 1.5px rgba(255, 253, 245, .85);
 }
 
-.sf-color-violet { --sf-day-color: #bfa1ea; }
-.sf-color-white { --sf-day-color: #f6e6bb; }
-.sf-color-red { --sf-day-color: #ef8b86; }
-.sf-color-green { --sf-day-color: #91cbb0; }
-.sf-color-rose { --sf-day-color: #f3a9d0; }
-.sf-color-black { --sf-day-color: var(--brown-light); }
+.sf-color-violet { --sf-day-color: #B17AF5; }
+.sf-color-white { --sf-day-color: #FFFDF5; }
+.sf-color-red { --sf-day-color: #F34E50; }
+.sf-color-green { --sf-day-color: #42CE82; }
+.sf-color-rose { --sf-day-color: #FF91CB; }
+.sf-color-black { --sf-day-color: #101014; }
 
 .sf-color-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 12px;
-  margin: 6px 0 0;
-  padding: 0;
+  display: grid;
+  gap: 5px;
+  margin: 13px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--cream-border);
   list-style: none;
-  color: var(--brown-dark);
-  font: 12px/1.4 var(--font-ui);
+  color: var(--brown-mid);
+  font: 12px/1.45 var(--font-ui);
 }
 
 .sf-color-legend li {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
 }
 
 .sf-color-legend .sf-color-dot {
-  flex: none;
+  align-self: center;
 }
 
 .sf-color-use {
   color: var(--brown-mid);
 }
 
+.sf-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 .sf-day-selection {
-  margin-top: 16px;
-  padding-top: 16px;
+  margin-top: 17px;
+  padding-top: 17px;
   border-top: 1px solid var(--cream-border);
+}
+
+.sf-selected-label {
+  margin-bottom: 5px;
+}
+
+.sf-day-selection .sf-date-label {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.sf-day-selection .sf-obligation {
+  color: var(--gold);
+  font: 500 13px/1.5 var(--font-ui);
+}
+
+.sf-day-selection > .sf-editorial-link {
+  border-top: 1px solid var(--cream-border);
+  margin-top: 12px;
+  padding: 10px 0;
 }
 
 .sf-muted,

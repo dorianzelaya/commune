@@ -16,3 +16,7 @@ The first preview exposed a boxed sticky control that covered scrolling rows and
 ## Landing refinement
 
 User approved a devotional editorial landing with artwork-free treatment, date/season, approved article excerpt, and two Explore destinations. Removed the duplicate calendar shortcut and landing-only Daily Mass Readings row. The liturgy section excludes the featured celebration, but preserves distinct occurrences, obligations and reading options; Calendar and profile reading navigation remain intact. Pure helper cases passed in the implementation session; repeat with `node frontend/scripts/check-saints-landing.mjs`. Full build and mobile visual review still pending. No production data or approved artwork changed.
+
+## Calendar refinement
+
+The user approved larger, brighter 7px markers; a meaning-only visible legend; compact month controls; month-level season labels derived from the approved dates; and a clearer selected date/obligation section. The legend retains hidden accessible color names. The marker edges provide contrast on themes with similar fills. Pure helper checks for localized seasons, legend/grid agreement and empty data passed in the implementation session; `node frontend/scripts/check-saints-calendar.mjs` reproduces them. Calculated fill contrast at all seven theme gradient stops showed some same-color pairs below 3:1, so a light/dark double edge is included; real-device and all-theme visual validation remain pending. No calendar records, releases or data were changed.
