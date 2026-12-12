@@ -196,14 +196,14 @@ function SaintsScreen() {
     endpoint = saintsQuery(`/calendar/month/${day.slice(0, 4)}/${day.slice(5, 7)}`, { lang, profile })
   } else if (screen === 'directory') {
     if (settled && (category || search.trim())) {
-      endpoint = saintsQuery('/search', { editorial: true, category, q: search.trim(), lang, ...pagingQuery })
+      endpoint = saintsQuery('/search', { editorial: true, category, q: search.trim(), lang, limit: 100, offset: 0 })
     }
   } else {
     endpoint = saintsDayPath(today, lang, profile)
   }
 
-  const response = useSaintsResource(endpoint, lang)
-  const restart = response.phase === 'error' && response.status === 409 && offset > 0
+  const response = useSaintsResource(endpoint, lang, screen === 'directory')
+  const restart = screen !== 'directory' && response.phase === 'error' && response.status === 409 && offset > 0
   const busy = Boolean(endpoint && response.phase === 'loading') || restart
   const scroll = useScrollRestore(location, screen, busy)
 
@@ -273,8 +273,11 @@ function SaintsScreen() {
                         onPick={date => update({ date }, { replace: true, state: location.state })} onProfile={changeProfile} />
         )}
         {screen === 'directory' && (
-          <DirectoryView data={data} category={category} search={search} href={href} paging={paging}
-                         onSearch={q => update({ q, offset: '', pageToken: '' }, { replace: true, state: location.state })} />
+          <DirectoryView data={data} category={category} search={search} href={href}
+                         onSearch={q => {
+                           scroll.ref.current?.scrollTo({ top: 0 })
+                           update({ q, offset: '', pageToken: '' }, { replace: true, state: location.state })
+                         }} />
         )}
         {screen === 'detail' && data && (members ? <Members data={data} paging={paging} href={href} />
           : record.params.kind === 'identities' ? <IdentityDetail data={data} href={href} />

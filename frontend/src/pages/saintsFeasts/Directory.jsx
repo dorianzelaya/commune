@@ -1,10 +1,11 @@
+import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronLeft, ChevronRight, Church, Cross, Flower2, Search, UsersRound } from 'lucide-react'
 import { useLang } from '../../i18n/LanguageContext'
+import { directoryGroups } from '../../utils/saintsDirectory'
 
 export const CATEGORIES = ['saints', 'lord', 'marian', 'other']
 const ICONS = { saints: UsersRound, lord: Cross, marian: Flower2, other: Church }
-const HONORIFICS = /^(?:(?:saint|st\.?|san|santa|santo|blessed|beato|beata)\s+)+/i
 
 export function EditorialLink({ to, name, note, icon: Icon, focus, id, state = { saintsBack: true }, external = false }) {
   const content = <>
@@ -27,39 +28,29 @@ export function RecordList({ items, href }) {
       {items.map(item => {
         const path = item.type === 'identity' ? 'identities' : 'celebrations'
         const key = `${path}-${item.id}`
-        return <li key={key}><EditorialLink to={href(path, item.id)} name={item.name} focus={key} /></li>
+        return <li key={key}><EditorialLink to={href(path, item.id)} name={item.name} note={item.subtitle} focus={key} /></li>
       })}
     </ul>
   )
 }
 
-function AlphabeticalIndex({ items, href }) {
-  const { lang } = useLang()
-  const collator = new Intl.Collator(lang, { sensitivity: 'base' })
-  const name = item => item.name.replace(HONORIFICS, '')
-  const sorted = [...items].sort((a, b) => collator.compare(name(a), name(b)))
-  const groups = new Map()
-  for (const item of sorted) {
-    const initial = name(item).charAt(0).toLocaleUpperCase(lang)
-    const letter = lang === 'es' && initial === 'Ñ' ? initial : initial.normalize('NFD').replace(/\p{Mark}/gu, '')
-    if (!groups.has(letter)) groups.set(letter, [])
-    groups.get(letter).push(item)
-  }
-  return [...groups].map(([letter, entries]) => (
+function AlphabeticalIndex({ groups, href }) {
+  return groups.map(([letter, entries]) => (
     <section className="sf-index-group" key={letter}>
-      <h2 className="learn-section-title">{letter}</h2>
+      <h2 className="learn-section-title" id={`sf-letter-${letter}`} tabIndex={-1}
+          data-sf-focus={`letter-${letter}`}>{letter}</h2>
       <RecordList items={entries} href={href} />
     </section>
   ))
 }
 
 export function Results({ data, offset, token, limit, onPage, href, alphabetical = false }) {
-  const { t } = useLang()
+  const { t, lang } = useLang()
   if (data.items.length === 0 && offset === 0) return <p role="status" className="sf-muted">{t('saints.empty')}</p>
   return (
     <>
       <div tabIndex={-1} data-sf-results>
-        {alphabetical ? <AlphabeticalIndex items={data.items} href={href} /> : <RecordList items={data.items} href={href} />}
+        {alphabetical ? <AlphabeticalIndex groups={directoryGroups(data.items, lang)} href={href} /> : <RecordList items={data.items} href={href} />}
       </div>
       {(offset > 0 || data.next_offset != null) && (
         <div className="sf-pagination">
@@ -77,25 +68,56 @@ export function Results({ data, offset, token, limit, onPage, href, alphabetical
   )
 }
 
-export function DirectoryView({ data, category, search, onSearch, href, paging }) {
-  const { t } = useLang()
+export function DirectoryView({ data, category, search, onSearch, href }) {
+  const { t, lang } = useLang()
+  const controls = useRef(null)
+  const groups = category && data ? directoryGroups(data.items, lang) : []
+  const available = new Set(groups.map(([letter]) => letter))
+  const letters = Array.from(lang === 'es' ? 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ' : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')
+  if (available.has('#')) letters.push('#')
+
+  function jump(letter) {
+    const heading = document.getElementById(`sf-letter-${letter}`)
+    const scroller = controls.current?.closest('.sf-content')
+    if (!heading || !scroller) return
+    const top = scroller.scrollTop + heading.getBoundingClientRect().top -
+      scroller.getBoundingClientRect().top - controls.current.getBoundingClientRect().height - 12
+    scroller.scrollTo({ top: Math.max(0, top) })
+    heading.focus({ preventScroll: true })
+  }
+
+  const searchLabel = category ? t(`saints.searchCategory.${category}`) : t('saints.search')
+  const showCategories = !category && !search.trim()
   return (
     <>
-      {!category && (
+      <div className={category ? 'sf-index-controls' : undefined} ref={controls}>
         <label className="sf-search">
           <Search size={17} aria-hidden="true" />
-          <input type="search" aria-label={t('saints.search')} placeholder={t('saints.search')}
+          <input type="search" aria-label={searchLabel} placeholder={searchLabel}
                  value={search} maxLength={120} onChange={event => onSearch(event.target.value)} />
         </label>
-      )}
-      {!category && !search.trim() ? (
+        {category && (
+          <nav className="sf-letter-nav" aria-label={t('saints.jumpToLetter')}>
+            {letters.map(letter => (
+              <button type="button" key={letter} disabled={!available.has(letter)}
+                      aria-label={`${t('saints.jumpToLetter')}: ${letter}`}
+                      onClick={() => jump(letter)}>{letter}</button>
+            ))}
+          </nav>
+        )}
+      </div>
+      {showCategories ? (
         <nav className="sf-destinations" aria-label={t('saints.directoryTitle')}>
           {CATEGORIES.map(key => (
             <EditorialLink key={key} to={href('directory', key)} name={t(`saints.category.${key}`)}
                            note={t(`saints.category.${key}.description`)} icon={ICONS[key]} focus={`category-${key}`} />
           ))}
         </nav>
-      ) : data && <Results data={data} href={href} {...paging} alphabetical={Boolean(category)} />}
+      ) : data && (data.items.length ? (
+        <div data-sf-results tabIndex={-1}>
+          {category ? <AlphabeticalIndex groups={groups} href={href} /> : <RecordList items={data.items} href={href} />}
+        </div>
+      ) : <p role="status" className="sf-muted">{t('saints.empty')}</p>)}
     </>
   )
 }

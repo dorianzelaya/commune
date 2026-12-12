@@ -289,6 +289,11 @@ def test_all_approved_endpoints_are_localized_and_release_scoped(archive, pg, cl
     assert [(item['type'], item['id'], item['matched_language']) for item in alias['items']] == [
         ('celebration', 'commune:bvm-on-saturday', 'en'),
     ]
+    scoped = get(client, '/search', category='marian', lang='es', q='OUR LADY').json()
+    assert [(item['id'], item['subtitle']) for item in scoped['items']] == [
+        ('commune:bvm-on-saturday', 'Subtítulo'),
+    ]
+    assert get(client, '/search', category='saints', q='OUR LADY').json()['items'] == []
     profile = get(client, '/celebrations/commune:bvm-on-saturday', lang='es').json()
     assert profile['introduction'] == 'Introducción'
     assert profile['life_dates'] == {'birth': 'Año de prueba', 'death': None}

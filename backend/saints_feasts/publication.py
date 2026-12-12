@@ -67,6 +67,7 @@ class Page(Model):
 
 
 class SearchItem(Link):
+    subtitle: str | None = None
     matched_text: str | None = None
     matched_language: Lang | None = None
     provisional_match: Literal[False] = False

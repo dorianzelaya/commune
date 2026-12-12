@@ -23,7 +23,8 @@ from saints_feasts import publication as published
 PREFIX = '/api/v1/saints-feasts'
 UNAVAILABLE = 'unavailable_unapproved_release'
 HONORIFICS = {'saint', 'saints', 'st', 'sts', 'san', 'santa', 'santos', 'santas',
-              'santo', 'blessed', 'beato', 'beata', 'beatos', 'beatas'}
+              'santo', 'blessed', 'beato', 'beata', 'beatos', 'beatas',
+              'bienaventurado', 'bienaventurada', 'bienaventurados', 'bienaventuradas'}
 
 
 class Fault(Exception):
@@ -81,8 +82,11 @@ def normalized(value):
 
 
 def bare(text):
-    first, _, remaining = text.partition(' ')
-    return remaining if first in HONORIFICS and remaining else text
+    while True:
+        first, _, remaining = text.partition(' ')
+        if first not in HONORIFICS or not remaining:
+            return text
+        text = remaining
 
 
 def score_match(query, label):
@@ -279,6 +283,8 @@ def editorial_search(query, directory):
     linked.update(member for record in directory.identities.values() if record.roster_status
                   for member in record.members)
     results = {}
+    eligible = {key for key, record in directory.celebrations.items()
+                if not query.category or query.category == by_kind.get(record.kind, 'other')}
 
     def add(link, names, aliases=None):
         score, label, lang = best_match(term, names, aliases, query.lang) if term else (0, None, None)
@@ -286,20 +292,25 @@ def editorial_search(query, directory):
             return
         key = (link.type, link.id)
         if key not in results or score > results[key][0]:
+            article = directory.celebrations.get(link.id) if link.type == 'celebration' else None
+            subtitle = article.text.at(query.lang).subtitle if article else None
             results[key] = (score, published.SearchItem(**link.model_dump(), matched_text=label,
-                                                       matched_language=lang))
+                                                       matched_language=lang, subtitle=subtitle))
 
     for key, record in directory.celebrations.items():
-        if query.category and query.category != by_kind.get(record.kind, 'other'):
+        if key not in eligible:
             continue
         names = published.Localized(en=record.text.en.name, es=record.text.es.name)
         titles = published.Localized(en=[record.text.en.subtitle], es=[record.text.es.subtitle])
         add(links[key], names, titles)
 
-    if term and not query.category:
+    if term:
         for key, record in directory.identities.items():
             link = links.get(record.biography_id)
-            if link or key in linked or (record.roster_status and record.members):
+            if query.category:
+                if link and link.id in eligible:
+                    add(link, record.names, record.aliases)
+            elif link or key in linked or (record.roster_status and record.members):
                 add(link or identity_link(key, record, query.lang), record.names, record.aliases)
 
     return [item for _, item in sorted(results.values(), key=lambda pair: (

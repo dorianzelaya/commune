@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import API_URL from './config'
+import { loadDirectoryPages } from './utils/saintsDirectory'
 
 export const SAINTS_PATH = '/saints-feasts'
 export const SUNDAY = 'us_ascension_sunday'
@@ -32,6 +33,7 @@ async function saintsFetch(path, lang, signal) {
   const controller = new AbortController()
   const cancel = () => controller.abort()
   signal?.addEventListener('abort', cancel, { once: true })
+  if (signal?.aborted) controller.abort()
   const timeout = setTimeout(cancel, 8000)
   try {
     // The release API is public and never needs the signed-in user's token.
@@ -66,7 +68,7 @@ export function prefetchSaintsToday(date, lang) {
   entry.pending.catch(() => {})
 }
 
-export function useSaintsResource(path, lang) {
+export function useSaintsResource(path, lang, allPages = false) {
   const [request, setRequest] = useState(PENDING)
   const [attempt, setAttempt] = useState(0)
   const retry = useCallback(() => setAttempt(value => value + 1), [])
@@ -75,7 +77,14 @@ export function useSaintsResource(path, lang) {
     if (!path) return
     const controller = new AbortController()
     const entry = prefetchedToday?.path === path ? prefetchedToday : null
-    const pending = entry?.pending ?? saintsFetch(path, lang, controller.signal)
+    const pending = allPages ? loadDirectoryPages((offset, token) => {
+      const [route, query] = path.split('?')
+      const fields = new URLSearchParams(query)
+      fields.set('offset', String(offset))
+      if (token) fields.set('page_token', token)
+      else fields.delete('page_token')
+      return saintsFetch(`${route}?${fields}`, lang, controller.signal)
+    }) : entry?.pending ?? saintsFetch(path, lang, controller.signal)
     pending.then(data => {
       if (controller.signal.aborted) return
       if (entry && prefetchedToday === entry) {
@@ -92,7 +101,7 @@ export function useSaintsResource(path, lang) {
       }
     })
     return () => controller.abort()
-  }, [path, lang, attempt])
+  }, [path, lang, attempt, allPages])
 
   useEffect(() => {
     function onVisible() {
