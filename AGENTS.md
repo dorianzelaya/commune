@@ -37,3 +37,5 @@ Read [the master development checkpoint](COMMUNE_MASTER_DEVELOPMENT_CHECKPOINT.m
 - For Saints landing, warm complete approved daily snapshots and their featured image together, keyed by local day, language, and calendar preference. Do not render partial features or persist publication data across launches. Retain release matching and bounded cache freshness, image failure fallback and scroll reset.
 
 - Saints directory and profile navigation must reuse complete, approved in-memory snapshots and decoded artwork. Prefetch nearby links with bounded concurrency; do not download the entire catalog or show partial profiles, false empty results, or a temporary taller celebration header. Preserve scroll restoration and publication checks.
+
+- Preload the current Saints calendar month from the app shell and landing, and adjacent months after the calendar is ready. Cache complete approved responses by month, language and calendar profile with bounded freshness; never render an empty or mismatched grid while loading.

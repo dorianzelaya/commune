@@ -4,8 +4,8 @@ import { loadDirectoryPages } from './utils/saintsDirectory'
 import { loadLandingSnapshot } from './utils/saintsLanding'
 import { approvedCelebrationArtwork } from './utils/saintsArtwork'
 import { createLandingCache, prepareLandingSnapshot, prepareLandingArtwork } from './utils/saintsLandingCache'
-import { saintsQuery, celebrationEndpoint, prefetchTarget, createPrefetchQueue } from './utils/saintsNavigation'
-export { saintsQuery, celebrationEndpoint, directoryEndpoint } from './utils/saintsNavigation'
+import { saintsQuery, celebrationEndpoint, calendarMonthEndpoint, prefetchTarget, createPrefetchQueue } from './utils/saintsNavigation'
+export { saintsQuery, celebrationEndpoint, directoryEndpoint, calendarMonthEndpoint } from './utils/saintsNavigation'
 
 export const SAINTS_PATH = '/saints-feasts'
 export const SUNDAY = 'us_ascension_sunday'
@@ -15,6 +15,7 @@ const PENDING = { phase: 'loading' }
 const landingCache = createLandingCache()
 const profileCache = createLandingCache(Date.now, undefined, 40)
 const directoryCache = createLandingCache(Date.now, undefined, 12)
+const calendarCache = createLandingCache(Date.now, undefined, 8)
 
 class SaintsRequestError extends Error {
   constructor(status) {
@@ -70,25 +71,41 @@ function saintsLandingFetch(path, lang) {
   })
 }
 
-export function prefetchSaintsToday(date, lang) {
+function storedCalendarProfile() {
   let profile = SUNDAY
   try {
     if (localStorage.getItem('saints_calendar_profile') === THURSDAY) profile = THURSDAY
   } catch { /* Storage may be unavailable. */ }
+  return profile
+}
+
+export function prefetchSaintsToday(date, lang) {
+  const profile = storedCalendarProfile()
   // Home and the route share one in-flight request, including image decoding.
   return saintsLandingFetch(saintsDayPath(date, lang, profile), lang).catch(() => null)
+}
+
+export function prefetchSaintsMonth(date, lang, profile = storedCalendarProfile()) {
+  if (!validCivilDate(date)) return Promise.resolve(null)
+  return loadSaintsPath(calendarMonthEndpoint(date, lang, profile), lang, false, false)
+    .catch(error => {
+      if (error.status === 503) clearCaches()
+      return null
+    })
 }
 
 function clearCaches() {
   landingCache.clear()
   profileCache.clear()
   directoryCache.clear()
+  calendarCache.clear()
 }
 
 function cacheFor(path, allPages, landing) {
   if (!path) return null
   if (landing) return landingCache
   if (allPages) return directoryCache
+  if (/^\/calendar\/month\/\d{4}\/\d{2}\?/.test(path)) return calendarCache
   if (/^\/(celebrations|identities)\/[^/?]+\?/.test(path)) return profileCache
   return null
 }
@@ -115,8 +132,8 @@ function loadSaintsPath(path, lang, allPages, landing, signal) {
   return cache ? cache.load(path, load) : load()
 }
 
-export function prefetchSaintsLink(to, lang, profile) {
-  const target = prefetchTarget(to, lang, profile)
+export function prefetchSaintsLink(to, lang, profile, today) {
+  const target = prefetchTarget(to, lang, profile, today)
   if (!target) return Promise.resolve(null)
   return loadSaintsPath(target.path, lang, target.allPages, false).then(async data => {
     if (data.biography?.id && target.path.startsWith('/identities/')) {
@@ -131,12 +148,12 @@ export function prefetchSaintsLink(to, lang, profile) {
 
 // The scrollport is already shared by directory, calendar and profile
 // links. Observe only visible/nearby anchors; focus/touch gets priority.
-export function observeSaintsLinks(root, lang, profile) {
+export function observeSaintsLinks(root, lang, profile, today) {
   if (!root) return () => {}
-  const queue = createPrefetchQueue(to => prefetchSaintsLink(to, lang, profile))
+  const queue = createPrefetchQueue(to => prefetchSaintsLink(to, lang, profile, today))
   function target(anchor) {
     const to = anchor?.getAttribute('href')
-    const entry = prefetchTarget(to, lang, profile)
+    const entry = prefetchTarget(to, lang, profile, today)
     return entry ? { to, key: entry.path } : null
   }
   const observer = typeof IntersectionObserver === 'function'
@@ -153,7 +170,7 @@ export function observeSaintsLinks(root, lang, profile) {
   }
   function intent(event) {
     const item = target(event.target.closest?.('a[href]'))
-    if (item) prefetchSaintsLink(item.to, lang, profile)
+    if (item) prefetchSaintsLink(item.to, lang, profile, today)
   }
   root.addEventListener('pointerdown', intent, { passive: true })
   root.addEventListener('focusin', intent)
@@ -181,7 +198,7 @@ export function useSaintsResource(path, lang, allPages = false, landing = false)
     const pending = loadSaintsPath(path, lang, allPages, landing, controller.signal)
     pending.then(data => {
       if (controller.signal.aborted) return
-      for (const cache of [landingCache, profileCache, directoryCache]) cache.invalidateRelease(data.meta.release_id)
+      for (const cache of [landingCache, profileCache, directoryCache, calendarCache]) cache.invalidateRelease(data.meta.release_id)
       setRequest({ path, landing, phase: 'ready', data })
     }).catch(error => {
       if (!controller.signal.aborted) {

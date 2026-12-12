@@ -17,7 +17,7 @@ import Login from './pages/Login'
 import ForgotPassword from './pages/ForgotPassword'
 import ResetPassword from './pages/ResetPassword'
 import SaintsFeasts from './pages/SaintsFeasts'
-import { SAINTS_PATH, prefetchSaintsToday } from './saintsFeasts'
+import { SAINTS_PATH, prefetchSaintsToday, prefetchSaintsMonth } from './saintsFeasts'
 import ExaminationOfConscience from './pages/ExaminationOfConscience'
 import Prayers from './pages/Prayers'
 import Bible from './pages/Bible'
@@ -94,7 +94,11 @@ function AppShell() {
   useEffect(() => {
     if (!token) return
     function prepare() {
-      if (document.visibilityState === 'visible') prefetchSaintsToday(getLocalDateKey(), lang)
+      if (document.visibilityState === 'visible') {
+        const today = getLocalDateKey()
+        prefetchSaintsToday(today, lang)
+        prefetchSaintsMonth(today, lang)
+      }
     }
     prepare()
     const interval = setInterval(prepare, 60000)

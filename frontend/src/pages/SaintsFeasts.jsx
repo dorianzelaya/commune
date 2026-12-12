@@ -7,7 +7,7 @@ import { useLang } from '../i18n/LanguageContext'
 import { getLocalDateKey } from '../utils/dateKey'
 import {
   SAINTS_PATH, SUNDAY, THURSDAY, saintsDayPath, saintsQuery, validCivilDate, formatCivilDate, useSaintsResource,
-  celebrationEndpoint, directoryEndpoint, observeSaintsLinks,
+  celebrationEndpoint, directoryEndpoint, calendarMonthEndpoint, observeSaintsLinks, prefetchSaintsMonth, shiftCivilMonth,
 } from '../saintsFeasts'
 import { CalendarView, DayObservances, observanceRank } from './saintsFeasts/Calendar'
 import { CATEGORIES, DirectoryView, DirectoryRail, EditorialLink } from './saintsFeasts/Directory'
@@ -220,7 +220,7 @@ function SaintsScreen() {
         lang, ...(members ? pagingQuery : {}),
       })
   } else if (screen === 'calendar') {
-    endpoint = saintsQuery(`/calendar/month/${day.slice(0, 4)}/${day.slice(5, 7)}`, { lang, profile })
+    endpoint = calendarMonthEndpoint(day, lang, profile)
   } else if (screen === 'directory') {
     if (settled && (category || search.trim())) {
       endpoint = directoryEndpoint(category, search, lang)
@@ -234,8 +234,19 @@ function SaintsScreen() {
   const busy = Boolean(endpoint && response.phase === 'loading') || restart
   const scroll = useScrollRestore(location, screen, busy)
   const scrollRef = scroll.ref
-  useEffect(() => observeSaintsLinks(scrollRef.current, lang, profile),
-    [scrollRef, lang, profile, location.key, response.data, search])
+  useEffect(() => observeSaintsLinks(scrollRef.current, lang, profile, today),
+    [scrollRef, lang, profile, location.key, response.data, search, today])
+
+  const monthStart = day.slice(0, 7) + '-01'
+  useEffect(() => {
+    if (screen === 'landing') {
+      prefetchSaintsMonth(today, lang, profile)
+    } else if (screen === 'calendar' && response.phase === 'ready') {
+      // Only adjacent months, after the requested month is ready.
+      prefetchSaintsMonth(shiftCivilMonth(monthStart, -1), lang, profile)
+      prefetchSaintsMonth(shiftCivilMonth(monthStart, 1), lang, profile)
+    }
+  }, [screen, monthStart, today, lang, profile, response.phase])
 
   function href(section, id, memberPage = false) {
     const target = new URLSearchParams()
@@ -301,7 +312,7 @@ function SaintsScreen() {
            aria-busy={busy} {...scroll}>
         {screen === 'landing' && <Landing today={today} data={data} href={href} response={response} />}
         {screen === 'calendar' && (
-          <CalendarView data={data} today={today} day={day} profile={profile} href={href}
+          <CalendarView data={data} pending={busy} today={today} day={day} profile={profile} href={href}
                         onPick={date => update({ date }, { replace: true, state: location.state })} onProfile={changeProfile} />
         )}
         {screen === 'directory' && (

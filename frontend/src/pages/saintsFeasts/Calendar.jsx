@@ -181,10 +181,12 @@ function SelectedDay({ day, href }) {
   )
 }
 
-export function CalendarView({ data, today, day, profile, href, onPick, onProfile }) {
+export function CalendarView({ data, pending, today, day, profile, href, onPick, onProfile }) {
   const { t, lang } = useLang()
   const shown = data?.days.find(value => value.date === day)
   const seasons = calendarMonthSeasons(data?.days)
+  // Never paint an empty calendar grid or a date with the wrong month data.
+  if (pending && !data) return <p className="sf-landing-loading" role="status">{t('common.loading')}</p>
   return (
     <>
       <div className="sf-calendar-controls">

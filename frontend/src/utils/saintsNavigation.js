@@ -14,13 +14,27 @@ export function directoryEndpoint(category, search, lang) {
   return saintsQuery('/search', { editorial: true, category, q: search.trim(), lang, limit: 100, offset: 0 })
 }
 
-export function prefetchTarget(href, lang, currentProfile) {
+export function calendarMonthEndpoint(date, lang, profile) {
+  return saintsQuery(`/calendar/month/${date.slice(0, 4)}/${date.slice(5, 7)}`, { lang, profile })
+}
+
+export function prefetchTarget(href, lang, currentProfile, today) {
   if (typeof href !== 'string' || !href.startsWith('/saints-feasts/')) return null
   let url
   try { url = new URL(href, 'https://commune.invalid') } catch { return null }
   if (url.origin !== 'https://commune.invalid') return null
   const profileParam = url.searchParams.get('profile')
   const profile = ['us_ascension_sunday', 'us_ascension_thursday'].includes(profileParam) ? profileParam : currentProfile
+  if (/^\/saints-feasts\/calendar\/?$/.test(url.pathname)) {
+    const requested = url.searchParams.get('date')
+    const valid = value => {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value ?? '') || value.startsWith('0000-')) return false
+      const date = new Date(value + 'T12:00:00Z')
+      return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value
+    }
+    const date = valid(requested) ? requested : today
+    return valid(date) ? { path: calendarMonthEndpoint(date, lang, profile), allPages: false, profile } : null
+  }
   const match = url.pathname.match(/^\/saints-feasts\/(celebrations|identities)\/([^/]+)\/?$/)
   if (match) {
     let id
