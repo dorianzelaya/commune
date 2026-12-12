@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ignatius-of-loyola",
+    "object_id": 770494,
+    "hash": "04657540dcc260ab5acb0c1bd4039efcbeca4e447d1fe31c021dd78d36735363"
+  },
+  {
+    "id": "philip-neri",
+    "object_id": 712539,
+    "hash": "f146bb8af089d40eb7627bd03915f4749defa6f0d40c1885f79c18a7b96649a6"
+  },
+  {
+    "id": "francis-xavier",
+    "object_id": 194858,
+    "hash": "c8490ea85b60d592f7d9f14d71e0eb7a8607e9b9f77daae120fad45b7c8dd567"
+  },
+  {
+    "id": "charles-borromeo",
+    "object_id": 335616,
+    "hash": "fcb1f6b7669dbac668894ca4cdd471864e10d08868f2e5f05380270f76f1285b"
+  },
+  {
+    "id": "elizabeth-of-hungary",
+    "object_id": 337753,
+    "hash": "559a2b00e15b0a78dfe7fa9be202e10ba27b6e5da51a8fbab0f1a4d44238f47d"
+  },
+  {
+    "id": "thomas-becket",
+    "object_id": 471978,
+    "hash": "c4d26c18e560e10cbee4732701994a5bc3e4552c6d20d166ea45233539ea7dc1"
+  },
+  {
+    "id": "vincent-de-paul",
+    "object_id": 765374,
+    "hash": "1281ac43bba90d500217de8ff9b9497873c598fd00e7206bf77ad58d592e9716"
+  },
+  {
+    "id": "aloysius-gonzaga",
+    "object_id": 813099,
+    "hash": "d95b618936dceafba765eed6012046c40bf9b222e5c3b91872b0078738fbea42"
+  },
+  {
+    "id": "bridget-of-sweden",
+    "object_id": 463798,
+    "hash": "5f4d6eb1ea35c61af548070cdfef9d767c9e5067471890ccf789ae0fcb83d9ef"
+  }
+]

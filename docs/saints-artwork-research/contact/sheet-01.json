@@ -1,0 +1,62 @@
+[
+  {
+    "id": "annunciation",
+    "object_id": 459016,
+    "hash": "97647b9dfa7e8621ded61c5295d0ebf87f67a790edf4470202844c33d9a29dc5"
+  },
+  {
+    "id": "christmas",
+    "object_id": 459047,
+    "hash": "76ca60a276561de7b3f8ae7c307f7bdc0b0c424f8df0f4e37ea56b0e95615dbc"
+  },
+  {
+    "id": "epiphany",
+    "object_id": 437789,
+    "hash": "5aad4a61dbcfe1818691a9e05f783f45f5afefa29cbdf4e95b4a797f696ec6e2"
+  },
+  {
+    "id": "presentation-of-the-lord",
+    "object_id": 435828,
+    "hash": "bcdaf1c201a84eae03a5c96a885a5a47e7228aa5a02df0757f16f2b854e81025"
+  },
+  {
+    "id": "good-friday",
+    "object_id": 435574,
+    "hash": "68bca72844bf9feea995ab43273f1fc6119789a5b9fad87cb6695c86db146ff2"
+  },
+  {
+    "id": "easter-sunday",
+    "object_id": 437272,
+    "hash": "503b7577b474827efdf8d3e303c79785011a52da89910fe3523d2bdbb3986808"
+  },
+  {
+    "id": "saint-joseph",
+    "object_id": 785990,
+    "hash": "3a58d52a24c374c60e71edf6802725ab02fbdf63d3704e24834f974005d9e25f"
+  },
+  {
+    "id": "pentecost-sunday",
+    "object_id": 682781,
+    "hash": "d3f8a8f77cbda54176954c0b60845dd893af4c5b7d811427922c3c6aa85f302f"
+  },
+  {
+    "id": "immaculate-conception",
+    "object_id": 437423,
+    "hash": "7a6b5b437e71abae0edc659a3429180c01d7cc39e27300e1db1fde0fb1f4d6be"
+  },
+  {
+    "id": "assumption",
+    "object_id": 458998,
+    "hash": "000ac6dd03a12c72454978e397b35835c6fca3f18a1d0eebbee9d970aa1d8d8a"
+  },
+  {
+    "id": "queenship-of-mary",
+    "object_id": 458978,
+    "hash": "fc9b1c0e1c1109cc48a821cbf9621b8bc0385fb28f182dd3bb5753654783b31b"
+  },
+  {
+    "id": "visitation-of-mary",
+    "object_id": 464596,
+    "hash": "279bcad7a9198ee36c2cee46e7c95cae6e27e6b8e1d725774c5cfefeaf1b1a53"
+  }
+]
