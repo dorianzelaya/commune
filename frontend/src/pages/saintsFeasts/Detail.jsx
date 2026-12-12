@@ -85,7 +85,6 @@ export function CelebrationDetail({ data, href, returnTo }) {
   const { t } = useLang()
   return (
     <article className="sf-detail">
-      <h1>{data.name}</h1>
       <p className="sf-muted">{data.subtitle}</p>
       <Artwork artwork={data.artwork} />
       {['overview', 'significance', 'reflection'].map(field => (
@@ -114,7 +113,6 @@ export function IdentityDetail({ data, href }) {
   const { t } = useLang()
   return (
     <article className="sf-detail">
-      <h1>{data.name}</h1>
       {data.biography ? (
         <Link className="sf-text-button" to={href('celebrations', data.biography.id)}
               state={{ saintsBack: true }} data-sf-focus="biography">{t('saints.biography')}</Link>
@@ -148,7 +146,6 @@ export function Members({ data, paging, href }) {
   const { t } = useLang()
   return (
     <section className="sf-detail">
-      <h1>{data.group.name}</h1>
       <h2>{t('saints.members')}</h2>
       <Results data={data} href={href} {...paging} />
     </section>

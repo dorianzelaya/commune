@@ -30,24 +30,24 @@ export function DateControls({ day, today, month, onPick }) {
   const shift = month ? shiftCivilMonth : shiftCivilDay
   return (
     <div className="sf-date-controls">
-      <button type="button" className="sf-icon-button"
-              aria-label={t(month ? 'saints.previousMonth' : 'saints.previousDay')}
-              onClick={() => onPick(shift(day, -1))}>
-        <ChevronLeft size={20} aria-hidden="true" />
-      </button>
-      <div className="sf-date-title">
-        <h2>{formatCivilDate(day, lang, month ? { month: 'long', year: 'numeric' } : DATE_LABEL)}</h2>
-        {!month && day !== today && (
-          <button className="sf-text-button" type="button" onClick={() => onPick(today)}>
-            {t('saints.today')}
-          </button>
-        )}
+      <div className="readings-datebar sf-datebar">
+        <button type="button" className="readings-step"
+                aria-label={t(month ? 'saints.previousMonth' : 'saints.previousDay')}
+                onClick={() => onPick(shift(day, -1))}>
+          <ChevronLeft size={20} aria-hidden="true" />
+        </button>
+        <h2 className="sf-date-title">{formatCivilDate(day, lang, month ? { month: 'long', year: 'numeric' } : DATE_LABEL)}</h2>
+        <button type="button" className="readings-step"
+                aria-label={t(month ? 'saints.nextMonth' : 'saints.nextDay')}
+                onClick={() => onPick(shift(day, 1))}>
+          <ChevronRight size={20} aria-hidden="true" />
+        </button>
       </div>
-      <button type="button" className="sf-icon-button"
-              aria-label={t(month ? 'saints.nextMonth' : 'saints.nextDay')}
-              onClick={() => onPick(shift(day, 1))}>
-        <ChevronRight size={20} aria-hidden="true" />
-      </button>
+      {!month && day !== today && (
+        <button className="sf-text-button sf-jump-today" type="button" onClick={() => onPick(today)}>
+          {t('saints.today')}
+        </button>
+      )}
     </div>
   )
 }
@@ -98,7 +98,7 @@ export function DayObservances({ day, href }) {
   const { t } = useLang()
   return (
     <div className="sf-observances">
-      <p className="sf-muted">{day.season_label}</p>
+      <p className="readings-eyebrow">{day.season_label}</p>
       {['obligatory', 'dispensed'].includes(day.obligation) && (
         <p className="sf-obligation">{t(`saints.${day.obligation}`)}</p>
       )}

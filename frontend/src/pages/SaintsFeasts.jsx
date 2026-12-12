@@ -200,6 +200,7 @@ function SaintsContent({ release, refresh }) {
   }
 
   const data = response.data
+  const detailTitle = validDetail ? (isMembers ? data?.group.name : data?.name) : null
   const paging = { offset, limit: LIMIT, token, onPage }
   const shownDay = view === 'calendar' ? data?.days?.find(item => item.date === day) : data
   const onPick = next => navigate(url(SAINTS_PATH, { date: next }))
@@ -214,13 +215,16 @@ function SaintsContent({ release, refresh }) {
       <header className="page-header sf-header">
         <div className="sf-header-line">
           <BackButton onClick={onBack} />
-          {validDetail ? <p className="sf-heading">{t('saints.title')}</p>
-            : <h1 className="sf-heading">{t('saints.title')}</h1>}
+          <div>
+            {detailTitle && <p className="readings-eyebrow">{t('saints.title')}</p>}
+            <h1 className="struggle-category-title">{detailTitle ?? t('saints.title')}</h1>
+          </div>
         </div>
         {!validDetail && (
           <nav className="sf-tabs" aria-label={t('saints.sections')}>
             {VIEWS.map(tab => (
-              <Link key={tab} to={url(SAINTS_PATH, { view: tab === 'today' ? '' : tab })}
+              <Link key={tab} className={`readings-jump-item${tab === view ? ' is-active' : ''}`}
+                    to={url(SAINTS_PATH, { view: tab === 'today' ? '' : tab })}
                     aria-current={tab === view ? 'page' : undefined}>
                 {t(`saints.${tab}`)}
               </Link>
@@ -242,10 +246,6 @@ function SaintsContent({ release, refresh }) {
         {!validDetail && view !== 'directory' && (
           <>
             <DateControls day={day} today={today} month={view === 'calendar'} onPick={onPick} />
-            <div className="sf-calendar-profile">
-              <ProfileSelect profile={profile} onChange={next => navigate(url(SAINTS_PATH, { profile: next }))} />
-              <p className="sf-muted">{t('saints.profileNote')}</p>
-            </div>
             {view === 'calendar' && data && (
               <>
                 <CalendarGrid days={data.days} day={day} today={today} onPick={onPick} />
@@ -253,6 +253,10 @@ function SaintsContent({ release, refresh }) {
               </>
             )}
             {shownDay && <DayObservances day={shownDay} href={href} />}
+            <div className="sf-calendar-profile">
+              <ProfileSelect profile={profile} onChange={next => navigate(url(SAINTS_PATH, { profile: next }))} />
+              <p className="sf-muted">{t('saints.profileNote')}</p>
+            </div>
           </>
         )}
         <ScreenFeedback response={restart ? { phase: 'loading' } : response}

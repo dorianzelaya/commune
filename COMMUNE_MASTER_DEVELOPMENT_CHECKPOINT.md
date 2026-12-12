@@ -1,6 +1,6 @@
 # Commune — Master Development Checkpoint
 
-**Checkpoint version:** 1.10
+**Checkpoint version:** 1.12
 
 **Consolidated:** December 11, 2026 (Pacific time)
 
@@ -8,7 +8,7 @@
 
 **Active feature:** Saints and Feasts — implementation handoff
 
-**Next action:** Monitor the authorized GitHub-to-Railway production rollout and connect Railway for one-time activation of the approved December revision.
+**Next action:** Verify the authorized Saints & Feasts layout deployment in Railway.
 
 > This is a cumulative development reference, not a new product specification or a certification that all described features are deployed. Preserve completed work. Reconcile this file against the latest verified repository before modifying code. Update this document at every meaningful development checkpoint.
 
@@ -30,7 +30,7 @@ Sources: current project instructions; December 9 continuation conversation exce
 
 ## 1. Current resume point (read first)
 
-The user approved the exact December candidate on December 12, 2026 UTC. It is sealed in the local review database with an empty activation pointer. Its calendar and bilingual copy findings, including open source checks, are recorded in [the editorial review](docs/saints-feasts-december-2026-editorial-review.md). Mobile Chromium passed with the same revision on a separate disposable database. The user chose the existing GitHub-to-Railway rollout path and removed the staging environment and physical-phone test from the release steps. GitHub's latest successful Railway deployment is still at the base commit.
+The user approved the exact December candidate on December 12, 2026 UTC. Railway reported successful frontend and backend deployments for `dcf3d92a2fa04599e640da172e97d9182b7a8572`. A subsequent local Codex completion screenshot reported that production activation succeeded and the live API returned the approved revision in English and Spanish. The user's phone screenshots showed the live layouts and exposed a clipped date control and inconsistent type hierarchy. The layout correction has passed local browser verification and awaits deployment approval.
 
 | Item | Verified status |
 |---|---|
@@ -42,16 +42,15 @@ The user approved the exact December candidate on December 12, 2026 UTC. It is s
 | API | FastAPI routes are mounted at `/api/v1/saints-feasts`. The feature defaults to disabled. Enabled routes read an explicitly sealed active publication snapshot. The real candidate archive remains private. |
 | Frontend | Home replaces its Saint of the Day shortcut with Saints & Feasts when an active release covers the phone's current date. The gated feature includes Today, Calendar, Directory, celebration and identity details, and paginated group members. |
 | Review candidate | December 2026, both U.S. Ascension profiles, six celebrations, five identities, and 124 localized calendar rows. Review revision SHA-256 `f18bf6b1cd503c317cc5b506f7bf56231ca6e3551575916491b1dcac21b3e58d`. |
-| Approval | User approved the exact December candidate and authorized committing, pushing to `main`, and activating it in production. The local seal is verified. Production acceptance and activation remain pending. The archive records 90 prior consolidation checks and 176 historical prototype checks. The final baseline has 96 artwork candidates, 168 proposed unsourced slots and zero approved assets. |
+| Approval | User approved the exact December candidate and authorized its initial deployment and activation. Production activation was reported by local Codex. The layout update awaits separate deployment approval and production acceptance remains pending. The archive records 90 prior consolidation checks and 176 historical prototype checks. The final baseline has 96 artwork candidates, 168 proposed unsourced slots and zero approved assets. |
 | Scripture | The uploaded `commune-english-bible.csv` matches the handoff SHA-256. All 246 archived passage digests matched both edition datasets, including all eight Matthew 5 associations. Five devotional associations remain held. Live edition verification is pending. |
 
 Use `READ-ME-FIRST.md`, `HANDOFF-INDEX.json`, `ACCEPTANCE.json` and `current/commune-open-issues-12.json`. The top-level archive has `CLAUDE-START.md` in place of the earlier resume files. Its quoted handoff remains historical with Codex now implementing under the current user's request. Use final `current/` data with its 13 already incorporated draft prose edits, four unapplied Scripture proposals and calendar manifest 06. Keep `baseline/` immutable. The loose `reference/` prototypes target the earlier 263-entry model.
 
 ### Remaining implementation sequence
 
-1. Carry out the authorized commit, push, and one-time production setup and activation. Verify Railway access, the production database target and launch-date coverage. A release for dates after December needs additional approved calendar coverage.
-2. Use the existing GitHub-to-Railway rollout and the target-specific setup in [the publication workflow](docs/saints-feasts-publication.md). Confirm the deployed services and approved revision using live HTTP checks. Preserve all five devotional Scripture holds.
-3. Complete the open source checks in [the editorial review](docs/saints-feasts-december-2026-editorial-review.md) and production acceptance checks as access permits. Record the results, including the user's decision to skip the physical-phone test.
+1. The user authorized deployment of the frontend layout correction. Verify the Railway deployment for that commit. The same approved publication revision supplies the calendar data.
+2. Complete the open source checks in [the editorial review](docs/saints-feasts-december-2026-editorial-review.md) and production acceptance checks as access permits. Preserve the five devotional Scripture holds. A release for dates after December needs additional approved calendar coverage.
 
 ## 2. Product purpose and feature map
 
@@ -433,6 +432,17 @@ At each substantial milestone, update sections 1–2 and 12, plus the affected d
 
 - The user authorized the commit, push to `main`, and activation of the approved December candidate. Before the push, GitHub reported `main` and Railway production at base `2158fa0c8b7b4c77407f7f3a7fa0649e30822159`. The code being released is covered by the v1.8 results. Verify the GitHub and Railway results independently from the production activation receipt.
 
+### 2026-12-12 UTC — v1.11: app deployment complete, calendar activation blocked
+
+- Committed and pushed `dcf3d92a2fa04599e640da172e97d9182b7a8572` to `main`. GitHub recorded Railway deployment `8486704541` as successful at 00:25:08 UTC, with both the frontend and backend reporting success for that commit.
+- The cloud workspace blocked direct HTTP access to Railway's API and the deployed services. Its published environment configuration refused the Railway host access request. This workspace has no authenticated Railway session. The authorized production calendar import, seal, flag and pointer change have yet to be performed. The exact approved local review and receipt remain available for the target-specific rollout.
+
+### 2026-12-12 UTC — v1.12: live layout feedback and local correction
+
+- The user's local Codex screenshot reported the December revision active and verified bilingual live API responses. Phone screenshots showed an overlaid header hiding the tops of the Today controls and outsized parallel headings on detail pages.
+- Updated the Saints & Feasts header, calendar controls, detail markup and scoped stylesheet on `work` at base `dcf3d92`. The scroller now begins below the entire header, and the page uses Commune's existing Readings navigation, date controls and reference-page type hierarchy. The celebrated observance now comes before the jurisdiction selector. Each detail uses its record name as its primary title. Content, API, routing and publication logic are unchanged.
+- Reproduced a 13px overlap in the deployed build at 320px, 390px and 430px. Verified a 20px clearance with the new build and checked Today, Calendar, Directory, Holy Family and Mary in English and Spanish at the same widths with Lora and Inter loaded. Verified that the last source link can scroll above the bottom navigation. All eight December browser scenarios, both frontend Scripture checks and the Vite production build passed. The layout fix remains local.
+
 ### Template for next milestone
 
 ```text
@@ -450,4 +460,4 @@ Single next action:
 Superseded decisions or earlier reports:
 ```
 
-**End of checkpoint v1.10. Resume at section 1.**
+**End of checkpoint v1.12. Resume at section 1.**
