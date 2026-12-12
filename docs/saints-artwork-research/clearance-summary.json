@@ -1,15 +1,13 @@
 {
-  "cleared": 66,
-  "alias": 6,
-  "selectedCommons": 71,
-  "targeted": 6,
-  "remaining": 115,
-  "unique": 149,
-  "first_pass_candidates": 308,
-  "first_pass_profiles_with_downloads": 221,
   "research_cleared": 66,
-  "covered_after_shared_easter_artwork": 72,
+  "shared_easter_coverage": 6,
+  "cleared_profile_coverage": 72,
+  "visual_review_prepared": 77,
+  "remaining_targeted_discovery": 115,
   "production_approved": 0,
-  "assets_committed": false,
-  "notes": "All 69 museum contact sheets visually inspected against catalog identities and hash records. Three withheld for faint artwork. The exact Commons shortlist remains pending final visual/rights review. No production data changed."
+  "assets_committed": true,
+  "discovery_processed": 115,
+  "discovery_with_staged_images": 58,
+  "discovery_with_source_records": 106,
+  "discovery_errors": 1
 }
