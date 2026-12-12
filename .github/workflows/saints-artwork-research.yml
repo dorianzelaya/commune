@@ -1,4 +1,4 @@
-name: Saints artwork research (candidate staging only)
+name: Saints artwork clearance (research only)
 on:
   push:
     branches: [research/saints-artwork]
@@ -9,10 +9,10 @@ permissions:
   contents: write
   actions: read
 jobs:
-  review:
+  clearance:
     if: github.ref == 'refs/heads/research/saints-artwork'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,22 +25,38 @@ jobs:
           run-id: 49027635970
           github-token: ${{ github.token }}
           path: original-review
-      - name: Prepare selected institutional artwork and exact-source followup
-        run: python tools/saints-artwork/review.py original-review refined-review
-      - uses: actions/upload-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           name: commune-saints-artwork-refined-review
-          path: refined-review/
+          run-id: 49029476307
+          github-token: ${{ github.token }}
+          path: refined-review
+      - name: Install hash-verified cleared museum files and prepare further review
+        run: python tools/saints-artwork/clearance.py original-review refined-review clearance-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: commune-saints-artwork-clearance-review
+          path: clearance-review/
+          if-no-files-found: warn
           retention-days: 14
-      - name: Record review results and CC0 contact sheets
+      - name: Persist reviewed museum assets, contact sheets and discovery evidence
+        if: always()
+        shell: bash
         run: |
-          mkdir -p docs/saints-artwork-research/contact
-          cp refined-review/review-results.json docs/saints-artwork-research/
-          cp refined-review/contact/* docs/saints-artwork-research/contact/
+          if [ ! -f clearance-review/summary.json ]; then
+            exit 1
+          fi
+          mkdir -p docs/saints-artwork-research/commons-contact
+          cp clearance-review/contact/* docs/saints-artwork-research/commons-contact/
+          if [ -f clearance-review/discovery.json ]; then
+            cp clearance-review/discovery.json docs/saints-artwork-research/targeted-discovery.json
+          fi
+          python -c 'import json; p="clearance-review/summary.json"; d=json.load(open(p)); d["assets_committed"]=True; open("docs/saints-artwork-research/clearance-summary.json","w").write(json.dumps(d,indent=2)+"\n")'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/saints-artwork-research/
+          git add frontend/public/saints-artwork docs/saints-artwork-research
           if ! git diff --cached --quiet; then
-            git commit -m 'Record exact-source review and institutional contact sheets'
+            git commit -m 'Store cleared institutional artwork and targeted candidate review'
             git push origin HEAD:research/saints-artwork
           fi
