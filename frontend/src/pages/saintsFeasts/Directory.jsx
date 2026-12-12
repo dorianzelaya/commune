@@ -1,138 +1,101 @@
 import { Link } from 'react-router-dom'
-import { ChevronLeft, ChevronRight, Search } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Church, Cross, Flower2, Search, UsersRound } from 'lucide-react'
 import { useLang } from '../../i18n/LanguageContext'
-import { calendarRank, ProfileSelect } from './Calendar'
 
-export const KINDS = {
-  identity: ['angel', 'angel_collective', 'blessed', 'divine_mystery', 'divine_person', 'saint', 'saint_group'],
-  celebration: ['angel_celebration', 'blessed', 'christ_or_mystery', 'civic_or_prayer_day', 'individual_saint',
-    'liturgical_day', 'marian_celebration', 'other_observance', 'saint_group', 'saint_related_celebration'],
-}
-export const RANKS = ['solemnity', 'feast', 'memorial', 'commemoration', 'sunday', 'weekday', 'unspecified']
-export const ROLES = ['primary', 'optional', 'restricted', 'remembered']
+export const CATEGORIES = ['saints', 'lord', 'marian', 'other']
+const ICONS = { saints: UsersRound, lord: Cross, marian: Flower2, other: Church }
+const HONORIFICS = /^(?:(?:saint|st\.?|san|santa|santo|blessed|beato|beata)\s+)+/i
 
-export function DirectoryFilters({ filters, profile, change, clear }) {
-  const { t } = useLang()
-  const { q, scope, kind, date, rank, role, patronage } = filters
+export function EditorialLink({ to, name, note, icon: Icon, focus, id, state = { saintsBack: true }, external = false }) {
+  const content = <>
+    {Icon && <Icon size={20} className="sf-editorial-icon" aria-hidden="true" />}
+    <span>
+      <strong>{name}</strong>
+      {note && <small>{note}</small>}
+    </span>
+    <ChevronRight size={16} className="sf-editorial-chevron" aria-hidden="true" />
+  </>
+  if (external) return <a className="sf-editorial-link" href={to}>{content}</a>
   return (
-    <div className="sf-panel sf-filters">
-      <label className="sf-field">
-        <span>{t('saints.search')}</span>
-        <span className="sf-search-input">
-          <Search size={17} aria-hidden="true" />
-          <input type="search" value={q} maxLength={120} placeholder={t('saints.searchPlaceholder')}
-                 onChange={event => change({ q: event.target.value })} />
-        </span>
-      </label>
-      <fieldset className="sf-search-scope">
-        <legend className="sf-field">{t('saints.scope')}</legend>
-        <div className="sf-choices">
-          {['all', 'identity', 'celebration'].map(value => (
-            <button key={value} type="button" className="sf-choice" aria-pressed={scope === value}
-                    onClick={() => {
-                      if (value !== scope) change({ scope: value, kind: '', filterDate: '', rank: '', role: '', patronage: '' })
-                    }}>
-              {t(`saints.${value}`)}
-            </button>
-          ))}
-        </div>
-      </fieldset>
-      {scope !== 'all' && (
-        <details className="sf-filter-details" open={Boolean(kind || date || rank || role || patronage) || undefined}>
-          <summary>{t('saints.filters')}</summary>
-          <div className="sf-filter-grid">
-            <label className="sf-field">
-              <span>{t('saints.kind')}</span>
-              <select value={kind} onChange={event => change({ kind: event.target.value })}>
-                <option value="">{t('saints.anyKind')}</option>
-                {KINDS[scope].map(value => <option key={value} value={value}>{t(`saints.kind.${value}`)}</option>)}
-              </select>
-            </label>
-            {scope === 'identity' ? (
-              <label className="sf-field">
-                <span>{t('saints.patronage')}</span>
-                <input type="search" value={patronage} maxLength={120}
-                       onChange={event => change({ patronage: event.target.value })} />
-              </label>
-            ) : (
-              <>
-                <label className="sf-field">
-                  <span>{t('saints.date')}</span>
-                  <input type="date" value={date} onChange={event => change({ filterDate: event.target.value })} />
-                </label>
-                <label className="sf-field">
-                  <span>{t('saints.rank')}</span>
-                  <select value={rank} onChange={event => change({ rank: event.target.value })}>
-                    <option value="">{t('saints.anyRank')}</option>
-                    {RANKS.map(value => <option key={value} value={value}>{calendarRank(value, t)}</option>)}
-                  </select>
-                </label>
-                <label className="sf-field">
-                  <span>{t('saints.role')}</span>
-                  <select value={role} onChange={event => change({ role: event.target.value })}>
-                    <option value="">{t('saints.anyRole')}</option>
-                    {ROLES.map(value => <option key={value} value={value}>{t(`saints.${value}`)}</option>)}
-                  </select>
-                </label>
-                <ProfileSelect profile={profile} onChange={value => change({ profile: value })} />
-              </>
-            )}
-            <button className="sf-text-button" type="button" onClick={clear}>{t('saints.clearFilters')}</button>
-          </div>
-        </details>
-      )}
-    </div>
+    <Link className="sf-editorial-link" id={id} to={to} state={state} data-sf-focus={focus}>{content}</Link>
   )
 }
 
 export function RecordList({ items, href }) {
-  const { t } = useLang()
   return (
-    <ul className="sf-records">
-      {items.map((item, index) => {
-        const kinds = KINDS[item.type]
-        const label = kinds?.includes(item.kind) ? t(`saints.kind.${item.kind}`) : ''
-        return (
-          <li key={`${item.type}-${item.id}-${item.role ?? index}`}>
-            <Link className="sf-record-link" to={href(
-              item.type === 'identity' ? 'identities' : 'celebrations', item.id,
-            )} state={{ saintsBack: true }} data-sf-focus={`record-${item.type}-${item.id}`}>
-              <span>{item.name}</span>
-              {label && <small>{label}</small>}
-              <ChevronRight size={16} aria-hidden="true" />
-            </Link>
-          </li>
-        )
+    <ul className="sf-editorial-list">
+      {items.map(item => {
+        const path = item.type === 'identity' ? 'identities' : 'celebrations'
+        const key = `${path}-${item.id}`
+        return <li key={key}><EditorialLink to={href(path, item.id)} name={item.name} focus={key} /></li>
       })}
     </ul>
   )
 }
 
-export function Results({ data, offset, token, limit, onPage, href }) {
+function AlphabeticalIndex({ items, href }) {
+  const { lang } = useLang()
+  const collator = new Intl.Collator(lang, { sensitivity: 'base' })
+  const name = item => item.name.replace(HONORIFICS, '')
+  const sorted = [...items].sort((a, b) => collator.compare(name(a), name(b)))
+  const groups = new Map()
+  for (const item of sorted) {
+    const initial = name(item).charAt(0).toLocaleUpperCase(lang)
+    const letter = lang === 'es' && initial === 'Ñ' ? initial : initial.normalize('NFD').replace(/\p{Mark}/gu, '')
+    if (!groups.has(letter)) groups.set(letter, [])
+    groups.get(letter).push(item)
+  }
+  return [...groups].map(([letter, entries]) => (
+    <section className="sf-index-group" key={letter}>
+      <h2 className="learn-section-title">{letter}</h2>
+      <RecordList items={entries} href={href} />
+    </section>
+  ))
+}
+
+export function Results({ data, offset, token, limit, onPage, href, alphabetical = false }) {
   const { t } = useLang()
-  if (data.items.length === 0 && offset === 0) return <p role="status">{t('saints.empty')}</p>
+  if (data.items.length === 0 && offset === 0) return <p role="status" className="sf-muted">{t('saints.empty')}</p>
   return (
     <>
-      {data.items.length > 0 && (
-        <p className="sf-result-count" role="status" tabIndex={-1} data-sf-results>{t('saints.results', {
-          first: offset + 1, last: offset + data.items.length, total: data.total,
-        })}</p>
-      )}
-      <RecordList items={data.items} href={href} />
+      <div tabIndex={-1} data-sf-results>
+        {alphabetical ? <AlphabeticalIndex items={data.items} href={href} /> : <RecordList items={data.items} href={href} />}
+      </div>
       {(offset > 0 || data.next_offset != null) && (
         <div className="sf-pagination">
           <button className="sf-icon-button" type="button" disabled={offset === 0}
-                  aria-label={t('saints.previousPage')}
-                  onClick={() => onPage(Math.max(0, offset - limit), token)}>
+                  aria-label={t('saints.previousPage')} onClick={() => onPage(Math.max(0, offset - limit), token)}>
             <ChevronLeft size={20} aria-hidden="true" />
           </button>
           <button className="sf-icon-button" type="button" disabled={data.next_offset == null}
-                  aria-label={t('saints.nextPage')}
-                  onClick={() => onPage(data.next_offset, data.page_token)}>
+                  aria-label={t('saints.nextPage')} onClick={() => onPage(data.next_offset, data.page_token)}>
             <ChevronRight size={20} aria-hidden="true" />
           </button>
         </div>
       )}
+    </>
+  )
+}
+
+export function DirectoryView({ data, category, search, onSearch, href, paging }) {
+  const { t } = useLang()
+  return (
+    <>
+      {!category && (
+        <label className="sf-search">
+          <Search size={17} aria-hidden="true" />
+          <input type="search" aria-label={t('saints.search')} placeholder={t('saints.search')}
+                 value={search} maxLength={120} onChange={event => onSearch(event.target.value)} />
+        </label>
+      )}
+      {!category && !search.trim() ? (
+        <nav className="sf-destinations" aria-label={t('saints.directoryTitle')}>
+          {CATEGORIES.map(key => (
+            <EditorialLink key={key} to={href('directory', key)} name={t(`saints.category.${key}`)}
+                           note={t(`saints.category.${key}.description`)} icon={ICONS[key]} focus={`category-${key}`} />
+          ))}
+        </nav>
+      ) : data && <Results data={data} href={href} {...paging} alphabetical={Boolean(category)} />}
     </>
   )
 }

@@ -1,79 +1,84 @@
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { useId, useState } from 'react'
+import { BookOpen, ChevronLeft, ChevronRight, Settings2 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useLang } from '../../i18n/LanguageContext'
 import { rankName } from '../../data/ranks'
 import { SUNDAY, THURSDAY, formatCivilDate, shiftCivilDay, shiftCivilMonth } from '../../saintsFeasts'
+import { EditorialLink } from './Directory'
 
 const ROLES = ['primary', 'optional', 'restricted', 'remembered']
 const DATE_LABEL = { weekday: 'long', month: 'long', day: 'numeric' }
+const COLORS = ['violet', 'white', 'red', 'green', 'rose', 'black']
 
 export function calendarRank(rank, t) {
   if (['weekday', 'commemoration', 'unspecified'].includes(rank)) return t(`saints.${rank}`)
   return rankName(rank, t)
 }
 
-export function ProfileSelect({ profile, onChange }) {
-  const { t } = useLang()
-  return (
-    <label className="sf-field">
-      <span>{t('saints.profile')}</span>
-      <select value={profile} onChange={event => onChange(event.target.value)}>
-        <option value={SUNDAY}>{t('saints.sunday')}</option>
-        <option value={THURSDAY}>{t('saints.thursday')}</option>
-      </select>
-    </label>
-  )
+// The reviewed December U.S. Missal confirms these ranks even though the
+// sealed snapshot's optional occurrences omit their rank field.
+const REVIEWED_OPTIONAL_MEMORIALS = { 'damasus-i': '12-11', 'juan-diego': '12-09' }
+
+export function observanceRank(item, day, t) {
+  if (item.role === 'restricted') return t('saints.limited')
+  if (item.role === 'optional' && (item.rank === 'memorial' ||
+      (!item.rank && day.slice(5) === REVIEWED_OPTIONAL_MEMORIALS[item.celebration_id]))) {
+    return t('saints.optionalMemorial')
+  }
+  return calendarRank(item.rank, t)
 }
 
-export function DateControls({ day, today, month, onPick }) {
-  const { lang, t } = useLang()
-  const shift = month ? shiftCivilMonth : shiftCivilDay
+export function ReadingsRow({ day }) {
+  const { t } = useLang()
+  return <EditorialLink icon={BookOpen} to={`/readings?date=${day}`} name={t('saints.massReadings')} />
+}
+
+function CalendarSettings({ profile, onProfile }) {
+  const { t } = useLang()
+  const [open, setOpen] = useState(false)
+  const panel = useId()
   return (
-    <div className="sf-date-controls">
-      <div className="readings-datebar sf-datebar">
-        <button type="button" className="readings-step"
-                aria-label={t(month ? 'saints.previousMonth' : 'saints.previousDay')}
-                onClick={() => onPick(shift(day, -1))}>
-          <ChevronLeft size={20} aria-hidden="true" />
-        </button>
-        <h2 className="sf-date-title">{formatCivilDate(day, lang, month ? { month: 'long', year: 'numeric' } : DATE_LABEL)}</h2>
-        <button type="button" className="readings-step"
-                aria-label={t(month ? 'saints.nextMonth' : 'saints.nextDay')}
-                onClick={() => onPick(shift(day, 1))}>
-          <ChevronRight size={20} aria-hidden="true" />
-        </button>
+    <div className="sf-settings">
+      <button type="button" className="sf-icon-button" aria-label={t('saints.calendarSettings')}
+              aria-expanded={open} aria-controls={panel} onClick={() => setOpen(value => !value)}>
+        <Settings2 size={19} aria-hidden="true" />
+      </button>
+      <div id={panel} className="sf-settings-panel" hidden={!open}>
+        <label className="sf-field">
+          <span>{t('saints.profile')}</span>
+          <select value={profile} onChange={event => onProfile(event.target.value)}>
+            <option value={SUNDAY}>{t('saints.sunday')}</option>
+            <option value={THURSDAY}>{t('saints.thursday')}</option>
+          </select>
+        </label>
+        <p className="sf-muted">{t('saints.profileNote')}</p>
       </div>
-      {!month && day !== today && (
-        <button className="sf-text-button sf-jump-today" type="button" onClick={() => onPick(today)}>
-          {t('saints.today')}
-        </button>
-      )}
     </div>
   )
 }
 
-export function CalendarGrid({ days, day, today, onPick }) {
-  const { lang, t } = useLang()
-  const first = `${day.slice(0, 7)}-01`
-  const firstWeekday = new Date(`${first}T12:00:00Z`).getUTCDay()
-  const weekdayNames = Array.from({ length: 7 }, (_, index) =>
-    formatCivilDate(shiftCivilDay('2026-01-04', index), lang, { weekday: 'short' }),
-  )
+function CalendarGrid({ days, today, day, onPick }) {
+  const { t, lang } = useLang()
+  const start = new Date(`${day.slice(0, 7)}-01T12:00:00Z`).getUTCDay()
   return (
-    <div className="sf-calendar-grid" aria-label={t('saints.calendar')} role="group">
-      {weekdayNames.map((name, index) => <span key={index} className="sf-weekday">{name}</span>)}
-      {Array.from({ length: firstWeekday }, (_, index) => <span key={`blank-${index}`} />)}
+    <div className="sf-calendar-grid" aria-label={t('saints.calendarTitle')} role="group">
+      {Array.from({ length: 7 }, (_, index) => (
+        <span className="sf-weekday" key={index}>
+          {formatCivilDate(shiftCivilDay('2026-01-04', index), lang, { weekday: 'short' })}
+        </span>
+      ))}
+      {Array.from({ length: start }, (_, index) => <span key={`blank-${index}`} />)}
       {days.map(current => {
         const primary = current.occurrences.find(item => item.role === 'primary')
         const label = formatCivilDate(current.date, lang, DATE_LABEL)
+        const color = current.colors.find(value => COLORS.includes(value))
         return (
           <button key={current.date} type="button" className="sf-calendar-day"
-                  aria-pressed={current.date === day}
-                  aria-current={current.date === today ? 'date' : undefined}
-                  aria-label={primary ? `${label}, ${primary.name}` : label}
-                  data-sf-focus={`day-${current.date}`}
-                  onClick={() => onPick(current.date)}>
-            {Number(current.date.slice(-2))}
+                  aria-pressed={current.date === day} aria-current={current.date === today ? 'date' : undefined}
+                  aria-label={[label, primary?.name, color && t(`saints.color.${color}`)].filter(Boolean).join(', ')}
+                  data-sf-focus={`day-${current.date}`} onClick={() => onPick(current.date)}>
+            <span>{Number(current.date.slice(-2))}</span>
+            {color && <span className={`sf-color-dot sf-color-${color}`} aria-hidden="true" />}
           </button>
         )
       })}
@@ -81,50 +86,98 @@ export function CalendarGrid({ days, day, today, onPick }) {
   )
 }
 
-function Observance({ item, href, primary }) {
+function ColorLegend({ days }) {
   const { t } = useLang()
-  const title = primary ? <strong className="sf-primary-name">{item.name}</strong> : <span>{item.name}</span>
-  const rank = item.role === 'restricted' ? t('saints.limited') : calendarRank(item.rank, t)
-  const content = <>{title}{rank && <small>{rank}</small>}</>
-  return item.celebration_id
-    ? <Link className="sf-record-link" to={href('celebrations', item.celebration_id)}
-            state={{ saintsBack: true }} data-sf-focus={`observance-${item.role}-${item.position}`}>
-        {content}<ChevronRight size={16} aria-hidden="true" />
-      </Link>
-    : <div className="sf-record-label">{content}</div>
+  const used = new Set(days.flatMap(day => day.colors.find(color => COLORS.includes(color)) || []))
+  if (!used.size) return null
+  return (
+    <ul className="sf-color-legend" aria-label={t('saints.colorLegend')}>
+      {COLORS.filter(color => used.has(color)).map(color => (
+        <li key={color}>
+          <span className={`sf-color-dot sf-color-${color}`} aria-hidden="true" />
+          <span>{t(`saints.color.${color}`)} <span className="sf-color-use">· {t(`saints.colorUse.${color}`)}</span></span>
+        </li>
+      ))}
+    </ul>
+  )
 }
 
-export function DayObservances({ day, href }) {
+function Observance({ item, day, href }) {
   const { t } = useLang()
+  const rank = observanceRank(item, day, t)
+  const title = item.role === 'primary' ? <strong className="sf-primary-name">{item.name}</strong> : <span>{item.name}</span>
+  const content = <>{title}{rank && <small>{rank}</small>}</>
+  return item.celebration_id ? (
+    <Link className="sf-record-link" to={href('celebrations', item.celebration_id)} state={{ saintsBack: true }}
+          data-sf-focus={`observance-${item.role}-${item.position}`}>
+      {content}<ChevronRight size={16} aria-hidden="true" />
+    </Link>
+  ) : <div className="sf-record-label">{content}</div>
+}
+
+export function DayObservances({ day, href, featured, landing = false }) {
+  const { t } = useLang()
+  const sunday = new Date(`${day.date}T12:00:00Z`).getUTCDay() === 0
   return (
     <div className="sf-observances">
-      <p className="readings-eyebrow">{day.season_label}</p>
+      <p className="sf-muted">{day.season_label}</p>
       {['obligatory', 'dispensed'].includes(day.obligation) && (
-        <p className="sf-obligation">{t(`saints.${day.obligation}`)}</p>
+        <p className="sf-obligation">{t(day.obligation === 'obligatory' && sunday ? 'saints.sundayObligation' : `saints.${day.obligation}`)}</p>
       )}
       {ROLES.map(role => {
-        const items = day.occurrences.filter(item => item.role === role)
+        const items = day.occurrences.filter(item => item.role === role &&
+          !(role === 'optional' && featured && item.celebration_id === featured))
         if (!items.length) return null
+        const label = t(`saints.${role}`)
         return (
-          <section key={role} className={role === 'primary' ? 'sf-primary' : 'sf-section'}
-                   aria-label={t(`saints.${role}`)}>
-            <h3 className="sf-section-label">{t(`saints.${role}`)}</h3>
+          <section key={role} className="sf-observance-section" aria-label={label}>
+            {(!landing || role !== 'primary') && <h3 className="sf-section-label">{label}</h3>}
             <ul className="sf-records">
-              {items.map(item => (
-                <li key={item.position}><Observance item={item} href={href} primary={role === 'primary'} /></li>
-              ))}
+              {items.map(item => <li key={item.position}><Observance item={item} day={day.date} href={href} /></li>)}
             </ul>
           </section>
         )
       })}
       {day.reading_options?.length > 0 && (
         <section className="sf-section">
-          <h3>{t('saints.readingOptions')}</h3>
+          <h3 className="sf-section-label">{t('saints.readingOptions')}</h3>
           <ul className="sf-text-list">
             {day.reading_options.map(item => <li key={`${item.rite}/${item.selection}`}>{item.label}</li>)}
           </ul>
         </section>
       )}
     </div>
+  )
+}
+
+export function CalendarView({ data, today, day, profile, href, onPick, onProfile }) {
+  const { t, lang } = useLang()
+  const shown = data?.days.find(value => value.date === day)
+  return (
+    <>
+      <div className="sf-calendar-controls">
+        <button type="button" className="sf-icon-button" aria-label={t('saints.previousMonth')}
+                onClick={() => onPick(shiftCivilMonth(day, -1))}><ChevronLeft size={20} aria-hidden="true" /></button>
+        <h2 className="sf-month-label">{formatCivilDate(day, lang, { month: 'long', year: 'numeric' })}</h2>
+        <button type="button" className="sf-icon-button" aria-label={t('saints.nextMonth')}
+                onClick={() => onPick(shiftCivilMonth(day, 1))}><ChevronRight size={20} aria-hidden="true" /></button>
+      </div>
+      <div className="sf-calendar-tools">
+        <button className="sf-today-control" type="button" disabled={day === today}
+                onClick={() => onPick(today)}>{t('saints.todayControl')}</button>
+        <CalendarSettings profile={profile} onProfile={onProfile} />
+      </div>
+      {data && <>
+        <CalendarGrid days={data.days} today={today} day={day} onPick={onPick} />
+        <ColorLegend days={data.days} />
+      </>}
+      {shown && (
+        <section className="sf-day-selection">
+          <h2 className="sf-date-label">{formatCivilDate(day, lang, DATE_LABEL)}</h2>
+          <DayObservances day={shown} href={href} />
+          <ReadingsRow day={day} />
+        </section>
+      )}
+    </>
   )
 }

@@ -119,6 +119,12 @@ class Source(Model):
     url: str | None = None
 
 
+class ProfileObservance(Model):
+    date: date
+    rank: Rank | None = None
+    role: Role
+
+
 class Patronage(Model):
     name: Label
     source_celebration_id: RecordId
@@ -135,6 +141,13 @@ class CelebrationCopy(Model):
     overview: Label
     significance: Label
     reflection: Label
+    introduction: Label | None = None
+
+
+class LifeDates(Model):
+    # Reviewed display values can express estimates and year-only dates.
+    birth: Label | None = None
+    death: Label | None = None
 
 
 class Celebration(Model):
@@ -144,6 +157,8 @@ class Celebration(Model):
     sources: list[Source] = Field(default_factory=list)
     scripture: Localized[list[ScriptureLink]] | None = None
     artwork: Localized[Artwork] | None = None
+    life_dates: Localized[LifeDates] | None = None
+    prayer_ids: list[RecordId] = Field(default_factory=list)
 
 
 class Identity(Model):
@@ -186,10 +201,18 @@ class CelebrationDetail(Link):
     overview: str
     significance: str
     reflection: str
+    introduction: Label | None = None
+    life_dates: LifeDates | None = None
+    prayer_ids: list[RecordId] = Field(default_factory=list)
+    papacy_record_key: str | None = None
     subjects: list[Related]
+    related_people: list[Related] = Field(default_factory=list)
     sources: list[Source]
     artwork: Artwork | Placeholder
     scripture: list[ScriptureLink]
+    observances: list[ProfileObservance] = Field(default_factory=list)
+    related_celebrations: list[Link] = Field(default_factory=list)
+    patronages: list[Patronage] = Field(default_factory=list)
 
 
 class Occurrence(Model):
@@ -265,6 +288,18 @@ def load_directory(db, release):
         SELECT directory FROM saints_feasts_publication.release WHERE id = :release AND approved
     """), {'release': release})
     return Directory.model_validate(payload)
+
+
+def load_observances(db, release, profile, lang, celebration_id):
+    rows = db.execute(text("""
+        SELECT day, occurrence ->> 'rank' AS rank, occurrence ->> 'role' AS role
+        FROM saints_feasts_publication.calendar_day
+        CROSS JOIN LATERAL jsonb_array_elements(payload -> 'occurrences') AS occurrence
+        WHERE release_id = :release AND profile = :profile AND lang = :lang
+          AND occurrence ->> 'celebration_id' = :celebration_id
+        ORDER BY day, (occurrence ->> 'position')::integer
+    """), dict(release=release, profile=profile, lang=lang, celebration_id=celebration_id))
+    return [ProfileObservance(date=day, rank=rank, role=role) for day, rank, role in rows]
 
 
 def load_days(db, release, profile, lang, start=None, end=None):

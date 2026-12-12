@@ -72,6 +72,9 @@ function Learn() {
   // here rather than to the index.
   const initialView = (() => {
     const q = new URLSearchParams(location.search)
+    const pope = location.state?.openPope
+    if (Number.isInteger(pope) && getTopics(lang).find(topic => topic.id === 'popes')
+      ?.parables.some(group => group.items.some(entry => entry.num === pope))) return 'pope:' + pope
     // ?doc= reopens one teaching, so the reader's back button returns to
     // the dogma you were reading and not to the list it sits in.
     const doc = q.get('doc')
@@ -404,7 +407,7 @@ function Learn() {
     return (
       <div className="page">
         <div className="page-header">
-          <BackButton onClick={() => setView(popeFrom.current)} />
+          <BackButton onClick={() => location.state?.openPope ? navigate(-1) : setView(popeFrom.current)} />
           <p className="readings-eyebrow">{pope.era}</p>
           <h1 className="struggle-category-title">{pope.title}</h1>
         </div>

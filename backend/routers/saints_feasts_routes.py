@@ -118,6 +118,8 @@ def date_value(value):
 
 def page_token(release, query, record=None):
     fields = query.model_dump(mode='json', exclude={'offset', 'page_token'})
+    if 'editorial' in fields and not fields['editorial'] and fields['category'] is None:
+        del fields['editorial'], fields['category']
     if 'q' in fields:
         fields['q'] = normalized(fields['q'])
     if fields.get('patronage'):
@@ -165,6 +167,8 @@ class SearchQuery(MemberQuery, CalendarQuery):
     rank: published.Rank | None = None
     role: published.Role | None = None
     patronage: str | None = Field(default=None, max_length=120)
+    editorial: bool = False
+    category: Literal['saints', 'lord', 'marian', 'other'] | None = None
 
     @field_validator('date', mode='before')
     @classmethod
@@ -260,6 +264,49 @@ def search_items(db, release, query, directory):
     return [item[-1] for item in results]
 
 
+def editorial_search(query, directory):
+    """Search approved labels, titles and aliases, using one row per article."""
+    term = normalized(query.q)
+    if query.q.strip() and not term:
+        return []
+    saint_kinds = {'individual_saint', 'blessed', 'saint_group', 'saint_related_celebration'}
+    by_kind = {kind: 'saints' for kind in saint_kinds} | {
+        'christ_or_mystery': 'lord', 'marian_celebration': 'marian',
+    }
+    links = {key: celebration_link(key, record, query.lang)
+             for key, record in directory.celebrations.items()}
+    linked = {subject.id for record in directory.celebrations.values() for subject in record.subjects}
+    linked.update(member for record in directory.identities.values() if record.roster_status
+                  for member in record.members)
+    results = {}
+
+    def add(link, names, aliases=None):
+        score, label, lang = best_match(term, names, aliases, query.lang) if term else (0, None, None)
+        if term and not score:
+            return
+        key = (link.type, link.id)
+        if key not in results or score > results[key][0]:
+            results[key] = (score, published.SearchItem(**link.model_dump(), matched_text=label,
+                                                       matched_language=lang))
+
+    for key, record in directory.celebrations.items():
+        if query.category and query.category != by_kind.get(record.kind, 'other'):
+            continue
+        names = published.Localized(en=record.text.en.name, es=record.text.es.name)
+        titles = published.Localized(en=[record.text.en.subtitle], es=[record.text.es.subtitle])
+        add(links[key], names, titles)
+
+    if term and not query.category:
+        for key, record in directory.identities.items():
+            link = links.get(record.biography_id)
+            if link or key in linked or (record.roster_status and record.members):
+                add(link or identity_link(key, record, query.lang), record.names, record.aliases)
+
+    return [item for _, item in sorted(results.values(), key=lambda pair: (
+        -pair[0], bare(normalized(pair[1].name)), pair[1].id,
+    ))]
+
+
 @router.get('/status', response_model=published.Status, responses={422: errors[422]})
 def status(query: Annotated[StatusQuery, Query()], db: Session = Depends(get_db)):
     release = read_active_release(db)
@@ -276,7 +323,8 @@ def search(query: Annotated[SearchQuery, Query()], db: Session = Depends(get_db)
     release = require_release(db)
     token = check_page(release, query)
     directory = published.load_directory(db, release)
-    items = search_items(db, release, query, directory)
+    items = editorial_search(query, directory) if query.editorial or query.category else search_items(
+        db, release, query, directory)
     meta = published.Meta(release_id=release, lang=query.lang)
     return published.SearchResult(**get_page(items, query, meta, token))
 
@@ -328,7 +376,7 @@ def members(entity_id: published.RecordId, query: Annotated[MemberQuery, Query()
 
 
 @router.get('/celebrations/{celebration_id}', response_model=published.CelebrationDetail, responses=errors)
-def celebration(celebration_id: published.RecordId, query: Annotated[LanguageQuery, Query()],
+def celebration(celebration_id: published.RecordId, query: Annotated[CalendarQuery, Query()],
                 db: Session = Depends(get_db)):
     release = require_release(db)
     directory = published.load_directory(db, release)
@@ -338,11 +386,32 @@ def celebration(celebration_id: published.RecordId, query: Annotated[LanguageQue
     lang = query.lang
     subjects = [related(identity_link(link.id, directory.identities[link.id], lang), link.role)
                 for link in record.subjects if link.id in directory.identities]
+    subject_ids = {subject.id for subject in subjects}
+    related_celebrations = [celebration_link(key, entry, lang) for key, entry in directory.celebrations.items()
+                            if key != celebration_id and any(s.id in subject_ids for s in entry.subjects)]
+    profiles = [directory.identities[subject.id] for subject in subjects]
+    other_subjects = {subject.id for link in related_celebrations
+                      for subject in directory.celebrations[link.id].subjects}
+    related_people = [subject for subject, profile in zip(subjects, profiles)
+                      if subject.id in other_subjects or subject.id == 'divine_person:jesus'
+                      or (profile.biography_id != celebration_id and profile.biography_id in directory.celebrations)
+                      or any(subject.id in group.members for group in directory.identities.values())
+                      or (profile.roster_status and any(key in directory.identities for key in profile.members))]
+    patronages = {item.names.at(lang): published.Patronage(name=item.names.at(lang),
+                  source_celebration_id=item.source_celebration_id)
+                  for profile in profiles if profile.biography_id == celebration_id
+                  for item in profile.patronages if item.source_celebration_id in directory.celebrations}
     return published.CelebrationDetail(
         **celebration_link(celebration_id, record, lang).model_dump(),
         **record.text.at(lang).model_dump(exclude={'name'}), meta=published.Meta(release_id=release, lang=lang),
-        subjects=subjects, sources=record.sources, scripture=record.scripture.at(lang) if record.scripture else [],
-        artwork=record.artwork.at(lang) if record.artwork else published.Placeholder())
+        subjects=subjects, related_people=related_people,
+        sources=record.sources, scripture=record.scripture.at(lang) if record.scripture else [],
+        artwork=record.artwork.at(lang) if record.artwork else published.Placeholder(),
+        life_dates=record.life_dates.at(lang) if record.life_dates else None, prayer_ids=record.prayer_ids,
+        papacy_record_key=next((profile.papacy_record_key for profile in profiles
+                               if profile.biography_id == celebration_id and profile.papacy_record_key), None),
+        observances=published.load_observances(db, release, query.profile, lang, celebration_id),
+        related_celebrations=related_celebrations, patronages=list(patronages.values()))
 
 
 @router.get('/calendar/day/{day}', response_model=CalendarDay, responses=errors)

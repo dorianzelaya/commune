@@ -51,7 +51,7 @@ function Readings() {
   const [readings, setReadings] = useState(() => {
     try {
       const saved = JSON.parse(localStorage.getItem('cached_home_data') || 'null')
-      return saved && saved.date === getLocalDateKey() ? saved : null
+      return saved && saved.date === day ? saved : null
     } catch {
       return null
     }

@@ -1,14 +1,14 @@
 # Commune — Master Development Checkpoint
 
-**Checkpoint version:** 1.16
+**Checkpoint version:** 1.19
 
 **Consolidated:** December 11, 2026 (Pacific time)
 
 **Latest verified development work:** December 12, 2026 UTC
 
-**Active feature:** Saints and Feasts — implementation handoff
+**Active feature:** Saints and Feasts — approved editorial rollout
 
-**Next action:** Verify Railway deployment of the stable launch typography.
+**Next action:** Release the approved editorial changes through the existing GitHub-to-Railway rollout and verify production. Use the separate publication review workflow for expanded calendar coverage and optional profile fields.
 
 > This is a cumulative development reference, not a new product specification or a certification that all described features are deployed. Preserve completed work. Reconcile this file against the latest verified repository before modifying code. Update this document at every meaningful development checkpoint.
 
@@ -30,17 +30,17 @@ Sources: current project instructions; December 9 continuation conversation exce
 
 ## 1. Current resume point (read first)
 
-The December release is active per the user's local Codex verification. Railway deployed the startup fix at `d40180b0da40b28790ca36bb8bf20dce79171e88`. The user then reported that the Home title rows changed size when fonts arrived. The typography fix serves Inter and Lora with the app and keeps the first rendered Home layout stable. The user gave standing approval for routine frontend fixes through GitHub and Railway.
+The December release is active per the user's earlier local Codex verification. Railway deployed the startup and typography fixes, recorded in section 12. On December 12, the user approved the editorial redesign and refinements for code rollout. Calendar publication and production data changes still require separate approval.
 
 | Item | Verified status |
 |---|---|
-| Checkout | `/workspace/commune`, branch `work`, baseline `2158fa0c8b7b4c77407f7f3a7fa0649e30822159`. Clean at start. Continuity, resolver, importer, calendar, API, frontend and publication changes are local. |
+| Checkout | `/workspace/commune`, branch `work`. The editorial release is based on the previously deployed commit `3bffb9a7781ec05e36e3de87ac77ea916040f4cf`. |
 | Archive | `commune-saints-final-handoff (1).zip`. All 50 listed files and all 17 historical archives matched their expected SHA-256 digests. |
 | Candidate data | 264 celebrations, 528 localized records, 695 identities, 745 celebration links, 485 group memberships and 350 devotional associations. |
 | Calendar | 4,384 localized profile-days across 1,096 dates in 2026–2028. Both U.S. Ascension profiles match reviewed totals of 167 Sunday-transfer and 170 Thursday-retention obligation dates in each language. Manifest 06 is applied in the private projection. |
 | Storage | The importer created and verified a private draft on disposable PostgreSQL 16. Each row is scoped to the archive digest. The schema currently accepts draft releases only. |
 | API | FastAPI routes are mounted at `/api/v1/saints-feasts`. The feature defaults to disabled. Enabled routes read an explicitly sealed active publication snapshot. The real candidate archive remains private. |
-| Frontend | Home always shows Saints & Feasts, old bookmarks redirect and unavailable dates stay within the section. The backend continues to require an active approved release for content. |
+| Frontend | Home always shows Saints & Feasts. The local redesign uses an editorial landing page, dedicated Calendar, four Directory indexes and continuous profiles. Old bookmarks redirect and unavailable dates stay within the section. Content requires an active approved release. |
 | Review candidate | December 2026, both U.S. Ascension profiles, six celebrations, five identities, and 124 localized calendar rows. Review revision SHA-256 `f18bf6b1cd503c317cc5b506f7bf56231ca6e3551575916491b1dcac21b3e58d`. |
 | Approval | User approved the exact December candidate and authorized its initial deployment and activation. Production activation was reported by local Codex. The user also approved the deployed layout update. Production acceptance remains pending. The archive records 90 prior consolidation checks and 176 historical prototype checks. The final baseline has 96 artwork candidates, 168 proposed unsourced slots and zero approved assets. |
 | Scripture | The uploaded `commune-english-bible.csv` matches the handoff SHA-256. All 246 archived passage digests matched both edition datasets, including all eight Matthew 5 associations. Five devotional associations remain held. Live edition verification is pending. |
@@ -471,6 +471,44 @@ At each substantial milestone, update sections 1–2 and 12, plus the affected d
 
 - Reproduced Examination of Conscience at one line (25px) in the fallback font and two lines (50px) in Lora at 390px. Self-hosted Inter and Lora in Latin and Latin Extended, with the SIL Open Font License notices. The initial HTML preloads the three faces used by Home, and its service worker caches those fingerprinted files with the rest of the shell. Removed the deferred Google Fonts stylesheet. Its Playfair declaration was only referenced by unused tile styling.
 - Home mounts with the loaded fonts. If the initial download times out after 1.2 seconds, the app keeps the same fallback for that opening. Mobile Chromium checks compared the first visible Home frame and the later layout in both languages, and verified that a late font response cannot change the fallback row or panel height. The installed-app test also confirmed a cached offline open uses Lora and Inter. The production build and both Scripture check scripts passed.
+- Pushed `3bffb9a7781ec05e36e3de87ac77ea916040f4cf` to `main`. Railway deployment `8491232157` reported success for both services at 06:39:59 UTC. Direct production HTTP was blocked from the workspace.
+
+### 2026-12-12 UTC — v1.17: editorial Saints & Feasts redesign
+
+- The user approved the design direction for a tab-free editorial landing page, a dedicated calendar, an editorial directory patterned on Learn, and continuous saint and feast articles. The shared header, liturgical theme, typography, bottom navigation, and English and Spanish support carry through. The user requested review of the implementation before a commit, push or deployment.
+- Landing shows the liturgical date and opens the calendar. A linked observance can be featured from the approved release. When an optional celebration is featured, the principal celebration remains separate in Today’s liturgy. The calendar distinguishes today from selection, shows approved liturgical colors and observances, and keeps the two U.S. Ascension profiles in calendar settings. Calendar and article links pass the applicable date to Daily Mass Readings.
+- Directory has bilingual name, title and approved alias search and four alphabetical indexes. An identity with a linked biography routes to its article, including when an alias matches. Reference identities with approved relationships open a collection of related celebrations. Article sections use approved data, and sources are collapsible. Scripture links use the shared Bible addresses and return to the profile section.
+- The previous 11 results came from the sealed December snapshot’s six celebrations and five identities. The 264 candidate celebrations and 695 identities were imported into private draft storage and remain outside that public snapshot. The redesigned endpoints read the same published data, and the data model and release pointer remain unchanged. Mary’s identity has no biography link in the handoff itself. Her published page connects Holy Family, Immaculate Conception and Our Lady of Guadalupe. Augustine’s article exists privately and is absent from the December selection.
+- No artwork is cleared in the handoff. The approved December snapshot does not contain devotional Scripture, published aliases or patronages, approved related prayer or Papacy links, or coverage beyond December. The Damasus and Juan Diego candidate rows lack structured life dates. Damasus has a published date and optional role with no rank value, so the UI labels it “Optional celebration.” Calendar settings offer the two national U.S. Ascension profiles supplied by the release. The five Scripture holds remain in force.
+- Mobile Chromium runs at 320, 390 and 430 CSS pixels using the exact December snapshot in disposable PostgreSQL. Checks cover date and profile navigation, the six December obligation dates and four restricted commemorations, sources and bottom spacing, all four directory categories, directory search and back focus, date-specific Mass Readings, Mary’s collection, and Spanish screens. The Matthew 5 article-to-Bible check uses synthetic Scripture metadata because the December snapshot has zero approved Scripture links. Both frontend Scripture check scripts and the Vite build passed. The current ESLint config imports `eslint/config`, which the locked ESLint 8 package does not provide. Five review screenshots were saved in the workspace downloads folder using the app’s violet theme.
+- All 598 backend tests passed with the original handoff archive and disposable PostgreSQL. The existing calendar and release tests now also cover approved aliases, identity-to-article deduplication, directory categories, Mary’s related celebrations, occurrence dates and draft exclusion. `git diff --check` passed.
+
+### 2026-12-12 UTC — v1.18: editorial refinements and content audit
+
+- Preserved the approved landing, calendar grid, four Directory categories and continuous profiles. The landing uses reviewed significance copy when concise, and can display a separately approved introduction when supplied. The tighter Today’s Liturgy section omits its redundant principal heading. The U.S. Missal review confirms Optional Memorial for Juan Diego and Damasus on December 9 and 11. The display corrects the missing rank for those linked dates without editing the sealed snapshot.
+- Added the calendar legend, Today button, settings disclosure and date-specific Mass Readings row. Sundays carry the Sunday obligation label, and December 8 and 25 carry Holy Day of Obligation. Queried the two sealed Ascension profile variants for every December day and language. Their occurrences and reading options match. The existing readings service caches one selection per date. Its checked-in upstream data supplies seasonal readings for December 9, 11 and 21, Guadalupe for December 12, the Nativity Mass during the day for December 25, Holy Family for December 27 and Immaculate Conception for December 8. There is no profile or rite selector in that feed. The Readings screen now suppresses a cached entry from a different date when opening a link.
+- Directory search has higher placeholder contrast and retains Spanish Ñ in the alphabetical index. Profiles keep all approved historical prose, display Damasus’s year of death from the approved text, and use editorial links and a sources accordion with a styled chevron. Damasus matches Pope 37 in Learn’s Papacy catalog. Christ-related articles with an approved Jesus subject link to the existing Life of Jesus timeline. Joseph’s subject relationship stays in the data. Holy Family no longer sends readers to a collection whose only link returns to the same article.
+- Read-only counts from the disposable PostgreSQL copy seeded from the original archive and exact December snapshot are below. The production API returned HTTP 403 from this workspace, so these counts are independently verified locally. Earlier production activation is reported separately. No production data was written in this turn.
+
+| Data | Private draft | Sealed December snapshot |
+|---|---:|---:|
+| Releases | 1 | 1 |
+| Celebrations / localized articles | 264 / 528 | 6 / 12 |
+| Identities / biography links | 695 / 202 | 5 / 2 |
+| Celebration-to-identity links / source assignments | 745 / 507 | 8 / 13 |
+| Groups / memberships | 28 / 485 | 0 / 0 |
+| Calendar | 1,096 dates, 2,192 raw localized days, 1,441 occurrences, 106 reviewed or staged operations | 31 dates, 124 localized profile-days |
+| Devotional Scripture | 350 associations, 345 pending and 5 blocked | 0 |
+| Structured life dates / cleared artwork | 4 draft records / 0 cleared assets | 0 / 0 |
+
+- The five blocked Scripture associations are Angela Merici (Matthew 5:14–16, resolver hold), Camillus de Lellis and Damien of Molokai (Matthew 25:36–40), Korean Martyrs (Acts 8:4–8), and Philip and James (John 14:6–11). The last four have boundary holds. Calendar reading options are absent in the sealed snapshot. No Scripture association was newly approved or released.
+- Structured draft dates belong to Perpetua and Felicity, Carlo Acutis, Hildegard of Bingen and John Henry Newman. None is selected in December. Juan Diego and Damasus have no structured draft birth date. Mary has no biography link in either the handoff or December snapshot and appears as a collection of three approved celebrations. The draft has 493 identities without a biography link.
+- The archived artwork inventory lists 96 matched candidates, 17 held or excluded candidates, and zero downloaded or production-approved assets. The identity handoff has 19 provisional alias records, 17 source-supported patronage candidates and 19 Papacy candidates awaiting app-record matching in the draft. The editorial handoff has 314 related-content suggestions across 171 records and no approved prayer mapping in December. One roster and one Saturday Marian calendar record remain pending in the handoff. These annotations are stored in draft records or their reference files. The release selection has no input for publishing them. The article can render localized approved introductions and life dates, validated prayer IDs, approved assets, Scripture, and patronages when present in a sealed publication. Expanding those fields requires an explicit review workflow and new release.
+- All 598 backend tests, the Vite build, both Scripture scripts and `git diff --check` passed. The backend tests verify that all six approved celebrations are represented across the Directory categories in both languages. Chromium checks at 320, 390 and 430 CSS pixels covered calendar controls, obligation wording, category search, listing deduplication, the Papacy and Life of Jesus destinations, and Christmas readings navigation. Approved-field rendering for artwork, patronage, prayer and Matthew 5 was exercised with synthetic display data after the five screenshots were taken from the exact December fixture.
+
+### 2026-12-12 UTC — v1.19: rollout approval
+
+- The user approved the reviewed Saints & Feasts redesign and refinements for release through the existing GitHub-to-Railway production workflow. The change ships the frontend and API together. No new content publication, database setup, activation change or Railway environment update is part of this release.
 
 ### Template for next milestone
 

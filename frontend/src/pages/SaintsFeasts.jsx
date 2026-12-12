@@ -1,42 +1,27 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, Navigate, matchPath, useLocation, useNavigate, useNavigationType } from 'react-router-dom'
+import { CalendarDays, Library } from 'lucide-react'
 import BackButton from '../components/BackButton'
 import { useLang } from '../i18n/LanguageContext'
 import { getLocalDateKey } from '../utils/dateKey'
 import {
   SAINTS_PATH, SUNDAY, THURSDAY, saintsDayPath, saintsQuery, validCivilDate, formatCivilDate, useSaintsResource,
 } from '../saintsFeasts'
-import { CalendarGrid, DateControls, DayObservances, ProfileSelect } from './saintsFeasts/Calendar'
-import { DirectoryFilters, KINDS, RANKS, ROLES, Results } from './saintsFeasts/Directory'
-import { CelebrationDetail, IdentityDetail, Members } from './saintsFeasts/Detail'
+import { CalendarView, DayObservances, ReadingsRow, observanceRank } from './saintsFeasts/Calendar'
+import { CATEGORIES, DirectoryView, EditorialLink } from './saintsFeasts/Directory'
+import { Artwork, CelebrationDetail, IdentityDetail, Members } from './saintsFeasts/Detail'
 
-const VIEWS = ['today', 'calendar', 'directory']
 const LIMIT = 20
-const FILTER_KEYS = ['q', 'scope', 'kind', 'filterDate', 'rank', 'role', 'patronage', 'offset', 'pageToken']
 const restore = new Map()
-
-function parseFilters(params) {
-  const input = Object.fromEntries(params)
-  const scope = ['identity', 'celebration'].includes(input.scope) ? input.scope : 'all'
-  return {
-    scope,
-    q: (input.q ?? '').slice(0, 120),
-    kind: KINDS[scope]?.includes(input.kind) ? input.kind : '',
-    date: scope === 'celebration' && validCivilDate(input.filterDate) ? input.filterDate : '',
-    rank: scope === 'celebration' && RANKS.includes(input.rank) ? input.rank : '',
-    role: scope === 'celebration' && ROLES.includes(input.role) ? input.role : '',
-    patronage: scope === 'identity' ? (input.patronage ?? '').slice(0, 120) : '',
-  }
-}
 
 function parseOffset(params, key) {
   const value = Number(params.get(key))
   return Number.isSafeInteger(value) && value > 0 ? value : 0
 }
 
-function decodeRecordId(pathId) {
+function decodeRecordId(value) {
   try {
-    const id = decodeURIComponent(pathId)
+    const id = decodeURIComponent(value)
     return /^[a-z][a-z0-9_-]*(?::[a-z][a-z0-9_-]*)?$/.test(id) && id.length <= 120 ? id : null
   } catch {
     return null
@@ -119,69 +104,131 @@ function ScreenFeedback({ response, calendar }) {
   )
 }
 
-export default function SaintsFeasts() {
+function Landing({ today, data, href, profile }) {
+  const { t, lang } = useLang()
+  const principal = data?.occurrences.find(item => item.role === 'primary')
+  const featured = principal?.celebration_id ? principal : data?.occurrences.find(item =>
+    item.role === 'optional' && item.celebration_id)
+  const endpoint = featured ? saintsQuery(`/celebrations/${featured.celebration_id}`, { lang, profile }) : null
+  const article = useSaintsResource(endpoint, lang).data
+  const publishedArticle = article?.meta.release_id === data?.meta.release_id ? article : null
+  const featureUrl = featured ? href('celebrations', featured.celebration_id) : null
+  const calendarUrl = href('calendar')
+  const dateLabel = formatCivilDate(today, lang, { weekday: 'long', month: 'long', day: 'numeric' })
+  const significance = publishedArticle?.significance
+  const introduction = publishedArticle?.introduction ?? (significance?.length <= 240 ? significance : null)
+
+  return (
+    <>
+      <Link className="sf-landing-date" to={calendarUrl} state={{ saintsBack: true }}
+            aria-label={`${dateLabel}, ${t('saints.calendarTitle')}`}>
+        <time dateTime={today}>{dateLabel}</time>
+        <CalendarDays size={18} aria-hidden="true" />
+      </Link>
+      {featured && (
+        <section className="sf-feature">
+          <Artwork artwork={publishedArticle?.artwork} />
+          <p className="readings-eyebrow">
+            {observanceRank(featured, today, t) || t(featured.role === 'optional' ? 'saints.optionalSingle' : 'saints.featured')}
+          </p>
+          <h2>{publishedArticle?.name ?? featured.name}</h2>
+          {publishedArticle?.subtitle && <p className="sf-muted">{publishedArticle.subtitle}</p>}
+          {introduction && <p className="sf-prose">{introduction}</p>}
+          <EditorialLink to={featureUrl} name={t('saints.fullProfile')} />
+        </section>
+      )}
+      {data && (
+        <section className="sf-landing-liturgy">
+          <h2 className="sf-section-label">{t('saints.todayLiturgy')}</h2>
+          <DayObservances day={data} href={href} featured={featured?.role === 'optional' ? featured.celebration_id : null} landing />
+          <ReadingsRow day={today} />
+        </section>
+      )}
+      <nav className="sf-destinations" aria-label={t('saints.sections')}>
+        <EditorialLink icon={CalendarDays} to={calendarUrl} name={t('saints.calendarTitle')} />
+        <EditorialLink icon={Library} to={href('directory')} name={t('saints.directoryTitle')} />
+      </nav>
+    </>
+  )
+}
+
+function storedProfile() {
+  try {
+    return localStorage.getItem('saints_calendar_profile') === THURSDAY ? THURSDAY : SUNDAY
+  } catch {
+    return SUNDAY
+  }
+}
+
+function SaintsScreen() {
   const { t, lang } = useLang()
   const location = useLocation()
   const navigate = useNavigate()
   const params = new URLSearchParams(location.search)
-  const memberMatch = matchPath(`${SAINTS_PATH}/identities/:id/members`, location.pathname)
-  const isMembers = Boolean(memberMatch)
-  const detail = memberMatch ? { kind: 'identities', id: memberMatch.params.id }
-    : matchPath(`${SAINTS_PATH}/:kind/:id`, location.pathname)?.params
-  const recordId = detail ? decodeRecordId(detail.id) : null
-  const validDetail = recordId && ['celebrations', 'identities'].includes(detail.kind)
-  const view = VIEWS.includes(params.get('view')) ? params.get('view') : 'today'
+  const [preference, setPreference] = useState(storedProfile)
+  const profile = [THURSDAY, SUNDAY].includes(params.get('profile')) ? params.get('profile') : preference
   const today = getLocalDateKey()
   const day = validCivilDate(params.get('date')) ? params.get('date') : today
-  const profile = params.get('profile') === THURSDAY ? THURSDAY : SUNDAY
-  const filters = parseFilters(params)
-  const terms = JSON.stringify([filters.q, filters.patronage])
-  const settled = useDebounced(terms) === terms
-  const offsetKey = isMembers ? 'memberOffset' : 'offset'
-  const tokenKey = isMembers ? 'memberPage' : 'pageToken'
+  const path = location.pathname.replace(/\/$/, '').slice(SAINTS_PATH.length)
+  const category = matchPath('/directory/:category', path)?.params.category
+  const members = matchPath('/identities/:id/members', path)
+  const record = members ?? matchPath('/:kind/:id', path)
+  const recordId = record && (members || ['celebrations', 'identities'].includes(record.params.kind))
+    ? decodeRecordId(record.params.id) : null
+  const detail = Boolean(recordId)
+  const screen = detail ? 'detail' : path === '/calendar' ? 'calendar'
+    : path === '/directory' || CATEGORIES.includes(category) ? 'directory' : 'landing'
+
+  const search = (params.get('q') ?? '').slice(0, 120)
+  const settled = useDebounced(search) === search
+  const offsetKey = members ? 'memberOffset' : 'offset'
+  const tokenKey = members ? 'memberPage' : 'pageToken'
   const offset = parseOffset(params, offsetKey)
   const token = params.get(tokenKey)
   const pagingQuery = { limit: LIMIT, offset, page_token: offset ? token : null }
-
   let endpoint = null
-  if (validDetail) {
-    endpoint = saintsQuery(`/${detail.kind}/${encodeURIComponent(recordId)}${isMembers ? '/members' : ''}`, {
-      lang, ...(isMembers ? pagingQuery : {}),
+  if (screen === 'detail') {
+    const kind = members ? 'identities' : record.params.kind
+    endpoint = saintsQuery(`/${kind}/${encodeURIComponent(recordId)}${members ? '/members' : ''}`, {
+      lang, ...(members ? pagingQuery : kind === 'celebrations' ? { profile } : {}),
     })
-  } else if (location.pathname === SAINTS_PATH || location.pathname === `${SAINTS_PATH}/`) {
-    if (view === 'directory') {
-      if (settled) endpoint = saintsQuery('/search', { ...filters, ...pagingQuery, profile, lang })
-    } else {
-      const month = `/calendar/month/${day.slice(0, 4)}/${day.slice(5, 7)}`
-      endpoint = view === 'today' ? saintsDayPath(day, lang, profile) : saintsQuery(month, { lang, profile })
+  } else if (screen === 'calendar') {
+    endpoint = saintsQuery(`/calendar/month/${day.slice(0, 4)}/${day.slice(5, 7)}`, { lang, profile })
+  } else if (screen === 'directory') {
+    if (settled && (category || search.trim())) {
+      endpoint = saintsQuery('/search', { editorial: true, category, q: search.trim(), lang, ...pagingQuery })
     }
+  } else {
+    endpoint = saintsDayPath(today, lang, profile)
   }
+
   const response = useSaintsResource(endpoint, lang)
   const restart = response.phase === 'error' && response.status === 409 && offset > 0
-  const busy = response.phase === 'loading' || restart
-  const scroll = useScrollRestore(location, view, busy)
+  const busy = Boolean(endpoint && response.phase === 'loading') || restart
+  const scroll = useScrollRestore(location, screen, busy)
 
-  function url(path, changes = {}) {
+  function href(section, id, memberPage = false) {
+    const target = new URLSearchParams()
+    if (profile !== SUNDAY || params.has('profile')) target.set('profile', profile)
+    if (section === 'celebrations') target.set('date', screen === 'landing' ? today : day)
+    return `${SAINTS_PATH}/${section}${id ? '/' + encodeURIComponent(id) : ''}${memberPage ? '/members' : ''}${target.size ? '?' + target : ''}`
+  }
+
+  function onBack() {
+    if (location.state?.saintsBack) navigate(-1)
+    else if (screen === 'landing') navigate('/home')
+    else if (members) navigate(href('identities', recordId))
+    else if (category || screen === 'detail') navigate(href('directory'))
+    else navigate(SAINTS_PATH)
+  }
+
+  function update(changes, options) {
     const next = new URLSearchParams(location.search)
     for (const [key, value] of Object.entries(changes)) {
       if (value) next.set(key, value)
       else next.delete(key)
     }
-    return next.size ? `${path}?${next}` : path
-  }
-
-  function changeFilters(changes) {
-    navigate(url(SAINTS_PATH, { ...changes, offset: '', pageToken: '' }), { replace: true })
-  }
-
-  function href(kind, id, members = false) {
-    return url(`${SAINTS_PATH}/${kind}/${encodeURIComponent(id)}${members ? '/members' : ''}`,
-      { memberOffset: '', memberPage: '' })
-  }
-
-  function onPage(nextOffset, nextToken) {
-    navigate(url(location.pathname, { [offsetKey]: nextOffset, [tokenKey]: nextOffset ? nextToken : '' }),
-      { state: { ...location.state, saintsPage: true } })
+    navigate({ pathname: location.pathname, search: next.toString() }, options)
   }
 
   useEffect(() => {
@@ -192,78 +239,62 @@ export default function SaintsFeasts() {
     navigate({ pathname: location.pathname, search: next.toString() }, { replace: true, state: location.state })
   }, [restart, offsetKey, tokenKey, location, navigate])
 
-  if (!validDetail && !endpoint && (view !== 'directory' || settled)) {
-    return <Navigate to={SAINTS_PATH} replace />
+  function changeProfile(next) {
+    setPreference(next)
+    try { localStorage.setItem('saints_calendar_profile', next) } catch { /* Storage may be unavailable. */ }
+    update({ profile: next }, { replace: true, state: location.state })
+  }
+
+  function onPage(nextOffset, nextToken) {
+    update({ [offsetKey]: nextOffset, [tokenKey]: nextOffset ? nextToken : '' },
+      { state: { ...location.state, saintsPage: true } })
   }
 
   const data = response.data
-  const detailTitle = validDetail ? (isMembers ? data?.group.name : data?.name) : null
-  const paging = { offset, limit: LIMIT, token, onPage }
-  const shownDay = view === 'calendar' ? data?.days?.find(item => item.date === day) : data
-  const onPick = next => navigate(url(SAINTS_PATH, { date: next }))
-  const onBack = () => {
-    if (!validDetail) navigate('/home')
-    else if (location.state?.saintsBack) navigate(-1)
-    else navigate(url(SAINTS_PATH, { memberOffset: '', memberPage: '' }))
+  if (data?.biography && screen === 'detail') {
+    return <Navigate to={href('celebrations', data.biography.id)} state={location.state} replace />
   }
+  const detailTitle = detail ? (members ? data?.group.name : data?.name) : null
+  const titleKey = screen === 'calendar' ? 'saints.calendarTitle' : screen === 'directory'
+    ? category ? `saints.category.${category}` : 'saints.directory' : 'saints.title'
+  const paging = { offset, limit: LIMIT, token, onPage }
 
   return (
     <div className="page sf-page">
       <header className="page-header sf-header">
         <BackButton onClick={onBack} />
-        <p className="readings-eyebrow">{t(detailTitle ? 'saints.title' : 'saints.liturgicalYear')}</p>
-        <h1 className="struggle-category-title">{detailTitle ?? t('saints.title')}</h1>
+        <p className="readings-eyebrow">{t(screen === 'landing' ? 'saints.liturgicalYear' : 'saints.title')}</p>
+        <h1 className="struggle-category-title">{detailTitle ?? t(titleKey)}</h1>
       </header>
-      {!validDetail && (
-        <nav className="sf-tabs sf-choices" aria-label={t('saints.sections')}>
-          {VIEWS.map(tab => (
-            <Link key={tab} className="sf-choice" to={url(SAINTS_PATH, { view: tab === 'today' ? '' : tab })}
-                  aria-current={tab === view ? 'page' : undefined}>
-              {t(`saints.${tab}`)}
-            </Link>
-          ))}
-        </nav>
-      )}
       <div className="page-content sf-content" aria-busy={busy} {...scroll}>
-        {validDetail && data && (isMembers ? <Members data={data} paging={paging} href={href} />
-          : detail.kind === 'identities' ? <IdentityDetail data={data} href={href} />
-            : <CelebrationDetail data={data} href={href} returnTo={location.pathname + location.search} />)}
-        {!validDetail && view === 'directory' && (
-          <>
-            <DirectoryFilters filters={filters} profile={profile} change={changeFilters}
-                              clear={() => changeFilters(Object.fromEntries(FILTER_KEYS.map(key => [key, ''])))} />
-            {data && <Results data={data} href={href} {...paging} />}
-          </>
+        {screen === 'landing' && <Landing today={today} data={data} href={href} profile={profile} />}
+        {screen === 'calendar' && (
+          <CalendarView data={data} today={today} day={day} profile={profile} href={href}
+                        onPick={date => update({ date }, { replace: true, state: location.state })} onProfile={changeProfile} />
         )}
-        {!validDetail && view !== 'directory' && (
-          <>
-            {view === 'calendar' ? (
-              <>
-                <div className="sf-panel sf-month">
-                  <DateControls day={day} today={today} month onPick={onPick} />
-                  {data && <CalendarGrid days={data.days} day={day} today={today} onPick={onPick} />}
-                </div>
-                {shownDay && (
-                  <div className="sf-panel sf-day">
-                    <h2 className="sf-selected-date">{formatCivilDate(day, lang, { month: 'long', day: 'numeric', weekday: 'long' })}</h2>
-                    <DayObservances day={shownDay} href={href} />
-                  </div>
-                )}
-              </>
-            ) : (
-              <div className="sf-panel sf-day">
-                <DateControls day={day} today={today} onPick={onPick} />
-                {shownDay && <DayObservances day={shownDay} href={href} />}
-              </div>
-            )}
-            <div className="sf-calendar-profile">
-              <ProfileSelect profile={profile} onChange={next => navigate(url(SAINTS_PATH, { profile: next }))} />
-              <p className="sf-muted">{t('saints.profileNote')}</p>
-            </div>
-          </>
+        {screen === 'directory' && (
+          <DirectoryView data={data} category={category} search={search} href={href} paging={paging}
+                         onSearch={q => update({ q, offset: '', pageToken: '' }, { replace: true, state: location.state })} />
         )}
-        {!restart && <ScreenFeedback response={response} calendar={!validDetail && view !== 'directory'} />}
+        {screen === 'detail' && data && (members ? <Members data={data} paging={paging} href={href} />
+          : record.params.kind === 'identities' ? <IdentityDetail data={data} href={href} />
+            : <CelebrationDetail data={data} day={day} href={href} returnTo={location.pathname + location.search} />)}
+        {!restart && <ScreenFeedback response={response} calendar={screen === 'calendar' || screen === 'landing'} />}
       </div>
     </div>
   )
+}
+
+export default function SaintsFeasts() {
+  const { pathname, search, state } = useLocation()
+  const params = new URLSearchParams(search)
+  const legacy = params.get('view')
+  if ([SAINTS_PATH, SAINTS_PATH + '/'].includes(pathname) && ['calendar', 'directory', 'today'].includes(legacy)) {
+    params.delete('view')
+    const date = params.get('date')
+    const section = legacy === 'today' ? (validCivilDate(date) && date !== getLocalDateKey() ? 'calendar' : '') : legacy
+    const path = section ? `${SAINTS_PATH}/${section}` : SAINTS_PATH
+    return <Navigate to={{ pathname: path, search: params.toString() }} state={state} replace />
+  }
+  return <SaintsScreen />
 }

@@ -229,9 +229,11 @@ def fixture_directory():
                     'en': dict(name='Blessed Virgin Mary', subtitle='Subtitle', overview='Overview',
                                significance='Significance', reflection='Reflection'),
                     'es': dict(name='Bienaventurada Virgen María', subtitle='Subtítulo', overview='Resumen',
-                               significance='Importancia', reflection='Reflexión'),
+                               significance='Importancia', reflection='Reflexión', introduction='Introducción'),
                 },
                 'subjects': [{'id': 'saint:mary', 'role': 'primary_subject'}],
+                'life_dates': {'en': {'birth': 'Example year'}, 'es': {'birth': 'Año de prueba'}},
+                'prayer_ids': ['hail-holy-queen'],
             },
         },
     }
@@ -283,6 +285,14 @@ def test_all_approved_endpoints_are_localized_and_release_scoped(archive, pg, cl
             assert response.status_code == 200, response.text
             assert response.json()['meta'] == dict(release_id=RELEASE, lang=lang, visibility='approved')
     assert get(client, '/search', lang='es', q='OUR LADY').json()['items'][0]['name'] == 'María'
+    alias = get(client, '/search', editorial=True, lang='es', q='OUR LADY').json()
+    assert [(item['type'], item['id'], item['matched_language']) for item in alias['items']] == [
+        ('celebration', 'commune:bvm-on-saturday', 'en'),
+    ]
+    profile = get(client, '/celebrations/commune:bvm-on-saturday', lang='es').json()
+    assert profile['introduction'] == 'Introducción'
+    assert profile['life_dates'] == {'birth': 'Año de prueba', 'death': None}
+    assert profile['prayer_ids'] == ['hail-holy-queen']
     assert get(client, '/search', lang='en', q='ines').json()['items'][0]['name'] == 'Agnes'
     assert get(client, '/search', lang='en', q='zzzz').json()['items'] == []
     matches = get(client, '/search', scope='celebration', date='2028-02-29', role='optional',

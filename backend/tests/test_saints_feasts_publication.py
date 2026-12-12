@@ -121,6 +121,29 @@ def test_sealed_real_candidate_is_hidden_until_separate_activation(archive, pg, 
         assert entry['scripture'] == [] and entry['artwork'] == {'state': 'placeholder'}
     assert get(client, '/celebrations/angela-merici').status_code == 404
     assert get(client, '/calendar/month/2027/1').status_code == 404
+    assert get(client, '/search').json()['total'] == 11
+    for lang in ('en', 'es'):
+        listed = []
+        for category in ('saints', 'lord', 'marian', 'other'):
+            rows = get(client, '/search', editorial=True, category=category, lang=lang).json()['items']
+            listed.extend(item['id'] for item in rows)
+        assert sorted(listed) == sorted(drafted.celebrations)
+    holy_family = get(client, '/celebrations/holy-family').json()
+    assert {link['id'] for link in holy_family['related_people']} == {'divine_person:jesus', 'saint:mary'}
+    assert any(subject['id'] == 'saint:joseph' for subject in holy_family['subjects'])
+    damasus = get(client, '/search', editorial=True, q='damaso', lang='en').json()
+    assert damasus['total'] == 1
+    assert (damasus['items'][0]['type'], damasus['items'][0]['id']) == ('celebration', 'damasus-i')
+    marian = get(client, '/search', editorial=True, category='marian', lang='es').json()
+    assert {item['id'] for item in marian['items']} == {'immaculate-conception', 'our-lady-of-guadalupe'}
+    mary = get(client, '/identities/saint:mary').json()
+    assert mary['biography'] is None
+    assert {item['id'] for item in mary['celebrations']} == {
+        'holy-family', 'immaculate-conception', 'our-lady-of-guadalupe',
+    }
+    assert get(client, '/search', editorial=True, q='Augustine').json()['items'] == []
+    damasus = get(client, '/celebrations/damasus-i', profile='us_ascension_thursday').json()
+    assert damasus['observances'] == [{'date': '2026-12-11', 'role': 'optional', 'rank': None}]
     with pytest.raises(IntegrityError), pg.begin() as connection:
         connection.execute(text('DELETE FROM saints_feasts_publication.review_receipt'))
     with pg.connect() as connection:
