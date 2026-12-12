@@ -738,12 +738,27 @@
 
 /* One centered title, verified metadata and the existing Learn section rules. */
 .sf-profile-frontispiece { text-align: center; padding: 15px 0 2px; }
-.sf-profile-frontispiece .sf-artwork { max-width: 230px; margin: 0 auto 20px; }
-.sf-profile-frontispiece .sf-artwork img { max-height: 290px; }
-.sf-profile-frontispiece .sf-artwork figcaption { justify-content: center; }
-.sf-profile-cross { display: block; margin: 0 auto 16px; color: var(--gold); }
+.sf-profile-frontispiece .sf-artwork { max-width: 300px; margin: 20px auto 5px; }
+.sf-profile-frontispiece .sf-artwork img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 200px);
+  max-height: 220px;
+  margin: 0 auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+.sf-profile-frontispiece .sf-artwork figcaption {
+  justify-content: center;
+  margin-top: 8px;
+  gap: 3px 10px;
+  font-size: 11px;
+  line-height: 1.45;
+}
+.sf-profile-frontispiece .sf-artwork figcaption > span { flex-basis: 100%; }
+.sf-profile-cross { display: block; margin: 18px auto 0; color: var(--gold); }
 .sf-profile-frontispiece:has(.sf-artwork:not([hidden])) .sf-profile-cross { display: none; }
-.sf-profile-frontispiece .sf-designation { margin: 0 auto 9px; max-width: 36ch; font: 500 12px/1.55 var(--font-ui); }
+.sf-profile-frontispiece .sf-designation { margin: 7px auto 0; max-width: 36ch; color: var(--brown-mid); font: 400 14px/1.5 var(--font-ui); }
 .sf-profile-name { margin: 0; font: 500 clamp(26px, 7.7vw, 32px)/1.2 var(--font-serif); text-wrap: balance; }
 .sf-profile-facts {
   display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 0;

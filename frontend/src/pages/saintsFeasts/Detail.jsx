@@ -128,10 +128,10 @@ function ProfileFrontispiece({ data, dates, observance, rank, href }) {
   return (
     <>
       <div className="sf-profile-frontispiece">
-        <Artwork key={data.id} artwork={approvedCelebrationArtwork(data, lang)} />
-        <Cross className="sf-profile-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
-        {data.subtitle && <p className="sf-designation">{data.subtitle}</p>}
         <h1 className="sf-profile-name">{data.name}</h1>
+        {data.subtitle && <p className="sf-designation">{data.subtitle}</p>}
+        <Cross className="sf-profile-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
+        <Artwork key={data.id} artwork={approvedCelebrationArtwork(data, lang)} />
         <svg className="sf-feature-ornament" viewBox="0 0 144 12" aria-hidden="true">
           <path d="M2 6 H61 M83 6 H142" fill="none" stroke="currentColor" strokeWidth=".7" />
           <path d="M72 2 L76 6 L72 10 L68 6 Z" fill="currentColor" />
