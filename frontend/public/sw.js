@@ -161,6 +161,10 @@ self.addEventListener('fetch', event => {
   // Cross-origin, the API included. Left entirely alone.
   if (url.origin !== self.location.origin) return
 
+  // The release gate and its content must always reach the server. This
+  // matters when a local or installed build uses a same-origin API proxy.
+  if (url.pathname.startsWith('/api/v1/saints-feasts/')) return
+
   const isNavigation =
     request.mode === 'navigate' || request.destination === 'document'
 

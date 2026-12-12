@@ -1997,3 +1997,23 @@ def test_the_gospel_slot_is_reachable_for_a_newly_resolved_citation():
     assert 'gospel_ref' in slots and slots['gospel_ref'] == 'gospel_text'
     assert rb.READING_FIELDS >= {'gospel_text', 'first_reading_text',
                                  'psalm_text', 'second_reading_text'}
+
+
+def test_matthew_5_cached_english_reading_serves_only_light_passage(scripture_db):
+    from types import SimpleNamespace
+    from routers.readings_routes import english_reading_fields, reading_locations
+
+    day = SimpleNamespace(first_reading_ref=None, first_reading_text=None,
+                          psalm_ref=None, psalm_text=None,
+                          second_reading_ref=None, second_reading_text=None,
+                          gospel_ref='Matthew 5:14-16',
+                          gospel_text='But if the salt leese his virtue, stale text.')
+    texts = english_reading_fields(scripture_db, day)
+    assert texts[:3] == (None, None, None)
+    assert texts[3].startswith('You are the light of the world.')
+    assert texts[3].endswith('glorify your Father which is in Heaven.')
+    assert 'salt' not in texts[3]
+    [location] = reading_locations(scripture_db, day, texts)
+    assert location['verse'] == 15
+    assert location['scripture_verified']
+    assert 'stale' in day.gospel_text

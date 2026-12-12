@@ -16746,7 +16746,15 @@
     ],
     [
      [
-      14,
+      13,
+      14
+     ],
+     [
+      13
+     ]
+    ],
+    [
+     [
       15
      ],
      [
@@ -16910,20 +16918,12 @@
       35
      ],
      [
-      34
-     ]
-    ],
-    [
-     [
-      36
-     ],
-     [
-      35,
-      36
+      34,
+      35
      ]
     ]
    ],
-   "note": "mean aligned similarity 0.82"
+   "note": "NABRE and Douay chapter text compared: Beatitudes 4 and 5 transpose, salt 13 spans Douay 13-14, Douay 35 spans oaths 34-35, and numbering realigns at 36."
   },
   "micheas 5": {
    "class": "combined or divided verses",

@@ -211,7 +211,7 @@ def get_chapter(
         # Torres Amat, Montaner y Simón, Barcelona 1883-1884, in the
         # Emendatio transcription. Public domain text, CC0-1.0 transcription.
         # The table holds the edition's own verse numbers, which differ from
-        # ours in six chapters, so the rows are served back at the shared
+        # ours in some chapters, so the rows are served back at the shared
         # addresses the reader navigates and a saved verse stores. Where the
         # edition splits one of our verses in two, both halves come back
         # under the one shared number; where it joins two of ours, the one

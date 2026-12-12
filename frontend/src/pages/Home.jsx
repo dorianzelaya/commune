@@ -7,6 +7,7 @@ import { getLocalDateKey } from '../utils/dateKey'
 import { getTodaysMysteries } from '../data/rosary'
 import { setLabelKey } from '../data/rosaryIndex'
 import { dayName } from '../data/dayNames'
+import { SAINTS_PATH, useSaintsRelease } from '../saintsFeasts'
 import {
   SaintIcon,
   BibleIcon,
@@ -49,6 +50,7 @@ function LearnIcon() {
 function Home() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
+  const { release } = useSaintsRelease(lang, getLocalDateKey())
 
   // Only trust this cache if it is for TODAY. cached_home_data is shared
   // with the home screen and the theme, so a leftover entry from another
@@ -88,6 +90,7 @@ function Home() {
   // description otherwise. Never a placeholder: a value that has not
   // arrived yet falls back to the description.
   function valueFor(key) {
+    if (key === 'saint' && release) return t('saints.homeDescription')
     if (key === 'saint' && readings?.saint_name) {
       return dayName(readings.saint_name, lang)
     }
@@ -106,13 +109,13 @@ function Home() {
             <button
               key={key}
               className="home-row"
-              onClick={() => navigate(path)}
+              onClick={() => navigate(key === 'saint' && release ? SAINTS_PATH : path)}
             >
               <span className="home-row-icon">
                 <Icon />
               </span>
               <span className="home-row-text">
-                <span className="home-row-name">{t(`home.tile.${key}`)}</span>
+                <span className="home-row-name">{t(key === 'saint' && release ? 'saints.title' : `home.tile.${key}`)}</span>
                 <span className="home-row-value">{valueFor(key)}</span>
               </span>
               <span className="home-row-chevron" aria-hidden="true">

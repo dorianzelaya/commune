@@ -276,6 +276,28 @@ reset()
   check('at the verse\'s own address', list[0].id, verseId(SLUG, 4, 11))
 }
 
+console.log('\nMatthew 5 bookmarks keep their shared addresses')
+reset()
+{
+  const context = { bookSlug: 'matthew', bookName: 'Mateo', chapter: 5 }
+  const salt = { verse: 13, shared_verses: [13, 14], native_verses: [13],
+                 native_label: '13', text: 'Vosotros sois la sal de la tierra.' }
+  const oaths = { verse: 35, shared_verses: [35], native_verses: [34, 35],
+                  native_label: '34-35', text: 'Yo os digo mas, que de ningun modo jureis.' }
+  const oldBookmark = { id: 'matthew-5-14', ...context, verse: 14 }
+  check('an existing shared 5:14 bookmark reaches the merged salt block',
+    blockSaved([oldBookmark], 'matthew', 5, salt), true)
+  check('toggling that salt block removes the old bookmark',
+    toggleSavedBlocks([oldBookmark], [salt], context), [])
+  const list = toggleSavedBlocks([], [salt, oaths], context)
+  check('new saves keep shared IDs', list.map(v => v.id), ['matthew-5-13', 'matthew-5-35'])
+  check('the salt bookmark retains both shared addresses',
+    [list[0].verse, list[0].verseEnd], [13, 14])
+  check('the oath bookmark retains the printed range', list[1].nativeLabel, '34-35')
+  check('the English oath verse finds the same bookmark',
+    blockSaved(list, 'matthew', 5, { verse: 35 }), true)
+}
+
 console.log(failures === 0
   ? '\nAll checks passed.'
   : `\n${failures} check(s) failed.`)

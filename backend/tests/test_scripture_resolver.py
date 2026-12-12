@@ -413,3 +413,22 @@ def test_correcting_a_citation_does_not_move_the_passage(written, corrected):
         'the verse we do not have was never served, before or after'
     assert len(held(before)) < sum(len(v) for _, v in before.segments), \
         'this citation should be reaching past the end of our text'
+
+
+@pytest.mark.parametrize(('reference', 'shared'), [
+    ('Matthew 5:13', [13, 14]),
+    ('Matthew 5:14-16', [15, 16, 17]),
+    ('Matthew 5:17', [18]),
+    ('Matthew 5:33', [34]),
+    ('Matthew 5:34-35', [35]),
+    ('Matthew 5:35', [35]),
+    ('Matthew 5:36', [36]),
+    ('Matthew 5:1-48', [1, 2, 3, 5, 4, *range(6, 49)]),
+])
+def test_matthew_5_modern_boundaries(reference, shared):
+    assert douay(reference) == [(5, shared)]
+
+
+@pytest.mark.parametrize('source', ['bible_reader', 'saved_verse', 'seek_curated'])
+def test_matthew_5_shared_addresses_stay_stable(source):
+    assert douay('Matthew 5:14-16', source) == [(5, [14, 15, 16])]

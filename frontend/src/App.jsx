@@ -15,6 +15,8 @@ import Login from './pages/Login'
 import ForgotPassword from './pages/ForgotPassword'
 import ResetPassword from './pages/ResetPassword'
 import Saint from './pages/Saint'
+import SaintsFeasts from './pages/SaintsFeasts'
+import { SAINTS_PATH } from './saintsFeasts'
 import ExaminationOfConscience from './pages/ExaminationOfConscience'
 import Prayers from './pages/Prayers'
 import Bible from './pages/Bible'
@@ -26,10 +28,11 @@ const AUTH_ROUTES = ['/login', '/register', '/forgot-password', '/reset-password
 function AnimatedRoutes() {
   const location = useLocation()
   const bibleKey = location.state?.bibleKey ?? 'bible'
+  const withinSaints = location.pathname === SAINTS_PATH || location.pathname.startsWith(SAINTS_PATH + '/')
 
   return (
     <AnimatePresence mode="wait">
-      <Routes location={location} key={location.pathname}>
+      <Routes location={location} key={withinSaints ? SAINTS_PATH : location.pathname}>
         <Route path="/" element={<Navigate to="/home" />} />
         <Route path="/register" element={
           <PageTransition><Register /></PageTransition>
@@ -57,6 +60,9 @@ function AnimatedRoutes() {
         } />
         <Route path="/saint" element={
           <ProtectedRoute><PageTransition><Saint /></PageTransition></ProtectedRoute>
+        } />
+        <Route path={`${SAINTS_PATH}/*`} element={
+          <ProtectedRoute><PageTransition><SaintsFeasts /></PageTransition></ProtectedRoute>
         } />
         <Route path="/examination" element={
           <ProtectedRoute><PageTransition><ExaminationOfConscience /></PageTransition></ProtectedRoute>

@@ -1,0 +1,33 @@
+{
+  "source_release": "651eac853f609eae278758531e7426f38a58257b0a6435a867d63248dbc767a8",
+  "months": ["2026-12"],
+  "celebrations": {
+    "immaculate-conception": ["ccc"],
+    "juan-diego": ["juan", "a11_juan_bio"],
+    "damasus-i": ["b11_damasus_i"],
+    "our-lady-of-guadalupe": ["juan", "guadalupe", "calendar", "a02_private", "a02_us_proper"],
+    "christmas": ["compendium", "a02_incarnation"],
+    "holy-family": ["b04_nt", "joseph"]
+  },
+  "identities": ["saint:mary", "saint:juan-diego", "saint:damasus-i", "divine_person:jesus", "saint:joseph"],
+  "subjects": [
+    ["immaculate-conception", "saint:mary", "primary_subject"],
+    ["juan-diego", "saint:juan-diego", "primary_subject"],
+    ["damasus-i", "saint:damasus-i", "primary_subject"],
+    ["our-lady-of-guadalupe", "saint:mary", "primary_subject"],
+    ["christmas", "divine_person:jesus", "primary_subject"],
+    ["holy-family", "divine_person:jesus", "honored_member"],
+    ["holy-family", "saint:mary", "honored_member"],
+    ["holy-family", "saint:joseph", "honored_member"]
+  ],
+  "biographies": {
+    "saint:juan-diego": "juan-diego",
+    "saint:damasus-i": "damasus-i"
+  },
+  "calendar_operations": [
+    {"day": "2026-12-21", "action": "classify_restricted_commemoration", "target_id": "peter_canisius_priest"},
+    {"day": "2026-12-23", "action": "classify_restricted_commemoration", "target_id": "john_of_kanty_priest"},
+    {"day": "2026-12-29", "action": "classify_restricted_commemoration", "target_id": "thomas_becket_bishop"},
+    {"day": "2026-12-31", "action": "classify_restricted_commemoration", "target_id": "sylvester_i_pope"}
+  ]
+}

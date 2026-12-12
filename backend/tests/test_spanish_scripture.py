@@ -166,20 +166,16 @@ def test_the_mapping_tables_do_not_contradict_themselves():
     assert sp.self_check() == []
 
 
-def test_exactly_six_chapters_differ():
-    assert len(sp.CHAPTERS) == 6
+def test_the_known_chapter_mappings():
     assert set(sp.CHAPTERS) == {
         ('1-thessalonians', 4), ('2-thessalonians', 2),
-        ('ecclesiasticus', 29), ('isaie', 45), ('john', 6), ('psalms', 15)}
+        ('ecclesiasticus', 29), ('isaie', 45), ('john', 6), ('psalms', 15),
+        ('matthew', 5)}
     for key, entry in sp.CHAPTERS.items():
         assert entry['note'], f'{key} has no note saying what was read'
 
 
-def test_a_chapter_nobody_checked_is_identity():
-    """1,328 chapters are treated as aligned because their text was
-    compared, which is the audit's job, not this layer's. Here the point is
-    that an unlisted chapter is passed through untouched rather than guessed
-    at from its length."""
+def test_an_unlisted_chapter_uses_identity_numbering():
     r = sp.to_edition('genesis', 1, [1, 2, 3])
     assert r.pairs == [(1, 1), (1, 2), (1, 3)]
     assert not r.absent and not r.notes
@@ -661,9 +657,10 @@ def test_the_migration_names_what_depends_on_the_table(importer, capsys):
 
 @pytest.fixture()
 def es_db(rows):
-    """A database holding the real Spanish text for the six chapters."""
+    """A database holding real Spanish text for the test chapters."""
     keep = {('ecclesiasticus', 29), ('isaie', 45), ('john', 6), ('psalms', 15),
-            ('1-thessalonians', 4), ('2-thessalonians', 2), ('psalms', 22)}
+            ('1-thessalonians', 4), ('2-thessalonians', 2), ('psalms', 22),
+            ('matthew', 5)}
     return FakeDB(verses_es={(r['book_slug'], r['chapter'], r['verse']): r['text']
                              for r in rows
                              if (r['book_slug'], r['chapter']) in keep})
@@ -875,10 +872,10 @@ def test_every_entry_states_where_its_chapter_ends():
     ('isaie', 45, 25, 25),
     ('1-thessalonians', 4, 18, 17),
     ('2-thessalonians', 2, 17, 16),
+    ('matthew', 5, 48, 47),
 ])
 def test_the_whole_reader_output_of_every_affected_chapter(
         slug, chapter, shared_last, blocks, by_chapter):
-    """Not just Psalm 15. Every one of the six, end to end."""
     native = by_chapter[(slug, chapter)]
     out = sp.chapter_blocks(slug, chapter, native)
     assert len(out) == blocks
@@ -2112,3 +2109,93 @@ def test_a_caught_read_error_is_rolled_back(importer):
     for fn in (imp.report_existing, imp.dependants):
         src = inspect.getsource(fn)
         assert 'except' in src and 'rollback' in src, fn.__name__
+
+
+@pytest.mark.parametrize(('shared', 'native'), [
+    ([12], [12]),
+    ([13], [13]),
+    ([14], [13]),
+    ([13, 14], [13]),
+    ([14, 15], [13, 14]),
+    ([15, 16, 17], [14, 15, 16]),
+    ([22, 23], [21, 22]),
+    ([34, 35, 36], [33, 34, 35, 36]),
+    ([35], [34, 35]),
+    ([36], [36]),
+    ([48], [48]),
+    (range(1, 49), range(1, 49)),
+])
+def test_matthew_5_handoff_regressions(shared, native):
+    result = sp.to_edition('matthew', 5, shared)
+    assert result.pairs == [(5, n) for n in native]
+    assert not result.absent
+    for shared_verse in shared:
+        for _, native_verse in sp.to_edition('matthew', 5, [shared_verse]).pairs:
+            assert shared_verse in sp.to_shared('matthew', 5, native_verse)
+
+
+def test_matthew_5_reader_exposes_native_labels_and_shared_bookmarks(es_db, by_chapter):
+    from routers.bible_routes import get_chapter
+
+    chapter = get_chapter('matthew', 5, lang='es', db=es_db)
+    assert (chapter['shared_verse_count'], chapter['verse_count']) == (48, 47)
+    blocks = {v: block for block in chapter['verses'] for v in block['shared_verses']}
+    native = by_chapter['matthew', 5]
+    assert blocks[13] is blocks[14]
+    assert (blocks[14]['native_label'], blocks[14]['text']) == ('13', native[13])
+    assert sp.to_shared('matthew', 5, 13) == [13, 14]
+    assert (blocks[15]['native_label'], blocks[15]['text']) == ('14', native[14])
+    assert blocks[35]['native_label'] == '34-35'
+    assert blocks[35]['text'] == f'{native[34]} {native[35]}'
+    assert sp.to_shared('matthew', 5, 34) == sp.to_shared('matthew', 5, 35) == [35]
+    assert (blocks[36]['native_label'], blocks[36]['text']) == ('36', native[36])
+
+
+def test_matthew_5_spanish_reading_bypasses_stale_cache(es_db, by_chapter):
+    from routers.readings_routes import spanish_reading_fields
+
+    row = _reading_row('Matthew 5:14-16', es='stale cached Spanish')
+    native = by_chapter['matthew', 5]
+    assert spanish_reading_fields(es_db, row)[0] == ' '.join(native[v] for v in (14, 15, 16))
+    assert es_db.commits == 0
+
+
+def test_matthew_5_seek_preserves_shared_links_and_bypasses_stale_text(es_db, by_chapter):
+    from routers.struggle_routes import search_struggle
+
+    db = _seek_db(es_db, [_passage(reference='Matthew 5:21-24',
+                                  reference_es='Mateo 5:21-24',
+                                  text_es='stale cached Spanish')])
+    passage = search_struggle({'category': 'hope', 'lang': 'es'}, db=db)['passages'][0]
+    native = by_chapter['matthew', 5]
+    assert passage['text'] == ' '.join(native[v] for v in range(20, 24))
+    assert (passage['reference'], passage['book_slug'], passage['chapter'],
+            passage['verse_start'], passage['verse_end']) == (
+                'Mateo 5:21-24', 'matthew', 5, 21, 24)
+
+
+@pytest.mark.parametrize('english_gospel', ['fresh upstream text', ''])
+def test_matthew_5_first_reading_request_serves_spanish(
+        es_db, by_chapter, monkeypatch, english_gospel):
+    import asyncio
+    from routers import readings_routes as rr
+
+    async def fetched(target):
+        return dict(date=target.isoformat(), liturgical_season=None, liturgical_color='green',
+                    first_reading_ref=None, first_reading_text='',
+                    second_reading_ref=None, second_reading_text='',
+                    psalm_ref=None, psalm_text='', gospel_ref='Matthew 5:14-16',
+                    gospel_text=english_gospel, saint_name=None, saint_type=None,
+                    saint_description=None)
+
+    monkeypatch.setattr(rr, 'fetch_daily_content', fetched)
+    response = _seek_db(es_db, [])
+    saved = []
+    response.add = saved.append
+    response.refresh = lambda _: None
+    result = asyncio.run(rr.get_today_readings('2027-02-07', 'es', db=response))
+    native = by_chapter['matthew', 5]
+    assert result['gospel_text'] == ' '.join(native[v] for v in (14, 15, 16))
+    [location] = result['locations']
+    assert (location['book_slug'], location['chapter'], location['verse']) == ('matthew', 5, 15)
+    assert len(saved) == response.commits == bool(english_gospel)

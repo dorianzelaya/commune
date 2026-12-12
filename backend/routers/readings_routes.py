@@ -7,6 +7,8 @@ import httpx
 import re
 from database import get_db
 from services import (resolved_segments, verified_scripture_flags,
+                      verified_scripture_texts, matthew_5_selects,
+                      spanish_matthew_5_affected,
                       spanish_reading_text, spanish_scripture,
                       spanish_cache_trusted, fetch_daily_content)
 from scripture import spanish as sp
@@ -22,6 +24,13 @@ WIKI_HEADERS = {
 }
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
+
+READING_SLOTS = (
+    ("first", "first_reading_ref", "first_reading_text"),
+    ("psalm", "psalm_ref", "psalm_text"),
+    ("second", "second_reading_ref", "second_reading_text"),
+    ("gospel", "gospel_ref", "gospel_text"),
+)
 
 
 def wiki_api_for(lang: str) -> str:
@@ -97,7 +106,7 @@ def translate_to_spanish(text: str) -> str | None:
         return None
 
 
-def reading_locations(db, row):
+def reading_locations(db, row, english_texts=None):
     """Where each of today's citations lives in the reader: slug and chapter.
 
     Resolved here rather than in the browser because a psalm citation
@@ -106,29 +115,16 @@ def reading_locations(db, row):
     settles chapter jumps and cross-chapter runs with it. A citation that
     will not resolve is left out rather than guessed at.
     """
-    # Whether each citation is confirmed, mapping and stored words both.
-    # The text here is what was cached when the day was first fetched, so a
-    # corrected mapping does not correct it until the rebuild migration has
-    # run; the flag has to answer for the words, not just the numbers.
+    if english_texts is None:
+        english_texts = [getattr(row, text_key, None) for _, _, text_key in READING_SLOTS]
     verified = verified_scripture_flags(db, [
-        (slot, getattr(row, ref_key, None), "daily_readings",
-         getattr(row, text_key, None) or "")
-        for slot, ref_key, text_key in (
-            ("first", "first_reading_ref", "first_reading_text"),
-            ("psalm", "psalm_ref", "psalm_text"),
-            ("second", "second_reading_ref", "second_reading_text"),
-            ("gospel", "gospel_ref", "gospel_text"),
-        )
+        (slot, getattr(row, ref_key, None), "daily_readings", body)
+        for (slot, ref_key, _), body in zip(READING_SLOTS, english_texts)
         if getattr(row, ref_key, None)
     ])
 
     out = []
-    for slot, ref_key in (
-        ("first", "first_reading_ref"),
-        ("psalm", "psalm_ref"),
-        ("second", "second_reading_ref"),
-        ("gospel", "gospel_ref"),
-    ):
+    for slot, ref_key, _ in READING_SLOTS:
         ref = getattr(row, ref_key, None)
         if not ref:
             continue
@@ -154,7 +150,20 @@ def reading_locations(db, row):
     return out
 
 
-def spanish_reading_fields(db: Session, row):
+def english_reading_fields(db: Session, row):
+    # NABRE 13, 14 and 35 changed shared addresses. Read verified text for
+    # those selections from the English edition even on already cached days.
+    affected = []
+    for slot, ref_key, _ in READING_SLOTS:
+        ref = getattr(row, ref_key)
+        if matthew_5_selects(ref, (13, 14, 35)):
+            affected.append((slot, ref, "daily_readings"))
+    fresh = verified_scripture_texts(db, affected)
+    return tuple(fresh.get(slot, getattr(row, text_key))
+                 for slot, _, text_key in READING_SLOTS)
+
+
+def spanish_reading_fields(db: Session, row, *, persist=True):
     """The four readings in Spanish, resolved once per date and cached.
 
     Spanish mode never serves English. Three outcomes, kept apart because
@@ -189,21 +198,17 @@ def spanish_reading_fields(db: Session, row):
     # migration's dry run and its apply would block the run, which guards
     # on the text it was reviewed against.
     trusted = spanish_cache_trusted(db, 'readings')
-    slots = (
-        ("first_reading_ref", "first_reading_text", "first_reading_text_es"),
-        ("psalm_ref", "psalm_text", "psalm_text_es"),
-        ("second_reading_ref", "second_reading_text", "second_reading_text_es"),
-        ("gospel_ref", "gospel_text", "gospel_text_es"),
-    )
     changed = False
     out = []
-    for ref_key, en_key, es_key in slots:
+    for _, ref_key, en_key in READING_SLOTS:
         ref = getattr(row, ref_key)
-        have = getattr(row, es_key)
         if not ref:
             out.append('')            # nothing scheduled: render nothing
             continue
-        if have and trusted:
+        es_key = en_key + '_es'
+        have = getattr(row, es_key)
+        affected = spanish_matthew_5_affected(ref)
+        if have and trusted and not affected:
             out.append(have)
             continue
         got, cacheable = spanish_scripture(db, ref, surface='readings')
@@ -214,15 +219,16 @@ def spanish_reading_fields(db: Session, row):
             print(f"[readings] spanish not cached for {ref!r}", flush=True)
             out.append(got or sp.FAILED_ES)
             continue
-        setattr(row, es_key, got)
-        changed = True
+        if not affected:
+            setattr(row, es_key, got)
+            changed = True
         out.append(got)
-    if changed:
+    if changed and persist:
         db.commit()
     return tuple(out)
 
 
-def spanish_saint_fields(db: Session, row) -> tuple[str | None, str | None]:
+def spanish_saint_fields(db: Session, row, *, persist=True) -> tuple[str | None, str | None]:
     """The saint blurb and quote in Spanish, translating once and caching.
 
     Translated on the first Spanish request for a date and stored on the
@@ -239,9 +245,40 @@ def spanish_saint_fields(db: Session, row) -> tuple[str | None, str | None]:
         if got:
             row.saint_quote_es = got
             changed = True
-    if changed:
+    if changed and persist:
         db.commit()
     return row.saint_description_es, row.saint_quote_es
+
+
+def reading_response(db, row, lang, *, persist=True):
+    # Spanish serves the translated pair, and serves nothing rather than
+    # English when a translation could not be made.
+    english_texts = None
+    if lang.lower() == "es":
+        desc, quote = spanish_saint_fields(db, row, persist=persist)
+        r1, psalm, r2, gospel = spanish_reading_fields(db, row, persist=persist)
+    else:
+        desc, quote = row.saint_description, row.saint_quote
+        english_texts = english_reading_fields(db, row)
+        r1, psalm, r2, gospel = english_texts
+    return {
+        "date": row.date,
+        "liturgical_season": row.liturgical_season,
+        "liturgical_color": row.liturgical_color,
+        "first_reading_ref": row.first_reading_ref,
+        "first_reading_text": r1,
+        "psalm_ref": row.psalm_ref,
+        "psalm_text": psalm,
+        "second_reading_ref": row.second_reading_ref,
+        "second_reading_text": r2,
+        "gospel_ref": row.gospel_ref,
+        "gospel_text": gospel,
+        "saint_name": row.saint_name,
+        "saint_type": row.saint_type,
+        "saint_description": desc,
+        "saint_quote": quote,
+        "locations": reading_locations(db, row, english_texts),
+    }
 
 
 @router.get("/today")
@@ -259,33 +296,7 @@ async def get_today_readings(
     ).first()
 
     if cached:
-        # Spanish serves the translated pair, and serves nothing rather than
-        # English when a translation could not be made.
-        if lang.lower() == "es":
-            desc, quote = spanish_saint_fields(db, cached)
-            r1, psalm, r2, gospel = spanish_reading_fields(db, cached)
-        else:
-            desc, quote = cached.saint_description, cached.saint_quote
-            r1, psalm, r2, gospel = (cached.first_reading_text, cached.psalm_text,
-                                     cached.second_reading_text, cached.gospel_text)
-        return {
-            "date": cached.date,
-            "liturgical_season": cached.liturgical_season,
-            "liturgical_color": cached.liturgical_color,
-            "first_reading_ref": cached.first_reading_ref,
-            "first_reading_text": r1,
-            "psalm_ref": cached.psalm_ref,
-            "psalm_text": psalm,
-            "second_reading_ref": cached.second_reading_ref,
-            "second_reading_text": r2,
-            "gospel_ref": cached.gospel_ref,
-            "gospel_text": gospel,
-            "saint_name": cached.saint_name,
-            "saint_type": cached.saint_type,
-            "saint_description": desc,
-            "saint_quote": quote,
-            "locations": reading_locations(db, cached),
-        }
+        return reading_response(db, cached, lang)
 
     try:
         content = await fetch_daily_content(target)
@@ -307,14 +318,8 @@ async def get_today_readings(
     # The cost of being wrong here is an uncached date that refetches on
     # every request, which is slow and shows up in the logs. The cost of
     # the old behaviour was a blank or broken reading served forever.
-    READING_SLOTS = (
-        ("first_reading_ref", "first_reading_text"),
-        ("psalm_ref", "psalm_text"),
-        ("second_reading_ref", "second_reading_text"),
-        ("gospel_ref", "gospel_text"),
-    )
     unresolved = []
-    for ref_key, text_key in READING_SLOTS:
+    for _, ref_key, text_key in READING_SLOTS:
         if not (content.get(ref_key) or "").strip():
             continue
         text = (content.get(text_key) or "").strip()
@@ -322,14 +327,6 @@ async def get_today_readings(
             unresolved.append(f"{text_key} (empty)")
         elif text.startswith("[Reading unavailable"):
             unresolved.append(f"{text_key} (unparsed)")
-
-    if unresolved:
-        print(
-            f"[readings] not caching {content['date']}, "
-            f"unresolved: {', '.join(unresolved)}",
-            flush=True,
-        )
-        return content
 
     db_content = models.DailyContent(
         date=content["date"],
@@ -349,11 +346,24 @@ async def get_today_readings(
         saint_quote=content.get("saint_quote"),
     )
 
+    affected_spanish = lang.lower() == "es" and any(
+        spanish_matthew_5_affected(content.get(ref_key))
+        for _, ref_key, _ in READING_SLOTS
+    )
+    if unresolved:
+        print(
+            f"[readings] not caching {content['date']}, "
+            f"unresolved: {', '.join(unresolved)}",
+            flush=True,
+        )
+        return (reading_response(db, db_content, lang, persist=False)
+                if affected_spanish else content)
+
     db.add(db_content)
     db.commit()
     db.refresh(db_content)
 
-    return content
+    return reading_response(db, db_content, lang) if affected_spanish else content
 
 
 def clean_saint_name(name: str) -> str:

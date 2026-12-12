@@ -3,7 +3,7 @@
 Commune addresses Scripture by one shared set of numbers: the 1582/1610
 Douay's, which is what `bible_verses` holds, what a saved verse stores and
 what the reader navigates. The Spanish text is a different printed edition
-and numbers six of its chapters differently, so it is stored at its own
+and numbers some of its chapters differently, so it is stored at its own
 numbering and translated here. Nothing is renumbered on the way in, because
 the edition's numbers are part of the edition.
 
@@ -13,12 +13,9 @@ the edition's numbers are part of the edition.
                         scripture/mapping.py, which converts it to a shared
                         address. This module never sees one.
 
-Six chapters differ out of 1,334. Each was established by reading the
-Spanish against the English verse by verse, and the reading is quoted beside
-it. **Equal chapter lengths are not evidence of anything**: the other 1,328
-chapters are treated as aligned because their text was compared, not because
-their counts matched, and the comparison is in the audit report and in the
-tests.
+Chapter mappings are established by reading the Spanish against the English
+verse by verse. Equal chapter lengths can hide different verse boundaries,
+as Matthew 5 shows. Unlisted chapters use identity numbering.
 
 The English edition layer is not reused and must not be. In particular the
 English psalm conversion, which turns a modern psalm number into ours, has
@@ -85,7 +82,7 @@ ABSENT = 'absent'
 # replaces numbered the Psalter differently and was handled by an offset
 # guessed at request time from the highest verse number in the chapter, which
 # this file deliberately removed. So deploying this resolver over the old
-# rows does not simply lose the six corrections: every psalm the old
+# rows does not simply lose the chapter corrections: every psalm the old
 # heuristic used to shift is served at the wrong verse, silently, because
 # both datasets are the same shape and nothing in the rows says which one
 # they are.
@@ -102,7 +99,7 @@ DATASET = 'torres-amat-1884'
 # The identity is the name *and* the checksum of the rows, not the name
 # alone. The name alone is a label the importer writes, so an import run
 # with --accept-checksum would have stamped a different transcription as
-# this one and handed it the six mappings below. The checksum is of the
+# this one and handed it the mappings below. The checksum is of the
 # rows themselves, so it cannot be claimed.
 DATASET_CHECKSUM = (
     'faecae594dbe7e4bd61f83b03176bf66d9929032d9b081808e5f6ef79f92e57d')
@@ -138,7 +135,7 @@ CHECKSUM_NOTE = (
 SURFACES = ('seek', 'readings')
 
 # --------------------------------------------------------------------------
-# The six chapters. shared verse -> tuple of native verses, or ABSENT.
+# Chapter exceptions. shared verse -> tuple of native verses, or ABSENT.
 # Only the verses that differ are listed; anything outside a listed chapter,
 # and any verse of a listed chapter below its first key, is identity.
 # --------------------------------------------------------------------------
@@ -206,6 +203,15 @@ CHAPTERS: dict[tuple[str, int], dict] = {
                 'of the chapter runs one ahead of ours',
         'map': {51: (51, 52), **{v: (v + 1,) for v in range(52, 72)}},
     },
+    # Douay 5:13–14 (salt and its savor) is one Torres Amat verse, 5:13.
+    # Douay 5:35 (oaths by heaven, earth and Jerusalem) spans native 5:34–35.
+    ('matthew', 5): {
+        'shared_last': 48,
+        'note': 'their 5:13 joins our 5:13–14, and our 5:35 spans their '
+                '5:34–35. The editions realign at 5:36',
+        'map': {13: (13,), 14: (13,), **{v: (v - 1,) for v in range(15, 35)},
+                35: (34, 35)},
+    },
     # They split our 15:10 in two:
     #   native 15:10 "...ni permitirás que tu santo experimente la corrupción."
     #   native 15:11 "Hicísteme conocer las sendas de la vida..."
@@ -258,7 +264,7 @@ def edition_matches(found, checksum=None) -> tuple[bool, str]:
     The name alone was not enough. The importer writes it, so an import run
     with --accept-checksum -- which exists so a re-audited transcription can
     be approved deliberately -- would have written this name over a
-    different set of rows, and the six mappings below would then have been
+    different set of rows, and the mappings below would then have been
     applied to a text they do not describe. The checksum is computed from
     the rows, so it says what the rows are rather than what they were
     called.

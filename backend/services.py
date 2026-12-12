@@ -114,10 +114,19 @@ def verified_scripture_flags(db, items):
 
     One query for the whole set, so a topic page costs the same as before.
     """
+    items = list(items)
+    texts = verified_scripture_texts(
+        db, [(key, reference, source) for key, reference, source, _ in items])
+    return {key: key in texts and _normalise(texts[key]) == _normalise(served)
+            for key, _, _, served in items}
+
+
+def verified_scripture_texts(db, items):
+    """Load complete English text for confirmed (key, reference, source) plans."""
     from scripture.resolver import resolve
 
     plans, wanted = {}, set()
-    for key, reference, source, _served in items:
+    for key, reference, source in items:
         try:
             r = resolve(reference, source)
         except Exception:
@@ -147,17 +156,38 @@ def verified_scripture_flags(db, items):
                 (row['text'] or '').strip()
 
     out = {}
-    for key, reference, source, served in items:
-        verses = plans.get(key)
+    for key, verses in plans.items():
         if not verses:
-            out[key] = False
             continue
         parts = [found.get(v) for v in verses]
-        if any(not p for p in parts):          # our text is missing a verse
-            out[key] = False
-            continue
-        out[key] = _normalise(' '.join(parts)) == _normalise(served)
+        if all(parts):
+            out[key] = ' '.join(parts)
     return out
+
+
+def matthew_5_selects(reference, verses) -> bool:
+    """Check the primary citation for Matthew 5 addresses with stale cache risk."""
+    from scripture.citation import parse
+
+    if not reference:
+        return False
+    try:
+        citation = parse(reference)
+        slug = get_slug(citation.book)
+    except ValueError:
+        return False
+    return slug == 'matthew' and any(
+        start <= verse and (end is None or verse <= end)
+        for segment in citation.segments if segment.chapter == 5
+        for start, end in segment.verses
+        for verse in verses
+    )
+
+
+def spanish_matthew_5_affected(reference) -> bool:
+    # The changed region is 13–35 in both source conventions, with
+    # different verse boundaries inside it.
+    return matthew_5_selects(reference, range(13, 36))
 
 
 def resolved_segments(reference: str, source: str):
@@ -249,9 +279,9 @@ def reading_segments(reference: str):
     return slug, segments
 
 
-# The Spanish text is a different printed edition and numbers six of its
-# chapters differently. Which six, and the reading that established each, is
-# in scripture/spanish.py. There used to be a guess here instead: it compared
+# The Spanish text is a different printed edition. Its chapter mappings
+# and the evidence for them are in scripture/spanish.py. The previous
+# heuristic compared
 # the two chapters' highest verse numbers and, if Spanish was shorter, shifted
 # every verse by the difference, with a hand-kept set of exceptions and a
 # blanket rule for the Psalter. That inferred an alignment from two counts,
@@ -405,7 +435,7 @@ def spanish_scripture(db, reference: str, source: str = "daily_readings",
     sentence under a Spanish heading by three different routes. This is the
     one place that decides, so they cannot drift apart again:
 
-        stored text        kept as it is.
+        stored text        kept when the surface and mapping still match.
         resolved whole     the Spanish text. Cacheable.
         resolved in part   the Spanish text plus the edition notice.
                            Cacheable: being short is a fact about the book.
@@ -417,7 +447,8 @@ def spanish_scripture(db, reference: str, source: str = "daily_readings",
     `stored` is passed when the caller has a cached Spanish column to
     prefer, with `surface` naming which cache it is ('seek' or 'readings').
     It is served only once that surface's replacement migration has run
-    against this dataset. Before that it is text written by some other
+    against this dataset and the reference has no revised verse boundaries.
+    Before that it is text written by some other
     resolver against some other dataset, and preferring it to live
     resolution was a hole straight through the deployment safeguard: the
     first version returned it before the dataset was checked at all, so a
@@ -430,13 +461,14 @@ def spanish_scripture(db, reference: str, source: str = "daily_readings",
     ok, _why, trusted = spanish_edition_state(db)
     if not ok:
         return _sp.FAILED_ES, False
-    if stored and stored.strip() and surface in trusted:
+    if (stored and stored.strip() and surface in trusted
+            and not spanish_matthew_5_affected(reference)):
         return stored, False
     if not reference:
         return '', False
     text_es, absent, missing, notes = spanish_reading_text(db, reference, source)
     # What counts as a failure, carefully: `notes` is not it. It also
-    # carries the editorial note for the six chapters that are numbered
+    # carries the editorial note for the chapters that are numbered
     # differently, so "psalms 15: they split our 15:10 into their 15:10 and
     # 15:11" would have been read as a broken resolution and the psalm
     # served as a load failure. A failure is our table being short of a
