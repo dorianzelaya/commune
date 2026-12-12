@@ -1,0 +1,338 @@
+[
+  {
+    "id": "divine-mercy-sunday",
+    "title": "True Original Painting Divina Misericordia Jesus Trust Faustina Painter Eugeniusz Kazimirowski 1934.jpg",
+    "artist": "Eugeniusz Kazimirowski (1873-1939)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:True_Original_Painting_Divina_Misericordia_Jesus_Trust_Faustina_Painter_Eugeniusz_Kazimirowski_1934.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Jesus, I Trust in You painting by Eugeniusz Kazimirowski",
+      "Category:PD Old"
+    ],
+    "credit": "Own work",
+    "description": "Original painting of the Divine Mercy (by Eugeniusz Kazimirowski in 1934). This is the only painting which was done under the indications of Sister Faustina when she was still alive, unlike the painting by Adolf Hyła which was done in 1943 after Saint Faustina's death in 1938 but still the most known.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/divine-mercy-sunday-1.webp",
+    "sha256": "f2101f05622c3a9c7dfb0605c6f616ecc6e2fccd50039314131d062a39ed25c2",
+    "discovery_subject": {
+      "article": "Divine Mercy Sunday",
+      "wikidata": "Q11703716"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "holy-saturday",
+    "title": "Hosios Loukas (narthex) - East wall, right (Harrowing of Hell) 03.jpg",
+    "artist": "Anonymous Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(narthex)_-_East_wall,_right_(Harrowing_of_Hell)_03.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Byzantine chlamys",
+      "Category:CC-PD-Mark",
+      "Category:Eastern Orthodox crosses",
+      "Category:Hosios Loukas - Harrowing of Hell mosaic",
+      "Category:Mosaics of Adam and Eve",
+      "Category:PD-Art (PD-old-100-expired)",
+      "Category:PD-old-100-expired"
+    ],
+    "credit": "[1]",
+    "description": "Harrowing of Hell (Hosios Loukas)",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/holy-saturday-1.webp",
+    "sha256": "6f5f5db25e89e76ddcf82615906f8dd9ef96439026992432f52e7faec2cd00b3",
+    "discovery_subject": {
+      "article": "Holy Saturday",
+      "wikidata": "Q186206"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "martha-mary-lazarus",
+    "title": "Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project (cropped2).jpg",
+    "artist": "Johannes Vermeer",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project_(cropped2).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Alizarin",
+      "Category:Artworks digital representation of 2D work",
+      "Category:Artworks with Wikidata item",
+      "Category:Artworks with known accession number",
+      "Category:CC-PD-Mark",
+      "Category:Christ in the House of Martha and Mary attributed to Vermeer",
+      "Category:Extracted images",
+      "Category:Files from Google Arts & Culture",
+      "Category:Google Art Project works by Johannes Vermeer",
+      "Category:Google Art Project works in The National Gallery, London",
+      "Category:PD-Art (PD-old-100-expired)",
+      "Category:PD-Art missing SDC copyright status",
+      "Category:PD-old-100-expired",
+      "Category:PD-old missing SDC copyright status"
+    ],
+    "credit": "Google Arts & Culture — fwE2zem7WDcSlA",
+    "description": "Jesus at the home of Martha and Mary",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/martha-mary-lazarus-2.webp",
+    "sha256": "e42fd0e1acc61ecb4f94213b4f2f09f42b0de0cff62f5472f57131bab5fab0ff",
+    "discovery_subject": {
+      "article": "Martha",
+      "wikidata": "Q232453"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "simon-and-jude",
+    "title": "SimonZilot.jpg",
+    "artist": "The original uploader was Pauk at Russian Wikipedia .",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SimonZilot.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Icons of Saint Simon",
+      "Category:PD-Art (PD-old-70)",
+      "Category:PD-Art (PD-old default)",
+      "Category:PD-Art missing SDC copyright status",
+      "Category:PD-old missing SDC copyright status"
+    ],
+    "credit": "Transferred from ru.wikipedia to Commons.",
+    "description": "Симон Кананит (Зилот)",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/simon-and-jude-3.webp",
+    "sha256": "80c0ac1e61a2273a60ca3b1c926911d7bbf2f7529367b751d106905e631e1cdd",
+    "discovery_subject": {
+      "article": "Simon the Zealot",
+      "wikidata": "Q12871"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "timothy-and-titus",
+    "title": "Saint Timothy.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Timothy.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Icons of Saint Timothy",
+      "Category:Icons of saints - T",
+      "Category:PD-Art (PD-old-70)",
+      "Category:PD-Art (PD-old default)",
+      "Category:PD-Art missing SDC copyright status",
+      "Category:PD-old missing SDC copyright status",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "http://arhiva.svetigora.com/node/921",
+    "description": "Saint Timothy (ortodox icon)",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/timothy-and-titus-1.webp",
+    "sha256": "216fd7a436e035e01614035279154742fc237853adecbdbdeda8a1e5c28ae7d3",
+    "discovery_subject": {
+      "article": "Saint Timothy",
+      "wikidata": "Q212647"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "timothy-and-titus",
+    "title": "End of 1 Timothy and beginning of 2 Timothy in Sinaiticus.jpg",
+    "artist": "VistaSunset",
+    "source_url": "https://commons.wikimedia.org/wiki/File:End_of_1_Timothy_and_beginning_of_2_Timothy_in_Sinaiticus.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "rights_categories": [
+      "Category:CC-Zero",
+      "Category:Codex Sinaiticus",
+      "Category:First Epistle to Timothy",
+      "Category:Second Epistle to Timothy",
+      "Category:Self-published work"
+    ],
+    "credit": "codexsinaiticus.org/en/",
+    "description": "1 Timothy 6:9–21; 2 Timothy 1:1–15 in Codex Sinaiticus",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/timothy-and-titus-3.webp",
+    "sha256": "5358a5fa4930d341777e07cf36693c325e88eb0be702a053d65280fa402af95b",
+    "discovery_subject": {
+      "article": "Pastoral epistles",
+      "wikidata": "Q369042"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "irenaeus-of-lyons",
+    "title": "San Ireneo, vitral (cropped).jpg",
+    "artist": "Lucien Bégule",
+    "source_url": "https://commons.wikimedia.org/wiki/File:San_Ireneo,_vitral_(cropped).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Extracted images",
+      "Category:Irenaeus in art",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Stained-glass windows by Lucien Bégule",
+      "Category:Stained-glass windows of Église Saint-Irénée de Lyon"
+    ],
+    "credit": "photo Gérald Gambier",
+    "description": "Saint Irénée ; Vitraux de Lucien Bégule (1901), Église Saint-Irénée .",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/irenaeus-of-lyons-2.webp",
+    "sha256": "7cd19fae184496c9fb38bd4c708d5b934209ea7287f932a0b618a66c262478a5",
+    "discovery_subject": {
+      "article": "Irenaeus",
+      "wikidata": "Q182123"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "irenaeus-of-lyons",
+    "title": "Saint irenee saint irenee.jpg",
+    "artist": "Lucien Bégule",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_irenee_saint_irenee.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Images with extracted images",
+      "Category:Irenaeus in art",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Stained-glass windows by Lucien Bégule",
+      "Category:Stained-glass windows of Église Saint-Irénée de Lyon"
+    ],
+    "credit": "photo Gérald Gambier",
+    "description": "Saint Irénée ; Vitraux de Lucien Bégule (1901), Église Saint-Irénée .",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/irenaeus-of-lyons-3.webp",
+    "sha256": "27f9c1815622f9909428e6b16721bae26f24f800d1d116e37ad65022c925334e",
+    "discovery_subject": {
+      "article": "Irenaeus",
+      "wikidata": "Q182123"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "athanasius-of-alexandria",
+    "title": "Athanasius I.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Athanasius_I.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Icons in Varna Archeological Museum",
+      "Category:Icons of Saint Athanasius",
+      "Category:Icons of saints enthroned",
+      "Category:PD Old",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "Varna Archaeological Museum , Varna, Bulgaria",
+    "description": "Icon of St. Athanasius of Alexandria",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/athanasius-of-alexandria-2.webp",
+    "sha256": "3fab271b5ef8f7a26687c60532db926a26daba9e7085f4d54439b18323366e36",
+    "discovery_subject": {
+      "article": "Athanasius of Alexandria",
+      "wikidata": "Q44024"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "basil-and-gregory-nazianzen",
+    "title": "Basil of Caesarea.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Holy Fathers - Saint Sophia Cathedral in Kyiv mosaic",
+      "Category:Mosaics of Basil of Caesarea",
+      "Category:PD-Art (PD-old-100-expired)",
+      "Category:PD-old-100-expired",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "http://www.sedmitza.ru/index.html?sid=883&did=49554&p_comment=belief",
+    "description": "St. Basil the Great. Mosaic, Kiev Hagia Sophia, XI century.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/basil-and-gregory-nazianzen-1.webp",
+    "sha256": "e1f5a309db3bb0aa004685307aa1204a0bf82ec8845e8949afb918c348a6d613",
+    "discovery_subject": {
+      "article": "Basil of Caesarea",
+      "wikidata": "Q44258"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "cornelius-and-cyprian",
+    "title": "Heiliger Cornelius.jpg",
+    "artist": "Master of Messkirch",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Heiliger_Cornelius.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Artworks digital representation of 2D work",
+      "Category:Artworks with Wikidata item",
+      "Category:Artworks with digital representation of different depicts",
+      "Category:Artworks with known accession number",
+      "Category:CC-PD-Mark",
+      "Category:PD-Art (PD-old-auto-expired)",
+      "Category:PD-old-100-expired",
+      "Category:Paintings by Meister von Meßkirch in the Staatsgalerie Stuttgart",
+      "Category:Portrait paintings of Cornelius (pope)",
+      "Category:Seitenaltäre des Meisters von Meßkirch (ehemals St. Martin, Meßkirch) (Seitentafeln)"
+    ],
+    "credit": "Eingescannt aus: Anna Moraht-Fromm und Hans Westhoff: Der Meister von Meßkirch – Forschungen zur südwestdeutschen Malerei des 16. Jahrhunderts, Ulm, 1997, S. 190, links",
+    "description": "Ausstattung der ehemaligen Seitenaltäre der Meßkircher St. Martinskirche, Standflügel: Heiliger Cornelius als Papst und Märtyrer",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/cornelius-and-cyprian-1.webp",
+    "sha256": "77a46d3f0801ddbb1414957df9a520309f1c566fa52d0a763fd5741bb06eb97b",
+    "discovery_subject": {
+      "article": "Pope Cornelius",
+      "wikidata": "Q54798"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "pontian-and-hippolytus",
+    "title": "18-St.Pontian.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:18-St.Pontian.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:PD-Art (PD-old-assumed-expired)",
+      "Category:PD Old (assumed) expired",
+      "Category:Round Portraits of Pontianus in Saint Paul Outside the Walls",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "[1]",
+    "description": "Portait of en:Pope Pontian in the en:Basilica of Saint Paul Outside the Walls , Rome",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/pontian-and-hippolytus-1.webp",
+    "sha256": "43a1035b7d6fe5efcf2e6b9f2b13bb2717b8e9844dc24e876bcbb21eb1f2bc71",
+    "discovery_subject": {
+      "article": "Pope Pontian",
+      "wikidata": "Q132113"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  }
+]

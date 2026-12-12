@@ -1,0 +1,346 @@
+[
+  {
+    "id": "scholastica",
+    "title": "Beuron Mauruskapelle Fassadengemälde Scholastica.jpg",
+    "artist": "Gabriel Wüger",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beuron_Mauruskapelle_Fassadengem%C3%A4lde_Scholastica.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Frescos of Saint Scholastica",
+      "Category:Gabriel Wüger",
+      "Category:PD-self",
+      "Category:Photos by User:AndreasPraefcke",
+      "Category:Self-published work",
+      "Category:St.-Maurus-Kapelle (Beuron)"
+    ],
+    "credit": "Self-photographed",
+    "description": "St.-Maurus-Kapelle, Beuron (Donautal), erbaut 1868–1870, Architekt: Desiderius Lenz, Maler: Gabriel Wüger Gabriel Wüger: Wandgemälde an der Fassade, Detail: Hl. Scholastika",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/scholastica-3.webp",
+    "sha256": "70796fe395547a46ed7210f85d882ebb5d68edec12b02be7526ad1c87660804d",
+    "discovery_subject": {
+      "article": "Scholastica",
+      "wikidata": "Q231300"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "angela-merici",
+    "title": "Saint Angela Merici.jpg",
+    "artist": "Pietro Calzavacca (1855-1890)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Angela_Merici.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Corrected by Jacek Halicki",
+      "Category:PD-Art (PD-old-70)",
+      "Category:PD-Art (PD-old default)",
+      "Category:PD-Art missing SDC copyright status",
+      "Category:PD-old missing SDC copyright status",
+      "Category:Paintings of Angela Merici"
+    ],
+    "credit": "Painting, Merician Museum, Brescia , Italy. File from museum website [2]",
+    "description": "Saint Angela Merici (1474-1540) as a teacher, devotional picture (pastel on paper) by Pietro Calzavacca (1855-1890), Merician Museum, Brescia , Italy. [1]",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/angela-merici-1.webp",
+    "sha256": "a252deb49ab6af0d1ed95acd71609dd398121226a6126338019d55cb3a84b021",
+    "discovery_subject": {
+      "article": "Angela Merici",
+      "wikidata": "Q236216"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "john-baptist-de-la-salle",
+    "title": "DeLasalle Leger.jpg",
+    "artist": "Pierre Léger",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DeLasalle_Leger.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Artworks without Wikidata item",
+      "Category:CC-PD-Mark",
+      "Category:Jean-Baptiste de La Salle",
+      "Category:PD-Art (PD-old-auto)",
+      "Category:PD-old-100",
+      "Category:Pierre Léger"
+    ],
+    "credit": "Lasalle2.org",
+    "description": "Detail of the official portrait of St. John Baptist de La Salle, the Founder of the Brothers of the Christian Schools. It is by Pierre Leger and has been designated at the official portrait of him for the Congregation.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/john-baptist-de-la-salle-1.webp",
+    "sha256": "7d5acd4496d7b57d7dd6d591723399528d6c670cc374525ebcf7ee0f6e94c8b9",
+    "discovery_subject": {
+      "article": "Jean-Baptiste de La Salle",
+      "wikidata": "Q312758"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "john-baptist-de-la-salle",
+    "title": "John baptist de la salle 1.jpg",
+    "artist": "De La Salle Brothers",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_baptist_de_la_salle_1.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Catholic priests",
+      "Category:Jean-Baptiste de La Salle",
+      "Category:PD-Art (PD-old-70)",
+      "Category:PD-Art (PD-old default)",
+      "Category:PD-Art missing SDC copyright status",
+      "Category:PD-old missing SDC copyright status",
+      "Category:Roman Catholic clergy with rabat",
+      "Category:Unknown date"
+    ],
+    "credit": "http://www.lasalle.org/ClipArt/Color/JBDLS.jpg",
+    "description": "Probably the most famous portrait of St. John Baptist de La Salle",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/john-baptist-de-la-salle-2.webp",
+    "sha256": "122ddf367cca7769823c0f8422390d2b0d62a067a5358b71a0912446d34b9739",
+    "discovery_subject": {
+      "article": "Jean-Baptiste de La Salle",
+      "wikidata": "Q312758"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "paul-of-the-cross",
+    "title": "Paul de la croix.jpg",
+    "artist": "Plet philippe",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paul_de_la_croix.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:PD-self",
+      "Category:Paintings of Saint Paul of the Cross",
+      "Category:Self-published work"
+    ],
+    "credit": "Own work",
+    "description": "portrait de Paul de la croix",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/paul-of-the-cross-1.webp",
+    "sha256": "d5067e529339b83a83a7e1e07d836c7af5caee353eb1424c9062c071689158b6",
+    "discovery_subject": {
+      "article": "Paul of the Cross",
+      "wikidata": "Q370261"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "ansgar",
+    "title": "Bendixen Ansgar.jpg",
+    "artist": "Siegfried Detlev Bendixen / After Hans Bornemann",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bendixen_Ansgar.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:1826 paintings in Hamburg",
+      "Category:Artworks digital representation of 2D work",
+      "Category:Artworks with Wikidata item",
+      "Category:Artworks with Wikidata item missing genre",
+      "Category:Artworks with Wikidata item missing institution",
+      "Category:Artworks with digital representation of different depicts",
+      "Category:CC-PD-Mark",
+      "Category:PD-Art (PD-old-100-expired)",
+      "Category:PD-old-100-expired",
+      "Category:Paintings of Saint Ansgar",
+      "Category:Religious paintings in Hamburg",
+      "Category:Siegfried Detlev Bendixen",
+      "Category:St. Trinitatis (Altona)"
+    ],
+    "credit": "Own work , Uwe Barghaan",
+    "description": "After a painting of Ansgars of Hans Bornemann dated 1457.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/ansgar-2.webp",
+    "sha256": "2c474695e9d844a8e64e564e8eca9931b34c2bd549428669502ee9c8e4ce500e",
+    "discovery_subject": {
+      "article": "Ansgar",
+      "wikidata": "Q110299"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "columban",
+    "title": "San Colombano.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:San_Colombano.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Saint Columbanus",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "http://upload.wikimedia.org/wikipedia/it/f/fe/San_Colombano.jpg",
+    "description": "Vitral con San Columbano, en la abadía de Bobbio",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/columban-1.webp",
+    "sha256": "81d4187b0433a247c40779379eb943a4b16b08f3d5900f8a498eb5b28f3ca27c",
+    "discovery_subject": {
+      "article": "Columbanus",
+      "wikidata": "Q319653"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "john-eudes",
+    "title": "JeanEudes.png",
+    "artist": "Unidentified painter",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JeanEudes.png",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:1670s paintings of men",
+      "Category:1670s religious paintings",
+      "Category:17th-century paintings, artist, location and year missing",
+      "Category:17th-century paintings of male Christian saints",
+      "Category:Artworks without Wikidata item",
+      "Category:CC-PD-Mark",
+      "Category:Jean Eudes",
+      "Category:PD-Art (PD-old-100-expired)",
+      "Category:PD-old-100-expired",
+      "Category:Paintings of Christian saints holding the Sacred Heart of Jesus Christ",
+      "Category:Template Unknown (source)",
+      "Category:Template Unknown (unspecified)"
+    ],
+    "credit": "Unknown source Unknown source",
+    "description": "Jean Eudes",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/john-eudes-1.webp",
+    "sha256": "7793c5da9cdd2c94cc7ad5ade2511985589bfdcc7df8cb008649449f8560c754",
+    "discovery_subject": {
+      "article": "John Eudes",
+      "wikidata": "Q441714"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "frances-xavier-cabrini",
+    "title": "Francesca Cabrini.JPG",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Francesca_Cabrini.JPG",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Black and white portrait photographs of Christian nuns",
+      "Category:CC-PD-Mark",
+      "Category:Francesca Cabrini",
+      "Category:Images with extracted images",
+      "Category:PD Old (assumed)",
+      "Category:Template Unknown (author)",
+      "Category:Women with necklaces with crosses"
+    ],
+    "credit": "portrait",
+    "description": "Mother Frances Xavier Cabrini , first canonized citizen of the United States by the Roman Catholic Church .",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/frances-xavier-cabrini-1.webp",
+    "sha256": "51abf6a47d0b9b0896a17e85c4a4e6bf185350a00f2915c5fab8896aca4e27da",
+    "discovery_subject": {
+      "article": "Frances Xavier Cabrini",
+      "wikidata": "Q238983"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "katharine-drexel",
+    "title": "Katharine Drexel.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Katharine_Drexel.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Black and white portrait photographs of Christian nuns",
+      "Category:CC-PD-Mark",
+      "Category:Images with extracted images",
+      "Category:PD Old",
+      "Category:Saint Katharine Drexel",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "http://www.katharinedrexel.org/katharinepics.html",
+    "description": "Saint Katharine Drexel, photograph, ca. 1910-1920",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/katharine-drexel-1.webp",
+    "sha256": "4da2123f01f4bc3fbf4c866fb238eefc8ecb199de63afd1c2f91f820b47046d8",
+    "discovery_subject": {
+      "article": "Katharine Drexel",
+      "wikidata": "Q254227"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "rose-philippine-duchesne",
+    "title": "DuchesneRSCJ.jpg",
+    "artist": "Anonymous Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DuchesneRSCJ.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Maps in portrait paintings",
+      "Category:PD-Art (PD-old-70)",
+      "Category:PD-Art (PD-old default)",
+      "Category:PD-Art missing SDC copyright status",
+      "Category:PD-old missing SDC copyright status",
+      "Category:Pectoral crosses in portrait paintings",
+      "Category:Portrait paintings of sitting nuns",
+      "Category:Portrait paintings of women with books",
+      "Category:Portrait paintings with neutral background",
+      "Category:Portraits wearing cross necklaces",
+      "Category:Portraits with praying hands",
+      "Category:Rose Philippine Duchesne"
+    ],
+    "credit": "www.rscj.org",
+    "description": "Saint Rose-Philippine Duchesne, sister of the Society of the Sacred Heart of Jesus, founderess of the congregation first house in America (1818)",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/rose-philippine-duchesne-1.webp",
+    "sha256": "f9fb496638b569ceb08285d71cce6156acbc31fe017f01203d3ffde3f73bb91d",
+    "discovery_subject": {
+      "article": "Rose Philippine Duchesne",
+      "wikidata": "Q268064"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "francis-xavier-seelos",
+    "title": "Blessed Francis Xavier Seelos.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blessed_Francis_Xavier_Seelos.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Francis Xavier Seelos",
+      "Category:Images with extracted images",
+      "Category:PD Old",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "http://www.religiouspioneers.org/images/4printer/selos-large.jpg",
+    "description": "Francis Xavier Seelos",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/francis-xavier-seelos-1.webp",
+    "sha256": "563f7f19623d4b167ee28637fec8e977ea5c3578d55140e65b59de3cd2149c49",
+    "discovery_subject": {
+      "article": "Francis Xavier Seelos",
+      "wikidata": "Q75940"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  }
+]

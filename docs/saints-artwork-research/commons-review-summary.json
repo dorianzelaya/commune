@@ -1,11 +1,10 @@
 {
-  "newCleared": 63,
-  "totalCleared": 129,
-  "coverage": 135,
-  "held": 14,
-  "discoveryCandidates": 75,
-  "discoveryProfiles": 58,
-  "exact": 16,
-  "production_approved": 0,
-  "assets_for_new_clearance_committed": false
+  "research_cleared": 129,
+  "shared_easter_coverage": 6,
+  "cleared_profile_coverage": 135,
+  "new_cleared": 63,
+  "commons_holds": 14,
+  "discovery_images_prepared": 75,
+  "exact_source_images_prepared": 8,
+  "production_approved": 0
 }

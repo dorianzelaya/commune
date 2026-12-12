@@ -1,0 +1,350 @@
+[
+  {
+    "id": "anthony-zaccaria",
+    "title": "ZaccariaVatican.JPG",
+    "artist": "Cesare Aureli",
+    "source_url": "https://commons.wikimedia.org/wiki/File:ZaccariaVatican.JPG",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Statue of Saint Anthony Mary Zaccaria in Saint Peter's Basilica",
+      "Category:Taken with Canon EOS 20D"
+    ],
+    "credit": "www.saintpetersbasilica.org",
+    "description": "Sculpture of Saint Anthony Mary Zaccaria, at St. Peter's Basilica, Vatican, by Cesare Aureli, 1909",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/anthony-zaccaria-2.webp",
+    "sha256": "504e84c5c1da7f3f5ff23ea1bdc462adf4e808523ae408bb64d80ab789e0b033",
+    "discovery_subject": {
+      "article": "Anthony Zaccaria",
+      "wikidata": "Q380099"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "anthony-zaccaria",
+    "title": "San Antonio Maria Zaccaria.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_Maria_Zaccaria.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "rights_categories": [
+      "Category:CC-BY-SA-3.0-migrated",
+      "Category:GFDL",
+      "Category:License migration completed",
+      "Category:Paintings of Anthony Mary Zaccaria",
+      "Category:Template Unknown (author)",
+      "Category:Unknown date"
+    ],
+    "credit": "Archivo personal",
+    "description": "Pintura de San Antonio Maria Zaccaria",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/anthony-zaccaria-3.webp",
+    "sha256": "06f32c12e5299ea93ea85384a9beb2e0dbde41c8188a24f00360003dd0d8b468",
+    "discovery_subject": {
+      "article": "Anthony Zaccaria",
+      "wikidata": "Q380099"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "fidelis-of-sigmaringen",
+    "title": "Pfärrenbach Wandmalerei Fidelis von Sigmaringen.jpg",
+    "artist": "Photo: Andreas Praefcke",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pf%C3%A4rrenbach_Wandmalerei_Fidelis_von_Sigmaringen.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Christian rosaries in art",
+      "Category:Franciscan cords",
+      "Category:Images with extracted images",
+      "Category:PD-self",
+      "Category:Paintings of Fidelis of Sigmaringen",
+      "Category:People with rosaries in art",
+      "Category:Photos by User:AndreasPraefcke",
+      "Category:Self-published work",
+      "Category:St. Venantius (Pfärrenbach)"
+    ],
+    "credit": "Self-photographed",
+    "description": "Filialkirche St. Venantius, Pfärrenbach, Gemeinde Horgenzell Wandmalerei im Kirchenschiff: Hl. Fidelis von Sigmaringen",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/fidelis-of-sigmaringen-1.webp",
+    "sha256": "e30230c380c20d460b5912a1f697dcdd052af5e14ab5f0fa5f934a5176a6795a",
+    "discovery_subject": {
+      "article": "Fidelis of Sigmaringen",
+      "wikidata": "Q470613"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "fidelis-of-sigmaringen",
+    "title": "Habsthal Figur Fidelis von Sigmaringen.jpg",
+    "artist": "Photo: Andreas Praefcke",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Habsthal_Figur_Fidelis_von_Sigmaringen.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Baroque sculptures in Kloster Habsthal",
+      "Category:Franciscan cords",
+      "Category:PD-self",
+      "Category:Photos by User:AndreasPraefcke",
+      "Category:Self-published work",
+      "Category:Statues of Saint Fidelis of Sigmaringen in Germany"
+    ],
+    "credit": "Self-photographed",
+    "description": "Kloster Habsthal, Gemeinde Ostrach, Landkreis Sigmaringen Pfarr- und Klosterkirche St. Stephanus, Figur „Hl. Fidelis von Sigmaringen“, 18. Jahrhundert",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/fidelis-of-sigmaringen-2.webp",
+    "sha256": "9be6f86a7cd8df7b95fa757cd1e6d1bea4260456e977b95a603030c973b8481f",
+    "discovery_subject": {
+      "article": "Fidelis of Sigmaringen",
+      "wikidata": "Q470613"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "jerome-emiliani",
+    "title": "Ca' Rezzonico - Cappella di Zianigo - San Girolamo Miani - Giandomenico Tiepolo.jpg",
+    "artist": "Didier Descouens",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_-_Cappella_di_Zianigo_-_San_Girolamo_Miani_-_Giandomenico_Tiepolo.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:1759 paintings in Venice",
+      "Category:Artworks missing digital representation of for 2D work",
+      "Category:Artworks with SDC link missing",
+      "Category:Artworks with Wikidata item",
+      "Category:Artworks with Wikidata item missing author",
+      "Category:Artworks with Wikidata item missing genre",
+      "Category:CC-BY-SA-4.0",
+      "Category:CC-PD-Mark",
+      "Category:Ca' Rezzonico - Cappella di Zianigo",
+      "Category:Files with coordinates missing SDC location of creation",
+      "Category:Gerolamo Emiliani",
+      "Category:Images by Archaeodontosaurus Venice Ca' Rezzonico - paintings",
+      "Category:Italy photographs taken on 2019-05-04",
+      "Category:May 2019 in Venice",
+      "Category:PD-old-100-expired",
+      "Category:Self-published work",
+      "Category:Valued Images by Archaeodontosaurus",
+      "Category:Valued Images by Archaeodontosaurus Venice",
+      "Category:Valued images missing SDC creator",
+      "Category:Valued images missing SDC depicts",
+      "Category:Valued images of Venice",
+      "Category:Valued images of paintings in Italy",
+      "Category:Valued images promoted 2019-10",
+      "Category:Valued images sorted by promotion date"
+    ],
+    "credit": "Own work",
+    "description": "San Girolamo Miani (St. Hiëronymus Emiliani) (1759), by Giandomenico Tiepolo. Oil on canvas. Ca' Rezzonico, Venice",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/jerome-emiliani-1.webp",
+    "sha256": "f74c4cae615b45798c3afd721443fa04ec3a0a7f1a9daac83f7a32c2232535dd",
+    "discovery_subject": {
+      "article": "Gerolamo Emiliani",
+      "wikidata": "Q451914"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "john-leonardi",
+    "title": "SaintJeanLeonardi02.jpg",
+    "artist": "Emmanuel Laffon",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SaintJeanLeonardi02.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Author died more than 100 years ago public domain images",
+      "Category:CC-PD-Mark",
+      "Category:Image overwrites by Jan Arkesteijn for independent review",
+      "Category:PD-old missing SDC copyright status",
+      "Category:Saint Giovanni Leonardi"
+    ],
+    "credit": "Own work",
+    "description": "Saint Jean Leonardi",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/john-leonardi-2.webp",
+    "sha256": "b6afea74dc5ef7ca99f3894d3795d992333085b999707766ce5fa3bce9a0077b",
+    "discovery_subject": {
+      "article": "John Leonardi",
+      "wikidata": "Q1355472"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "john-of-capistrano",
+    "title": "82Johannes von Capestrano.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:82Johannes_von_Capestrano.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Bonfires in art",
+      "Category:CC-PD-Mark",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Paintings in Historisches Museum Bamberg",
+      "Category:Paintings of Giovanni da Capistrano",
+      "Category:Preaching in art",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "Historisches Museum Bamberg; eingescannt aus: Alois Niederstätter: 1400 - 1522:das Jahrhundert der Mitte: an der Wende vom Mittelalter zur Neuzeit, aus der Reihe Österreichische Geschichte, Wien 1996, ISBN 3-8000-3532-4",
+    "description": "Johannes Capistranus Fränkisch-Bambergische Tafelmalerei",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/john-of-capistrano-1.webp",
+    "sha256": "ff9fd3be01d856fb4155eeeae56df8690b9d16c5d1fa1a316132d192a0a9a119",
+    "discovery_subject": {
+      "article": "John of Capistrano",
+      "wikidata": "Q310359"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "stephen-i-of-hungary",
+    "title": "StefanIHongarije.jpeg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:StefanIHongarije.jpeg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Holy Crown of Hungary on paintings",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Portrait paintings of Stephen I of Hungary",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "http://upload.wikimedia.org/wikipedia/nl/c/c5/StefanIHongarije.jpg",
+    "description": "Saint Stefan",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/stephen-i-of-hungary-1.webp",
+    "sha256": "f70de03d6c5635bf1d41ee6c89aa8227da10a7a26e64fa0c1bc54011e09ff9eb",
+    "discovery_subject": {
+      "article": "Stephen I of Hungary",
+      "wikidata": "Q177903"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "stephen-i-of-hungary",
+    "title": "St. Stephen, Esztergom.jpg",
+    "artist": "hu:User:Villy",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Stephen,_Esztergom.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:FoP-Hungary",
+      "Category:Globus cruciger of Hungary in sculptures",
+      "Category:Holy Trinity statue (Széchenyi square, Esztergom)",
+      "Category:PD-self",
+      "Category:PD US expired",
+      "Category:Patriarchal cross",
+      "Category:Sculptures of Holy Crown of Hungary in Hungary",
+      "Category:Self-published work",
+      "Category:Statues of Stephen I of Hungary in Esztergom",
+      "Category:Stone statues of Stephen I of Hungary in Hungary",
+      "Category:Taken with Fujifilm FinePix S5500"
+    ],
+    "credit": "Hungarian Wikipedia",
+    "description": "Statue of King St. Stephen of Hungary in Esztergom, Main Square, Holy Trinity statue.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/stephen-i-of-hungary-2.webp",
+    "sha256": "6a74074faf8a633a74163c41a64684a8ae98c20944fbbeb58b9e2edced10a99a",
+    "discovery_subject": {
+      "article": "Stephen I of Hungary",
+      "wikidata": "Q177903"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "korean-martyrs",
+    "title": "7645Shrine of Saint Andrew Kim Bulacan 22 (hq).jpg",
+    "artist": "Judgefloro",
+    "source_url": "https://commons.wikimedia.org/wiki/File:7645Shrine_of_Saint_Andrew_Kim_Bulacan_22_(hq).jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "rights_categories": [
+      "Category:CC-Zero",
+      "Category:Interior of Shrine of Saint Andrew Kim",
+      "Category:Martyrs of Korea",
+      "Category:Photographs by Judgefloro"
+    ],
+    "credit": "https://commons.wikimedia.org/wiki/File:7645Shrine_of_Saint_Andrew_Kim_Bulacan_22.jpg",
+    "description": "\" Shrine of Saint Andrew Kim Bocaue builds church for Korean saint New church in honour of 18th Century Korean saint is nearing completion Pagodas Sister Shrine of Jeoldu-san Catholic Church in South Korea Korean martyrs Shrine of Saint Andrew Kim and Santo Cristo Andrew Kim Taegon Paul Chong Hasang Korean Martyrs in Barangay Lolomboy 14°46'46\"N 120°56'14\"E, Bocaue, Bulacan Roman Catholic Diocese of Malolos Parish Church Vicariate of St. Martin of Tours (Note: Judge Florentino Floro, the owner, to repeat, Donor Florentino Floro of all these photos hereby donate gratuitously, freely and unconditionally all these photos to and for Wikimedia Commons, exclusively, for public use of the public domain, and again without any condition whatsoever).\"",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/korean-martyrs-1.webp",
+    "sha256": "3875432875c97ed9248e75b2bc9936c142ec16ba6e1140eb94b7374c9f9a5f2b",
+    "discovery_subject": {
+      "article": "Korean Martyrs",
+      "wikidata": "Q125144191"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "cosmas-and-damian",
+    "title": "Косма и Дамиан.jpg",
+    "artist": "иконописател",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%B0_%D0%B8_%D0%94%D0%B0%D0%BC%D0%B8%D0%B0%D0%BD.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:15th-century icons",
+      "Category:CC-PD-Mark",
+      "Category:Icons of Cosmas and Damian",
+      "Category:PD-Art (PD-old-70)",
+      "Category:PD-Art (PD-old default)",
+      "Category:Taken with Canon PowerShot S40"
+    ],
+    "credit": "http://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9A%D0%BE%D1%81%D0%BC%D0%B0_%D0%B8_%D0%94%D0%B0%D0%BC%D0%B8%D0%B0%D0%BD_XV.jpg",
+    "description": "Икона: Святые-бессребреники Косма и Дамиан 108.5 x 80 см",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/cosmas-and-damian-3.webp",
+    "sha256": "c23f465dbfe7b7b009d5445b2d72d7238a7c34f221ded8d512956f0e495fff71",
+    "discovery_subject": {
+      "article": "Cosmas and Damian",
+      "wikidata": "Q76486"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "lawrence-ruiz-and-companions",
+    "title": "03973jfCubao Cathedral Interior Quezon Cityfvf 09 (cropped).jpg",
+    "artist": "Judgefloro",
+    "source_url": "https://commons.wikimedia.org/wiki/File:03973jfCubao_Cathedral_Interior_Quezon_Cityfvf_09_(cropped).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Extracted images",
+      "Category:Files allowed to be overwritten by everyone",
+      "Category:Lorenzo Ruiz on stained-glass windows in the Philippines",
+      "Category:PD-self",
+      "Category:Retouched pictures",
+      "Category:Self-published work"
+    ],
+    "credit": "Own work",
+    "description": "Roman Catholic Diocese of Cubao Cubao Cathedral in 40 Lantana Street, List of barangays of Metro Manila Legislative districts of Quezon City , Barangays of Quezon City , Barangay Immaculate Conception (Betty Go-Belmonte), Cubao, District IV, Quezon City .",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/lawrence-ruiz-and-companions-1.webp",
+    "sha256": "4a58f03b73b815c5d78a4135aede661fe270e9a7f8253172db5fc97cb2032056",
+    "discovery_subject": {
+      "article": "Lorenzo Ruiz",
+      "wikidata": "Q369793"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  }
+]

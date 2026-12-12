@@ -1,0 +1,346 @@
+[
+  {
+    "id": "blaise",
+    "title": "Saint Blaise Louvre OAR504.jpg",
+    "artist": "Unknown artist Unknown artist",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Blaise_Louvre_OAR504.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Artworks with known accession number",
+      "Category:Artworks without Wikidata item",
+      "Category:Office des biens et intérêts privés",
+      "Category:PD-self",
+      "Category:Self-published work",
+      "Category:Stained-glass window depicting Saint Blaise in the Louvre",
+      "Category:Taken with Nikon D70",
+      "Category:Template Unknown (artist)"
+    ],
+    "credit": "Jastrow (2005)",
+    "description": "St. Blaise confronting the Roman governor: Scene from the life of St. Blaise, bishop of Sebaste (Armenia), martyr under the Roman emperor Licinius (4th century). Stained glass window from the area of Soissons (Picardy, France), early 13th century.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/blaise-1.webp",
+    "sha256": "9e8a2d603227987a5643b4fe9e144c0ce40e2b7cccf2ea2a48260ef3e41ed38a",
+    "discovery_subject": {
+      "article": "Saint Blaise",
+      "wikidata": "Q151967"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "hilary-of-poitiers",
+    "title": "Hilaryofpoitiers.jpg",
+    "artist": "Richard de Montbaston et collaborateurs.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hilaryofpoitiers.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Hilary of Poitiers",
+      "Category:Ordination in art",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Roman Catholic mitres in art",
+      "Category:Vies de saints (BNF Richelieu Manuscrits Français 185)"
+    ],
+    "credit": "http://saints.bestlatin.net/gallery/hilaire_bnfms.htm",
+    "description": "The ordination of Saint Hilary of Poitiers",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/hilary-of-poitiers-1.webp",
+    "sha256": "490f2b1eecef81dd6cbe33de738be4363e2314101d52fe56daedc6b5109282af",
+    "discovery_subject": {
+      "article": "Hilary of Poitiers",
+      "wikidata": "Q44344"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "bede-the-venerable",
+    "title": "The Venerable Bede translates John 1902.jpg",
+    "artist": "The original uploader was Timsj at English Wikipedia .",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Venerable_Bede_translates_John_1902.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Bede",
+      "Category:CC-PD-Mark",
+      "Category:James Doyle Penrose",
+      "Category:PD-Art (PD-old-auto-expired)",
+      "Category:PD-Art missing SDC copyright status",
+      "Category:PD-old-80-expired",
+      "Category:PD-old missing SDC copyright status"
+    ],
+    "credit": "Transferred from en.wikipedia to Commons.",
+    "description": "\"The Venerable Bede Translates John\" by James Doyle Penrose (1862-1932) Inset from \"The last chapter (Bede)\", exhibited at the Royal Academy (1902) Details:",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/bede-the-venerable-1.webp",
+    "sha256": "a9d2cd954f33c0a947d2bd29c3f9f8352f8deae0f19b43884494542fec5eb338",
+    "discovery_subject": {
+      "article": "Bede",
+      "wikidata": "Q154938"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "bede-the-venerable",
+    "title": "Man writing Corpus Christi College Cambridge MS. 389.jpg",
+    "artist": "anonymous",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Man_writing_Corpus_Christi_College_Cambridge_MS._389.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Artworks with known accession number",
+      "Category:Artworks without Wikidata item",
+      "Category:Author portraits",
+      "Category:CC-PD-Mark",
+      "Category:Cambridge, Corpus Christi College manuscripts",
+      "Category:Males with birds in art",
+      "Category:Males writing in art",
+      "Category:Media data without source",
+      "Category:Medieval miniatures of Saint Jerome",
+      "Category:Men facing right in art",
+      "Category:PD-Art (PD-old-100-expired)",
+      "Category:PD-old-100-expired",
+      "Category:Paintings of sitting men",
+      "Category:Parker Library, Corpus Christi College, Cambridge",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "from an medieval manuscript",
+    "description": "Tonsured and beardless St. Jerome in a green robe, writing with a pen in the right hand and a knife in the left hand; a dove at his ear. Full-page drawing, folio 1v of a Latin and Old English manuscript of the Lives of the Hermits Paul and Guthlac . This *not* Beda Venerabilis, please see the discussion page.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/bede-the-venerable-2.webp",
+    "sha256": "479e602cbc04b9284752ca4655cbe9617e7fe9b01d75da8a02d652de05a947f7",
+    "discovery_subject": {
+      "article": "Bede",
+      "wikidata": "Q154938"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "bede-the-venerable",
+    "title": "E-codices bke-0047 001v medium (cropped).jpg",
+    "artist": "http://www.e-codices.unifr.ch/de/bke/0047/1v",
+    "source_url": "https://commons.wikimedia.org/wiki/File:E-codices_bke-0047_001v_medium_(cropped).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Author died more than 100 years ago public domain images",
+      "Category:Bede",
+      "Category:CC-PD-Mark",
+      "Category:Extracted images",
+      "Category:PD-old missing SDC copyright status"
+    ],
+    "credit": "http://www.e-codices.unifr.ch/de/bke/0047/1v",
+    "description": "Venerable Bede in an illustrated manuscript, writing his Ecclesiastical History of the English People",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/bede-the-venerable-3.webp",
+    "sha256": "3a0a3c49d33ef1c5312fcc322b24e1db78d20998479508df28f342798a29a910",
+    "discovery_subject": {
+      "article": "Bede",
+      "wikidata": "Q154938"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "anselm-of-canterbury",
+    "title": "Anselm of Canterbury.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anselm_of_Canterbury.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Anselm of Canterbury",
+      "Category:PD Old auto: no death date",
+      "Category:PD US expired",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "National Portrait Gallery , Portrait D23949 . Donated by Mary Elizabeth Stopford in 1931.",
+    "description": "A colorized portait of Anselm of Canterbury",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/anselm-of-canterbury-1.webp",
+    "sha256": "c2b5fb09f765a2efb24eb39a0cb2d71b91fcd07295b3e30dd862c72246a303b6",
+    "discovery_subject": {
+      "article": "Anselm of Canterbury",
+      "wikidata": "Q43939"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "anselm-of-canterbury",
+    "title": "Anselm-CanterburyVit.jpg",
+    "artist": "Unknown, English",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anselm-CanterburyVit.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:19th-century stained-glass windows in England",
+      "Category:CC-PD-Mark",
+      "Category:PD-Art (PD-old)",
+      "Category:Saint Anselm on stained-glass windows",
+      "Category:Unidentified churches in the United Kingdom"
+    ],
+    "credit": "http://www.arspublik.com/public-domain-images-saint-anselm/",
+    "description": "St. Anselm of Canterbury in an English glass window of 19th cent.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/anselm-of-canterbury-2.webp",
+    "sha256": "05db6fbfea59431953ae3aa9357df576196e6846b0747d8341968817d061f2cb",
+    "discovery_subject": {
+      "article": "Anselm of Canterbury",
+      "wikidata": "Q43939"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "anselm-of-canterbury",
+    "title": "Anselm of Canterbury, seal.svg",
+    "artist": "Anselm_of_Canterbury,_seal.jpg : The original uploader was Srnec at English Wikipedia . derivative work: MLWatts",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anselm_of_Canterbury,_seal.svg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:Anselm of Canterbury",
+      "Category:CC-PD-Mark",
+      "Category:Derivative versions",
+      "Category:Historical Memorials of Canterbury",
+      "Category:PD Old",
+      "Category:SVG retouched pictures from raster",
+      "Category:Uploaded with derivativeFX"
+    ],
+    "credit": "This file was derived from: Anselm of Canterbury, seal.jpg :",
+    "description": "the seal of Anselm of Canterbury , from A. P. Stanely 's Historical Memorials of Canterbury .",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/anselm-of-canterbury-3.webp",
+    "sha256": "166a01822cdd115591be823b5b555511c5d5de8516da07441ccae24273e15ce3",
+    "discovery_subject": {
+      "article": "Anselm of Canterbury",
+      "wikidata": "Q43939"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "therese-of-lisieux",
+    "title": "Teresa-de-Lisieux.jpg",
+    "artist": "Céline Martin",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Teresa-de-Lisieux.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:1895 black and white portrait photographs of women",
+      "Category:Black and white portrait photographs of nuns",
+      "Category:PD US expired",
+      "Category:Portrait photographs of Thérèse de Lisieux"
+    ],
+    "credit": "Les archives du Carmel de Lisieux",
+    "description": "Detail of St. Therese of the Child Jesus in the photograph taken in the courtyard of the monastery of Lisieux Easter Monday, April 15, 1895.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/therese-of-lisieux-1.webp",
+    "sha256": "84ebfedaa3cad16f474d2b4afca5447bd68ba540c71d58b42019ec2b649e44ca",
+    "discovery_subject": {
+      "article": "Thérèse of Lisieux",
+      "wikidata": "Q181715"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "lawrence-of-brindisi",
+    "title": "Slorenzo5.jpg",
+    "artist": "Unknown author Unknown author",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Slorenzo5.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Engraved portraits of saints",
+      "Category:Lawrence of Brindisi",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old",
+      "Category:Template Unknown (author)"
+    ],
+    "credit": "www.brindisiweb.com",
+    "description": "St. Lawrence of Brindisi's engraved portrait",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/lawrence-of-brindisi-2.webp",
+    "sha256": "ee49d7904e78c8f92e591bc96d5eae6ff90ead9141b278269260eb38cfafd005",
+    "discovery_subject": {
+      "article": "Lawrence of Brindisi",
+      "wikidata": "Q313803"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "gregory-of-narek",
+    "title": "Grigor Narekatsi 1.jpg",
+    "artist": "MarshallBagramyan",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grigor_Narekatsi_1.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:CC-PD-Mark",
+      "Category:Grigor Narekatsi",
+      "Category:Matenadaran MS 1568",
+      "Category:PD-old missing SDC copyright status",
+      "Category:PD Old"
+    ],
+    "credit": "File:Grigor_Narekatsi_1.jpg",
+    "description": "Grigor Narekatsi, Ms. 1568 (1173), Matenadaran, Yerevan, Armenia.",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/gregory-of-narek-1.webp",
+    "sha256": "7ffd614aa57f76f360412011161e7b18dff9ed7c0c533fea3ea799a09c2409d4",
+    "discovery_subject": {
+      "article": "Gregory of Narek",
+      "wikidata": "Q969758"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  },
+  {
+    "id": "scholastica",
+    "title": "Andrea Mantegna 019.jpg",
+    "artist": "Andrea Mantegna",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_019.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "rights_categories": [
+      "Category:15th-century paintings of Christian saints",
+      "Category:15th-century paintings of standing women at full length",
+      "Category:Artworks digital representation of both 2D and 3D work",
+      "Category:Artworks with Wikidata item",
+      "Category:Artworks with accession number from Wikidata",
+      "Category:Artworks with known accession number",
+      "Category:CC-PD-Mark",
+      "Category:Feathers in art",
+      "Category:Females with black dresses in art",
+      "Category:Females with black headgear in art",
+      "Category:PD-Art (Yorck Project)",
+      "Category:PD-old-100-expired",
+      "Category:Paintings of Christian saints in Italy",
+      "Category:Paintings of Saint Scholastica",
+      "Category:Paintings of women holding open books",
+      "Category:People with feathers",
+      "Category:Renaissance paintings of saints",
+      "Category:Saint Luke altarpiece by Andrea Mantegna (Milan) - Details",
+      "Category:Yorck Project paintings missing described by source"
+    ],
+    "credit": "The Yorck Project (2002) 10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH. ISBN : 3936122202 .",
+    "description": "detail: St. Scholastica",
+    "artifact": "clearance",
+    "artifact_path": "discovery-images/scholastica-2.webp",
+    "sha256": "ff4808222499ada1998538c61b8e5a724d50ce292b9268fc988b5bb18bd06460",
+    "discovery_subject": {
+      "article": "Scholastica",
+      "wikidata": "Q231300"
+    },
+    "research_status": "pending_visual_and_rights_review",
+    "production_approved": false
+  }
+]
