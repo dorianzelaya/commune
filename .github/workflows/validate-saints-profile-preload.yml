@@ -1,0 +1,44 @@
+name: Validate Saints directory and profile preloading
+on:
+  push:
+    branches: [review/saints-profile-preload]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '6bbd9361cf4af63911d5ea47b0bd00dcacdabfe3'
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Check preloading and existing Saints behavior
+        working-directory: frontend
+        run: |
+          node scripts/check-saints-profile-preload.mjs
+          node scripts/check-saints-landing-cache.mjs
+          node scripts/check-saints-landing.mjs
+          node scripts/check-saints-landing-artwork.mjs
+          node scripts/check-saints-profile-artwork.mjs
+          node scripts/check-saints-artwork.mjs
+          node scripts/check-saints-directory.mjs
+          node scripts/check-saints-calendar.mjs
+          node scripts/check-saints-profile.mjs
+      - name: Install dependencies
+        working-directory: frontend
+        run: npm ci
+      - name: Build frontend
+        working-directory: frontend
+        run: npm run build
+      - name: Promote validated release
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = '7d39c821af091a1b52bb9190f36ca3dcbc7a83a1'
+          test "$(git rev-parse HEAD)" = '6bbd9361cf4af63911d5ea47b0bd00dcacdabfe3'
+          git push origin '6bbd9361cf4af63911d5ea47b0bd00dcacdabfe3:refs/heads/main'
