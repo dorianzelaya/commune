@@ -1,0 +1,2057 @@
+{
+  "status": "candidate inventory, not publication approval",
+  "handoff_sha256": "651eac853f609eae278758531e7426f38a58257b0a6435a867d63248dbc767a8",
+  "count": 264,
+  "rows": [
+    {
+      "id": "annunciation",
+      "query": "annunciation",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 459016,
+          "title": "The Annunciation",
+          "review": "source",
+          "evidence": "Current Met API isPublicDomain=true and identified Botticelli Annunciation; actual preview unavailable."
+        }
+      ]
+    },
+    {
+      "id": "christmas",
+      "query": "christmas",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 459047,
+          "title": "The Nativity"
+        }
+      ]
+    },
+    {
+      "id": "epiphany",
+      "query": "epiphany",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437789,
+          "title": "The Adoration of the Magi"
+        }
+      ]
+    },
+    {
+      "id": "presentation-of-the-lord",
+      "query": "presentation of the lord",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 435828,
+          "title": "The Presentation in the Temple",
+          "review": "source",
+          "evidence": "Current Met API isPublicDomain=true and identified Byzantine Presentation icon; actual preview unavailable."
+        }
+      ]
+    },
+    {
+      "id": "good-friday",
+      "query": "good friday",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 435574,
+          "title": "The Crucifixion"
+        }
+      ]
+    },
+    {
+      "id": "easter-sunday",
+      "query": "easter sunday",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437272,
+          "title": "The Resurrection"
+        }
+      ]
+    },
+    {
+      "id": "saint-joseph",
+      "query": "saint joseph",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 785990,
+          "title": "Saint Joseph with the Christ Child"
+        }
+      ]
+    },
+    {
+      "id": "pentecost-sunday",
+      "query": "pentecost sunday",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 682781,
+          "title": "The Pentecost (The Descent of the Holy Spirit)"
+        }
+      ]
+    },
+    {
+      "id": "immaculate-conception",
+      "query": "immaculate conception",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437423,
+          "title": "The Immaculate Conception"
+        }
+      ]
+    },
+    {
+      "id": "assumption",
+      "query": "assumption",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 458998,
+          "title": "The Assumption of the Virgin"
+        }
+      ]
+    },
+    {
+      "id": "queenship-of-mary",
+      "query": "queenship of mary",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 458978,
+          "title": "Coronation of the Virgin",
+          "review": "visual",
+          "evidence": "Current Met API isPublicDomain=true; Giovanni di Paolo Coronation of the Virgin, visually inspected exact web image."
+        }
+      ]
+    },
+    {
+      "id": "visitation-of-mary",
+      "query": "visitation of mary",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 464596,
+          "title": "The Visitation"
+        }
+      ]
+    },
+    {
+      "id": "nativity-of-mary",
+      "query": "nativity of mary",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437700,
+          "title": "The Birth of the Virgin"
+        }
+      ]
+    },
+    {
+      "id": "presentation-of-mary",
+      "query": "presentation of mary",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 381975,
+          "title": "The Presentation of the Virgin"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-sorrows",
+      "query": "our lady of sorrows",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 212584,
+          "title": "Head of the Virgin (Mater Dolorosa)"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-the-rosary",
+      "query": "our lady of the rosary",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 232207,
+          "title": "Virgin of the Rosary with Dominican Saints and Donor"
+        }
+      ]
+    },
+    {
+      "id": "baptism-of-the-lord",
+      "query": "baptism of the lord",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 440393,
+          "title": "The Baptism of Christ"
+        }
+      ]
+    },
+    {
+      "id": "ascension",
+      "query": "ascension",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 341154,
+          "title": "The Ascension of Christ"
+        }
+      ]
+    },
+    {
+      "id": "transfiguration",
+      "query": "transfiguration",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 363793,
+          "title": "The Transfiguration of Christ on Mount Tabor, with Moses and Elijah, three disciples below"
+        }
+      ]
+    },
+    {
+      "id": "palm-sunday",
+      "query": "palm sunday",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 670562,
+          "title": "The Entry into Jerusalem, from Das Plenarium"
+        }
+      ]
+    },
+    {
+      "id": "thursday-of-the-lord-s-supper",
+      "query": "thursday of the lord s supper",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 341233,
+          "title": "The Last Supper"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-loreto",
+      "query": "our lady of loreto",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 342386,
+          "title": "The Virgin of Loreto"
+        }
+      ]
+    },
+    {
+      "id": "mary-mother-of-god",
+      "query": "mary mother of god",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437229,
+          "title": "Virgin and Child with Angels"
+        }
+      ]
+    },
+    {
+      "id": "andrew-apostle",
+      "query": "andrew apostle",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436577,
+          "title": "Saint Andrew"
+        }
+      ]
+    },
+    {
+      "id": "john-apostle",
+      "query": "john apostle",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436705,
+          "title": "Head of Saint John the Evangelist"
+        }
+      ]
+    },
+    {
+      "id": "mark-evangelist",
+      "query": "mark evangelist",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 239398,
+          "title": "Saint Mark"
+        }
+      ]
+    },
+    {
+      "id": "luke-evangelist",
+      "query": "luke evangelist",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 239399,
+          "title": "Saint Luke"
+        }
+      ]
+    },
+    {
+      "id": "matthew-apostle",
+      "query": "matthew apostle",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437630,
+          "title": "Saint Matthew and the Angel"
+        }
+      ]
+    },
+    {
+      "id": "thomas-apostle",
+      "query": "thomas apostle",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 391246,
+          "title": "Saint Thomas"
+        }
+      ]
+    },
+    {
+      "id": "bartholomew",
+      "query": "bartholomew",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 391249,
+          "title": "Saint Bartholomew"
+        }
+      ]
+    },
+    {
+      "id": "peter-and-paul",
+      "query": "peter and paul",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 330100,
+          "title": "Plaque with Saints Peter and Paul"
+        }
+      ]
+    },
+    {
+      "id": "conversion-of-saint-paul",
+      "query": "conversion of saint paul",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 340806,
+          "title": "Conversion of Saint Paul"
+        }
+      ]
+    },
+    {
+      "id": "mary-mother-of-the-church",
+      "query": "mary mother of the church",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 816452,
+          "title": "The Pentecost, with the Virgin standing at center, the Holy Spirit above, and Apostles on both sides"
+        }
+      ]
+    },
+    {
+      "id": "barnabas",
+      "query": "barnabas",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 410295,
+          "title": "Martyrdom of Saint Barnabas, from \"The Little Apostles\""
+        }
+      ]
+    },
+    {
+      "id": "james-the-greater",
+      "query": "james the greater",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436979,
+          "title": "Saint James the Greater (with the Virgin of the Annunciation)"
+        }
+      ]
+    },
+    {
+      "id": "matthias",
+      "query": "matthias",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437678,
+          "title": "Saint Matthias"
+        }
+      ]
+    },
+    {
+      "id": "mary-magdalene",
+      "query": "mary magdalene",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 471915,
+          "title": "Saint Mary Magdalene"
+        }
+      ]
+    },
+    {
+      "id": "nativity-john-baptist",
+      "query": "nativity john baptist",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 392926,
+          "title": "The birth of Saint John the Baptist"
+        }
+      ]
+    },
+    {
+      "id": "passion-john-baptist",
+      "query": "passion john baptist",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437738,
+          "title": "The Beheading of Saint John the Baptist"
+        }
+      ]
+    },
+    {
+      "id": "stephen-first-martyr",
+      "query": "stephen first martyr",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436981,
+          "title": "Saint Stephen (with the Angel of the Annunciation)"
+        }
+      ]
+    },
+    {
+      "id": "guardian-angels",
+      "query": "guardian angels",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 372245,
+          "title": "The Guardian Angel"
+        }
+      ]
+    },
+    {
+      "id": "michael-gabriel-and-raphael-archangels",
+      "query": "michael gabriel and raphael archangels",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 340450,
+          "title": "The Archangels Gabriel, Michael and Raphael (recto); sketches of figures (verso)"
+        }
+      ]
+    },
+    {
+      "id": "ambrose-of-milan",
+      "query": "ambrose of milan",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 471940,
+          "title": "Saint Ambrose"
+        }
+      ]
+    },
+    {
+      "id": "jerome",
+      "query": "jerome",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437910,
+          "title": "Saint Jerome"
+        }
+      ]
+    },
+    {
+      "id": "augustine-of-hippo",
+      "query": "augustine of hippo",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 471903,
+          "title": "Scenes from the Life of Saint Augustine of Hippo"
+        }
+      ]
+    },
+    {
+      "id": "gregory-the-great",
+      "query": "gregory the great",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437722,
+          "title": "The Mass of Saint Gregory"
+        }
+      ]
+    },
+    {
+      "id": "catherine-of-siena",
+      "query": "catherine of siena",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 438021,
+          "title": "The Mystic Marriage of Saint Catherine of Siena"
+        }
+      ]
+    },
+    {
+      "id": "thomas-aquinas",
+      "query": "thomas aquinas",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 435617,
+          "title": "Saint Thomas Aquinas Aided by Saints Peter and Paul"
+        }
+      ]
+    },
+    {
+      "id": "bernard-of-clairvaux",
+      "query": "bernard of clairvaux",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 369258,
+          "title": "Saint Bernard de Clairvaux"
+        }
+      ]
+    },
+    {
+      "id": "teresa-of-avila",
+      "query": "teresa of avila",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437542,
+          "title": "Saint Teresa of Avila Interceding for Souls in Purgatory"
+        }
+      ]
+    },
+    {
+      "id": "anthony-of-padua",
+      "query": "anthony of padua",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 336595,
+          "title": "Saint Anthony of Padua"
+        }
+      ]
+    },
+    {
+      "id": "john-of-the-cross",
+      "query": "john of the cross",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 204329,
+          "title": "Saint John of the Cross"
+        }
+      ]
+    },
+    {
+      "id": "agatha",
+      "query": "agatha",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 337085,
+          "title": "Saint Agatha"
+        }
+      ]
+    },
+    {
+      "id": "agnes",
+      "query": "agnes",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 471941,
+          "title": "Saint Agnes"
+        }
+      ]
+    },
+    {
+      "id": "cecilia",
+      "query": "cecilia",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436198,
+          "title": "Saint Cecilia"
+        }
+      ]
+    },
+    {
+      "id": "lucy",
+      "query": "lucy",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437957,
+          "title": "Saint Lucy"
+        }
+      ]
+    },
+    {
+      "id": "lawrence-of-rome",
+      "query": "lawrence of rome",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436897,
+          "title": "Saint Lawrence Enthroned with Saints and Donors"
+        }
+      ]
+    },
+    {
+      "id": "sebastian",
+      "query": "sebastian",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 468575,
+          "title": "Saint Sebastian"
+        }
+      ]
+    },
+    {
+      "id": "benedict-of-nursia",
+      "query": "benedict of nursia",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437970,
+          "title": "Saint Benedict"
+        }
+      ]
+    },
+    {
+      "id": "dominic",
+      "query": "dominic",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 435616,
+          "title": "Saint Dominic Resuscitating Napoleone Orsini"
+        }
+      ]
+    },
+    {
+      "id": "francis-of-assisi",
+      "query": "francis of assisi",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 692597,
+          "title": "Saint Francis of Assisi"
+        }
+      ]
+    },
+    {
+      "id": "clare-of-assisi",
+      "query": "clare of assisi",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 437064,
+          "title": "Saint Clare"
+        }
+      ]
+    },
+    {
+      "id": "anthony-of-egypt",
+      "query": "anthony of egypt",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436978,
+          "title": "Saint Anthony Abbot (with Saint John the Baptist)"
+        }
+      ]
+    },
+    {
+      "id": "nicholas-of-myra",
+      "query": "nicholas of myra",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 459258,
+          "title": "Saint Nicholas of Bari"
+        }
+      ]
+    },
+    {
+      "id": "catherine-of-alexandria",
+      "query": "catherine of alexandria",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 436908,
+          "title": "Saint Catherine of Alexandria"
+        }
+      ]
+    },
+    {
+      "id": "george-of-lydda",
+      "query": "george of lydda",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 438691,
+          "title": "Saint George"
+        }
+      ]
+    },
+    {
+      "id": "martin-of-tours",
+      "query": "martin of tours",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 468345,
+          "title": "Saint Martin of Tours"
+        }
+      ]
+    },
+    {
+      "id": "ignatius-of-loyola",
+      "query": "ignatius of loyola",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 770494,
+          "title": "Saint Ignatius Loyola, standing and holding an open book"
+        }
+      ]
+    },
+    {
+      "id": "philip-neri",
+      "query": "philip neri",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 712539,
+          "title": "Saint Philip Neri (1515–1595)"
+        }
+      ]
+    },
+    {
+      "id": "francis-xavier",
+      "query": "francis xavier",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 194858,
+          "title": "Saint Francis Xavier"
+        }
+      ]
+    },
+    {
+      "id": "charles-borromeo",
+      "query": "charles borromeo",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 335616,
+          "title": "Saint Charles Borromeo Venerating the Crucifix"
+        }
+      ]
+    },
+    {
+      "id": "elizabeth-of-hungary",
+      "query": "elizabeth of hungary",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 337753,
+          "title": "Saint Elizabeth of Hungary"
+        }
+      ]
+    },
+    {
+      "id": "thomas-becket",
+      "query": "thomas becket",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 471978,
+          "title": "Martyrdom of Thomas Becket"
+        }
+      ]
+    },
+    {
+      "id": "vincent-de-paul",
+      "query": "vincent de paul",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 765374,
+          "title": "The Chapel of the Enfants-Trouves in Paris: Saint Vincent de Paul"
+        }
+      ]
+    },
+    {
+      "id": "aloysius-gonzaga",
+      "query": "aloysius gonzaga",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 813099,
+          "title": "Saint Aloysius Gonzaga holding a crucifix, with an angel holding a crown at left"
+        }
+      ]
+    },
+    {
+      "id": "bridget-of-sweden",
+      "query": "bridget of sweden",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 463798,
+          "title": "Saint Bridget of Sweden"
+        }
+      ]
+    },
+    {
+      "id": "bernardine-of-siena",
+      "query": "bernardine of siena",
+      "seeds": [
+        {
+          "provider": "met",
+          "object": 464468,
+          "title": "Processional Cross"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-guadalupe",
+      "query": "our lady of guadalupe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Miguel Cabrera - Altarpiece of the Virgin of Guadalupe with Saint John the Baptist, Fray Juan de Zumárraga and Juan Diego - Google Art Project.jpg"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-lourdes",
+      "query": "our lady of lourdes",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Statue of Our Lady of Lourdes.jpg"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-fatima",
+      "query": "our lady of fatima",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-mount-carmel",
+      "query": "our lady of mount carmel",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Ignacio Ayala Rodríguez - La virgen del Carmen entrega el escapulario a San Simón.jpg"
+        }
+      ]
+    },
+    {
+      "id": "immaculate-heart-of-mary",
+      "query": "immaculate heart of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Immaculate Heart of Mary.jpg"
+        }
+      ]
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-henry-newman",
+      "query": "john henry newman",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Photo of John Henry Newman.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-chrysostom",
+      "query": "john chrysostom",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Johnchrysostom.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bonaventure",
+      "query": "bonaventure",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Francisco de Zurbarán 012.jpg"
+        }
+      ]
+    },
+    {
+      "id": "albert-the-great",
+      "query": "albert the great",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "AlbertusMagnus.jpg"
+        }
+      ]
+    },
+    {
+      "id": "alphonsus-liguori",
+      "query": "alphonsus liguori",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg"
+        }
+      ]
+    },
+    {
+      "id": "isidore-of-seville",
+      "query": "isidore of seville",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Isidore of Seville, Etymologiae, Vercelli.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-bosco",
+      "query": "john bosco",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "John bosco old photo.jpg"
+        }
+      ]
+    },
+    {
+      "id": "damien-of-molokai",
+      "query": "damien of molokai",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Father Damien, photograph by William Brigham.jpg"
+        }
+      ]
+    },
+    {
+      "id": "elizabeth-ann-seton",
+      "query": "elizabeth ann seton",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Elizabeth Ann Seton portrait by Amabilia Filicchi.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pius-x",
+      "query": "pius x",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Papst Pius-X.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-damascene",
+      "query": "john damascene",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Maryhill Museum - St. Barbara, St. Seraphim, and St. John of Damascus (Ioannes Eugenoglu) - detail 02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "francis-de-sales",
+      "query": "Saint Francis de Sales",
+      "seeds": [
+        {
+          "provider": "rijks",
+          "source": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-de-H-Franciscus-van-Sales--f6f5280a7b499886cbb4c6f177028bfd"
+        }
+      ]
+    },
+    {
+      "id": "juan-diego",
+      "query": "Saint Juan Diego Cuauhtlatoatzin",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Juan-Diego.jpg",
+          "review": "visual",
+          "evidence": "Miguel Cabrera (d. 1768); identified Juan Diego depiction; faithful PD reproduction, US publication cutoff. Image inspected."
+        }
+      ]
+    },
+    {
+      "id": "saint-joseph-the-worker",
+      "query": "Saint Joseph the Worker",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Georges de La Tour. St. Joseph, the Carpenter.JPG",
+          "review": "source",
+          "evidence": "Louvre painting; artist d. 1652; PD-art and US PD. Original preview unavailable."
+        }
+      ]
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "query": "Saints Perpetua and Felicity",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Perpetua and Felicity.jpg",
+          "review": "visual",
+          "evidence": "Mojaveprincess own painting, CC0 dedication. Image inspected; modest modern illustration, prefer stronger historical alternative."
+        }
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ]
+    },
+    {
+      "id": "corpus-christi",
+      "query": "Most Holy Body and Blood of Christ",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/doctrine/realpresence.jpg",
+          "title": "The Triumph of Catholic Faith — Peter Paul Rubens, c. 1626",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "trinity-sunday",
+      "query": "Most Holy Trinity",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Andrej Rublëv - Holy Trinity - WGA20456.jpg",
+          "review": "visual",
+          "evidence": "Rublev d. 1430; WGA source; PD-art and US PD. Image inspected."
+        },
+        {
+          "provider": "local",
+          "path": "frontend/public/doctrine/trinity.jpg",
+          "title": "The Holy Trinity — Cretan school, 17th century",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "most-sacred-heart-of-jesus",
+      "query": "Most Sacred Heart of Jesus",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/morning-offering.jpg",
+          "title": "Sacred Heart of Jesus — Pompeo Batoni, 1767",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "christ-the-king-sunday",
+      "query": "Our Lord Jesus Christ, King of the Universe",
+      "seeds": []
+    },
+    {
+      "id": "divine-mercy-sunday",
+      "query": "Divine Mercy Sunday",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/divine-mercy.jpg",
+          "title": "The Merciful Jesus — Eugeniusz Kazimirowski, 1934; US rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "exaltation-of-the-holy-cross",
+      "query": "Exaltation of the Holy Cross",
+      "seeds": []
+    },
+    {
+      "id": "most-holy-name-of-jesus",
+      "query": "Most Holy Name of Jesus",
+      "seeds": []
+    },
+    {
+      "id": "ash-wednesday",
+      "query": "Ash Wednesday",
+      "seeds": []
+    },
+    {
+      "id": "holy-saturday",
+      "query": "Holy Saturday and the Easter Vigil",
+      "seeds": []
+    },
+    {
+      "id": "chair-of-saint-peter",
+      "query": "Chair of Saint Peter",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/doctrine/peter.jpg",
+          "title": "Christ's Charge to Peter — Raphael; related symbolism, not the actual chair",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "query": "Dedication of the Basilicas of Saints Peter and Paul",
+      "seeds": []
+    },
+    {
+      "id": "martha-mary-lazarus",
+      "query": "Saints Martha, Mary and Lazarus",
+      "seeds": []
+    },
+    {
+      "id": "philip-and-james",
+      "query": "Saints Philip and James",
+      "seeds": []
+    },
+    {
+      "id": "simon-and-jude",
+      "query": "Saints Simon and Jude",
+      "seeds": []
+    },
+    {
+      "id": "timothy-and-titus",
+      "query": "Saints Timothy and Titus",
+      "seeds": []
+    },
+    {
+      "id": "holy-innocents",
+      "query": "Holy Innocents",
+      "seeds": []
+    },
+    {
+      "id": "joachim-and-anne",
+      "query": "Saints Joachim and Anne",
+      "seeds": []
+    },
+    {
+      "id": "holy-family",
+      "query": "Holy Family of Jesus, Mary and Joseph",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Murillo - Holy Family, circa 1665.jpg",
+          "review": "visual",
+          "evidence": "Hermitage source; Murillo d. 1682; PD-art and US PD. Image inspected."
+        }
+      ]
+    },
+    {
+      "id": "clement-i",
+      "query": "Saint Clement I",
+      "seeds": []
+    },
+    {
+      "id": "ignatius-of-antioch",
+      "query": "Saint Ignatius of Antioch",
+      "seeds": []
+    },
+    {
+      "id": "polycarp-of-smyrna",
+      "query": "Saint Polycarp",
+      "seeds": []
+    },
+    {
+      "id": "justin-martyr",
+      "query": "Saint Justin Martyr",
+      "seeds": []
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "query": "Saint Irenaeus",
+      "seeds": []
+    },
+    {
+      "id": "athanasius-of-alexandria",
+      "query": "Saint Athanasius",
+      "seeds": []
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "seeds": []
+    },
+    {
+      "id": "cyril-of-jerusalem",
+      "query": "Saint Cyril of Jerusalem",
+      "seeds": []
+    },
+    {
+      "id": "cyril-of-alexandria",
+      "query": "Saint Cyril of Alexandria",
+      "seeds": []
+    },
+    {
+      "id": "ephrem-the-syrian",
+      "query": "Saint Ephrem the Syrian",
+      "seeds": []
+    },
+    {
+      "id": "fabian",
+      "query": "Saint Fabian",
+      "seeds": []
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "seeds": []
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "seeds": []
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "seeds": []
+    },
+    {
+      "id": "blaise",
+      "query": "Saint Blaise",
+      "seeds": []
+    },
+    {
+      "id": "hilary-of-poitiers",
+      "query": "Saint Hilary of Poitiers",
+      "seeds": []
+    },
+    {
+      "id": "bede-the-venerable",
+      "query": "Saint Bede the Venerable",
+      "seeds": []
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "query": "Saint Anselm of Canterbury",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Anselm of Canterbury.jpg",
+          "review": "hold",
+          "evidence": "Modern colorization and conflicting embedded copyright notice."
+        }
+      ]
+    },
+    {
+      "id": "john-of-avila",
+      "query": "Saint John of Ávila",
+      "seeds": []
+    },
+    {
+      "id": "leo-the-great",
+      "query": "Saint Leo the Great",
+      "seeds": []
+    },
+    {
+      "id": "peter-damian",
+      "query": "Saint Peter Damian",
+      "seeds": []
+    },
+    {
+      "id": "therese-of-lisieux",
+      "query": "Saint Thérèse of Lisieux",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Teresa-de-Lisieux.jpg",
+          "review": "hold",
+          "evidence": "Celine Martin photograph, 1895, photographer died 1959. US PD tag; source-country copyright unresolved."
+        },
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/st-therese.jpg",
+          "title": "Saint Thérèse of Lisieux, photograph; photographer and source-country rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "peter-canisius",
+      "query": "Saint Peter Canisius",
+      "seeds": []
+    },
+    {
+      "id": "robert-bellarmine",
+      "query": "Saint Robert Bellarmine",
+      "seeds": []
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "query": "Saint Lawrence of Brindisi",
+      "seeds": []
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": []
+    },
+    {
+      "id": "peter-chrysologus",
+      "query": "Saint Peter Chrysologus",
+      "seeds": []
+    },
+    {
+      "id": "scholastica",
+      "query": "Saint Scholastica",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Benedict and St. Scholastica.jpg",
+          "review": "hold",
+          "evidence": "US PD tag, source-country and photographer status unresolved."
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "query": "Saint Bruno",
+      "seeds": []
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": []
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle",
+      "seeds": []
+    },
+    {
+      "id": "camillus-de-lellis",
+      "query": "Saint Camillus de Lellis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "San-camilo-de-lelis.jpg",
+          "review": "visual",
+          "evidence": "Anonymous Italian 17th-century portrait, Camillian source; PD-art and US PD. Image inspected."
+        }
+      ]
+    },
+    {
+      "id": "john-of-god",
+      "query": "Saint John of God",
+      "seeds": []
+    },
+    {
+      "id": "patrick",
+      "query": "Saint Patrick",
+      "seeds": []
+    },
+    {
+      "id": "cyril-and-methodius",
+      "query": "Saints Cyril and Methodius",
+      "seeds": []
+    },
+    {
+      "id": "joseph-calasanz",
+      "query": "Saint Joseph Calasanz",
+      "seeds": []
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": []
+    },
+    {
+      "id": "boniface",
+      "query": "Saint Boniface",
+      "seeds": []
+    },
+    {
+      "id": "ansgar",
+      "query": "Saint Ansgar",
+      "seeds": []
+    },
+    {
+      "id": "augustine-of-canterbury",
+      "query": "Saint Augustine of Canterbury",
+      "seeds": []
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": []
+    },
+    {
+      "id": "norbert",
+      "query": "Saint Norbert",
+      "seeds": []
+    },
+    {
+      "id": "romuald",
+      "query": "Saint Romuald",
+      "seeds": []
+    },
+    {
+      "id": "jane-frances-de-chantal",
+      "query": "Saint Jane Frances de Chantal",
+      "seeds": []
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": []
+    },
+    {
+      "id": "peter-julian-eymard",
+      "query": "Saint Peter Julian Eymard",
+      "seeds": []
+    },
+    {
+      "id": "rose-of-lima",
+      "query": "Saint Rose of Lima",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Peruvian school (17-18) - Saint Rose of Lima, Peru.jpg",
+          "review": "source",
+          "evidence": "Identified older painting, auction provenance and PD-art claim. Verify complete US basis and inspect."
+        }
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ]
+    },
+    {
+      "id": "kateri-tekakwitha",
+      "query": "Saint Kateri Tekakwitha",
+      "seeds": []
+    },
+    {
+      "id": "junipero-serra",
+      "query": "Saint Junípero Serra",
+      "seeds": []
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": []
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": []
+    },
+    {
+      "id": "john-neumann",
+      "query": "Saint John Neumann",
+      "seeds": []
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": []
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": []
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": []
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": []
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": []
+    },
+    {
+      "id": "north-american-martyrs",
+      "query": "Saints John de Brébeuf, Isaac Jogues and Companions",
+      "seeds": []
+    },
+    {
+      "id": "peter-claver",
+      "query": "Saint Peter Claver",
+      "seeds": []
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "query": "Saint Turibius of Mogrovejo",
+      "seeds": []
+    },
+    {
+      "id": "andre-bessette",
+      "query": "Saint André Bessette",
+      "seeds": []
+    },
+    {
+      "id": "marie-rose-durocher",
+      "query": "Blessed Marie-Rose Durocher",
+      "seeds": []
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": []
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ]
+    },
+    {
+      "id": "teresa-of-calcutta",
+      "query": "Saint Teresa of Calcutta",
+      "seeds": []
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": []
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "john-vianney",
+      "query": "Saint John Mary Vianney",
+      "seeds": []
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": []
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": []
+    },
+    {
+      "id": "margaret-mary-alacoque",
+      "query": "Saint Margaret Mary Alacoque",
+      "seeds": []
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": []
+    },
+    {
+      "id": "gertrude-the-great",
+      "query": "Saint Gertrude the Great",
+      "seeds": []
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": []
+    },
+    {
+      "id": "john-paul-ii",
+      "query": "Saint John Paul II",
+      "seeds": []
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": []
+    },
+    {
+      "id": "paul-vi",
+      "query": "Saint Paul VI",
+      "seeds": []
+    },
+    {
+      "id": "pius-v",
+      "query": "Saint Pius V",
+      "seeds": []
+    },
+    {
+      "id": "gregory-vii",
+      "query": "Saint Gregory VII",
+      "seeds": []
+    },
+    {
+      "id": "damasus-i",
+      "query": "Saint Damasus I",
+      "seeds": []
+    },
+    {
+      "id": "sylvester-i",
+      "query": "Saint Sylvester I",
+      "seeds": []
+    },
+    {
+      "id": "callistus-i",
+      "query": "Saint Callistus I",
+      "seeds": []
+    },
+    {
+      "id": "john-i",
+      "query": "Saint John I",
+      "seeds": []
+    },
+    {
+      "id": "martin-i",
+      "query": "Saint Martin I",
+      "seeds": []
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions",
+      "seeds": []
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": []
+    },
+    {
+      "id": "paulinus-of-nola",
+      "query": "Saint Paulinus of Nola",
+      "seeds": []
+    },
+    {
+      "id": "adalbert-of-prague",
+      "query": "Saint Adalbert of Prague",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Votivni obraz Ocko - Vojtech inverse.jpg",
+          "review": "hold",
+          "evidence": "Historic identified depiction, PD-art/US PD, but explicitly inverse. Find non-inverted reproduction."
+        }
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": []
+    },
+    {
+      "id": "januarius",
+      "query": "Saint Januarius",
+      "seeds": []
+    },
+    {
+      "id": "josaphat-kuntsevych",
+      "query": "Saint Josaphat Kuntsevych",
+      "seeds": []
+    },
+    {
+      "id": "denis-and-companions",
+      "query": "Saint Denis and Companions",
+      "seeds": []
+    },
+    {
+      "id": "john-fisher-and-thomas-more",
+      "query": "Saints John Fisher and Thomas More",
+      "seeds": []
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": []
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "query": "Saint Cajetan",
+      "seeds": []
+    },
+    {
+      "id": "casimir-of-poland",
+      "query": "Saint Casimir",
+      "seeds": []
+    },
+    {
+      "id": "elizabeth-of-portugal",
+      "query": "Saint Elizabeth of Portugal",
+      "seeds": []
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "query": "Saint Fidelis of Sigmaringen",
+      "seeds": []
+    },
+    {
+      "id": "frances-of-rome",
+      "query": "Saint Frances of Rome",
+      "seeds": []
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "query": "Saint Hedwig of Silesia",
+      "seeds": []
+    },
+    {
+      "id": "henry-ii",
+      "query": "Saint Henry II",
+      "seeds": []
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer",
+      "seeds": []
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": []
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": []
+    },
+    {
+      "id": "john-of-capistrano",
+      "query": "Saint John of Capistrano",
+      "seeds": []
+    },
+    {
+      "id": "john-of-kanty",
+      "query": "Saint John of Kanty",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Jan Kanty.jpg",
+          "review": "hold",
+          "evidence": "Photo CC BY-SA, underlying artwork provenance and copyright unresolved."
+        }
+      ]
+    },
+    {
+      "id": "louis-ix",
+      "query": "Saint Louis IX",
+      "seeds": []
+    },
+    {
+      "id": "margaret-of-scotland",
+      "query": "Saint Margaret of Scotland",
+      "seeds": []
+    },
+    {
+      "id": "mary-magdalene-de-pazzi",
+      "query": "Saint Mary Magdalene de’ Pazzi",
+      "seeds": []
+    },
+    {
+      "id": "monica-of-hippo",
+      "query": "Saint Monica",
+      "seeds": []
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": []
+    },
+    {
+      "id": "peter-chanel",
+      "query": "Saint Peter Chanel",
+      "seeds": []
+    },
+    {
+      "id": "raymond-of-penyafort",
+      "query": "Saint Raymond of Penyafort",
+      "seeds": []
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "query": "Saint Stephen of Hungary",
+      "seeds": []
+    },
+    {
+      "id": "vincent-ferrer",
+      "query": "Saint Vincent Ferrer",
+      "seeds": []
+    },
+    {
+      "id": "vincent-of-saragossa",
+      "query": "Saint Vincent of Saragossa",
+      "seeds": []
+    },
+    {
+      "id": "wenceslaus-i-of-bohemia",
+      "query": "Saint Wenceslaus",
+      "seeds": []
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": []
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": []
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": []
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": []
+    },
+    {
+      "id": "cosmas-and-damian",
+      "query": "Saints Cosmas and Damian",
+      "seeds": []
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": []
+    },
+    {
+      "id": "marcellinus-and-peter",
+      "query": "Saints Marcellinus and Peter",
+      "seeds": []
+    },
+    {
+      "id": "nereus-and-achilleus",
+      "query": "Saints Nereus and Achilleus",
+      "seeds": []
+    },
+    {
+      "id": "paul-miki-and-companions",
+      "query": "Saint Paul Miki and Companions",
+      "seeds": []
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": []
+    },
+    {
+      "id": "all-saints",
+      "query": "All Saints",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/litany-saints.jpg",
+          "title": "The Forerunners of Christ with Saints and Martyrs — Fra Angelico, c. 1423–1424",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "all-souls",
+      "query": "Commemoration of All the Faithful Departed",
+      "seeds": []
+    },
+    {
+      "id": "day-of-prayer-legal-protection-unborn",
+      "query": "Day of Prayer for the Legal Protection of Unborn Children",
+      "seeds": []
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "query": "Dedication anniversary of churches with an unknown date",
+      "seeds": []
+    },
+    {
+      "id": "dedication-of-the-basilica-of-saint-mary-major",
+      "query": "Dedication of the Basilica of Saint Mary Major",
+      "seeds": []
+    },
+    {
+      "id": "dedication-of-the-lateran-basilica",
+      "query": "Dedication of the Lateran Basilica",
+      "seeds": []
+    },
+    {
+      "id": "easter-monday",
+      "query": "Monday within the Octave of Easter",
+      "seeds": []
+    },
+    {
+      "id": "easter-tuesday",
+      "query": "Tuesday within the Octave of Easter",
+      "seeds": []
+    },
+    {
+      "id": "easter-wednesday",
+      "query": "Wednesday within the Octave of Easter",
+      "seeds": []
+    },
+    {
+      "id": "easter-thursday",
+      "query": "Thursday within the Octave of Easter",
+      "seeds": []
+    },
+    {
+      "id": "easter-friday",
+      "query": "Friday within the Octave of Easter",
+      "seeds": []
+    },
+    {
+      "id": "easter-saturday",
+      "query": "Saturday within the Octave of Easter",
+      "seeds": []
+    },
+    {
+      "id": "sunday-of-the-word-of-god",
+      "query": "Sunday of the Word of God",
+      "seeds": []
+    },
+    {
+      "id": "usa-independence-day",
+      "query": "Independence Day (United States)",
+      "seeds": []
+    },
+    {
+      "id": "usa-thanksgiving-day",
+      "query": "Thanksgiving Day (United States)",
+      "seeds": []
+    },
+    {
+      "id": "commune:bvm-on-saturday",
+      "query": "Blessed Virgin Mary on Saturday",
+      "seeds": []
+    }
+  ]
+}
