@@ -28,3 +28,7 @@ User approved compact date/season context, one dominant principal celebration, a
 ## Selected-day contextual typography
 
 Visual review showed the gold date competed with the principal celebration label and the day's color dot next to the season could be misread as the season color. Replaced the date/season header with one muted contextual line, removed its extra divider and kept gold for the celebration eyebrow. Calendar grid and legend retain their actual day color indicators. No data or behavior changes. Build and visual review pending.
+
+## Celebration profile refinement
+
+User approved the editorial profile treatment. The title appears once in the article, with approved artwork or cross fallback, grouped feast/life metadata, ruled section headings, existing prose preserved, a lighter reflection, and optional sections only when supplied. The feast link uses the published occurrence date and preserves the calendar profile. Ordinary saint-related profiles omit a redundant readings section; major non-saint celebrations retain it when the approved rank qualifies. No publication content or historical dates changed. Helper checks passed in the implementation session; `node frontend/scripts/check-saints-profile.mjs` reproduces them. Full build and visual verification pending. The preceding six design commits are already on main; this refinement is on a review branch until visually accepted.

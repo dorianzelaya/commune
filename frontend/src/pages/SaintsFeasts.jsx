@@ -263,13 +263,14 @@ function SaintsScreen() {
   const titleKey = screen === 'calendar' ? 'saints.calendarTitle' : screen === 'directory'
     ? category ? `saints.category.${category}` : 'saints.directory' : 'saints.title'
   const paging = { offset, limit: LIMIT, token, onPage }
+  const celebrationProfile = screen === 'detail' && !members && record?.params.kind === 'celebrations' && Boolean(data)
 
   return (
     <div className="page sf-page">
       <header className="page-header sf-header">
         <BackButton onClick={onBack} />
         <p className="readings-eyebrow">{t(screen === 'landing' ? 'saints.liturgicalYear' : 'saints.title')}</p>
-        <h1 className="struggle-category-title">{detailTitle ?? t(titleKey)}</h1>
+        {!celebrationProfile && <h1 className="struggle-category-title">{detailTitle ?? t(titleKey)}</h1>}
       </header>
       <div className={'page-content sf-content' + (screen === 'directory' && category && !search.trim() ? ' glossary-page sf-directory-index' : '')}
            aria-busy={busy} {...scroll}>

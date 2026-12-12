@@ -1,4 +1,6 @@
-import { BookOpen, ChevronDown } from 'lucide-react'
+import { BookOpen, ChevronDown, ChevronRight, Cross } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { profileCalendarHref, profileObservance, profileIsSaint, profileParagraphs } from '../../utils/saintsProfile'
 import { BIBLE_BOOKS, getBookBySlug } from '../../data/bible'
 import { POPES_TOPIC } from '../../data/popes'
 import { findPrayer } from '../../data/prayerIndex'
@@ -34,7 +36,7 @@ function ListSection({ label, items, href }) {
   if (!items?.length) return null
   return (
     <section className="sf-section sf-navigation-section">
-      <h2 className="sf-section-label">{label}</h2>
+      <ProfileHeading>{label}</ProfileHeading>
       <RecordList items={items} href={href} />
     </section>
   )
@@ -76,7 +78,7 @@ function Scripture({ links, returnTo }) {
   if (!links?.length) return null
   return (
     <section className="sf-section sf-navigation-section">
-      <h2 className="sf-section-label">{t('saints.scripture')}</h2>
+      <ProfileHeading>{t('saints.scripture')}</ProfileHeading>
       <ul className="sf-text-list">
         {links.map((item, index) => {
           const previews = biblePreviews(item)
@@ -103,16 +105,69 @@ function RelatedLearn({ papalKey, jesus }) {
   if (!pope && !jesus) return null
   return (
     <section className="sf-section sf-navigation-section">
-      <h2 className="sf-section-label">{t('saints.relatedLearn')}</h2>
+      <ProfileHeading>{t('saints.relatedLearn')}</ProfileHeading>
       {pope && <EditorialLink to="/learn?topic=popes" name={t('saints.papacy')} state={{ openPope: pope.num }} />}
       {jesus && <EditorialLink to="/learn?topic=life-of-jesus" name={t('saints.jesusLife')} />}
     </section>
   )
 }
 
+function ProfileHeading({ children }) {
+  return (
+    <h2 className="sf-profile-heading">
+      <span className="learn-section-title">{children}</span>
+      <span className="learn-section-rule" aria-hidden="true" />
+    </h2>
+  )
+}
+
+function ProfileFrontispiece({ data, dates, observance, rank, href }) {
+  const { t, lang } = useLang()
+  const dateLabel = t(profileIsSaint(data.kind) ? 'saints.feastDay' : 'saints.liturgicalDate')
+  return (
+    <>
+      <div className="sf-profile-frontispiece">
+        <Artwork key={data.id} artwork={data.artwork} />
+        <Cross className="sf-profile-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
+        {data.subtitle && <p className="sf-designation">{data.subtitle}</p>}
+        <h1 className="sf-profile-name">{data.name}</h1>
+        <svg className="sf-feature-ornament" viewBox="0 0 144 12" aria-hidden="true">
+          <path d="M2 6 H61 M83 6 H142" fill="none" stroke="currentColor" strokeWidth=".7" />
+          <path d="M72 2 L76 6 L72 10 L68 6 Z" fill="currentColor" />
+        </svg>
+      </div>
+      {(observance || dates?.birth || dates?.death) && (
+        <div className="sf-profile-facts">
+          {observance && (
+            <Link to={profileCalendarHref(href('calendar'), observance.date)}
+                  state={{ saintsBack: true }} data-sf-focus="profile-calendar"
+                  className="sf-profile-fact sf-profile-date-link"
+                  aria-label={`${dateLabel}, ${formatCivilDate(observance.date, lang, { month: 'long', day: 'numeric' })}, ${t('saints.calendarTitle')}`}>
+              <span className="sf-section-label">{dateLabel}</span>
+              <span className="sf-profile-fact-value">
+                <time dateTime={observance.date}>{formatCivilDate(observance.date, lang, { month: 'long', day: 'numeric' })}</time>
+                <ChevronRight size={14} aria-hidden="true" />
+              </span>
+              {rank && <small>{rank}</small>}
+            </Link>
+          )}
+          {dates?.birth && <div className="sf-profile-fact">
+            <span className="sf-section-label">{t('saints.birthLabel')}</span>
+            <span className="sf-profile-fact-value">{dates.birth}</span>
+          </div>}
+          {dates?.death && <div className="sf-profile-fact">
+            <span className="sf-section-label">{t('saints.deathLabel')}</span>
+            <span className="sf-profile-fact-value">{dates.death}</span>
+          </div>}
+        </div>
+      )}
+    </>
+  )
+}
+
 export function CelebrationDetail({ data, day, href, returnTo }) {
   const { t, lang } = useLang()
-  const observance = data.observances?.find(entry => entry.date === day) ?? data.observances?.[0]
+  const observance = profileObservance(data.observances, day)
   const rank = observance && (observanceRank({ ...observance, celebration_id: data.id }, observance.date, t) ||
     (observance.role === 'optional' ? t('saints.optionalSingle') : ''))
   const biography = ['individual_saint', 'blessed'].includes(data.kind)
@@ -122,43 +177,39 @@ export function CelebrationDetail({ data, day, href, returnTo }) {
   const dates = data.life_dates ?? (data.meta.release_id === DECEMBER_RELEASE && data.id === 'damasus-i' ? { death: '384' } : null)
   const prayers = [...new Set(data.prayer_ids ?? [])].map(id => findPrayer(id, lang)).filter(prayer => prayer?.text)
   return (
-    <article className="sf-detail">
-      <Artwork artwork={data.artwork} />
-      {data.subtitle && <p className="sf-designation">{data.subtitle}</p>}
-      {dates && (dates.birth || dates.death) && <p className="sf-muted sf-profile-observance">
-        {[dates.birth && t('saints.born', { date: dates.birth }), dates.death && t('saints.died', { date: dates.death })]
-          .filter(Boolean).join(' · ')}
-      </p>}
-      {observance && (
-        <p className="sf-muted sf-profile-observance">
-          <time dateTime={observance.date}>{formatCivilDate(observance.date, lang, { month: 'long', day: 'numeric' })}</time>
-          {rank && <> · {rank}</>}
-        </p>
-      )}
-      {['overview', 'significance', 'reflection'].map(field => data[field] && (
-        <section className={`sf-section${field === 'reflection' ? ' sf-reflection' : ''}`} key={field}>
-          <h2 className="sf-section-label">{t(field === 'overview' && biography ? 'saints.life' : `saints.${field}`)}</h2>
-          <p className="sf-prose">{data[field]}</p>
-        </section>
-      ))}
+    <article className="sf-detail sf-celebration-profile">
+      <ProfileFrontispiece data={data} dates={dates} observance={observance} rank={rank} href={href} />
+      {['overview', 'significance', 'reflection'].map(field => {
+        const paragraphs = profileParagraphs(data[field])
+        if (!paragraphs.length) return null
+        const label = t(field === 'overview' && biography ? 'saints.life' : `saints.${field}`)
+        return (
+          <section className={`sf-section${field === 'reflection' ? ' sf-reflection' : ''}`} key={field}>
+            {field === 'reflection' ? (
+              <h2 className="sf-section-label sf-profile-reflection-label"><Cross size={14} aria-hidden="true" />{label}</h2>
+            ) : <ProfileHeading>{label}</ProfileHeading>}
+            {paragraphs.map((paragraph, index) => <p className="sf-prose" key={index}>{paragraph}</p>)}
+          </section>
+        )
+      })}
       <Scripture links={data.scripture} returnTo={returnTo} />
       {(data.patronages?.length > 0) && (
         <section className="sf-section">
-          <h2 className="sf-section-label">{t('saints.patronages')}</h2>
+          <ProfileHeading>{t('saints.patronages')}</ProfileHeading>
           <ul className="sf-text-list">{data.patronages.map(item => <li key={item.name}>{item.name}</li>)}</ul>
         </section>
       )}
       {prayers.length > 0 && <section className="sf-section sf-navigation-section">
-        <h2 className="sf-section-label">{t('saints.relatedPrayers')}</h2>
+        <ProfileHeading>{t('saints.relatedPrayers')}</ProfileHeading>
         {prayers.map(prayer => <EditorialLink key={prayer.id} to="/prayers" name={prayer.name}
                                              state={{ openPrayerId: prayer.id, returnTo }} />)}
       </section>}
       <ListSection label={t('saints.relatedPeople')} items={data.related_people} href={href} />
       <ListSection label={t('saints.related')} items={data.related_celebrations} href={href} />
       <RelatedLearn papalKey={papalKey} jesus={data.subjects.some(subject => subject.id === JESUS)} />
-      {observance && (
+      {observance && !profileIsSaint(data.kind) && ['solemnity', 'feast', 'triduum', 'holy_week', 'sunday'].includes(observance.rank) && (
         <section className="sf-section sf-navigation-section">
-          <h2 className="sf-section-label">{t('saints.liturgy')}</h2>
+          <ProfileHeading>{t('saints.liturgy')}</ProfileHeading>
           <ReadingsRow day={observance.date} />
         </section>
       )}
@@ -195,7 +246,7 @@ export function IdentityDetail({ data, href }) {
       )}
       {data.patronages.length > 0 && (
         <section className="sf-section">
-          <h2 className="sf-section-label">{t('saints.patronages')}</h2>
+          <ProfileHeading>{t('saints.patronages')}</ProfileHeading>
           <ul className="sf-text-list">
             {data.patronages.map(({ name, source_celebration_id }, index) => (
               <li key={index}><EditorialLink to={href('celebrations', source_celebration_id)} name={name} /></li>
