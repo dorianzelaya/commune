@@ -544,3 +544,7 @@ The user's installed iPhone screenshot confirmed the artwork release renders, bu
 ## December 12, 2026 — title-first individual celebration profiles
 
 User requested that individual saint and feast pages match the compact title-first landing rather than displaying the artwork and credits before the name. ProfileFrontispiece now renders the name, subtitle, then compact 200px-wide/220px-high maximum artwork with no crop and smaller centered attribution. Retains fallback cross, ornament, liturgical date, biography and all existing links. Supersedes the earlier landing-only restriction for this specific profile change. Regression checks and production build required before promotion; actual device rendering still requires confirmation.
+
+## December 12, 2026 — prepared Saints & Feasts landing snapshots
+
+User reported opening flicker. The 15-second single prefetch was replaced with a bounded five-minute in-memory cache keyed by day, language and liturgical profile. Home and authenticated app-shell foreground warming share in-flight loads. The landing awaits matching-release approved calendar/article and local image decode with intrinsic dimensions; slow or failed artwork falls back to the cross with a short retry TTL. A cold visit renders a single loading state instead of partial content. No persistent editorial cache, API release gate bypass, calendar changes, or bulk image downloads. Tests cover cache reuse/expiry/isolation, release invalidation and decode/fallback. Production build and real iPhone appearance require verification.

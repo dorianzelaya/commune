@@ -1,7 +1,9 @@
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import { AuthProvider, useAuth } from './context/AuthContext'
-import { LanguageProvider } from './i18n/LanguageContext'
+import { LanguageProvider, useLang } from './i18n/LanguageContext'
+import { useEffect } from 'react'
+import { getLocalDateKey } from './utils/dateKey'
 import ProtectedRoute from './components/ProtectedRoute'
 import NavBar from './components/NavBar'
 import LiturgicalTheme from './components/LiturgicalTheme'
@@ -15,7 +17,7 @@ import Login from './pages/Login'
 import ForgotPassword from './pages/ForgotPassword'
 import ResetPassword from './pages/ResetPassword'
 import SaintsFeasts from './pages/SaintsFeasts'
-import { SAINTS_PATH } from './saintsFeasts'
+import { SAINTS_PATH, prefetchSaintsToday } from './saintsFeasts'
 import ExaminationOfConscience from './pages/ExaminationOfConscience'
 import Prayers from './pages/Prayers'
 import Bible from './pages/Bible'
@@ -88,6 +90,22 @@ function AnimatedRoutes() {
 function AppShell() {
   const location = useLocation()
   const { token, loading } = useAuth()
+  const { lang } = useLang()
+  useEffect(() => {
+    if (!token) return
+    function prepare() {
+      if (document.visibilityState === 'visible') prefetchSaintsToday(getLocalDateKey(), lang)
+    }
+    prepare()
+    const interval = setInterval(prepare, 60000)
+    document.addEventListener('visibilitychange', prepare)
+    window.addEventListener('online', prepare)
+    return () => {
+      clearInterval(interval)
+      document.removeEventListener('visibilitychange', prepare)
+      window.removeEventListener('online', prepare)
+    }
+  }, [token, lang])
   const isHome = location.pathname === '/' || location.pathname === '/home'
   const hideNav = !token || AUTH_ROUTES.includes(location.pathname) ||
     (loading && !isHome && !isSaintsRoute(location.pathname))

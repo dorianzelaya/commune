@@ -11,7 +11,6 @@ import {
 import { CalendarView, DayObservances, observanceRank } from './saintsFeasts/Calendar'
 import { CATEGORIES, DirectoryView, DirectoryRail, EditorialLink } from './saintsFeasts/Directory'
 import { Artwork, CelebrationDetail, IdentityDetail, Members } from './saintsFeasts/Detail'
-import { approvedCelebrationArtwork } from '../utils/saintsArtwork'
 
 const LIMIT = 20
 const restore = new Map()
@@ -129,15 +128,18 @@ function Landing({ today, data, href, response }) {
   const introduction = landingIntroduction(publishedArticle, lang)
   const dateLabel = formatCivilDate(today, lang, { weekday: 'long', month: 'long', day: 'numeric' })
 
+  // A genuinely cold visit gets one stable loading state, not a date and
+  // Explore menu that jump down as the featured section arrives.
+  if (response.phase === 'loading') {
+    return <div className="sf-landing"><p className="sf-landing-loading" role="status">{t('common.loading')}</p></div>
+  }
+
   return (
     <div className="sf-landing">
       <div className="sf-landing-date">
         <time dateTime={today}>{dateLabel}</time>
         {data?.season_label && <span className="sf-landing-season">{data.season_label}</span>}
       </div>
-      {response.phase === 'loading' && (
-        <p className="sf-landing-loading" role="status">{t('common.loading')}</p>
-      )}
       {featured && publishedArticle && (
         <section className="sf-feature" key={featured.celebration_id}>
           <Cross className="sf-feature-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
@@ -151,7 +153,7 @@ function Landing({ today, data, href, response }) {
             <path d="M72 2 L76 6 L72 10 L68 6 Z" fill="currentColor" />
           </svg>
           {introduction && <p className="sf-prose">{introduction}</p>}
-          <Artwork artwork={approvedCelebrationArtwork(publishedArticle, lang)} />
+          <Artwork artwork={data.featured_artwork} />
           <Link className="sf-feature-link" to={href('celebrations', featured.celebration_id)}
                 state={{ saintsBack: true }} data-sf-focus="featured-profile">
             {t('saints.fullProfile')}<ArrowRight size={16} aria-hidden="true" />

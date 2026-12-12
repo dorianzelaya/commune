@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 const source = readFileSync(new URL('../src/pages/SaintsFeasts.jsx', import.meta.url), 'utf8')
 const landing = source.slice(source.indexOf('function Landing('), source.indexOf('function storedProfile('))
 assert.ok(landing.startsWith('function Landing('))
-const order = ['sf-landing-date', 'sf-feature-cross', 'readings-eyebrow', '<h2>{publishedArticle.name}</h2>', 'sf-feature-subtitle', '{introduction &&', '<Artwork artwork={approvedCelebrationArtwork(publishedArticle, lang)} />', 'sf-feature-link', 'sf-landing-explore']
+const order = ['sf-landing-date', 'sf-feature-cross', 'readings-eyebrow', '<h2>{publishedArticle.name}</h2>', 'sf-feature-subtitle', '{introduction &&', '<Artwork artwork={data.featured_artwork} />', 'sf-feature-link', 'sf-landing-explore']
 let previous = -1
 for (const item of order) {
   const at = landing.indexOf(item)

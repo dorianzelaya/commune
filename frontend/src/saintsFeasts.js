@@ -2,14 +2,15 @@ import { useCallback, useEffect, useState } from 'react'
 import API_URL from './config'
 import { loadDirectoryPages } from './utils/saintsDirectory'
 import { loadLandingSnapshot } from './utils/saintsLanding'
+import { approvedCelebrationArtwork } from './utils/saintsArtwork'
+import { createLandingCache, prepareLandingSnapshot } from './utils/saintsLandingCache'
 
 export const SAINTS_PATH = '/saints-feasts'
 export const SUNDAY = 'us_ascension_sunday'
 export const THURSDAY = 'us_ascension_thursday'
 const API_PATH = '/api/v1/saints-feasts'
 const PENDING = { phase: 'loading' }
-const PREFETCH_TTL = 15000
-let prefetchedToday
+const landingCache = createLandingCache()
 
 class SaintsRequestError extends Error {
   constructor(status) {
@@ -54,12 +55,15 @@ async function saintsFetch(path, lang, signal) {
   }
 }
 
-function saintsLandingFetch(path, lang, signal) {
-  const profile = new URLSearchParams(path.split('?')[1]).get('profile') ?? SUNDAY
-  return loadLandingSnapshot(
-    () => saintsFetch(path, lang, signal),
-    id => saintsFetch(saintsQuery(`/celebrations/${encodeURIComponent(id)}`, { lang, profile }), lang, signal),
-  )
+function saintsLandingFetch(path, lang) {
+  return landingCache.load(path, async () => {
+    const profile = new URLSearchParams(path.split('?')[1]).get('profile') ?? SUNDAY
+    const data = await loadLandingSnapshot(
+      () => saintsFetch(path, lang),
+      id => saintsFetch(saintsQuery(`/celebrations/${encodeURIComponent(id)}`, { lang, profile }), lang),
+    )
+    return prepareLandingSnapshot(data, article => approvedCelebrationArtwork(article, lang))
+  })
 }
 
 export function prefetchSaintsToday(date, lang) {
@@ -67,18 +71,8 @@ export function prefetchSaintsToday(date, lang) {
   try {
     if (localStorage.getItem('saints_calendar_profile') === THURSDAY) profile = THURSDAY
   } catch { /* Storage may be unavailable. */ }
-  const path = saintsDayPath(date, lang, profile)
-  if (prefetchedToday?.path === path && (prefetchedToday.pending || prefetchedToday.expires > Date.now())) return
-
-  const entry = { path, expires: 0 }
-  prefetchedToday = entry
-  entry.pending = saintsLandingFetch(path, lang).then(data => {
-    entry.data = data
-    entry.expires = Date.now() + PREFETCH_TTL
-    return data
-  }).finally(() => { entry.pending = null })
-  // A speculative request can fail while the user is still on Home.
-  entry.pending.catch(() => {})
+  // Home and the route share one in-flight request, including image decoding.
+  return saintsLandingFetch(saintsDayPath(date, lang, profile), lang).catch(() => null)
 }
 
 export function useSaintsResource(path, lang, allPages = false, landing = false) {
@@ -89,7 +83,6 @@ export function useSaintsResource(path, lang, allPages = false, landing = false)
   useEffect(() => {
     if (!path) return
     const controller = new AbortController()
-    const entry = landing && prefetchedToday?.path === path ? prefetchedToday : null
     const pending = allPages ? loadDirectoryPages((offset, token) => {
       const [route, query] = path.split('?')
       const fields = new URLSearchParams(query)
@@ -97,20 +90,13 @@ export function useSaintsResource(path, lang, allPages = false, landing = false)
       if (token) fields.set('page_token', token)
       else fields.delete('page_token')
       return saintsFetch(`${route}?${fields}`, lang, controller.signal)
-    }) : landing ? entry?.pending ?? saintsLandingFetch(path, lang, controller.signal) : saintsFetch(path, lang, controller.signal)
+    }) : landing ? saintsLandingFetch(path, lang) : saintsFetch(path, lang, controller.signal)
     pending.then(data => {
       if (controller.signal.aborted) return
-      if (entry && prefetchedToday === entry) {
-        entry.data = data
-        entry.expires = Date.now() + PREFETCH_TTL
-      } else if (prefetchedToday?.data && prefetchedToday.data.meta.release_id !== data.meta.release_id) {
-        prefetchedToday = undefined
-      }
-      if (landing) prefetchedToday = { path, data, expires: Date.now() + PREFETCH_TTL }
+      if (!landing) landingCache.invalidateRelease(data.meta.release_id)
       setRequest({ path, landing, phase: 'ready', data })
     }).catch(error => {
       if (!controller.signal.aborted) {
-        if (error.status === 503 || (entry && prefetchedToday === entry)) prefetchedToday = undefined
         setRequest({ path, landing, phase: 'error', status: error.status ?? 0 })
       }
     })
@@ -129,10 +115,11 @@ export function useSaintsResource(path, lang, allPages = false, landing = false)
     }
   }, [retry])
 
-  const warm = landing && prefetchedToday?.path === path && prefetchedToday.expires > Date.now()
-    ? { phase: 'ready', data: prefetchedToday.data }
-    : PENDING
-  return { ...(request.path === path && request.landing === landing ? request : warm), retry }
+  const cached = landing ? landingCache.peek(path) : null
+  const warm = cached ? { phase: 'ready', data: cached } : PENDING
+  // Read synchronously on first render; a completed prefetch must not flash
+  // the loading view while an effect catches up.
+  return { ...(cached ? warm : request.path === path && request.landing === landing ? request : warm), retry }
 }
 
 function civilValue(day) {

@@ -33,3 +33,5 @@ Read [the master development checkpoint](COMMUNE_MASTER_DEVELOPMENT_CHECKPOINT.m
 - On the Saints & Feasts landing, place the rank, title, subtitle and approved introduction before artwork. The painting is a compact centered supporting illustration (200px maximum width, 220px maximum height, no cropping). Keep complete credits and source/license links in compact centered text, preserve the fallback cross and leave individual celebration profile layouts unchanged for landing-only fixes.
 
 - Individual saint and feast profiles also use the title-first compact artwork hierarchy: name, subtitle, artwork (or fallback cross), ornament and existing liturgical facts. Match the landing artwork bounds (200px wide, 220px high maximum) and compact centered credits. This supersedes the landing-only restriction for the authorized profile change.
+
+- For Saints landing, warm complete approved daily snapshots and their featured image together, keyed by local day, language, and calendar preference. Do not render partial features or persist publication data across launches. Retain release matching and bounded cache freshness, image failure fallback and scroll reset.
