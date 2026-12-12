@@ -445,25 +445,31 @@
 .sf-day-context {
   display: flex;
   align-items: baseline;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 7px 14px;
-  padding-bottom: 13px;
-  border-bottom: 1px solid var(--cream-border);
+  column-gap: 7px;
+  row-gap: 2px;
+  color: var(--brown-mid);
+  font: 400 13px/1.5 var(--font-ui);
 }
 
 .sf-day-selection .sf-date-label {
   margin: 0;
-  color: var(--gold);
-  font: 500 14px/1.5 var(--font-ui);
+  color: inherit;
+  font: inherit;
 }
 
 .sf-day-season {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  color: var(--brown-mid);
-  font: 400 12px/1.5 var(--font-ui);
+  color: inherit;
+  font: inherit;
+}
+
+.sf-day-season::before {
+  content: "·";
+  margin-inline-end: 7px;
+}
+
+.sf-day-selection .sf-observance-primary {
+  margin-top: 17px;
 }
 
 .sf-day-selection .sf-observance-section {

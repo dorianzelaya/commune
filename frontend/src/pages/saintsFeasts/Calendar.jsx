@@ -166,19 +166,14 @@ export function DayObservances({ day, href, featured, landing = false, showSeaso
 }
 
 function SelectedDay({ day, href }) {
-  const { t, lang } = useLang()
-  const color = calendarDayColor(day)
+  const { lang } = useLang()
   return (
     <section className="sf-day-selection" aria-labelledby="sf-selected-day">
       <div className="sf-day-context">
         <h2 id="sf-selected-day" className="sf-date-label">
           <time dateTime={day.date}>{formatCivilDate(day.date, lang, DATE_LABEL)}</time>
         </h2>
-        <span className="sf-day-season">
-          {color && <span className={`sf-color-dot sf-color-${color}`} role="img"
-                          aria-label={t(`saints.color.${color}`)} />}
-          {day.season_label}
-        </span>
+        {day.season_label && <span className="sf-day-season">{day.season_label}</span>}
       </div>
       <DayObservances day={day} href={href} showSeason={false} selected />
       <ReadingsRow day={day.date} />

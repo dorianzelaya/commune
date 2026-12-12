@@ -24,3 +24,7 @@ The user approved larger, brighter 7px markers; a meaning-only visible legend; c
 ## Selected-day hierarchy
 
 User approved compact date/season context, one dominant principal celebration, a separate Mass-obligation panel and ruled secondary observances. SelectedDay reuses DayObservances with a scoped presentation variant; landing and profile behavior remain unchanged. The selected color is the actual approved day color, not a presumed season color. The obligation note appears only for an explicit obligatory status; a dispensation is labeled without the note. Single confirmed optional memorials avoid repeating the rank. Five pure obligation-key cases passed; full build and mobile visual review remain pending. No calendar or publication data changed.
+
+## Selected-day contextual typography
+
+Visual review showed the gold date competed with the principal celebration label and the day's color dot next to the season could be misread as the season color. Replaced the date/season header with one muted contextual line, removed its extra divider and kept gold for the celebration eyebrow. Calendar grid and legend retain their actual day color indicators. No data or behavior changes. Build and visual review pending.
