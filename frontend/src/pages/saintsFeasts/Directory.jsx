@@ -17,7 +17,7 @@ export function EditorialLink({ to, name, note, icon: Icon, focus, id, state = {
     </span>
     <ChevronRight size={16} className="sf-editorial-chevron" aria-hidden="true" />
   </>
-  if (external) return <a className="sf-editorial-link" href={to}>{content}</a>
+  if (external) return <a className="sf-editorial-link" href={to} target="_blank" rel="noopener noreferrer">{content}</a>
   return (
     <Link className="sf-editorial-link" id={id} to={to} state={state} data-sf-focus={focus}>{content}</Link>
   )

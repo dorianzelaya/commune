@@ -75,6 +75,8 @@ body {
   display: flex;
   flex-direction: column;
   height: 100dvh;
+  /* Preserve the measured standalone viewport after an external link. */
+  height: max(100dvh, var(--standalone-return-height, 0px));
   width: 100%;
   max-width: 430px;
   overflow: hidden;

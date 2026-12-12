@@ -53,8 +53,8 @@ export function Artwork({ artwork }) {
       <img src={url} alt={artwork.caption} onError={event => { event.currentTarget.closest('figure').hidden = true }} />
       <figcaption>
         <span>{artwork.credit}</span>
-        {license && <a href={license}>{t('saints.license')}</a>}
-        {source && <a href={source}>{t('saints.artworkSource')}</a>}
+        {license && <a href={license} target="_blank" rel="noopener noreferrer">{t('saints.license')}</a>}
+        {source && <a href={source} target="_blank" rel="noopener noreferrer">{t('saints.artworkSource')}</a>}
       </figcaption>
     </figure>
   )
