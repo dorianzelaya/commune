@@ -1,0 +1,41 @@
+[
+  {
+    "provider": "commons",
+    "title": "Firenze, santissima annunziata, interno, coro dei frati, iscrizione 07 sette santi fondatori.jpg",
+    "artist": "Francesco Bini",
+    "description": "Santissima Annunziata (Florence)",
+    "credit": "Own work",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Firenze,_santissima_annunziata,_interno,_coro_dei_frati,_iscrizione_07_sette_santi_fondatori.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Firenze%2C_santissima_annunziata%2C_interno%2C_coro_dei_frati%2C_iscrizione_07_sette_santi_fondatori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Firenze%2C_santissima_annunziata%2C_interno%2C_coro_dei_frati%2C_iscrizione_07_sette_santi_fondatori.jpg/1280px-Firenze%2C_santissima_annunziata%2C_interno%2C_coro_dei_frati%2C_iscrizione_07_sette_santi_fondatori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha1": "e55c4b76c9b9e733e838376c6e73b90b7d2c758f",
+    "original_width": 3776,
+    "original_height": 5680,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "restrictions": "",
+    "copyrighted": "True",
+    "attribution_required": "true",
+    "categories": [
+      "Category:All media supported by Wikimedia CH",
+      "Category:CC-BY-SA-4.0",
+      "Category:Images by Sailko - Supported by Wikimedia CH",
+      "Category:Photographs by User:Sailko",
+      "Category:Photographs of graphics by User:Sailko - Epigraphy",
+      "Category:Santissima Annunziata (Florence) - Choir",
+      "Category:Self-published work"
+    ],
+    "rights_screen": "source_claim_cc_attribution",
+    "approval": "not_approved",
+    "source_evidence": "Alternate-name title search; subject and rights require review.",
+    "local_image": "images/seven-holy-founders-servites-1.webp",
+    "downloaded_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Firenze%2C_santissima_annunziata%2C_interno%2C_coro_dei_frati%2C_iscrizione_07_sette_santi_fondatori.jpg/1280px-Firenze%2C_santissima_annunziata%2C_interno%2C_coro_dei_frati%2C_iscrizione_07_sette_santi_fondatori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "downloaded_sha256": "c7d42268f68f34a05bcfe05365819200e6082c8348da1bd166d11c431292f17c",
+    "optimized_sha256": "255561a99e06835a4bd3bb4b83a2cb39496fb008583dbd348051dd93eaa9f627",
+    "width": 798,
+    "height": 1200,
+    "asset_status": "staged_pending_review",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "id": "seven-holy-founders-servites"
+  }
+]
