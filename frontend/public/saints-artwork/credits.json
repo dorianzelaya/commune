@@ -2497,5 +2497,100 @@
       "en": "Cavalieri-juan fisher tomas moro y margarita-Ecclesiae Anglicanae trophaea siue Sanctorum martyrum.jpg — Giovanni Battista de' Cavalieri, after Niccolò Circignani. Biblioteca Nacional de España, Ecclesiae Anglicanae trophaea, 1584, digital record 0000167692. Public domain.",
       "es": "Cavalieri-juan fisher tomas moro y margarita-Ecclesiae Anglicanae trophaea siue Sanctorum martyrum.jpg — Giovanni Battista de' Cavalieri, after Niccolò Circignani. Biblioteca Nacional de España, Ecclesiae Anglicanae trophaea, 1584, digital record 0000167692. Dominio público."
     }
+  },
+  {
+    "asset": "/saints-artwork/peter-claver.webp",
+    "title": "San Pedro Claver, PA00624.jpg",
+    "creator": "Bartolomé Maura Montaner (1842–1926)",
+    "credit": "KU Leuven Libraries, PA00624, catalog lbsn9980982430101471; V. e H. de J. Subirana, Barcelona",
+    "source_url": "https://commons.wikimedia.org/wiki/File:San_Pedro_Claver,_PA00624.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "6df9ec364d194c918df65db732325dce27b876efc832f72f97b7656ea0b80b97",
+    "caption": {
+      "en": "Historical engraving of Saint Peter Claver holding a crucifix.",
+      "es": "Grabado histórico de san Pedro Claver con un crucifijo."
+    },
+    "credit_bilingual": {
+      "en": "San Pedro Claver, PA00624.jpg — Bartolomé Maura Montaner (1842–1926). KU Leuven Libraries, PA00624, catalog lbsn9980982430101471; V. e H. de J. Subirana, Barcelona. Public domain.",
+      "es": "San Pedro Claver, PA00624.jpg — Bartolomé Maura Montaner (1842–1926). KU Leuven Libraries, PA00624, catalog lbsn9980982430101471; V. e H. de J. Subirana, Barcelona. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/turibius-of-mogrovejo.webp",
+    "title": "Mis opgedragen door Turibius de Mogrovejo Leven van de heilige Turibius de Mogrovejo (serietitel), RP-P-OB-38.636.jpg",
+    "creator": "Anonymous Italian printmaker, after Carlo Maratti (1625–1713)",
+    "credit": "Rijksmuseum, RP-P-OB-38.636; https://hdl.handle.net/10934/RM0001.COLLECT.225138",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mis_opgedragen_door_Turibius_de_Mogrovejo_Leven_van_de_heilige_Turibius_de_Mogrovejo_(serietitel),_RP-P-OB-38.636.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "17a5d8d975cbf0179dcfadf75966e67d7527a25be9267d6921940eb5488861db",
+    "caption": {
+      "en": "Saint Turibius of Mogrovejo celebrating Mass, historical etching.",
+      "es": "San Toribio de Mogrovejo celebra misa, grabado histórico."
+    },
+    "credit_bilingual": {
+      "en": "Mis opgedragen door Turibius de Mogrovejo Leven van de heilige Turibius de Mogrovejo (serietitel), RP-P-OB-38.636.jpg — Anonymous Italian printmaker, after Carlo Maratti (1625–1713). Rijksmuseum, RP-P-OB-38.636; https://hdl.handle.net/10934/RM0001.COLLECT.225138. CC0 1.0.",
+      "es": "Mis opgedragen door Turibius de Mogrovejo Leven van de heilige Turibius de Mogrovejo (serietitel), RP-P-OB-38.636.jpg — Anonymous Italian printmaker, after Carlo Maratti (1625–1713). Rijksmuseum, RP-P-OB-38.636; https://hdl.handle.net/10934/RM0001.COLLECT.225138. CC0 1.0."
+    }
+  },
+  {
+    "asset": "/saints-artwork/paulinus-of-nola.webp",
+    "title": "CimitilePaolino.jpg",
+    "creator": "Bocachete",
+    "credit": "Photograph of the ancient basilica of San Felice, Cimitile, Italy",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CimitilePaolino.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "d044429962b0e3fe41b9cee17ea239d80e2b632f8ffd6837c572b343a16999d4",
+    "caption": {
+      "en": "Early Christian basilica of San Felice at Cimitile, containing the ancient tombs of Saints Felix and Paulinus of Nola; contextual photograph.",
+      "es": "Basílica paleocristiana de San Félix en Cimitile, con las antiguas tumbas de san Félix y san Paulino de Nola; fotografía contextual."
+    },
+    "credit_bilingual": {
+      "en": "CimitilePaolino.jpg — Bocachete. Photograph of the ancient basilica of San Felice, Cimitile, Italy. Public domain.",
+      "es": "CimitilePaolino.jpg — Bocachete. Photograph of the ancient basilica of San Felice, Cimitile, Italy. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/adalbert-of-prague.webp",
+    "title": "Votivni obraz Ocko - Vojtech.jpg",
+    "creator": "Anonymous Bohemian painter",
+    "credit": "National Gallery Prague, Votive Panel of Jan Očko of Vlašim; detail of Saint Adalbert",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Votivni_obraz_Ocko_-_Vojtech.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Existing source detail crop; no inversion; proportional resize and WebP conversion by Commune.",
+    "sha256": "6b5cbadc61342663314e295ccae5fc673af2abf0352de3052576d97d1899ec4e",
+    "caption": {
+      "en": "Saint Adalbert of Prague, detail of the medieval Votive Panel of Jan Očko of Vlašim.",
+      "es": "San Adalberto de Praga, detalle del panel votivo medieval de Jan Očko de Vlašim."
+    },
+    "credit_bilingual": {
+      "en": "Votivni obraz Ocko - Vojtech.jpg — Anonymous Bohemian painter. National Gallery Prague, Votive Panel of Jan Očko of Vlašim; detail of Saint Adalbert. Public domain.",
+      "es": "Votivni obraz Ocko - Vojtech.jpg — Anonymous Bohemian painter. National Gallery Prague, Votive Panel of Jan Očko of Vlašim; detail of Saint Adalbert. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/fidelis-of-sigmaringen.webp",
+    "title": "Fidelis von Sigmaringen 3.jpg",
+    "creator": "Unknown historical engraver",
+    "credit": "Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fidelis_von_Sigmaringen_3.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "e2dbe2e449e36a0e05e7c762050cfc6e408db4ab97c10c9b9cba3454bab860e7",
+    "caption": {
+      "en": "Historical engraving of Saint Fidelis of Sigmaringen.",
+      "es": "Grabado histórico de san Fidel de Sigmaringa."
+    },
+    "credit_bilingual": {
+      "en": "Fidelis von Sigmaringen 3.jpg — Unknown historical engraver. Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01. Public domain.",
+      "es": "Fidelis von Sigmaringen 3.jpg — Unknown historical engraver. Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01. Dominio público."
+    }
   }
 ]
