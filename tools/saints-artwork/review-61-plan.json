@@ -1,0 +1,1224 @@
+{
+  "source_report_commit": "6e893332f6d8aa72a77e9b573c172092c854a2ab",
+  "source_run_head": "7d51603821f65255f692dff00546b86146a33347",
+  "prior_cleared_count": 211,
+  "new_cleared": [
+    {
+      "id": "hildegard-of-bingen",
+      "provider": "commons",
+      "title": "Portret van Hildegard Hildegardis (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1906-1896.jpg",
+      "artist": "Romeyn de Hooghe (1645–1708)",
+      "credit": "Rijksmuseum, RP-P-1906-1896; Gottfried Arnold, Historie der kerken en ketteren, Amsterdam, Sebastiaan Petzold, vol. 1, p. 633",
+      "date": "1701",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Hildegard_Hildegardis_(titel_op_object)_Historie_der_Kerken_en_ketteren_(..)_tot_aan_het_jaar_onses_Heeren_1688_(serietitel),_RP-P-1906-1896.jpg",
+      "source_sha1": "3f16f594686f894bcb9cb6bf379fcbe1ec9a1896",
+      "downloaded_sha256": "b4c361bc32f76b045f6742986e334164ce3b6d0e31a6b8b0bce492c06b34f653",
+      "artifact": "archival",
+      "artifact_path": "images/hildegard-of-bingen-12.webp",
+      "sha256": "79c2b8698e81bd7f117d361279dd3651c2e2752a88776155422df5fac143d72f",
+      "asset_path": "frontend/public/saints-artwork/hildegard-of-bingen.webp",
+      "url": "/saints-artwork/hildegard-of-bingen.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Historical engraving of Saint Hildegard of Bingen by Romeyn de Hooghe; not a contemporary likeness.",
+      "rights_evidence": "Exact Rijksmuseum record https://id.rijksmuseum.nl/200204878 identifies Hildegard of Bingen, creator, published 1701, and public domain. Exact institutional Commons file bears CC0. Dutch source-country and US copyright expired; faithful digitization.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Hildegard of Bingen by Romeyn de Hooghe; not a contemporary likeness.",
+        "es": "Grabado histórico de santa Hildegarda de Bingen por Romeyn de Hooghe; no es un retrato de su época."
+      },
+      "credit_bilingual": {
+        "en": "Portret van Hildegard Hildegardis (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1906-1896.jpg — Romeyn de Hooghe (1645–1708). Rijksmuseum, RP-P-1906-1896; Gottfried Arnold, Historie der kerken en ketteren, Amsterdam, Sebastiaan Petzold, vol. 1, p. 633. CC0 1.0.",
+        "es": "Portret van Hildegard Hildegardis (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1906-1896.jpg — Romeyn de Hooghe (1645–1708). Rijksmuseum, RP-P-1906-1896; Gottfried Arnold, Historie der kerken en ketteren, Amsterdam, Sebastiaan Petzold, vol. 1, p. 633. CC0 1.0."
+      }
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "provider": "commons",
+      "title": "Jean Baptiste de la Salle, PA02094.jpg",
+      "artist": "Unknown engraver",
+      "credit": "KU Leuven Libraries, PA02094, library catalog lbsn9982448360101471",
+      "date": "1719–1850 (catalog publication range)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_de_la_Salle,_PA02094.jpg",
+      "source_sha1": "c5e1f3f693a66bf825ea3b9e8a41f2e66655b696",
+      "downloaded_sha256": "c099b91604b245a3abd6e6d1e4817baccec38ccffaa259a71e4cbd59abc70548",
+      "artifact": "archival",
+      "artifact_path": "images/john-baptist-de-la-salle-3.webp",
+      "sha256": "5b8dfcf58042b27ea0eeeb5945309c33b619fcd5006348240616c7202dfb4ef6",
+      "asset_path": "frontend/public/saints-artwork/john-baptist-de-la-salle.webp",
+      "url": "/saints-artwork/john-baptist-de-la-salle.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Historical posthumous engraving of Saint John Baptist de La Salle.",
+      "rights_evidence": "Exact institutional Commons file identifies the library catalog and transcription of the French inscription naming Jean Baptiste de La Salle, his death and foundation of the Christian Brothers. Historic printed etching and stipplework published in the catalog's 1719–1850 range; anonymous historical work outside source-country and US terms. Library scan marked public domain. https://commons.wikimedia.org/wiki/File:Jean_Baptiste_de_la_Salle,_PA02094.jpg",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical posthumous engraving of Saint John Baptist de La Salle.",
+        "es": "Grabado histórico póstumo de san Juan Bautista de La Salle."
+      },
+      "credit_bilingual": {
+        "en": "Jean Baptiste de la Salle, PA02094.jpg — Unknown engraver. KU Leuven Libraries, PA02094, library catalog lbsn9982448360101471. Public domain.",
+        "es": "Jean Baptiste de la Salle, PA02094.jpg — Unknown engraver. KU Leuven Libraries, PA02094, library catalog lbsn9982448360101471. Dominio público."
+      }
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "provider": "commons",
+      "title": "Saint Stephen, Saint Sixtus and Saint Lawrence MET DP816438.jpg",
+      "artist": "Albrecht Dürer (1471–1528)",
+      "credit": "Metropolitan Museum of Art, Gift of Junius Spencer Morgan, 1919; 19.73.234",
+      "date": "Undated, early 16th century",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Stephen,_Saint_Sixtus_and_Saint_Lawrence_MET_DP816438.jpg",
+      "source_sha1": "5627a2bc112cb33d5ad0f933634642d16a8bd5ec",
+      "downloaded_sha256": "b5cb89f1586d92dd69d31ee53ebade7574798c98eea053abc857ad283308d34a",
+      "artifact": "archival",
+      "artifact_path": "images/sixtus-ii-and-companions-2.webp",
+      "sha256": "fde7b8b23110b431b97ca14253080dbe71dba7be31bf16156063c03e8cf6dabd",
+      "asset_path": "frontend/public/saints-artwork/sixtus-ii-and-companions.webp",
+      "url": "/saints-artwork/sixtus-ii-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Historical woodcut of Saints Stephen, Sixtus and Lawrence; contextual image for the memorial of Sixtus II and his companions, not a depiction of all the companions.",
+      "rights_evidence": "Exact Met institutional Commons file donated under Open Access. Met object 387606 names Stephen, Sixtus and Lawrence, identifies artist and marks woodcut public domain. Historical published work outside US and source-country terms. https://www.metmuseum.org/art/collection/search/387606 ; https://www.metmuseum.org/policies/image-resources",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical woodcut of Saints Stephen, Sixtus and Lawrence; contextual image for the memorial of Sixtus II and his companions, not a depiction of all the companions.",
+        "es": "Xilografía histórica de santos Esteban, Sixto y Lorenzo; imagen contextual de la memoria de san Sixto II y sus compañeros, no representa a todos los compañeros."
+      },
+      "credit_bilingual": {
+        "en": "Saint Stephen, Saint Sixtus and Saint Lawrence MET DP816438.jpg — Albrecht Dürer (1471–1528). Metropolitan Museum of Art, Gift of Junius Spencer Morgan, 1919; 19.73.234. CC0 1.0.",
+        "es": "Saint Stephen, Saint Sixtus and Saint Lawrence MET DP816438.jpg — Albrecht Dürer (1471–1528). Metropolitan Museum of Art, Gift of Junius Spencer Morgan, 1919; 19.73.234. CC0 1.0."
+      }
+    },
+    {
+      "id": "isidore-the-farmer",
+      "provider": "commons",
+      "title": "Goya - San Isidro Labrador, bdh0000025279, entre 1775 y 1778.jpg",
+      "artist": "Francisco de Goya (1746–1828)",
+      "credit": "Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; bdh0000025279",
+      "date": "ca. 1775–1782 (dating varies by catalog)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goya_-_San_Isidro_Labrador,_bdh0000025279,_entre_1775_y_1778.jpg",
+      "source_sha1": "c57f23a4b4fe81eca94e1ef148347bbf49dc8a7c",
+      "downloaded_sha256": "4f4422e725fd12d4bea35266f307192030e4a0c36a286fcb60c27f44ffca267f",
+      "artifact": "archival",
+      "artifact_path": "images/isidore-the-farmer-4.webp",
+      "sha256": "b6030ea60bc680bf1491a4b7bc5dd3e0f00ec97ae3d32c0fa8ccb4415ce1a4a0",
+      "asset_path": "frontend/public/saints-artwork/isidore-the-farmer.webp",
+      "url": "/saints-artwork/isidore-the-farmer.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Saint Isidore the Farmer in prayer, historical etching by Francisco de Goya.",
+      "rights_evidence": "Exact BNE scan identified in Commons record, faithful reproduction of Goya's historic etching; Fundación Goya catalog corroborates subject, sole surviving proof and BNE holding, dates ca. 1778–1782: https://fundaciongoyaenaragon.es/obra/san-isidro-labrador/674. Artist died 1828; underlying work long out of copyright in Spain and US. BNE public-domain image reuse expressly permits commercial and noncommercial use with attribution under CC BY 4.0 or equivalent; retain prescribed bilingual credit, no endorsement. https://sede.bne.gob.es/en/node/2440 ; https://www.bne.es/sites/default/files/repositorio-archivos/en_normas_reproduccion_y_uso.pdf ; comply with BNE foreign publication copy provision if applicable before production.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Isidore the Farmer in prayer, historical etching by Francisco de Goya.",
+        "es": "San Isidro Labrador en oración, aguafuerte histórico de Francisco de Goya."
+      },
+      "credit_bilingual": {
+        "en": "Goya - San Isidro Labrador, bdh0000025279, entre 1775 y 1778.jpg — Francisco de Goya (1746–1828). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; bdh0000025279. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Goya_-_San_Isidro_Labrador,_bdh0000025279,_entre_1775_y_1778.jpg | https://creativecommons.org/licenses/by/4.0/ | Converted to WebP and proportionally resized.",
+        "es": "Goya - San Isidro Labrador, bdh0000025279, entre 1775 y 1778.jpg — Francisco de Goya (1746–1828). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; bdh0000025279. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Goya_-_San_Isidro_Labrador,_bdh0000025279,_entre_1775_y_1778.jpg | https://creativecommons.org/licenses/by/4.0/ | Conversión a WebP y reducción proporcional."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ],
+      "terms": [
+        "Name of Mary",
+        "Ave Maria monogram",
+        "Maria monogram",
+        "Holy Name of Mary"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ]
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "seeds": [],
+      "terms": [
+        "Three Church Fathers",
+        "Three Holy Hierarchs",
+        "Three Hierarchs",
+        "Basil of Caesarea",
+        "Gregory of Nazianzus"
+      ]
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "seeds": [],
+      "terms": [
+        "Cornelius and Cyprian",
+        "Saint Cornelius",
+        "Saint Cyprian",
+        "Corneille",
+        "Cyprien"
+      ]
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "seeds": [],
+      "terms": [
+        "Pontian and Hippolytus",
+        "Saint Pontian",
+        "Saint Hippolytus",
+        "Pontien",
+        "Hippolyte"
+      ]
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "seeds": [],
+      "terms": [
+        "First Martyrs of Rome",
+        "Nero persecution",
+        "Christian martyrs Rome",
+        "Catacomb of Callixtus"
+      ]
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": [],
+      "terms": [
+        "Gregory of Narek",
+        "Grigor Narekatsi",
+        "Book of Lamentations",
+        "Grégoire de Narek"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ]
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": [],
+      "terms": [
+        "Paul of the Cross",
+        "Paul de la Croix",
+        "Paolo della Croce"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ],
+      "terms": [
+        "Martín de Porres",
+        "Martin de Porres",
+        "Martín de Porras"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": [],
+      "terms": [
+        "Francesca Cabrini",
+        "Mother Cabrini",
+        "Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": [],
+      "terms": [
+        "Katharine Drexel",
+        "Katherine Drexel",
+        "Mother Katharine"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ]
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": [],
+      "terms": [
+        "Marianne Cope",
+        "Mother Marianne",
+        "Kapiolani Home"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ]
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": [],
+      "terms": [
+        "Francis Xavier Seelos",
+        "Franz Xaver Seelos"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ],
+      "terms": [
+        "Padre Pio",
+        "Pio da Pietrelcina",
+        "Pius of Pietrelcina",
+        "San Giovanni Rotondo"
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": [],
+      "terms": [
+        "Faustyna Kowalska",
+        "Faustina Kowalska",
+        "Helena Kowalska"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ],
+      "terms": [
+        "Maksymilian Kolbe",
+        "Maximilian Kolbe",
+        "Niepokalanów"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ]
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": [],
+      "terms": [
+        "Edith Stein",
+        "Teresa Benedicta",
+        "Theresia Benedicta"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ]
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": [],
+      "terms": [
+        "Louis Marie Grignion de Montfort",
+        "Louis de Montfort",
+        "Grignion de Montfort"
+      ]
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": [],
+      "terms": [
+        "Rita of Cascia",
+        "Rita da Cascia",
+        "Rita de Cascia",
+        "Rita van Cascia"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": [],
+      "terms": [
+        "John XXIII",
+        "Giovanni XXIII",
+        "Angelo Roncalli",
+        "Pope John XXIII"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": [],
+      "terms": [
+        "Apollinaris of Ravenna",
+        "Sant'Apollinare in Classe",
+        "Apollinaire de Ravenne"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ]
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Kim Taegon",
+        "Paul Chong Hasang",
+        "Korean martyrs",
+        "Martyrs of Korea"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": [],
+      "terms": [
+        "Augustine Zhao Rong",
+        "Chinese martyrs",
+        "Martyrs of China",
+        "Martyrs de Chine"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ]
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": [],
+      "terms": [
+        "Lorenzo Ruiz",
+        "Lawrence Ruiz",
+        "Martyrs of Nagasaki"
+      ]
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": [],
+      "terms": [
+        "Seven Holy Founders",
+        "Seven Founders Servites",
+        "Servite founders",
+        "Sette santi fondatori"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "provider": "met",
+      "object": 464011,
+      "evidence": "Exact Met catalog 17.190.130; inscription identifies Basil, Gregory of Nazianzus and John Chrysostom. Public domain page https://www.metmuseum.org/art/collection/search/464011?od=on&offset=720&sortBy=Title"
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "provider": "met",
+      "object": 420040,
+      "evidence": "Callot 1636 print of Pope Cornelius, September 14. Contextual only; Cyprian of Carthage not depicted. Do not confuse Cyprian of Antioch with Cyprian of Carthage."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "provider": "met",
+      "object": 419889,
+      "evidence": "Callot 1636 August 13 print commemorates Hippolytus in historical martyr iconography. Pontian not depicted. Assess tradition of conflation of Roman priest and soldier before clearance."
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "provider": "met",
+      "object": 463547,
+      "evidence": "Roman or Byzantine gold glass c.350, probably Rome, martyr crowns given to Peter and Paul. Contextual early Roman martyr veneration, not depiction of Neronian group."
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "provider": "met",
+      "object": 819364,
+      "evidence": "Historical print of Abdon and Sennen burying early Christian martyrs; contextual, not necessarily Neronian martyrs."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "provider": "commons",
+      "file": "San Antonio María Claret (Museo Nacional del Romanticismo de Madrid).jpg",
+      "evidence": "Luis de Madrazo historical painting; check national museum catalogue and PD-Art terms."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "commons",
+      "file": "Saint Angela Merici.jpg",
+      "evidence": "Pietro Calzavacca (1855–1890) pastel from Merician Museum; existing color correction; review source publication and Italian reuse."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "provider": "commons",
+      "file": "Saint Paul of the Cross. Engraving. Wellcome V0032821.jpg",
+      "evidence": "Wellcome V0032821, https://wellcomecollection.org/works/metk5axy CC BY 4.0, original engraver/date need review."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "provider": "commons",
+      "file": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg",
+      "evidence": "Wellcome engraving; check underlying creator dates and original publication."
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "file": "Young Pope John XXIII.jpg",
+      "evidence": "Historical 1899 portrait claim; verify original publication and provenance, do not use later antipope or Catholic Press Photo files."
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "file": "Pope John XXIII - 1959.jpg",
+      "evidence": "1959 photograph, Italian simple-photo and US PD-1996 claim; verify original publication and noncreative basis."
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "file": "Ioannes XXIII, from Correio da Manhã, AN.jpg",
+      "evidence": "Arquivo Nacional historical photograph; AP distribution; verify Italian/US nonrenewal basis and source."
+    },
+    {
+      "id": "josephine-bakhita",
+      "provider": "commons",
+      "file": "Photo - Portrait der Josefine Bakhita.jpg",
+      "evidence": "Diocese of Augsburg source, anonymous old photograph claim; verify actual publication."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "provider": "commons",
+      "file": "Blessed Francis Xavier Seelos.jpg",
+      "evidence": "Circa 1855 anonymous portrait, source religiouspioneers.org; US publication evidence required."
+    },
+    {
+      "id": "marianne-cope",
+      "provider": "commons",
+      "file": "Mother Marianne Cope, Syracuse, 1870.jpg",
+      "evidence": "Historic portrait dated 1870; verify archive and publication."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "provider": "commons",
+      "file": "DuchesneRSCJ.jpg",
+      "evidence": "Historic portrait candidate; verify artist, date, source and US publication."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Tumba Carlo Acutis (cropped).jpg",
+      "evidence": "Previously reviewed tomb image; modern carved design underlying rights not established; retain hold, not a portrait."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "hildegard-of-bingen",
+      "title": "American Yachts Plate XXI. Utowana, S.Y. Nokomis, Crusader and Hildegard. A misty morning - Drifting RMG PY8784.tiff",
+      "sha256": "ae748e24a9238c9ddbcd12ca64bdf10f9d8c513e2527ac2b0a4832baa8c02f25",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_Yachts_Plate_XXI._Utowana,_S.Y._Nokomis,_Crusader_and_Hildegard._A_misty_morning_-_Drifting_RMG_PY8784.tiff",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "HILDEGARD LCCN2003655645.jpg",
+      "sha256": "31f63e325bf0196440b35c4507d1fe74fce52b3cde7bb3b4e51f28780ccb721b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HILDEGARD_LCCN2003655645.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "HILDEGARD LCCN2003655645.tif",
+      "sha256": "909fca4a5dad9b1c8ed6d9f4c96cc1cab3ef97e9f07aa6de45f079aba0fa7759",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HILDEGARD_LCCN2003655645.tif",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Portret van Hildegard. NL-HlmNHA 53008823.JPG",
+      "sha256": "e11e3d97e5e7735b5cd76a777c09c5899fecdee1b016d603e168a7659cc1db57",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Hildegard._NL-HlmNHA_53008823.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Portret van Hildegard Hildegardis (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1906-1896.jpg",
+      "sha256": "79c2b8698e81bd7f117d361279dd3651c2e2752a88776155422df5fac143d72f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Hildegard_Hildegardis_(titel_op_object)_Historie_der_Kerken_en_ketteren_(..)_tot_aan_het_jaar_onses_Heeren_1688_(serietitel),_RP-P-1906-1896.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Portret van Hildegard van Beieren, aartshertogin van Oostenrijk, RP-P-1908-4934.jpg",
+      "sha256": "5d670690dad487f32bb18739230b8afa72c58398c753bc0f6a6a55e357572c6e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Hildegard_van_Beieren,_aartshertogin_van_Oostenrijk,_RP-P-1908-4934.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Corneille Metsys - Henry VIII.jpg",
+      "sha256": "331c5290601e272582b4d7d92dcded70885fa567f6e4bc1e48ab138ac01cd53e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corneille_Metsys_-_Henry_VIII.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Corneille Metsys - Bethsabée au bain.jpg",
+      "sha256": "35ebac0caac076c9c573ac678611fedae666cc7ad9a7d469d5095906212d8411",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corneille_Metsys_-_Bethsab%C3%A9e_au_bain.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Portret van Pierre Corneille, RP-P-OB-51.003.jpg",
+      "sha256": "d28e03bcc32eee0c578df6b0921f0f60e73e181973b3632d5bf6ef540ab54510",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Pierre_Corneille,_RP-P-OB-51.003.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Portret van Thomas Corneille, RP-P-OB-51.004.jpg",
+      "sha256": "97ef6aef8f60e0f04e0111d6a0f49433b6c4eb87e9a45941c621623222c3b92e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Thomas_Corneille,_RP-P-OB-51.004.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Monnik en schoenmakersvrouw Frere Corneille le goulu D Nicolle femme, d'un cordonnier (titel op object) Les abus du mariage (serietitel), BI-1946-661-15.jpg",
+      "sha256": "ccbf19fbb0015a9f65490ed58e025787521af5c7b3966afa2a13f9a3356e623e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monnik_en_schoenmakersvrouw_Frere_Corneille_le_goulu_D_Nicolle_femme,_d%27un_cordonnier_(titel_op_object)_Les_abus_du_mariage_(serietitel),_BI-1946-661-15.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "P. Corneille (BM 1901,1022.184).jpg",
+      "sha256": "6c14478c6dd40b54378c50fefca1f7fbe8083da4678c1de506a66dac9eb69b8e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P._Corneille_(BM_1901,1022.184).jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Madame Hippolyte Flandrin (Aimée Ancelot)",
+      "sha256": "d394d56166c6ced91388396547dd1f694c9e592c42da1c1b808efd95e8bba281",
+      "source_url": "https://clevelandart.org/art/2008.351",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Maison dite de la Reine Blanche, Rue St. Hippolyte",
+      "sha256": "5de81f6979c3214be5c134ac9044304c17099322f7afdb4b03253a7c17f5186a",
+      "source_url": "https://clevelandart.org/art/1921.572",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "The Martyrdom of Saint Hippolytus MET DP806743.jpg",
+      "sha256": "983e33b5deed330037a05776ff5362127c1af5f6cbacc2233b0a053c43b61aec",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Martyrdom_of_Saint_Hippolytus_MET_DP806743.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "The Martyrdom of Saint Hippolytus MET DT5970.jpg",
+      "sha256": "3a4befffa5203ca00e5e5159cdffc5ee16c6203f775c18e5c0ab2e5c11dee26c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Martyrdom_of_Saint_Hippolytus_MET_DT5970.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "The Martyrdom of Saint Hippolytus MET 1988.251.jpg",
+      "sha256": "c6071102c2afd1ef77d6334972850e6266b097bb20783bd26e0530eca0226cc2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Martyrdom_of_Saint_Hippolytus_MET_1988.251.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Hippolyte Bayard - Drownedman 1840.jpg",
+      "sha256": "7e5b7e96b5d42a1e1488e108a94fece7f0107ce9bb7e509418e856d65b1865f8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hippolyte_Bayard_-_Drownedman_1840.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "Macklin Bible vignette drawings by Philip de Loutherbourg located in the Bowyer Bible for the Book of Lamentations. Diptych 21 of 31 created by Phillip Medhurst..jpg",
+      "sha256": "a458f4ee06e7cfeb5c61bcbe59fcef4a2cb9277c80a4a67933159fe59c89a6ea",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macklin_Bible_vignette_drawings_by_Philip_de_Loutherbourg_located_in_the_Bowyer_Bible_for_the_Book_of_Lamentations._Diptych_21_of_31_created_by_Phillip_Medhurst..jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "Philip de Loutherbourg – Book of Lamentations.jpg",
+      "sha256": "8401492864aa6ed805750d7a34d5391144dbe010cd860e88d3dac3143d2d1d29",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Philip_de_Loutherbourg_%E2%80%93_Book_of_Lamentations.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Jean Baptiste de la Salle, PA02094.jpg",
+      "sha256": "5b8dfcf58042b27ea0eeeb5945309c33b619fcd5006348240616c7202dfb4ef6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_de_la_Salle,_PA02094.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Marciana, frazione poggio, lapide a san paolo della croce.jpg",
+      "sha256": "758df07d15aa4cba6a8ccf417fdb070a9a3333e8fa8e11524c768d287df86cc7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marciana,_frazione_poggio,_lapide_a_san_paolo_della_croce.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "columban",
+      "title": "Autogyro MT03 & Colomban MC-15 \"Cri-Cri\" - AirExpo Muret 2007 0118 2007-05-12.jpg",
+      "sha256": "202057eb58c20298b5f7c6cdb1f318cda163be00f24833f9287f34f049742f75",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autogyro_MT03_%26_Colomban_MC-15_%22Cri-Cri%22_-_AirExpo_Muret_2007_0118_2007-05-12.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "columban",
+      "title": "Colomban MC-15 \"Cri-Cri\" - AirExpo Muret 2007 0120 2007-05-12.jpg",
+      "sha256": "5eb6210cac14f930883f2bde4ac54a111c7c8fdcd74a07ffe1448d43af496c0f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colomban_MC-15_%22Cri-Cri%22_-_AirExpo_Muret_2007_0120_2007-05-12.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "columban",
+      "title": "Colomban MC-15 \"Cri-Cri\" - AirExpo Muret 2007 0122 2007-05-12.jpg",
+      "sha256": "8460b5a3af84ec1d7272fe5e6b89bb5fe6311ba3c2a7d6eb7c39c975574d11d5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colomban_MC-15_%22Cri-Cri%22_-_AirExpo_Muret_2007_0122_2007-05-12.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "columban",
+      "title": "Colomban MC-15 \"Cri-Cri\" - AirExpo Muret 2007 0124 2007-05-12.jpg",
+      "sha256": "027cad8dd1331d311330d6a1840e689b85b29408bc2b47e7c7ca93a9363b3b91",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colomban_MC-15_%22Cri-Cri%22_-_AirExpo_Muret_2007_0124_2007-05-12.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "San Martín de Porres - Reconstrucción Facial 3D.jpg",
+      "sha256": "1ab7d9fdfe41751e0b77d9e1feb07cf8e2bd7defe80cb32897a55c457f2df49d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Mart%C3%ADn_de_Porres_-_Reconstrucci%C3%B3n_Facial_3D.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Placa de la calle de San Martín de Porres.JPG",
+      "sha256": "8a43d68326ce43b1673cf1b5d7c5c2c9cea3495589735ce1748112181078fb67",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Placa_de_la_calle_de_San_Mart%C3%ADn_de_Porres.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Placa de la calle de San Martín de Porres (cropped).JPG",
+      "sha256": "432995ca119b7f451fc5e062f06785dd64b61a93d3a181ac6119d757bd567508",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Placa_de_la_calle_de_San_Mart%C3%ADn_de_Porres_(cropped).JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Katherine Drexel Dahlgren in her racing auto LCCN2014699793.jpg",
+      "sha256": "edc2e3a908d92569edcb97c6ecbfc74444c09e49e6d5ea1680515ce4ac870b9b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Katherine_Drexel_Dahlgren_in_her_racing_auto_LCCN2014699793.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Katherine Drexel Dahlgren in her racing auto LCCN2014699793.tif",
+      "sha256": "72d15f12662423ce3d5ec7cfbcd517f7e7f547c4baad5424a2950efa660c8ee2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Katherine_Drexel_Dahlgren_in_her_racing_auto_LCCN2014699793.tif",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Il S. Padre Pio VII. parte da Fontainebleau condotto verso l'Italia (23 janvier 1814) - estampe - btv1b69409306.jpg",
+      "sha256": "4320ee4ae4984a664a4bd0de3e478bc1e20a97bc484c0e0799063f6a059ba18b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Il_S._Padre_Pio_VII._parte_da_Fontainebleau_condotto_verso_l%27Italia_(23_janvier_1814)_-_estampe_-_btv1b69409306.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Caritas Maximilian Kolbe jm4422.jpg",
+      "sha256": "8c0eeedb3736eeb77ed5f2daa89447e4e96aaf2559d9ef3ba7c90123d20a77dc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caritas_Maximilian_Kolbe_jm4422.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Praha edith stein.JPG",
+      "sha256": "9b181d17ab3a536f698860e7b0686fa542cfead219cfcd2b6feae128a140938f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Praha_edith_stein.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Senden, Edith-Stein-Schule -- 2014 -- 7340.jpg",
+      "sha256": "bcf25c35c0451aa3d47e6321bf1fbc4c035ef0f78e051ebd227e858caede5ac9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Senden,_Edith-Stein-Schule_--_2014_--_7340.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "edith-stein",
+      "title": "TP Edith Stein Schule (Freiburg im Breisgau) jm95966.jpg",
+      "sha256": "539ffd180c451d6e243733624492d2981cd77264fd5fb676d0238ebf314eaf3b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TP_Edith_Stein_Schule_(Freiburg_im_Breisgau)_jm95966.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Capitool, de Santa Maria in Aracoeli en de Chiesa di Santa Rita da Cascia in Campitelli te Rome, BI-1916-0215-11.jpg",
+      "sha256": "1c81d510bd9e77c39ebab4d529de821fa0468300f4fd8da83700e615f0abd00c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capitool,_de_Santa_Maria_in_Aracoeli_en_de_Chiesa_di_Santa_Rita_da_Cascia_in_Campitelli_te_Rome,_BI-1916-0215-11.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Vinci, santa croce, targa giovanni xxiii.JPG",
+      "sha256": "b761ba1a1783fda15cd390bc40eb64c13878539d7c3f309cad8f2b90d1d1e850",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vinci,_santa_croce,_targa_giovanni_xxiii.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Bergamo, targa giovanni xxiii.JPG",
+      "sha256": "b00696a223f0970f05783143dfcaa4a03765297ef3525f652326c0f505509024",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bergamo,_targa_giovanni_xxiii.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Saint Stephen, Saint Sixtus and Saint Lawrence MET DP816438.jpg",
+      "sha256": "fde7b8b23110b431b97ca14253080dbe71dba7be31bf16156063c03e8cf6dabd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Stephen,_Saint_Sixtus_and_Saint_Lawrence_MET_DP816438.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Saint Etienne, saint Sixte (ou Grégoire) et saint Laurent (Bartsch 108), GDUT4158.jpg",
+      "sha256": "0d736232d816377522428b8f36992369273c1b0bee455f0fa97f21cf3b04cca0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Etienne,_saint_Sixte_(ou_Gr%C3%A9goire)_et_saint_Laurent_(Bartsch_108),_GDUT4158.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Sixte VI, PA07651.jpg",
+      "sha256": "805b45ed2645ed1ae841ba1ad8c0827ecac7ebd2de90f3b29b957955ac536f1b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sixte_VI,_PA07651.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Sixte V Pape, PA07830.jpg",
+      "sha256": "b6a29e4a6fccb4815e1c0343990d6836f0540f1e040eadfa40169185b7f95e4e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sixte_V_Pape,_PA07830.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Interieur van de Basiliek van Sant'Apollinare in Classe te Ravenna RAVENNA - Emilia. (Dintorni.) Basilica di S. Apollinare in Classe. L'interno. (titel op object), RP-F-00-8116.jpg",
+      "sha256": "1b636765db0cadd249ce324e05c59ca74f396e5ab93a2201886a82f3870333ab",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interieur_van_de_Basiliek_van_Sant%27Apollinare_in_Classe_te_Ravenna_RAVENNA_-_Emilia._(Dintorni.)_Basilica_di_S._Apollinare_in_Classe._L%27interno._(titel_op_object),_RP-F-00-8116.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Gezicht op de basiliek van Sant'Apollinare in Classe te Ravenna RAVENNA - Emilia. Basilica di. S. Apollinare in Classe. Parte posteriore. (VI secolo.) (titel op object), RP-F-00-8210.jpg",
+      "sha256": "87c00dbccfcc6bb2936cc142b314dfc994f3802c644e87515926a49e53e70b3e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_basiliek_van_Sant%27Apollinare_in_Classe_te_Ravenna_RAVENNA_-_Emilia._Basilica_di._S._Apollinare_in_Classe._Parte_posteriore._(VI_secolo.)_(titel_op_object),_RP-F-00-8210.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Kapiteel van een zuil in de de basiliek van Sant'Apollinare in Classe te Ravenna, gedecoreerd met rammen RAVENNA - Emilia. (Dintori.) Basilica di. S. Apollinare in Classe. Capitelli. Ionico e compositi. (titel op object, RP-F-00-8220.jpg",
+      "sha256": "382bda6b778b2e918b655a5d71056c05a9aea8f51bf6d079d657b8f8f28d0224",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kapiteel_van_een_zuil_in_de_de_basiliek_van_Sant%27Apollinare_in_Classe_te_Ravenna,_gedecoreerd_met_rammen_RAVENNA_-_Emilia._(Dintori.)_Basilica_di._S._Apollinare_in_Classe._Capitelli._Ionico_e_compositi._(titel_op_object,_RP-F-00-8220.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Kapiteel van een zuil in de basiliek van Sant'Apollinare in Classe te Ravenna RAVENNA - Emilia. (Dintori.) Basilica di. S. Apollinare in Classe. Capitello di stile bizantino. (titel op object), RP-F-00-8225.jpg",
+      "sha256": "a50a1941b5bd43efee0ba5048c6dca9827ebc4d47a50098d3bfe5780481b3797",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kapiteel_van_een_zuil_in_de_basiliek_van_Sant%27Apollinare_in_Classe_te_Ravenna_RAVENNA_-_Emilia._(Dintori.)_Basilica_di._S._Apollinare_in_Classe._Capitello_di_stile_bizantino._(titel_op_object),_RP-F-00-8225.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Mozaïek in de Basiliek van Sant'Apollinare in Classe te Ravenna, voorstellende de heilige Severus RAVENNA - Emilia. Basilica di S. Apollinare in Classe. S. Severo. (titel op object), RP-F-00-8306.jpg",
+      "sha256": "fff38829ed898b65f1b3052587eecf4fb66dd53e0a3efaef3c868220ebda62a3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moza%C3%AFek_in_de_Basiliek_van_Sant%27Apollinare_in_Classe_te_Ravenna,_voorstellende_de_heilige_Severus_RAVENNA_-_Emilia._Basilica_di_S._Apollinare_in_Classe._S._Severo._(titel_op_object),_RP-F-00-8306.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Mozaïek in de Basiliek van Sant'Apollinare in Classe te Ravenna, voorstellende de heilige Ursus RAVENNA - Emilia. Basilica di S. Apollinare in Classe. S. Urso. (titel op object), RP-F-00-8312.jpg",
+      "sha256": "46e20d0202e5e9389849afc118084892084994a9448a8cb81a62e4d6d133d97a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moza%C3%AFek_in_de_Basiliek_van_Sant%27Apollinare_in_Classe_te_Ravenna,_voorstellende_de_heilige_Ursus_RAVENNA_-_Emilia._Basilica_di_S._Apollinare_in_Classe._S._Urso._(titel_op_object),_RP-F-00-8312.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "La Zafra. Ermita de San Isidro Labrador 1.JPG",
+      "sha256": "cde01d1521f92833c7597d8ed06da63cf392805c88c07842f964a85832acf2b5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_Zafra._Ermita_de_San_Isidro_Labrador_1.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "La Zafra. Ermita de San Isidro Labrador 2.JPG",
+      "sha256": "0e2e97cbc201caf1c7858bb2b0a92a8dc6abc3ac0f4572a67e7732fa418d2214",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_Zafra._Ermita_de_San_Isidro_Labrador_2.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Goya - San Isidro Labrador, bdh0000025279, entre 1775 y 1778.jpg",
+      "sha256": "b6030ea60bc680bf1491a4b7bc5dd3e0f00ec97ae3d32c0fa8ccb4415ce1a4a0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goya_-_San_Isidro_Labrador,_bdh0000025279,_entre_1775_y_1778.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Rue principale de Saint-Isidore vers 1910.jpg",
+      "sha256": "68b19c44ced954d3d8cc1762ff1b7c4c62a637c9e3e86a06d3f9a094c81b98e0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rue_principale_de_Saint-Isidore_vers_1910.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Pancrace Bessa01.jpg",
+      "sha256": "5dd2f38aebd5e58773f74b28719efd364e6ac8b8d117240d400cbfdf603fe287",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pancrace_Bessa01.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Gezicht op de Hooglandse kerk te Leiden L eglise St. Pancrace, ou Hogelandse kerk (titel op object), RP-P-AO-10-27A-4.jpg",
+      "sha256": "7a394f68985e2042d994c43db81f0e8e8983a99810ee1fcbf5d1351e09d7d597",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Hooglandse_kerk_te_Leiden_L_eglise_St._Pancrace,_ou_Hogelandse_kerk_(titel_op_object),_RP-P-AO-10-27A-4.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "San pancrazio (firenze), cripta 15 lapide.JPG",
+      "sha256": "052e997082ebd3addee847f0cfc2e8ce4de530629a2c8e2366a28ff45670403a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_pancrazio_(firenze),_cripta_15_lapide.JPG",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Pianta del buonsignori, dettaglio 125 san pancrazio.jpg",
+      "sha256": "e5654e24c8eaf8cbe71c14d6327d472245c143b647b4b05fbdef939511aa50ee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pianta_del_buonsignori,_dettaglio_125_san_pancrazio.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Plan of the City of Rome. Part 11 with the San Pancrazio (left bank) MET DP825227.jpg",
+      "sha256": "50b08da525545e8408936b30baec6bb77eb869bd3aadbe1478003ff6160b00b6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_City_of_Rome._Part_11_with_the_San_Pancrazio_(left_bank)_MET_DP825227.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Scuola fiorentina, frammento di un graduale con san pancrazio in gloria, 1437.jpg",
+      "sha256": "7e6503d38843d70fc46d5316b544a0f16d8c62c9c5b1480df63215bf2e216b61",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scuola_fiorentina,_frammento_di_un_graduale_con_san_pancrazio_in_gloria,_1437.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "title": "Fuente, plaza San Lorenzo Ruiz, Manila, Filipinas, 2023-08-26, DD 19.jpg",
+      "sha256": "80fe7a103a3f5f595bb7112f994860363a853f3af8cfb6be133424ec61758221",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fuente,_plaza_San_Lorenzo_Ruiz,_Manila,_Filipinas,_2023-08-26,_DD_19.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Firenze, santissima annunziata, interno, coro dei frati, iscrizione 07 sette santi fondatori.jpg",
+      "sha256": "255561a99e06835a4bd3bb4b83a2cb39496fb008583dbd348051dd93eaa9f627",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Firenze,_santissima_annunziata,_interno,_coro_dei_frati,_iscrizione_07_sette_santi_fondatori.jpg",
+      "decision": "not_selected",
+      "reason": "Wrong subject, uncertain rights, or contextual relevance/quality insufficient."
+    }
+  ],
+  "held": [
+    {
+      "id": "martin-de-porres",
+      "reason": "Forensic reconstruction is CC BY-SA but not a historical portrait; prefer historical art. Do not misrepresent reconstruction as authentic."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "reason": "Heim depiction is traditional horse martyrdom of Hippolytus; identity conflation and absence of Pontian require careful caption or stronger source."
+    },
+    {
+      "id": "rita-of-cascia",
+      "reason": "Rome church print is not sufficiently direct biographical context; prefer depiction of Rita."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "reason": "Rijksmuseum photograph of basilica interior is historical but saint barely visible; seek exact Städel watercolor."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "reason": "Publication gate: comply with BNE attribution and assess foreign publication copy provision before production."
+    }
+  ],
+  "strategy": "Exact-source-only batch, no repeated low-yield fuzzy search. Remaining IDs without seeds stay explicitly pending; preserve candidate reports."
+}
