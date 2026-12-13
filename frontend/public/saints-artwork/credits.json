@@ -3048,5 +3048,24 @@
       "en": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
       "es": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
     }
+  },
+  {
+    "asset": "/saints-artwork/louis-de-montfort.webp",
+    "title": "Louis-Marie Grignon de Montfort",
+    "creator": "Van de Vyvere-Petyt lithographic workshop (museum catalog attribution: Jacques Petyt; 1890 imprint postdates his death)",
+    "credit": "Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III",
+    "source_url": "https://www.museabrugge.be/en/collection/work/id/0020_gro0336_iii",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "5a7816ccdeb7ecbc1da606f94c2f4828c40d7fafae99a3f44056ea44b93f2f50",
+    "caption": {
+      "en": "1890 neo-Gothic devotional lithograph of Saint Louis-Marie Grignion de Montfort.",
+      "es": "Litografía devocional neogótica de san Luis María Grignion de Montfort, de 1890."
+    },
+    "credit_bilingual": {
+      "en": "Louis-Marie Grignon de Montfort — Van de Vyvere-Petyt workshop (museum catalog: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Public domain.",
+      "es": "Louis-Marie Grignon de Montfort — Taller Van de Vyvere-Petyt (catálogo del museo: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Dominio público."
+    }
   }
 ]

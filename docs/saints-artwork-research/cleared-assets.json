@@ -6368,6 +6368,38 @@
         "en": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
         "es": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
       }
+    },
+    {
+      "id": "louis-de-montfort",
+      "provider": "brugge",
+      "title": "Louis-Marie Grignon de Montfort",
+      "artist": "Van de Vyvere-Petyt lithographic workshop (museum catalog attribution: Jacques Petyt; 1890 imprint postdates his death)",
+      "credit": "Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III",
+      "date": "1890",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://www.museabrugge.be/en/collection/work/id/0020_gro0336_iii",
+      "manifest_url": "https://dam.museabrugge.be/iiif/3/2607/manifest.json",
+      "downloaded_url": "https://dam.museabrugge.be/iiif/2/public%2F2607.tif/full/1200,/0/default.jpg",
+      "downloaded_sha256": "36542b22e6c645e5510f2156da365ae834050f7ddc37682b291801a0b71ade5c",
+      "artifact": "museum",
+      "artifact_path": "images/louis-de-montfort-1.webp",
+      "sha256": "5a7816ccdeb7ecbc1da606f94c2f4828c40d7fafae99a3f44056ea44b93f2f50",
+      "asset_path": "frontend/public/saints-artwork/louis-de-montfort.webp",
+      "url": "/saints-artwork/louis-de-montfort.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound museum contact sheet reviewed at c8f4ae3aaecda2ae5b4bb3c10d64cb8c2c0c10cf. 1890 neo-Gothic devotional lithograph of Saint Louis-Marie Grignion de Montfort.",
+      "rights_evidence": "Musea Brugge exact catalog identifies the sitter, print date 1890 and publisher Van de Vyvere-Petyt; marks Publiek Domein and links the exact IIIF manifest, which returned publicdomain/mark/1.0. The catalog credits Jacques Petyt (1822–1871), but explains that Karel Van de Vyvere-Petyt (1852–1922) ran the workshop in 1875–1914. The 1890 printed imprint confirms workshop attribution; original Belgian publication predates 1931 and creators/workshop terms expired in Belgium and US. No claim that Jacques personally made the 1890 impression. https://www.museabrugge.be/en/collection/work/id/0020_gro0336_iii",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "1890 neo-Gothic devotional lithograph of Saint Louis-Marie Grignion de Montfort.",
+        "es": "Litografía devocional neogótica de san Luis María Grignion de Montfort, de 1890."
+      },
+      "credit_bilingual": {
+        "en": "Louis-Marie Grignon de Montfort — Van de Vyvere-Petyt workshop (museum catalog: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Public domain.",
+        "es": "Louis-Marie Grignon de Montfort — Taller Van de Vyvere-Petyt (catálogo del museo: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Dominio público."
+      }
     }
   ],
   "shared_artwork": [
@@ -6933,5 +6965,6 @@
   "review_274_clearance_commit": "b4b82bb3509c5c0bf353097744a7519f270542dd",
   "review_61_clearance_commit": "6e893332f6d8aa72a77e9b573c172092c854a2ab",
   "review_11_clearance_commit": "4e27db8721b49e83c7134cf376bc08d3c2890c72",
-  "review_10_clearance_commit": "0f4cdd728a3530a973bc77f321a416514903c42b"
+  "review_10_clearance_commit": "0f4cdd728a3530a973bc77f321a416514903c42b",
+  "review_4_clearance_commit": "c8f4ae3aaecda2ae5b4bb3c10d64cb8c2c0c10cf"
 }
