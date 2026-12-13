@@ -1,0 +1,714 @@
+{
+  "source_report_commit": "65df224d543e41c098c5dc95850e3cfe5e68ff9b",
+  "source_run_head": "c5157b6bd6943639669506e3510e769d159045b3",
+  "prior_cleared_count": 174,
+  "new_cleared": [
+    {
+      "id": "therese-of-lisieux",
+      "provider": "commons",
+      "title": "Au Sacré-Cœur",
+      "artist": "Thérèse de Lisieux (1873–1897)",
+      "credit": "Histoire d’une âme, 1912 edition, digitized page 481",
+      "date": "October 1895; reproduced in 1912",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Au_Sacr%C3%A9-C%C5%93ur_(Th%C3%A9r%C3%A8se_de_Lisieux).jpg",
+      "source_sha1": "2e11c219f1e4209798350b8bc62b3c4d7ae1e0c6",
+      "downloaded_sha256": "629e5e15c357599a97b0ec4e54ffc3937313f2d38dbe7c845c3eb846ae1fb671",
+      "artifact": "targeted",
+      "artifact_path": "images/therese-of-lisieux-1.webp",
+      "sha256": "3dcf02e3dd5e3ec5cebd4380bb9a0daf20ec449146c81ce139cc13ee82cd0158",
+      "asset_path": "frontend/public/saints-artwork/therese-of-lisieux.webp",
+      "url": "/saints-artwork/therese-of-lisieux.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact targeted contact sheet source-01: two printed pages of the poem; contextual writing, not a photograph or autograph manuscript.",
+      "rights_evidence": "Exact Commons revision 1068674771 explicitly documents life+100 and US pre-1931 publication. Thérèse died 1897; 1912 edition identified in file upload source, page 481. Reproduction of printed text; no new creative image claimed. The portrait by Céline Martin remains held.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Printed pages of Saint Thérèse’s poem ‘To the Sacred Heart’ (1895), from the 1912 edition of Story of a Soul. Contextual image, not a portrait.",
+        "es": "Páginas impresas del poema «Al Sagrado Corazón» (1895) de santa Teresa de Lisieux, de la edición de 1912 de Historia de un alma. Imagen contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Thérèse de Lisieux — Au Sacré-Cœur, Histoire d’une âme (1912), public domain.",
+        "es": "Teresa de Lisieux — Au Sacré-Cœur, Historia de un alma (1912), dominio público."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "our-lady-of-lourdes",
+      "query": "our lady of lourdes",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Statue of Our Lady of Lourdes.jpg"
+        }
+      ]
+    },
+    {
+      "id": "our-lady-of-fatima",
+      "query": "our lady of fatima",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg"
+        }
+      ]
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg"
+        }
+      ]
+    },
+    {
+      "id": "alphonsus-liguori",
+      "query": "alphonsus liguori",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg"
+        }
+      ]
+    },
+    {
+      "id": "isidore-of-seville",
+      "query": "isidore of seville",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Isidore of Seville, Etymologiae, Vercelli.jpg"
+        }
+      ]
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "query": "Saints Perpetua and Felicity",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Perpetua and Felicity.jpg",
+          "review": "visual",
+          "evidence": "Mojaveprincess own painting, CC0 dedication. Image inspected; modest modern illustration, prefer stronger historical alternative."
+        }
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ]
+    },
+    {
+      "id": "chair-of-saint-peter",
+      "query": "Chair of Saint Peter",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/doctrine/peter.jpg",
+          "title": "Christ's Charge to Peter — Raphael; related symbolism, not the actual chair",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "query": "Dedication of the Basilicas of Saints Peter and Paul",
+      "seeds": []
+    },
+    {
+      "id": "timothy-and-titus",
+      "query": "Saints Timothy and Titus",
+      "seeds": []
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "query": "Saint Irenaeus",
+      "seeds": []
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "seeds": []
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "seeds": []
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "seeds": []
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "seeds": []
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "query": "Saint Anselm of Canterbury",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Anselm of Canterbury.jpg",
+          "review": "hold",
+          "evidence": "Modern colorization and conflicting embedded copyright notice."
+        }
+      ]
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "query": "Saint Lawrence of Brindisi",
+      "seeds": []
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": []
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": []
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle",
+      "seeds": []
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": []
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": []
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": []
+    },
+    {
+      "id": "peter-julian-eymard",
+      "query": "Saint Peter Julian Eymard",
+      "seeds": []
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": []
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": []
+    },
+    {
+      "id": "john-neumann",
+      "query": "Saint John Neumann",
+      "seeds": []
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": []
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": []
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": []
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": []
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": []
+    },
+    {
+      "id": "north-american-martyrs",
+      "query": "Saints John de Brébeuf, Isaac Jogues and Companions",
+      "seeds": []
+    },
+    {
+      "id": "peter-claver",
+      "query": "Saint Peter Claver",
+      "seeds": []
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "query": "Saint Turibius of Mogrovejo",
+      "seeds": []
+    },
+    {
+      "id": "andre-bessette",
+      "query": "Saint André Bessette",
+      "seeds": []
+    },
+    {
+      "id": "marie-rose-durocher",
+      "query": "Blessed Marie-Rose Durocher",
+      "seeds": []
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": []
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": []
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "john-vianney",
+      "query": "Saint John Mary Vianney",
+      "seeds": []
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": []
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": []
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": []
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": []
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": []
+    },
+    {
+      "id": "paul-vi",
+      "query": "Saint Paul VI",
+      "seeds": []
+    },
+    {
+      "id": "gregory-vii",
+      "query": "Saint Gregory VII",
+      "seeds": []
+    },
+    {
+      "id": "sylvester-i",
+      "query": "Saint Sylvester I",
+      "seeds": []
+    },
+    {
+      "id": "callistus-i",
+      "query": "Saint Callistus I",
+      "seeds": []
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions",
+      "seeds": []
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": []
+    },
+    {
+      "id": "paulinus-of-nola",
+      "query": "Saint Paulinus of Nola",
+      "seeds": []
+    },
+    {
+      "id": "adalbert-of-prague",
+      "query": "Saint Adalbert of Prague",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Votivni obraz Ocko - Vojtech inverse.jpg",
+          "review": "hold",
+          "evidence": "Historic identified depiction, PD-art/US PD, but explicitly inverse. Find non-inverted reproduction."
+        }
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": []
+    },
+    {
+      "id": "januarius",
+      "query": "Saint Januarius",
+      "seeds": []
+    },
+    {
+      "id": "josaphat-kuntsevych",
+      "query": "Saint Josaphat Kuntsevych",
+      "seeds": []
+    },
+    {
+      "id": "denis-and-companions",
+      "query": "Saint Denis and Companions",
+      "seeds": []
+    },
+    {
+      "id": "john-fisher-and-thomas-more",
+      "query": "Saints John Fisher and Thomas More",
+      "seeds": []
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": []
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "query": "Saint Cajetan",
+      "seeds": []
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "query": "Saint Fidelis of Sigmaringen",
+      "seeds": []
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "query": "Saint Hedwig of Silesia",
+      "seeds": []
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer",
+      "seeds": []
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": []
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": []
+    },
+    {
+      "id": "john-of-capistrano",
+      "query": "Saint John of Capistrano",
+      "seeds": []
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": []
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "query": "Saint Stephen of Hungary",
+      "seeds": []
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": []
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": []
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": []
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": []
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": []
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": []
+    },
+    {
+      "id": "all-souls",
+      "query": "Commemoration of All the Faithful Departed",
+      "seeds": []
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "query": "Dedication anniversary of churches with an unknown date",
+      "seeds": []
+    }
+  ],
+  "exact": [
+    {
+      "id": "paul-vi",
+      "provider": "commons",
+      "file": "Pope Paul VI. 1967.jpg",
+      "evidence": "NARA 192507, Yoichi Okamoto official White House photograph, 23 Dec 1967, existing crop; exact source https://commons.wikimedia.org/wiki/File:Pope_Paul_VI._1967.jpg; confirm original archive record and image."
+    },
+    {
+      "id": "alphonsus-liguori",
+      "provider": "commons",
+      "file": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg",
+      "evidence": "Rijksmuseum RP-P-1913-3036, steel engraving Xaver Steifensand after Emanuel Kratky, 1834–1876, public domain original and CC0 file; http://hdl.handle.net/10934/RM0001.COLLECT.390386."
+    },
+    {
+      "id": "our-lady-of-fatima",
+      "provider": "commons",
+      "file": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg",
+      "evidence": "Contextual historic photograph of three visionaries, not Mary. Published 29 Oct 1917, issue 610; attributed Joshua Benoliel (d. 1932), verify periodical and source scan."
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "provider": "commons",
+      "file": "Perpetua and Felicity.jpg",
+      "evidence": "Mojaveprincess own acrylic painting dated 2012-12-30, explicit CC0 worldwide dedication; modern devotional artwork, not historical likeness."
+    },
+    {
+      "id": "isidore-of-seville",
+      "provider": "commons",
+      "file": "Isidore of Seville, Etymologiae, Vercelli.jpg",
+      "evidence": "Contextual 9th-century manuscript, Biblioteca capitolare CCII fol. 66r; PD-Art and US PD tags; no portrait claim."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "provider": "commons",
+      "file": "Anselm of Canterbury's \"Cur Deus Homo\" mid 12th century manuscript.jpg",
+      "evidence": "Contextual manuscript page, not portrait; check original library source and PD scan terms."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "provider": "commons",
+      "file": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg",
+      "evidence": "Uploader claims CC0 own work on medieval manuscript detail; check exact institutional source, ensure no modern recreation or protected original."
+    },
+    {
+      "id": "rita-of-cascia",
+      "provider": "commons",
+      "file": "Saint Rita of Cascia by Juan Pedro López.jpg",
+      "evidence": "Thoma Foundation 1751–1787 oil painting; verify institutional record and reproduction rights."
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "provider": "met",
+      "object": 340039,
+      "evidence": "Met Saint Cajetan of Thiene Holding the Infant Jesus, Gaetano Gherardo Zompini, 1730–40; exact catalog public domain."
+    },
+    {
+      "id": "januarius",
+      "provider": "met",
+      "object": 343955,
+      "evidence": "Met Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius, Gabbiani, 1724; exact catalog public domain."
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "file": "Ioannes XXIII, by De Agostini, 1958–1963.jpg",
+      "evidence": "Italian simple photograph and US PD-1996 claimed; verify original publication and creative-photo status. Reject competing Fotografia Felici portrait with embedded Catholic Press Photo copyright notice."
+    }
+  ],
+  "held": [
+    {
+      "id": "frances-xavier-cabrini",
+      "reason": "Exact portrait visually suitable, but uploader's anonymous pre-1918 publication claim lacks primary publication evidence; source only 'portrait'. Seek archived publication or different image."
+    },
+    {
+      "id": "katharine-drexel",
+      "reason": "Exact portrait visually suitable, source shrine but no demonstrated US publication date; remain held."
+    }
+  ],
+  "rejected": [
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Vasari - Lives of the Most Excellent Painters, Sculptors, and Architects, volume 2.djvu",
+      "sha256": "abb22490db4e394b36b5e9b080c038112d492c1104afbfe5a01e4d0b50719711",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "title": "Vasari - Lives of the Most Excellent Painters, Sculptors, and Architects, volume 2.djvu",
+      "sha256": "abb22490db4e394b36b5e9b080c038112d492c1104afbfe5a01e4d0b50719711",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "title": "The New International Encyclopædia 1st ed. v. 10.djvu",
+      "sha256": "6ee02f01f0595c975801dbfa5598aa9f18884a62fd28922130081892675044af",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "title": "A History of Wood-Engraving.djvu",
+      "sha256": "e9d95f749dae6e0b8df6b96f577f4fa0f64c4d5d9136b671f9ece17bafcbfb52",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "title": "The religious life of King Henry VI.djvu",
+      "sha256": "863be9fd760ce45695a83ec6fdffdd4051c8247a885e3519bd324f45b2878a4b",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Edelinck Francesco Medici.jpg",
+      "sha256": "22a1fea7177bf6a0de89dab17c430702cfcfe9c92c5533c9f2693f87a2fb1c12",
+      "reason": "Wrong person or subject."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Henriette Sontag in her Donna Anna costume 1831, painting of Paul Delaroche.jpg",
+      "sha256": "6d67cdf07e696806e86d458963bf5dbde75c1cf3d13f7aaa8dbf9b2435f25732",
+      "reason": "Wrong person or subject."
+    },
+    {
+      "id": "columban",
+      "title": "The ecclesiastical history of England and Normandy vol 4.djvu",
+      "sha256": "395a4835e9195ccde11f54944c36f3e99f9e62460758d4ffb1ea4e76b905e0e1",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Catalogues of the Tenth Annual Exhibition of Miniatures and a Loan Collection of Old Miniatures by Pennsylvania Society of Miniature Painters.djvu",
+      "sha256": "ef21e96ca592a538db095c7d9db3174dfd98315a3a527e8b81cb57ff00141501",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "Royal Academy pictures 1904.djvu",
+      "sha256": "799d3a517de056b2356a99ac2445fac7c8d532d8d876575f4f630702b7bc934e",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "Royal Academy pictures 1903.djvu",
+      "sha256": "e174e1065231f58f7770311bafad7944eb3e1ef8c2a2f7ad8edc5760a4897e90",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "paul-vi",
+      "title": "Mariage de Napoléon Joseph Charles Paul Bonaparte et Ludovica Teresa Maria Clotilde di Savoia. 008.png",
+      "sha256": "5dd7c3ec269bb274fb25864ff46a0bfd2a32ff9b6dba5cfd1d5de3b5e3a45d4f",
+      "reason": "Wrong person or subject."
+    },
+    {
+      "id": "gregory-vii",
+      "title": "Papa Urbano VII (Pope Urban VII).jpg",
+      "sha256": "e2e2528e5512599fa50cd24af03eb41b6cbfdd9107b22ae91f10c265088221ff",
+      "reason": "Wrong person or subject."
+    },
+    {
+      "id": "gregory-vii",
+      "title": "A History of Wood-Engraving.djvu",
+      "sha256": "e9d95f749dae6e0b8df6b96f577f4fa0f64c4d5d9136b671f9ece17bafcbfb52",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "The New International Encyclopædia 1st ed. v. 20.djvu",
+      "sha256": "a186ead19b867eaaaa01c18cc5be76daadebf9c69abc9e3eb554c34711aa6441",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "title": "Lamb - History of the city of New York - Volume 3.djvu",
+      "sha256": "8564e627101569924a3a63ea1c992fdc29f013e9d6a8f53fc40a4a8c05860233",
+      "reason": "Unrelated book cover or scanning target; no subject depiction."
+    }
+  ]
+}

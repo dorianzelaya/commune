@@ -1,4 +1,4 @@
-name: Saints artwork institutional clearance and targeted follow-up
+name: Saints artwork exact-source acquisition
 on:
   push:
     branches: [research/saints-artwork]
@@ -18,35 +18,42 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install 'Pillow==11.3.0'
+      - name: Resolve prior successful workflow by reviewed head
+        id: prior
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=c5157b6bd6943639669506e3510e769d159045b3&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
+          echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-institutional-review
-          run-id: 49035153819
+          name: commune-saints-artwork-targeted-review
+          run-id: ${{ steps.prior.outputs.run }}
           github-token: ${{ github.token }}
-          path: institutional-review
-      - name: Install reviewed assets and validate inventory
-        run: python tools/saints-artwork/institutional_clearance.py institutional-review targeted-review --install-only
-      - name: Persist validated installation before further research
+          path: targeted-review
+      - name: Install reviewed asset and validate inventory
+        run: python tools/saints-artwork/exact_source_install.py targeted-review exact-review --install-only
+      - name: Persist validated installation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install 28 visually reviewed institutional assets'
+          git commit -m 'Install verified contextual Therese artwork'
           git push origin HEAD:research/saints-artwork
-      - name: Stage further exact-source candidates
-        run: python tools/saints-artwork/targeted_research.py targeted-review
+      - name: Acquire exact and title-constrained candidates
+        run: python tools/saints-artwork/exact_source_search.py exact-review
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: commune-saints-artwork-targeted-review
-          path: targeted-review/
+          name: commune-saints-artwork-exact-review
+          path: exact-review/
           retention-days: 14
-      - name: Persist targeted candidate evidence
+      - name: Persist review evidence
         run: |
-          mkdir -p docs/saints-artwork-research/targeted-contact
-          cp targeted-review/contact/* docs/saints-artwork-research/targeted-contact/ || true
-          cp targeted-review/report.json docs/saints-artwork-research/targeted-report.json
-          cp targeted-review/summary.json docs/saints-artwork-research/targeted-summary.json
+          mkdir -p docs/saints-artwork-research/exact-contact
+          cp exact-review/contact/* docs/saints-artwork-research/exact-contact/ || true
+          cp exact-review/report.json docs/saints-artwork-research/exact-report.json
+          cp exact-review/summary.json docs/saints-artwork-research/exact-summary.json
           git add docs/saints-artwork-research
-          git commit -m 'Record targeted artwork research evidence'
+          git commit -m 'Record exact-source artwork acquisition evidence'
           git push origin HEAD:research/saints-artwork
