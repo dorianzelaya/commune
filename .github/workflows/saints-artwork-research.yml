@@ -1,4 +1,4 @@
-name: Saints artwork contextual clearance and exact held-source review
+name: Saints artwork full remaining inventory acquisition
 on:
   push:
     branches: [research/saints-artwork]
@@ -11,7 +11,7 @@ permissions:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,37 +23,37 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=8f0e91ec7ae39eb45467e7248cc395cdb3e9fb3e&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=ecc2dd1f50d19b234a3fe073aa29a3172bad2ad5&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
           echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-final-target-review
+          name: commune-saints-artwork-held-source-review
           run-id: ${{ steps.prior.outputs.run }}
           github-token: ${{ github.token }}
-          path: final-target-review
+          path: held-source-review
       - name: Install reviewed asset and validate inventory
-        run: python tools/saints-artwork/review_8_install.py final-target-review held-source-review --install-only
+        run: python tools/saints-artwork/review_9_install.py held-source-review remaining-review --install-only
       - name: Persist validated installation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install two reviewed biographical contextual artworks'
+          git commit -m 'Install four reviewed institutional and licensed artworks'
           git push origin HEAD:research/saints-artwork
       - name: Acquire exact and title-constrained candidates
-        run: python tools/saints-artwork/held_source_search.py held-source-review
+        run: python tools/saints-artwork/remaining_search.py remaining-review
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: commune-saints-artwork-held-source-review
-          path: held-source-review/
+          name: commune-saints-artwork-remaining-review
+          path: remaining-review/
           retention-days: 14
       - name: Persist review evidence
         run: |
-          mkdir -p docs/saints-artwork-research/held-source-contact
-          cp held-source-review/contact/* docs/saints-artwork-research/held-source-contact/ || true
-          cp held-source-review/report.json docs/saints-artwork-research/held-source-report.json
-          cp held-source-review/summary.json docs/saints-artwork-research/held-source-summary.json
+          mkdir -p docs/saints-artwork-research/remaining-contact
+          cp remaining-review/contact/* docs/saints-artwork-research/remaining-contact/ || true
+          cp remaining-review/report.json docs/saints-artwork-research/remaining-report.json
+          cp remaining-review/summary.json docs/saints-artwork-research/remaining-summary.json
           git add docs/saints-artwork-research
-          git commit -m 'Record exact held-source artwork acquisition evidence'
+          git commit -m 'Record full remaining inventory artwork acquisition evidence'
           git push origin HEAD:research/saints-artwork

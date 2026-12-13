@@ -1,0 +1,704 @@
+{
+  "source_report_commit": "33489f8c8d6b16271a7f51c9e7af8d6dc469e584",
+  "source_run_head": "ecc2dd1f50d19b234a3fe073aa29a3172bad2ad5",
+  "prior_cleared_count": 229,
+  "new_cleared": [
+    {
+      "id": "padre-pio",
+      "provider": "commons",
+      "title": "Padre Pio.jpg",
+      "artist": "Roberto Dughetti",
+      "credit": "Lucia Dughetti / Wikimedia Commons",
+      "date": "1966",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg",
+      "source_sha1": "f63f98a30f1670cc94c67ec895a106c9d00a0056",
+      "downloaded_sha256": "70e171a38609917694c6b4ed0d7f9b036422acd07db85f7ecea62f79ef09703b",
+      "artifact": "held-source",
+      "artifact_path": "images/padre-pio-1.webp",
+      "sha256": "f0c2ac77f18b49b07c02d1fadd705c5b55bf8097404f1ba6912c5859dc4bd4a8",
+      "asset_path": "frontend/public/saints-artwork/padre-pio.webp",
+      "url": "/saints-artwork/padre-pio.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound held-source contact sheet reviewed at 33489f8c8d6b16271a7f51c9e7af8d6dc469e584. Signed 1966 portrait drawing of Saint Pio of Pietrelcina by Roberto Dughetti.",
+      "rights_evidence": "Exact source file https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg identifies signed 1966 drawing and Wikimedia VRT permission 2007012510016109 confirms copyright holder authorized licensing. SHA1 f63f98a30f1670cc94c67ec895a106c9d00a0056 matches exact reviewed artwork, visible signature and date. Underlying drawing itself licensed by holder, no photograph falsely claimed. Preserve attribution/share-alike in source country and US.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Signed 1966 portrait drawing of Saint Pio of Pietrelcina by Roberto Dughetti.",
+        "es": "Retrato dibujado y firmado de san Pío de Pietrelcina, por Roberto Dughetti, de 1966."
+      },
+      "credit_bilingual": {
+        "en": "Padre Pio.jpg — Roberto Dughetti. Lucia Dughetti / Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Padre Pio.jpg — Roberto Dughetti. Lucia Dughetti / Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "provider": "commons",
+      "title": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png",
+      "artist": "Johann Anton Ramboux (1790–1866)",
+      "credit": "Städel Museum, Frankfurt am Main, Bib. 2472 I 98B",
+      "date": "1818–1843",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ein_Mosaik_in_Sant%E2%80%99Apollinare_in_Classe_bei_Ravenna,_Apollinaris_von_Ravenna_darstellend,_aus_dem_7._Jahrhundert_(SM_bib2472i98b).png",
+      "source_sha1": "69263d921ec348ddd04575678da762202b58931d",
+      "downloaded_sha256": "d4ac0b9ded63d6c9cdd9886df6d9959f18642efedb3f8571e9b087a8a67e3df3",
+      "artifact": "held-source",
+      "artifact_path": "images/apollinaris-of-ravenna-1.webp",
+      "sha256": "3572a1654db75316f339463c2b83cfd99af48b46fbe1d47f014cb04e0e9dd951",
+      "asset_path": "frontend/public/saints-artwork/apollinaris-of-ravenna.webp",
+      "url": "/saints-artwork/apollinaris-of-ravenna.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound held-source contact sheet reviewed at 33489f8c8d6b16271a7f51c9e7af8d6dc469e584. Nineteenth-century watercolor study of the ancient mosaic of Saint Apollinaris at Sant’Apollinare in Classe, Ravenna.",
+      "rights_evidence": "Exact institutional object https://sammlung.staedelmuseum.de/en/work/ein-mosaik-in-santapollinare-in-classe-bei-ravenna identifies Apollinaris, artist, date, inscription, inventory, and explicitly Picture Copyright: Public Domain. Museum policy permits downloading, editing, redistribution and use for any purpose with credit https://sammlung.staedelmuseum.de/en/concept . Earlier 2020 museum CC BY-SA notice superseded by current explicit object-level public-domain statement. Exact Commons institutional OAI image matches catalog. Artist died 1866; historical work and underlying ancient mosaic out of copyright in Germany/Italy and US. Reproduction of German-held historical drawing rather than modern photo of Italian monument.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Nineteenth-century watercolor study of the ancient mosaic of Saint Apollinaris at Sant’Apollinare in Classe, Ravenna.",
+        "es": "Estudio en acuarela del siglo XIX del antiguo mosaico de san Apolinar en Sant’Apollinare in Classe, Rávena."
+      },
+      "credit_bilingual": {
+        "en": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png — Johann Anton Ramboux (1790–1866). Städel Museum, Frankfurt am Main, Bib. 2472 I 98B. Public domain.",
+        "es": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png — Johann Anton Ramboux (1790–1866). Städel Museum, Frankfurt am Main, Bib. 2472 I 98B. Dominio público."
+      }
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "provider": "commons",
+      "title": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif",
+      "artist": "Richard Koch",
+      "credit": "Historic American Buildings Survey, Library of Congress, HABS LA,36-NEWOR,54-1; la0050.photos.072937p",
+      "date": "January 1939",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Richard_Koch,_Photographer_January_1939_EAST_(REAR)_ELEVATION_-_TOWER_SEEN_ABOVE_ROOF_OF_A_PAROCHIAL_BUILDING_-_St._Mary%27s_Assumption_Church,_HABS_LA,36-NEWOR,54-1.tif",
+      "source_sha1": "cdcacfcdbcbe72c7c15e0cdff6cb41ddb440744e",
+      "downloaded_sha256": "451ffe95df8a6af3b904110439e159d38060e50d6dac9246d769318b4942ec2e",
+      "artifact": "held-source",
+      "artifact_path": "images/francis-xavier-seelos-1.webp",
+      "sha256": "69d7b1b6b4261c214149cd1854c76c2a38f97bed96b5e1e9c1d871c762550ad3",
+      "asset_path": "frontend/public/saints-artwork/francis-xavier-seelos.webp",
+      "url": "/saints-artwork/francis-xavier-seelos.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound held-source contact sheet reviewed at 33489f8c8d6b16271a7f51c9e7af8d6dc469e584. 1939 HABS photograph of St. Mary’s Assumption Church in New Orleans, where Blessed Francis Xavier Seelos served and where his remains are enshrined; contextual photograph.",
+      "rights_evidence": "Exact HABS photograph https://www.loc.gov/resource/hhh.la0050.photos/?st=image and source identifier https://www.loc.gov/pictures/item/la0050.photos.072937p identify original 1939 survey photography rather than copied third-party image. LOC rights advisory: no known restrictions for images made by US government, https://www.loc.gov/rr/print/res/114_habs.html ; HABS original government survey image, PD US NPS. Official shrine confirms the church houses his remains https://seelos.org/about/ ; church built 1858–60 and he served as pastor 1866–67. Historic architecture out of US copyright.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "1939 HABS photograph of St. Mary’s Assumption Church in New Orleans, where Blessed Francis Xavier Seelos served and where his remains are enshrined; contextual photograph.",
+        "es": "Fotografía de 1939 de la iglesia de Santa María de la Asunción en Nueva Orleans, donde ejerció su ministerio el beato Francisco Javier Seelos y donde descansan sus restos; fotografía contextual."
+      },
+      "credit_bilingual": {
+        "en": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif — Richard Koch. Historic American Buildings Survey, Library of Congress, HABS LA,36-NEWOR,54-1; la0050.photos.072937p. Public domain.",
+        "es": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif — Richard Koch. Historic American Buildings Survey, Library of Congress, HABS LA,36-NEWOR,54-1; la0050.photos.072937p. Dominio público."
+      }
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "provider": "commons",
+      "title": "Jeutendorf Pfarrkirche11.jpg",
+      "artist": "BSonne (photograph); Joseph Linck (altarpiece, 1731)",
+      "credit": "Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183",
+      "date": "2013-07-07 (photograph); 1731 (painting)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg",
+      "source_sha1": "7ffe274b4208ad9f42a1e06c213c70ccde46aef0",
+      "downloaded_sha256": "b507f7d750ebf7ac6e86f75c9a0473387046a24f77e78189a9d91415f48f2313",
+      "artifact": "held-source",
+      "artifact_path": "images/seven-holy-founders-servites-1.webp",
+      "sha256": "2bcca99dd9239c526855cf520e4d6af0de7697ccbe03cbc12af26d0659b0af3f",
+      "asset_path": "frontend/public/saints-artwork/seven-holy-founders-servites.webp",
+      "url": "/saints-artwork/seven-holy-founders-servites.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound held-source contact sheet reviewed at 33489f8c8d6b16271a7f51c9e7af8d6dc469e584. Historic altar at Maria Jeutendorf, with Joseph Linck’s 1731 painting of the Seven Holy Founders of the Servite Order and flanking saints; photograph of the full altar.",
+      "rights_evidence": "Exact own-work photo https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg names 1731 Joseph Linck altarpiece of the seven founders and historical statues of Augustine and Peter of Verona. Official monastery history confirms church construction 1717 onward and furnishings completed 1757 https://jeutendorf.karmel.at/Media/Sites/Maria-Jeutendorf/Kloster-Schwestern/Geschichte-des-Klosters . Historic altar and sculptures out of copyright in Austria and US; no independent modern creative art focal. Photo submitted Wiki Loves Monuments Austria 2013 under CC BY-SA 3.0. Preserve original full scene, attribution, license and changes; do not assert individual founders identified from image.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Historic altar at Maria Jeutendorf, with Joseph Linck’s 1731 painting of the Seven Holy Founders of the Servite Order and flanking saints; photograph of the full altar.",
+        "es": "Altar histórico de Maria Jeutendorf con el cuadro de 1731 de Joseph Linck de los siete santos fundadores de la Orden de los Siervos de María y santos a los lados; fotografía del altar completo."
+      },
+      "credit_bilingual": {
+        "en": "Jeutendorf Pfarrkirche11.jpg — BSonne (photograph); Joseph Linck (altarpiece, 1731). Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Jeutendorf Pfarrkirche11.jpg — BSonne (photograph); Joseph Linck (altarpiece, 1731). Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ],
+      "terms": [
+        "Name of Mary",
+        "Ave Maria monogram",
+        "Maria monogram",
+        "Holy Name of Mary"
+      ],
+      "categories": [
+        "Monograms of Virgin Mary"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ],
+      "categories": [
+        "Carlo Acutis"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ],
+      "categories": [
+        "Angela Merici"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ],
+      "categories": [
+        "Antoni Maria Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ],
+      "categories": [
+        "Columbanus"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ],
+      "categories": [
+        "Jean Eudes"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ],
+      "terms": [
+        "Martín de Porres",
+        "Martin de Porres",
+        "Martín de Porras"
+      ],
+      "categories": [
+        "Casa natal de San Martín de Porres",
+        "Martín de Porres in art"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": [],
+      "terms": [
+        "Francesca Cabrini",
+        "Mother Cabrini",
+        "Frances Xavier Cabrini"
+      ],
+      "categories": [
+        "Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ],
+      "categories": [
+        "Cristóbal Magallanes Jara",
+        "Mexican martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ],
+      "categories": [
+        "Miguel Pro"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ],
+      "categories": [
+        "Rose Philippine Duchesne",
+        "Sacred Heart Academy (St. Charles, Missouri)"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ],
+      "terms": [
+        "Maksymilian Kolbe",
+        "Maximilian Kolbe",
+        "Niepokalanów"
+      ],
+      "categories": [
+        "Niepokalanów old chapel 1927"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ],
+      "categories": [
+        "Josephine Bakhita"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ],
+      "categories": [
+        "Maria Goretti"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ],
+      "categories": [
+        "Charbel Makhlouf"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": [],
+      "terms": [
+        "John XXIII",
+        "Giovanni XXIII",
+        "Angelo Roncalli",
+        "Pope John XXIII"
+      ],
+      "categories": [
+        "Photographs of Ioannes XXIII"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ],
+      "categories": [
+        "Eusebius of Vercelli"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ],
+      "categories": [
+        "Anthony Mary Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ],
+      "categories": [
+        "Jerome Emiliani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ],
+      "categories": [
+        "Saint Giovanni Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ],
+      "categories": [
+        "Saint Pancratius"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ],
+      "categories": [
+        "Vietnamese Martyrs"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": [],
+      "terms": [
+        "Augustine Zhao Rong",
+        "Chinese martyrs",
+        "Martyrs of China",
+        "Martyrs de Chine"
+      ],
+      "categories": [
+        "New martyrs of China",
+        "Auguste Chapdelaine"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ],
+      "categories": [
+        "Charles Lwanga",
+        "Martyrs of Uganda"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "frances-xavier-cabrini",
+      "provider": "commons",
+      "file": "Columbus Hospital, Chicago in 1922.png",
+      "evidence": "Exact published 1922 photograph, History of Medicine and Surgery and Physicians and Surgeons of Chicago p.310, SHA1 b2c46c14b2eedb8f40280d0f0c0032ac2cba8a44. Contextual hospital she founded; verify exact image."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "provider": "commons",
+      "file": "Stara kaplica N-ow1927 fc13.jpg",
+      "evidence": "Fczarnowski own photograph of exterior of original 1927/1929 monastery chapel, check source license, underlying architecture and any focal modern artwork."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "provider": "commons",
+      "file": "Stara kaplica N-ow1927 fc28.jpg",
+      "evidence": "Alternative exterior photograph of 1927 chapel, verify actual structure."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "provider": "commons",
+      "file": "Stara kaplica N-ow1927 fc30.jpg",
+      "evidence": "Alternative exterior photograph of 1927 chapel."
+    },
+    {
+      "id": "martin-de-porres",
+      "provider": "commons",
+      "file": "Casa de San Martin de Porres.JPG",
+      "evidence": "Exact source identifies birthplace facade, Lima; verify historic association and applicable Peruvian copyright/heritage rules."
+    },
+    {
+      "id": "martin-de-porres",
+      "provider": "commons",
+      "file": "Casa donde nació San Martín de Porres Lima.jpg",
+      "evidence": "Alternative birth house facade."
+    },
+    {
+      "id": "martin-de-porres",
+      "provider": "commons",
+      "file": "Casa San Martin de Porres01.jpg",
+      "evidence": "Alternative historic birthplace view."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "provider": "commons",
+      "file": "Sacred Heart Academy, 2nd Street, St. Charles, MO - 53285720221.jpg",
+      "evidence": "School founded by Duchesne, historic original structure dates 1835, verify exact image depicts site and incidental modern art is not focal; US architectural photo."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "provider": "commons",
+      "file": "Antonio María Claret, c.1860.jpg",
+      "evidence": "Bernardo Pujadas circa 1860, photo scan CC BY-SA 4.0 Cesc2003, prior publication and photographer term need confirmation."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "provider": "commons",
+      "file": "Karoli Lwanga and his followers.jpg",
+      "evidence": "1962 Albert Wider modern art claim unrestricted use; source must demonstrate actual copyright holder permission before clearance; exact file hash b845f7b5e600150feb5b51c0bf6183a88c9c3f82."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "provider": "commons",
+      "file": "Sculpture of Saint Charles Lwanga baptising Saint Kizito at Namugongo, Uganda.jpg",
+      "evidence": "Modern sculpture: assess creator and license, not automatically cleared."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "provider": "commons",
+      "file": "Tonkin martyrs-napis.jpg",
+      "evidence": "1903 group image with printed inscription; inspect original caption and confirm historical publication."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "provider": "commons",
+      "file": "Tonkin-martyrs-11.gif",
+      "evidence": "Alternative historic print with potential original lettering; inspect exact source."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "commons",
+      "file": "Saint Angela Merici.jpg",
+      "evidence": "Historical pastel Pietro Calzavacca; original Italian museum reproduction terms unresolved, not automatic clearance."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "provider": "commons",
+      "file": "Bienheureux Chapdelaine.jpg",
+      "evidence": "Portrait of one companion, verify age, underlying work and licensed reproduction."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "provider": "commons",
+      "file": "Boucey (50) Église 03.jpg",
+      "evidence": "Chapdelaine-associated church context, check subject and date; not all martyrs."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "provider": "commons",
+      "file": "Bowyer Bible Luke. The exaltation of the holy name of Mary after Rubens.jpg",
+      "evidence": "Historical engraving; creator/source license still unresolved; seek exact museum source."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "commons",
+      "file": "Jean Eudes et son tonneau.jpg",
+      "evidence": "1909 published illustration, resolve exact source before clearance."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "provider": "commons",
+      "file": "Cristóbal Magallanes Jara.jpg",
+      "evidence": "Historical portrait candidate, verify publication and Mexican/US rights."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "provider": "commons",
+      "file": "Miguel Agustin Pro (1891-1927).jpg",
+      "evidence": "Historical photo; exact first publication still unresolved, use original printed archive if available."
+    },
+    {
+      "id": "maria-goretti",
+      "provider": "commons",
+      "file": "Cascina Antica.jpg",
+      "evidence": "Historic house; investigate exact photographer and separate heritage terms."
+    },
+    {
+      "id": "pancras-of-rome",
+      "provider": "commons",
+      "file": "PankratiusRavenna.jpg",
+      "evidence": "Conflicting subject metadata; do not clear absent inscription/rights verification."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "Covent Garden, Corpus Christi Catholic Church, Carlo Acutis memorial.jpg",
+      "sha256": "132002e6b0c820fbb79860b5ecddde89d85641639bc686b53ede5a4e79b78bac",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Covent_Garden,_Corpus_Christi_Catholic_Church,_Carlo_Acutis_memorial.jpg",
+      "decision": "not_selected",
+      "reason": "Modern underlying shrine artwork rights not established."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis relic 2025.jpg",
+      "sha256": "06b9b904f510fa1db407a02340054bd39faf98b9e94439f1a45ff64e1cd1a070",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_relic_2025.jpg",
+      "decision": "not_selected",
+      "reason": "Modern underlying shrine artwork rights not established."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carfin Grotto, 28 January 2026 - Carlo Acutis 01.jpg",
+      "sha256": "87a31380a611817c0fdb6b97d687f68bd8d446feddec055fe09e70eae796c697",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carfin_Grotto,_28_January_2026_-_Carlo_Acutis_01.jpg",
+      "decision": "not_selected",
+      "reason": "Modern underlying shrine artwork rights not established."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carfin Grotto, 28 January 2026 - Carlo Acutis 02.jpg",
+      "sha256": "904a24a1a65165bae910746da6c4df9430b2f4c641d13fa17205c10007afa82c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carfin_Grotto,_28_January_2026_-_Carlo_Acutis_02.jpg",
+      "decision": "not_selected",
+      "reason": "Modern underlying shrine artwork rights not established."
+    },
+    {
+      "id": "columban",
+      "title": "Copies of the letters of St Columbanus.jpg",
+      "sha256": "b3c136783fb492ef3f17a446390ff27a2405ae60edd34c7ce7a68eeae2bca1c5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Copies_of_the_letters_of_St_Columbanus.jpg",
+      "decision": "not_selected",
+      "reason": "National Museum of Ireland gallery photos personal use only; e-codices digital scan CC BY-NC. Need alternative."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif",
+      "sha256": "69d7b1b6b4261c214149cd1854c76c2a38f97bed96b5e1e9c1d871c762550ad3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Richard_Koch,_Photographer_January_1939_EAST_(REAR)_ELEVATION_-_TOWER_SEEN_ABOVE_ROOF_OF_A_PAROCHIAL_BUILDING_-_St._Mary%27s_Assumption_Church,_HABS_LA,36-NEWOR,54-1.tif",
+      "decision": "cleared",
+      "reason": "Exact visual and rights review; see clearance row."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Padre Pio.jpg",
+      "sha256": "f0c2ac77f18b49b07c02d1fadd705c5b55bf8097404f1ba6912c5859dc4bd4a8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg",
+      "decision": "cleared",
+      "reason": "Exact visual and rights review; see clearance row."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png",
+      "sha256": "3572a1654db75316f339463c2b83cfd99af48b46fbe1d47f014cb04e0e9dd951",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ein_Mosaik_in_Sant%E2%80%99Apollinare_in_Classe_bei_Ravenna,_Apollinaris_von_Ravenna_darstellend,_aus_dem_7._Jahrhundert_(SM_bib2472i98b).png",
+      "decision": "cleared",
+      "reason": "Exact visual and rights review; see clearance row."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Jeutendorf Pfarrkirche11.jpg",
+      "sha256": "2bcca99dd9239c526855cf520e4d6af0de7697ccbe03cbc12af26d0659b0af3f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg",
+      "decision": "cleared",
+      "reason": "Exact visual and rights review; see clearance row."
+    }
+  ],
+  "held": [
+    {
+      "id": "columban",
+      "reason": "National Museum of Ireland prohibits commercial use of visitor photographs https://source.museum.ie/en-IE/Museums/Archaeology/Visitor-Information/Opening-Hours%2C-Location-and-Facilities ; e-codices direct manuscript scan CC BY-NC 4.0. Seek historical printed edition or permission."
+    },
+    {
+      "id": "carlo-acutis",
+      "reason": "All four images depict modern sculptural or devotional works with unverified underlying rights. Authentic portrait or licensed historical site needed."
+    }
+  ],
+  "strategy": "All 24 remaining IDs targeted in one round: exact source seeds plus subject-category acquisition and historical title queries; avoid prior reviewed files, keep separate hold status; no artificial two-image cap."
+}
