@@ -1,0 +1,438 @@
+{
+  "source_report_commit": "e76d129cb90a429c7cbc525922974c2538f83524",
+  "source_run_head": "d04f503e2bcd1264b607d258db9e3a39942ba56e",
+  "prior_cleared_count": 240,
+  "new_cleared": [
+    {
+      "id": "rose-philippine-duchesne",
+      "provider": "gutenberg",
+      "title": "Mother Philippine Duchesne",
+      "artist": "Unidentified portrait artist",
+      "credit": "G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165",
+      "date": "Published 1914",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://www.gutenberg.org/files/32165/32165-h/32165-h.htm",
+      "downloaded_url": "https://www.gutenberg.org/files/32165/32165-h/images/saint_duchesne.jpg",
+      "downloaded_sha256": "e1d5fad18695f4829c368ef02c6dcca76d5ffaafd71dde51d9b782eedb898b69",
+      "artifact": "manuscript",
+      "artifact_path": "images/rose-philippine-duchesne-1.webp",
+      "sha256": "d947eb5a35bee070a58a98143a3ea8f40aca78bf797fd93f34a29a35a306a9be",
+      "asset_path": "frontend/public/saints-artwork/rose-philippine-duchesne.webp",
+      "url": "/saints-artwork/rose-philippine-duchesne.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound manuscript contact sheet inspected at e76d129cb90a429c7cbc525922974c2538f83524. Historical portrait of Saint Rose Philippine Duchesne, reproduced as the frontispiece of her 1914 biography; not identified as a photograph from life.",
+      "rights_evidence": "Exact linked frontispiece is labeled MOTHER PHILIPPINE DUCHESNE in the digitized original edition. Title page and copyright page identify New York, The America Press, 1914. US published work copyright expired; source-country US. The historical printed reproduction is used, not a claim of rights in an independently sourced original painting. No Project Gutenberg trademark or license text reproduced. https://www.gutenberg.org/files/32165/32165-h/32165-h.htm",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical portrait of Saint Rose Philippine Duchesne, reproduced as the frontispiece of her 1914 biography; not identified as a photograph from life.",
+        "es": "Retrato histórico de santa Rosa Filipina Duchesne, reproducido como frontispicio de su biografía de 1914; no se identifica como fotografía tomada en vida."
+      },
+      "credit_bilingual": {
+        "en": "Mother Philippine Duchesne — Unidentified portrait artist. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Public domain.",
+        "es": "Madre Filipina Duchesne — artista no identificado. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Dominio público."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ],
+      "categories": [
+        "Carlo Acutis"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ],
+      "categories": [
+        "Angela Merici"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ],
+      "categories": [
+        "Antoni Maria Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ],
+      "categories": [
+        "Columbanus"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ],
+      "categories": [
+        "Jean Eudes"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ],
+      "categories": [
+        "Cristóbal Magallanes Jara",
+        "Mexican martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ],
+      "categories": [
+        "Miguel Pro"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ],
+      "categories": [
+        "Josephine Bakhita"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ],
+      "categories": [
+        "Maria Goretti"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ],
+      "categories": [
+        "Charbel Makhlouf"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ],
+      "categories": [
+        "Eusebius of Vercelli"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ],
+      "categories": [
+        "Anthony Mary Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ],
+      "categories": [
+        "Jerome Emiliani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ],
+      "categories": [
+        "Saint Giovanni Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ],
+      "categories": [
+        "Saint Pancratius"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ],
+      "categories": [
+        "Charles Lwanga",
+        "Martyrs of Uganda"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "pancras-of-rome",
+      "provider": "commons",
+      "file": "Beeld van heilige Pancratius, RP-P-OB-4480(R).jpg",
+      "evidence": "Rijksmuseum exact object RP-P-OB-4480(R), https://id.rijksmuseum.nl/200121075, public domain woodcut, catalog explicitly identifies martyr Pancras of Rome and original block publication in 1509. Inspect exact institutional Commons file."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "provider": "claret-archive",
+      "source_url": "https://www.cescvic.org/secciones/sant-antoni-m-claret/vida-del-p-claret/",
+      "evidence": "Claretian Spirituality Centre identifies a 1928 Barcelona postcard series, Blocs Claretians, Retrats del V.P. Anton M. Claret i Clarà, Series A, 16 photogravure cards, Mumbrú. Several photos credited A Trinquart Paris 1868. BnF authority confirms Antoine-René Trinquart (1814–1871), https://catalogue.bnf.fr/ark:/12148/cb404882667. Acquire archive reference thumbnails for exact comparison with already reviewed Commons P Claret241.jpg. Stage only; no license inference from archive page."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "provider": "commons",
+      "file": "P Claret241.jpg",
+      "evidence": "Existing hash-bound candidate; compare exact pose, backdrop, crop with CESC 1928 published postcard series; BnF authority confirms photographer death 1871. Do not clear until exact published image match."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "provider": "commons",
+      "file": "Namugongo Martyrs Basilica exterior.jpg",
+      "evidence": "Contextual photograph of memorial basilica at martyrdom site; check exact photographer license, publicly visible architecture, Uganda Copyright Act s14(1)(g), https://ulii.org/en/akn/ug/act/2006/19/eng@2026-05-22 and US 17 USC 120(a). No modern sculpture as focal subject."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "provider": "commons",
+      "file": "Namugongo Martyrs Shrine exterior view.jpg",
+      "evidence": "Alternative contextual exterior, verify exact license and architectural rights; no claim to depict martyrs."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "provider": "commons",
+      "file": "Karoli Lwanga and his followers.jpg",
+      "evidence": "Albert Wider 1962 depiction of 22 martyrs. Commons unrestricted permission claim cites heiligenlexikon.de but no original rights-holder statement; hold unless permission chain independently verified."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "provider": "commons",
+      "file": "Miguel Agustín Pro (Belgium, December 1925).jpg",
+      "evidence": "Exact record names John J. Druhan, credits Archives of New Orleans Province of Society of Jesus, Loyola University New Orleans Monroe Library. Anonymous pre-1931 license template contradicts named creator; original publication and creator rights need independent verification. Authentic portrait candidate, not cleared."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "provider": "commons",
+      "file": "Pan Annaya in Winter.JPG",
+      "evidence": "Previously reviewed panorama includes later church (1974), Lebanese Article 31 limited to media; do not assume general commercial panorama rights. Prefer image of historic hermitage or birthplace, verify exact architecture."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "anthony-mary-claret",
+      "title": "P Claret241.jpg",
+      "sha256": "b91a61cf7379824360036945efda31c3dfbd1293d49c8be95f1b9c920b53142c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P_Claret241.jpg",
+      "decision": "not_selected",
+      "reason": "See outstanding source-specific hold; not cleared."
+    },
+    {
+      "id": "columban",
+      "title": "Missel de Bobbio - BNF Lat13246 f11v.jpeg",
+      "sha256": "bb5700b143b7658e5771ffa782134e9ac8028427745b543c5da1cb67f804b62b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Missel_de_Bobbio_-_BNF_Lat13246_f11v.jpeg",
+      "decision": "not_selected",
+      "reason": "See outstanding source-specific hold; not cleared."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Image NDdesCoeurs.jpg",
+      "sha256": "10f6a0f74118f18247487d1c1657a56df7af1f1cd83b3c65fe0b914113b769ae",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Image_NDdesCoeurs.jpg",
+      "decision": "not_selected",
+      "reason": "See outstanding source-specific hold; not cleared."
+    },
+    {
+      "id": "john-eudes",
+      "title": "EudisteFund.jpg",
+      "sha256": "f85fdfebea062d7929d5a1bc0811188d04adbc035aa7b111fea3e7f1bd03564d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EudisteFund.jpg",
+      "decision": "not_selected",
+      "reason": "See outstanding source-specific hold; not cleared."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "title": "Mother Philippine Duchesne",
+      "sha256": "d947eb5a35bee070a58a98143a3ea8f40aca78bf797fd93f34a29a35a306a9be",
+      "source_url": "https://www.gutenberg.org/files/32165/32165-h/32165-h.htm",
+      "decision": "cleared",
+      "reason": "Exact original published frontispiece verified."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Pan Annaya in Winter.JPG",
+      "sha256": "95f3da7eb93274b251603730779142a15a4f26364ecbdb7e9ce89db97e741d5a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pan_Annaya_in_Winter.JPG",
+      "decision": "not_selected",
+      "reason": "See outstanding source-specific hold; not cleared."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "1896-12-maggio-lunedi.jpg",
+      "sha256": "2491d8a3732723824fc2ca7d056d8f5dbcf592e9da0922f9973dae89b98e5e80",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1896-12-maggio-lunedi.jpg",
+      "decision": "not_selected",
+      "reason": "See outstanding source-specific hold; not cleared."
+    }
+  ],
+  "held": [
+    {
+      "id": "carlo-acutis",
+      "reason": "Modern portraits, reliquary and sculptures have unresolved original copyright. Seek explicit permission from family or official cause; no generated likeness."
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Calzavacca pastel source is Italian museum website; original reproduction/heritage reuse conditions unresolved. Seek early published portrait."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "reason": "Photographer death and 1928 postcard series identified; exact image match still required."
+    },
+    {
+      "id": "columban",
+      "reason": "Bobbio Missal scan is historical PD underlying work but BnF Gallica commercial reuse requires license (https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica). Seek alternative unrestricted institutional manuscript."
+    },
+    {
+      "id": "john-eudes",
+      "reason": "1925 engraving exact edition unidentified; 1909 Francisi painting display documented but not US publication or creator term. Seek original published book."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "reason": "Historic portrait source and publication unverified, low resolution. Seek contemporary publication or licensed contextual site."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "1925 portrait archive and photographer identified, but Commons license conflicts with named creator. Seek archive publication/rights record."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "Known photographs often 1931 or later, original photographer/publication terms unresolved. Seek authorized Canossian archive or historic contextual image."
+    },
+    {
+      "id": "maria-goretti",
+      "reason": "Widely circulated photo identity disputed; Italian residence photograph rights/heritage conditions unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Annaya panorama includes 1974 church, Lebanese Art.31 media-only exception not sufficient for unrestricted app reuse. Seek verified old hermitage exterior."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "reason": "BnF medieval manuscript reproduction terms unresolved; seek open-access historical print."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "reason": "Historical paintings lack documented creator, date and reproduction provenance."
+    },
+    {
+      "id": "jerome-emiliani",
+      "reason": "Auction painting and tomb/display underlying rights unresolved; seek institutional historical print."
+    },
+    {
+      "id": "john-leonardi",
+      "reason": "Devotional portraits lack reliable original artist/date and reproduction rights."
+    },
+    {
+      "id": "pancras-of-rome",
+      "reason": "Calendar date conflict; new Rijksmuseum 1509 woodcut target has documented subject and public domain designation."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "reason": "Modern Wider artwork permission chain unverified; new licensed exterior shrine targets pending exact review."
+    }
+  ],
+  "strategy": "Exact source follow-up, compare archive evidence, preserve explicit blockers for every outstanding ID. No automatic clearance or claim of exhaustive research."
+}
