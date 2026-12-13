@@ -1,0 +1,40 @@
+[
+  {
+    "provider": "commons",
+    "title": "SAINT CHARLES LWANGA AND COMPANIONS.jpg",
+    "artist": "JoeyWhisperz",
+    "description": "Saint Charles Lwanga & Companions, Martyrs of Uganda June 3rd",
+    "credit": "Own work",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SAINT_CHARLES_LWANGA_AND_COMPANIONS.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/SAINT_CHARLES_LWANGA_AND_COMPANIONS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/SAINT_CHARLES_LWANGA_AND_COMPANIONS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_sha1": "dc252468e122d6a1337edc386632eb630ac21ca8",
+    "original_width": 900,
+    "original_height": 500,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "restrictions": "",
+    "copyrighted": "True",
+    "attribution_required": "true",
+    "categories": [
+      "Category:3 June",
+      "Category:CC-BY-SA-4.0",
+      "Category:Files with coordinates missing SDC location of creation",
+      "Category:Martyrs of Uganda",
+      "Category:Self-published work",
+      "Category:Uploaded with Mobile/Android"
+    ],
+    "rights_screen": "source_claim_cc_attribution",
+    "approval": "not_approved",
+    "source_evidence": "Exact subject category or historically constrained title search; subject and rights need manual review.",
+    "local_image": "images/charles-lwanga-and-companions-6.webp",
+    "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/SAINT_CHARLES_LWANGA_AND_COMPANIONS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "downloaded_sha256": "967eba1094338c23eea5cd06ded77f3342da3a4e3864d377951d3ed0404c67b0",
+    "optimized_sha256": "ac68514c7e84fe57cbe0314eabcdfd24cc996bd0359588ec88d0fc9c2be00ad0",
+    "width": 900,
+    "height": 500,
+    "asset_status": "staged_pending_review",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "id": "charles-lwanga-and-companions"
+  }
+]
