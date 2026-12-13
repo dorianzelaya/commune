@@ -6710,6 +6710,192 @@
         "en": "Jeutendorf Pfarrkirche11.jpg — BSonne (photograph); Joseph Linck (altarpiece, 1731). Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
         "es": "Jeutendorf Pfarrkirche11.jpg — BSonne (photograph); Joseph Linck (altarpiece, 1731). Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
       }
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "provider": "commons",
+      "title": "Columbus Hospital, Chicago in 1922.png",
+      "artist": "Unknown photographer",
+      "credit": "History of Medicine and Surgery, and Physicians and Surgeons of Chicago, 1922, p. 310",
+      "date": "1922",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Columbus_Hospital,_Chicago_in_1922.png",
+      "source_sha1": "b2c46c14b2eedb8f40280d0f0c0032ac2cba8a44",
+      "downloaded_sha256": "c0f8d8dc65d30859b5c6d8498d197b6ac56c02a2b54f7884a2b71f48e3b1a8b7",
+      "artifact": "remaining",
+      "artifact_path": "images/frances-xavier-cabrini-1.webp",
+      "sha256": "4ec2a56ab67c817176ac13d72ea6986f0eaeacf745575d9e45f5a5170b3940f3",
+      "asset_path": "frontend/public/saints-artwork/frances-xavier-cabrini.webp",
+      "url": "/saints-artwork/frances-xavier-cabrini.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Columbus Hospital in Chicago, founded by Saint Frances Xavier Cabrini in 1905, as pictured in a 1922 publication.",
+      "rights_evidence": "Exact printed US publication, page 310, caption 2548 Lake View Avenue; source record https://commons.wikimedia.org/wiki/File:Columbus_Hospital,_Chicago_in_1922.png. US publication 1922, copyright expired; faithful scan. Archdiocese of Chicago and shrine independently confirm Cabrini established Columbus Hospital in 1905: https://cabrininationalshrine.org/about/ . Contextual image, not a portrait.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Columbus Hospital in Chicago, founded by Saint Frances Xavier Cabrini in 1905, as pictured in a 1922 publication.",
+        "es": "Hospital Columbus de Chicago, fundado por santa Francisca Javier Cabrini en 1905, según una publicación de 1922."
+      },
+      "credit_bilingual": {
+        "en": "Columbus Hospital, Chicago in 1922.png — Unknown photographer. History of Medicine and Surgery, and Physicians and Surgeons of Chicago, 1922, p. 310. Public domain.",
+        "es": "Columbus Hospital, Chicago in 1922.png — Unknown photographer. History of Medicine and Surgery, and Physicians and Surgeons of Chicago, 1922, p. 310. Dominio público."
+      }
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (14 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "artist": "Paco Marí (Francisco María Blanco, 1914–1972)",
+      "credit": "Fondo Marín–Kutxa Fototeka, supplied by Hauxe via GureGipuzkoa, image 14/25",
+      "date": "1954",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(14_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "source_sha1": "2c5f3b9d5c92276421794541f7072fa86c1178c6",
+      "downloaded_sha256": "5c295e7b80c6d2180262050e5de81ed4d82b82b37359916ca1c64736cf110eda",
+      "artifact": "remaining",
+      "artifact_path": "images/john-xxiii-8.webp",
+      "sha256": "41c52c7d8a4e6949357ffd61bac16eb48633b991f9e5a55b2bda561810ace330",
+      "asset_path": "frontend/public/saints-artwork/john-xxiii.webp",
+      "url": "/saints-artwork/john-xxiii.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Cardinal Angelo Roncalli, later Pope Saint John XXIII, at a baptism in Pasai Donibane, Spain, in 1954.",
+      "rights_evidence": "Exact source file revision 1226946660 identifies photographer, date, dry-plate negative, collection acquired in 1973 and supplied by Kutxa Fototeka under CC BY-SA 3.0; original photo licensed, not merely scan. No independent modern artwork focal. https://commons.wikimedia.org/w/index.php?oldid=1226946660 . Retain attribution, source, license and modification notice in both languages.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Cardinal Angelo Roncalli, later Pope Saint John XXIII, at a baptism in Pasai Donibane, Spain, in 1954.",
+        "es": "El cardenal Angelo Roncalli, futuro papa san Juan XXIII, en un bautismo en Pasai Donibane, España, en 1954."
+      },
+      "credit_bilingual": {
+        "en": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (14 de 25) - Fondo Marín-Kutxa Fototeka.jpg — Paco Marí (Francisco María Blanco, 1914–1972). Fondo Marín–Kutxa Fototeka, supplied by Hauxe via GureGipuzkoa, image 14/25. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(14_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (14 de 25) - Fondo Marín-Kutxa Fototeka.jpg — Paco Marí (Francisco María Blanco, 1914–1972). Fondo Marín–Kutxa Fototeka, supplied by Hauxe via GureGipuzkoa, image 14/25. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(14_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "maximilian-kolbe",
+      "provider": "commons",
+      "title": "Stara kaplica N-ow1927 fc30.jpg",
+      "artist": "Fczarnowski",
+      "credit": "Wikimedia Commons; historic wooden chapel, Niepokalanów, Poland",
+      "date": "Modern photograph of 1927 chapel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc30.jpg",
+      "source_sha1": "7b05d8d58b8d1392d3f1dc3426ac9acf30273f98",
+      "downloaded_sha256": "b8fc849007afb3151acdd03b2416e43fbec7fa87967e07c4fd8d3e2adb8e27b5",
+      "artifact": "remaining",
+      "artifact_path": "images/maximilian-kolbe-3.webp",
+      "sha256": "e59ebe75af5fdda22af37acd4307d212c16ef3d6f8cea5cbaa64e253c09db1c3",
+      "asset_path": "frontend/public/saints-artwork/maximilian-kolbe.webp",
+      "url": "/saints-artwork/maximilian-kolbe.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. The original wooden chapel at Niepokalanów, founded by Saint Maximilian Kolbe in 1927; contextual exterior photograph.",
+      "rights_evidence": "Exact file declares own work under CC BY-SA 4.0. Monastery history confirms Kolbe founded Niepokalanów in 1927: https://niepokalanow.pl/klasztor/historia/ ; shrine publication documents first Mass in the wooden chapel in November 1927. Exterior architecture, publicly visible, Poland Art. 33(1) https://www.wipo.int/wipolex/en/legislation/details/22307 and US 17 USC 120(a); historic functional architecture, no focal modern sculpture. Preserve same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "The original wooden chapel at Niepokalanów, founded by Saint Maximilian Kolbe in 1927; contextual exterior photograph.",
+        "es": "Capilla original de madera de Niepokalanów, fundado por san Maximiliano Kolbe en 1927; fotografía contextual del exterior."
+      },
+      "credit_bilingual": {
+        "en": "Stara kaplica N-ow1927 fc30.jpg — Fczarnowski. Wikimedia Commons; historic wooden chapel, Niepokalanów, Poland. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc30.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Stara kaplica N-ow1927 fc30.jpg — Fczarnowski. Wikimedia Commons; historic wooden chapel, Niepokalanów, Poland. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc30.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "provider": "commons",
+      "title": "Laureano Atlas-retrato de fray Francisco Díaz.jpg",
+      "artist": "Laureano Atlas, after Fray José Azcarate",
+      "credit": "Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid: Domingo Fernández de Arrojo, 1752",
+      "date": "1752",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_fray_Francisco_D%C3%ADaz.jpg",
+      "source_sha1": "3b95ed473079b911b220c5cd7b6147713ad35684",
+      "downloaded_sha256": "b2c87e79c323c682bcbb010bfff3ebf8d28c63e06f6a3a661daa019c356d4fad",
+      "artifact": "remaining",
+      "artifact_path": "images/augustine-zhao-rong-and-companions-10.webp",
+      "sha256": "f6406c37b54105d73f041f45316bfe035d780e2145669acc50824fdc13c5224b",
+      "asset_path": "frontend/public/saints-artwork/augustine-zhao-rong-and-companions.webp",
+      "url": "/saints-artwork/augustine-zhao-rong-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Historical engraving of Saint Francisco Díaz, one of the Chinese martyrs, published in 1752; Augustine Zhao Rong and the other companions are not depicted.",
+      "rights_evidence": "Exact file revision 934778487 identifies signed Manila engraving and Madrid publication 1752; edition independently corroborated by library catalog https://buscador.adabi.org.mx/vufind/Record/1111888 . Original historical print outside Spanish/Philippine and US copyright terms; faithful scan. Pontifical Mission Societies identifies Francisco Díaz among the Chinese martyrs: https://www.ppoomm.va/es/notizie-eventi/eventi/eventos/9-07-2024.html . No claim to depict Zhao Rong or whole group.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Francisco Díaz, one of the Chinese martyrs, published in 1752; Augustine Zhao Rong and the other companions are not depicted.",
+        "es": "Grabado histórico de san Francisco Díaz, uno de los mártires de China, publicado en 1752; no aparecen san Agustín Zhao Rong ni los demás compañeros."
+      },
+      "credit_bilingual": {
+        "en": "Laureano Atlas-retrato de fray Francisco Díaz.jpg — Laureano Atlas, after Fray José Azcarate. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid: Domingo Fernández de Arrojo, 1752. Public domain.",
+        "es": "Laureano Atlas-retrato de fray Francisco Díaz.jpg — Laureano Atlas, after Fray José Azcarate. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid: Domingo Fernández de Arrojo, 1752. Dominio público."
+      }
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "provider": "commons",
+      "title": "Baitenhausen Kirche Querhausfresko links Meersburg detail 7.jpg",
+      "artist": "Johann Wolfgang Baumgartner (1712–1761); photograph by Andreas Praefcke",
+      "credit": "Wallfahrtskirche Maria zum Berge Karmel, Baitenhausen, Meersburg, Germany",
+      "date": "1760 fresco; modern photograph",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baitenhausen_Kirche_Querhausfresko_links_Meersburg_detail_7.jpg",
+      "source_sha1": "05a410fc7c7c5407ed967bfad7feec81527d0e18",
+      "downloaded_sha256": "0d4fa318de33f140da0c90895d91fe06aa1406701fcf3fb8fe28d5fbede54d3b",
+      "artifact": "remaining",
+      "artifact_path": "images/most-holy-name-of-mary-4.webp",
+      "sha256": "abdc437c47f3369fc6a5908924c3870f9e14cea2d4eba0e7c088c267b67b2b44",
+      "asset_path": "frontend/public/saints-artwork/most-holy-name-of-mary.webp",
+      "url": "/saints-artwork/most-holy-name-of-mary.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Marian symbolism in a 1760 fresco: a crescent moon and stars, from a composition honoring Mary as beautiful as the moon. Contextual image for the Holy Name of Mary.",
+      "rights_evidence": "Exact source record identifies artist, 1760 fresco and photographer's own public-domain dedication (PD-self); original fresco outside German and US copyright terms. Source describes moon and stars as Marian monogram and contextualizes the fresco's Song of Songs 6:9 inscription. https://commons.wikimedia.org/wiki/File:Baitenhausen_Kirche_Querhausfresko_links_Meersburg_detail_7.jpg . No claim to be specific feast artwork.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Marian symbolism in a 1760 fresco: a crescent moon and stars, from a composition honoring Mary as beautiful as the moon. Contextual image for the Holy Name of Mary.",
+        "es": "Simbolismo mariano en un fresco de 1760: luna creciente y estrellas, de una composición que honra a María como hermosa cual la luna. Imagen contextual del Santo Nombre de María."
+      },
+      "credit_bilingual": {
+        "en": "Baitenhausen Kirche Querhausfresko links Meersburg detail 7.jpg — Johann Wolfgang Baumgartner (1712–1761); photograph by Andreas Praefcke. Wallfahrtskirche Maria zum Berge Karmel, Baitenhausen, Meersburg, Germany. Public domain.",
+        "es": "Baitenhausen Kirche Querhausfresko links Meersburg detail 7.jpg — Johann Wolfgang Baumgartner (1712–1761); photograph by Andreas Praefcke. Wallfahrtskirche Maria zum Berge Karmel, Baitenhausen, Meersburg, Germany. Dominio público."
+      }
+    },
+    {
+      "id": "martin-de-porres",
+      "provider": "commons",
+      "title": "Casa San Martin de Porres01.jpg",
+      "artist": "Pitxiquin",
+      "credit": "Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru",
+      "date": "Modern photograph of historic house",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg",
+      "source_sha1": "75067551045cdd80159dc5ce6e4c894acf4c33a2",
+      "downloaded_sha256": "dee0be9833e3985de5e770a28997f7795adb6c4d38a9a018629193417b2a04eb",
+      "artifact": "remaining",
+      "artifact_path": "images/martin-de-porres-3.webp",
+      "sha256": "2f053483e087fd1dc8123f900dbf9aca816dac4d5ac7799647514af6316d1adb",
+      "asset_path": "frontend/public/saints-artwork/martin-de-porres.webp",
+      "url": "/saints-artwork/martin-de-porres.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Historic birthplace site of Saint Martin de Porres in Lima; contextual exterior photograph, not a portrait.",
+      "rights_evidence": "Exact own-work photograph CC BY-SA 4.0, source category and facade identify historic Casa natal (LIM-298). World Monuments Fund Lima heritage guide identifies birthplace at Jr. Callao 535, sixteenth-century site: https://www.wmf.org/sites/default/files/article/pdfs/lima%20book-high.pdf#page=45 . File description gives a conflicting street name, not repeated in caption; source category and visual facade identify house. Peru copyright Decree 822 Art. 43(e) permits exterior facade reproduction, credit location and creator if known https://www.wipo.int/wipolex/en/legislation/details/3412 ; US 17 USC 120(a). No focal modern sculpture; retain same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Historic birthplace site of Saint Martin de Porres in Lima; contextual exterior photograph, not a portrait.",
+        "es": "Lugar histórico del nacimiento de san Martín de Porres en Lima; fotografía contextual del exterior, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
     }
   ],
   "shared_artwork": [
@@ -7280,5 +7466,6 @@
   "review_12_clearance_commit": "2b0c7b1f18006f63ed87af59430616a3edc14a18",
   "review_7_clearance_commit": "5e3dacb6b8c399ee18de20d3154bdb76bd6b4098",
   "review_8_clearance_commit": "a70d743f00dece2cbb7f4fbcba2250b724eb6a54",
-  "review_9_clearance_commit": "33489f8c8d6b16271a7f51c9e7af8d6dc469e584"
+  "review_9_clearance_commit": "33489f8c8d6b16271a7f51c9e7af8d6dc469e584",
+  "review_157_clearance_commit": "d279c41d91a02980bb5c3bfea300fe85a808873a"
 }
