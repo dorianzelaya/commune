@@ -1,0 +1,554 @@
+{
+  "source_report_commit": "c8f4ae3aaecda2ae5b4bb3c10d64cb8c2c0c10cf",
+  "source_run_head": "45b8ad191a9a4030fd32c6c37ba893aae061cabe",
+  "prior_cleared_count": 222,
+  "new_cleared": [
+    {
+      "id": "louis-de-montfort",
+      "provider": "brugge",
+      "title": "Louis-Marie Grignon de Montfort",
+      "artist": "Van de Vyvere-Petyt lithographic workshop (museum catalog attribution: Jacques Petyt; 1890 imprint postdates his death)",
+      "credit": "Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III",
+      "date": "1890",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://www.museabrugge.be/en/collection/work/id/0020_gro0336_iii",
+      "manifest_url": "https://dam.museabrugge.be/iiif/3/2607/manifest.json",
+      "downloaded_url": "https://dam.museabrugge.be/iiif/2/public%2F2607.tif/full/1200,/0/default.jpg",
+      "downloaded_sha256": "36542b22e6c645e5510f2156da365ae834050f7ddc37682b291801a0b71ade5c",
+      "artifact": "museum",
+      "artifact_path": "images/louis-de-montfort-1.webp",
+      "sha256": "5a7816ccdeb7ecbc1da606f94c2f4828c40d7fafae99a3f44056ea44b93f2f50",
+      "asset_path": "frontend/public/saints-artwork/louis-de-montfort.webp",
+      "url": "/saints-artwork/louis-de-montfort.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound museum contact sheet reviewed at c8f4ae3aaecda2ae5b4bb3c10d64cb8c2c0c10cf. 1890 neo-Gothic devotional lithograph of Saint Louis-Marie Grignion de Montfort.",
+      "rights_evidence": "Musea Brugge exact catalog identifies the sitter, print date 1890 and publisher Van de Vyvere-Petyt; marks Publiek Domein and links the exact IIIF manifest, which returned publicdomain/mark/1.0. The catalog credits Jacques Petyt (1822–1871), but explains that Karel Van de Vyvere-Petyt (1852–1922) ran the workshop in 1875–1914. The 1890 printed imprint confirms workshop attribution; original Belgian publication predates 1931 and creators/workshop terms expired in Belgium and US. No claim that Jacques personally made the 1890 impression. https://www.museabrugge.be/en/collection/work/id/0020_gro0336_iii",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "1890 neo-Gothic devotional lithograph of Saint Louis-Marie Grignion de Montfort.",
+        "es": "Litografía devocional neogótica de san Luis María Grignion de Montfort, de 1890."
+      },
+      "credit_bilingual": {
+        "en": "Louis-Marie Grignon de Montfort — Van de Vyvere-Petyt workshop (museum catalog: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Public domain.",
+        "es": "Louis-Marie Grignon de Montfort — Taller Van de Vyvere-Petyt (catálogo del museo: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Dominio público."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ],
+      "terms": [
+        "Name of Mary",
+        "Ave Maria monogram",
+        "Maria monogram",
+        "Holy Name of Mary"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ],
+      "terms": [
+        "Martín de Porres",
+        "Martin de Porres",
+        "Martín de Porras"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": [],
+      "terms": [
+        "Francesca Cabrini",
+        "Mother Cabrini",
+        "Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": [],
+      "terms": [
+        "Katharine Drexel",
+        "Katherine Drexel",
+        "Mother Katharine"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ]
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": [],
+      "terms": [
+        "Marianne Cope",
+        "Mother Marianne",
+        "Kapiolani Home"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ]
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": [],
+      "terms": [
+        "Francis Xavier Seelos",
+        "Franz Xaver Seelos"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ],
+      "terms": [
+        "Padre Pio",
+        "Pio da Pietrelcina",
+        "Pius of Pietrelcina",
+        "San Giovanni Rotondo"
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": [],
+      "terms": [
+        "Faustyna Kowalska",
+        "Faustina Kowalska",
+        "Helena Kowalska"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ],
+      "terms": [
+        "Maksymilian Kolbe",
+        "Maximilian Kolbe",
+        "Niepokalanów"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ]
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": [],
+      "terms": [
+        "Edith Stein",
+        "Teresa Benedicta",
+        "Theresia Benedicta"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": [],
+      "terms": [
+        "John XXIII",
+        "Giovanni XXIII",
+        "Angelo Roncalli",
+        "Pope John XXIII"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": [],
+      "terms": [
+        "Apollinaris of Ravenna",
+        "Sant'Apollinare in Classe",
+        "Apollinaire de Ravenne"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ]
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Kim Taegon",
+        "Paul Chong Hasang",
+        "Korean martyrs",
+        "Martyrs of Korea"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": [],
+      "terms": [
+        "Augustine Zhao Rong",
+        "Chinese martyrs",
+        "Martyrs of China",
+        "Martyrs de Chine"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ]
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": [],
+      "terms": [
+        "Lorenzo Ruiz",
+        "Lawrence Ruiz",
+        "Martyrs of Nagasaki"
+      ]
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": [],
+      "terms": [
+        "Seven Holy Founders",
+        "Seven Founders Servites",
+        "Servite founders",
+        "Sette santi fondatori"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "korean-martyrs",
+      "provider": "commons",
+      "file": "Vénérable André Kim, photographie d’une peinture à l’huile de Tjyang Louis - 1920.jpg",
+      "evidence": "1924 French publication Le catholicisme en Corée, son origine et ses progrès, original painting credited to Tjyang Louis; verify artist death and source-country term. Contextual portrait of Andrew Kim only."
+    },
+    {
+      "id": "korean-martyrs",
+      "provider": "commons",
+      "file": "Launay, Dallet - La Corée et les missionnaires, 1901-p267.jpg",
+      "evidence": "1901 French publication, Tours, Launay and Dallet, p.267, book scan from HathiTrust; inspect exact subject and caption. Contextual depiction, not all martyrs."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "provider": "commons",
+      "file": "Tonkin martyrs1.JPG",
+      "evidence": "Published in Die katholischen Missionen, August 1903, exact Commons file says beatified 1900, CC BY 3.0 reproduction. Confirm underlying historic image and identify group; not all 117."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "provider": "commons",
+      "file": "Martyrs of Tonkin.jpg",
+      "evidence": "1906 beatification prayer card, CC BY 2.0 photographer; check actual card imprint, source country and individual subjects."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "provider": "commons",
+      "file": "Martyrerp 1.jpg",
+      "evidence": "Le Monde illustré, 27 February 1858, French historical illustration of Auguste Chapdelaine, one of the Chinese martyrs. Verify printed source and consider non-graphic alternative; not Zhao Rong or whole group."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "provider": "commons",
+      "file": "Auguste Chapdelaine.jpg",
+      "evidence": "Mid-19th century portrait attributed to anonymous painter; MEP reproduction; original US publication basis missing, hold until verified."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "commons",
+      "file": "Jean Eudes et son tonneau.jpg",
+      "evidence": "1909 engraving from Vie populaire des saints; Hyppocastanum own reproduction CC0, verify original printed edition and artist/date."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "commons",
+      "file": "EudisteFund.jpg",
+      "evidence": "1909 beatification painting of Eudes and members of his congregations, source Eudists; verify original artist/publication and reproduction."
+    },
+    {
+      "id": "marianne-cope",
+      "provider": "commons",
+      "file": "Gibson and Mother Marianne Cope (PP-72-4-024).jpg",
+      "evidence": "Hawaii State Archives PP-72-4-024, 1886 group photograph at Kapiolani Home; verify original US publication or other US public-domain basis, exact participants; not assumed cleared."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "provider": "commons",
+      "file": "Miguel Agustin Pro (1891-1927).jpg",
+      "evidence": "Anonymous photograph dated 22 Nov 1927, Commons claims pre-1931 publication; Mexican source-country term and original publication remain to verify."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "325AssisiSMariaMaggiore.jpg",
+      "evidence": "Geobia own CC BY-SA 3.0 photograph of historic apse and bell tower of Carlo's burial church in Assisi in 2009. Contextual only, predates burial; assess Italian cultural heritage restrictions before clearance."
+    },
+    {
+      "id": "katharine-drexel",
+      "provider": "commons",
+      "file": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg",
+      "evidence": "Printed 1904 US publication, Internet Archive book page n267, LC contributing library. Verify St Catherine's Indian School caption and historical association. Do not infer rights just from Flickr no restrictions; stage for review only, exact SHA1 45d746bbab00945fff60ffe72c3b9e019d0d03b2.",
+      "verified_publication_sha1": "45d746bbab00945fff60ffe72c3b9e019d0d03b2"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "columban",
+      "title": "San Colombano.jpg",
+      "sha256": "81d4187b0433a247c40779379eb943a4b16b08f3d5900f8a498eb5b28f3ca27c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Colombano.jpg",
+      "decision": "not_selected",
+      "reason": "Stained glass photographer/source rights unverified."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "Ranke House and Cabrini Hospital, Madison St, Seattle, circa 1925 (MOHAI 9035).jpg",
+      "sha256": "bae50e51b6d343831f14c321e2909d590f2f0c64beba003e557d3466dc551755",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ranke_House_and_Cabrini_Hospital,_Madison_St,_Seattle,_circa_1925_(MOHAI_9035).jpg",
+      "decision": "not_selected",
+      "reason": "Circa 1925 date and Commons PD claim, but original publication not independently established; retain hold."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Louis-Marie Grignon de Montfort",
+      "sha256": "5a7816ccdeb7ecbc1da606f94c2f4828c40d7fafae99a3f44056ea44b93f2f50",
+      "source_url": "https://www.museabrugge.be/en/collection/work/id/0020_gro0336_iii",
+      "decision": "cleared",
+      "reason": "Exact museum catalog and manifest rights verified; see clearance row."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Guercino - Madonna con bambino, San Pancrazio e santa monaca.jpg",
+      "sha256": "eafa1fa0c5d1014092b3be22890799ad2a513023f3289afbb699e71d129af63d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guercino_-_Madonna_con_bambino,_San_Pancrazio_e_santa_monaca.jpg",
+      "decision": "not_selected",
+      "reason": "Pinterest source reproduction and Italian heritage reuse uncertain."
+    }
+  ],
+  "held": [
+    {
+      "id": "frances-xavier-cabrini",
+      "reason": "MOHAI Austin Seward collection 1980.6877.48, 1925 photo of hospital, corroborated by HistoryLink https://www.historylink.org/File/2325, but historical publication unverified. Prefer LOC 1939 portrait with documented nonrenewal; CDN failure remains."
+    },
+    {
+      "id": "columban",
+      "reason": "Unknown photographer, historic stained glass but exact original rights unresolved; possible contextual St Gall manuscript Cod. Sang. 1346, Biblissima https://iiif.biblissima.fr/collections/manifest/f03c7675c6ee0c60e8d835a753a908015209b2fa (verify institution reuse terms and exact page)."
+    },
+    {
+      "id": "pancras-of-rome",
+      "reason": "Pinterest-sourced Guercino image not cleared."
+    },
+    {
+      "id": "john-xxiii",
+      "reason": "LOC 96516142 UPI portrait explicitly publication may be restricted; not a clearance."
+    }
+  ],
+  "strategy": "Exact historic publication and archive sources, including group memorials. Stage narrow source-hash-specific 1904 US published book image for visual review without automatically clearing it."
+}

@@ -1,4 +1,4 @@
-name: Saints artwork reviewed historical prints and direct museum acquisition
+name: Saints artwork museum clearance and historic publication acquisition
 on:
   push:
     branches: [research/saints-artwork]
@@ -23,37 +23,37 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=d84c02230b09269a7603a2c82501e950f816eeb9&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=45b8ad191a9a4030fd32c6c37ba893aae061cabe&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
           echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-historical-review
+          name: commune-saints-artwork-museum-review
           run-id: ${{ steps.prior.outputs.run }}
           github-token: ${{ github.token }}
-          path: historical-review
+          path: museum-review
       - name: Install reviewed asset and validate inventory
-        run: python tools/saints-artwork/review_10_install.py historical-review museum-review --install-only
+        run: python tools/saints-artwork/review_4_install.py museum-review publication-review --install-only
       - name: Persist validated installation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install 3 reviewed historical artworks'
+          git commit -m 'Install reviewed Montfort museum lithograph'
           git push origin HEAD:research/saints-artwork
       - name: Acquire exact and title-constrained candidates
-        run: python tools/saints-artwork/museum_search.py museum-review
+        run: python tools/saints-artwork/publication_search.py publication-review
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: commune-saints-artwork-museum-review
-          path: museum-review/
+          name: commune-saints-artwork-publication-review
+          path: publication-review/
           retention-days: 14
       - name: Persist review evidence
         run: |
-          mkdir -p docs/saints-artwork-research/museum-contact
-          cp museum-review/contact/* docs/saints-artwork-research/museum-contact/ || true
-          cp museum-review/report.json docs/saints-artwork-research/museum-report.json
-          cp museum-review/summary.json docs/saints-artwork-research/museum-summary.json
+          mkdir -p docs/saints-artwork-research/publication-contact
+          cp publication-review/contact/* docs/saints-artwork-research/publication-contact/ || true
+          cp publication-review/report.json docs/saints-artwork-research/publication-report.json
+          cp publication-review/summary.json docs/saints-artwork-research/publication-summary.json
           git add docs/saints-artwork-research
-          git commit -m 'Record direct museum artwork acquisition evidence'
+          git commit -m 'Record historic publication acquisition evidence'
           git push origin HEAD:research/saints-artwork
