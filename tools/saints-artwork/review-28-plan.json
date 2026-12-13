@@ -1,0 +1,598 @@
+{
+  "source_report_commit": "2c6cd1e7a5e43944307b175eadecf399dd85c1f7",
+  "source_run_id": 49174879848,
+  "prior_cleared_count": 241,
+  "new_cleared": [
+    {
+      "id": "pancras-of-rome",
+      "provider": "Wikimedia Commons / Rijksmuseum",
+      "title": "Beeld van heilige Pancratius, RP-P-OB-4480(R).jpg",
+      "artist": "Lucas Cranach I (the Elder, 1472–1553)",
+      "credit": "Rijksmuseum, RP-P-OB-4480(R), http://hdl.handle.net/10934/RM0001.COLLECT.31947",
+      "date": "1509–1549; woodblock first used in 1509",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beeld_van_heilige_Pancratius,_RP-P-OB-4480(R).jpg",
+      "source_sha1": "b0c79031a43133b49c25f77b79711bc7c750e7dc",
+      "downloaded_sha256": "1b6be4e9a17a11134450139ea79957dc17a00ec07b9cbdf1b46b0506a12de205",
+      "artifact": "comparison",
+      "artifact_path": "images/pancras-of-rome-1.webp",
+      "sha256": "43afaad23c86628cc119c004957c72659e8727378af8880da83e5b333e315029",
+      "asset_path": "frontend/public/saints-artwork/pancras-of-rome.webp",
+      "url": "/saints-artwork/pancras-of-rome.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet reviewed at 2c6cd1e7a5e43944307b175eadecf399dd85c1f7. The woodcut distinctly depicts Pancras in armor with spear and shield; the Rijksmuseum catalog identifies the martyr Pancras of Rome.",
+      "rights_evidence": "Rijksmuseum object RP-P-OB-4480(R) identifies Lucas Cranach I as printmaker, Wittenberg as place of production, date 1509–1549, and subject as the martyr Pancras of Rome. The catalog says the woodblocks were first used in a Wittenberg publication in 1509 and marks the work public domain. Cranach lived 1472–1553; the underlying woodcut is public domain in Germany/EU and US. The exact Commons file carries CC0 1.0 for its digital reproduction. https://id.rijksmuseum.nl/200121075 ; http://hdl.handle.net/10934/RM0001.COLLECT.31947 ; https://commons.wikimedia.org/wiki/File:Beeld_van_heilige_Pancratius,_RP-P-OB-4480(R).jpg",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Woodcut of Saint Pancras of Rome by Lucas Cranach the Elder, from a block first used in Wittenberg in 1509. Rijksmuseum object RP-P-OB-4480(R).",
+        "es": "Xilografía de san Pancracio de Roma, obra de Lucas Cranach el Viejo, realizada con una matriz utilizada por primera vez en Wittenberg en 1509. Objeto RP-P-OB-4480(R) del Rijksmuseum."
+      },
+      "credit_bilingual": {
+        "en": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Proportionally resized and converted to WebP; no crop.",
+        "es": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Redimensionada proporcionalmente y convertida a WebP; sin recorte."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ],
+      "categories": [
+        "Carlo Acutis"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ],
+      "categories": [
+        "Angela Merici"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ],
+      "categories": [
+        "Antoni Maria Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ],
+      "categories": [
+        "Columbanus"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ],
+      "categories": [
+        "Jean Eudes"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ],
+      "categories": [
+        "Cristóbal Magallanes Jara",
+        "Mexican martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ],
+      "categories": [
+        "Miguel Pro"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ],
+      "categories": [
+        "Josephine Bakhita"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ],
+      "categories": [
+        "Maria Goretti"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ],
+      "categories": [
+        "Charbel Makhlouf"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ],
+      "categories": [
+        "Eusebius of Vercelli"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ],
+      "categories": [
+        "Anthony Mary Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ],
+      "categories": [
+        "Jerome Emiliani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ],
+      "categories": [
+        "Saint Giovanni Leonardi"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ],
+      "categories": [
+        "Charles Lwanga",
+        "Martyrs of Uganda"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "angela-merici",
+      "provider": "commons",
+      "file": "St Angela Merici frontispiece 1880.jpg",
+      "evidence": "Target the original 1880 New York publication St. Angela Merici, and the Ursulines by Rev. Bernard O’Reilly; acquire only after exact file/page verified."
+    },
+    {
+      "id": "columban",
+      "provider": "commons",
+      "file": "Annegray.JPG",
+      "evidence": "Contextual ruins at Annegray, site of Columban’s early monastery; verify CC source, photographer/date and local reuse rules."
+    },
+    {
+      "id": "jerome-emiliani",
+      "provider": "commons",
+      "file": "Ca'Rezzonico - Cappella di Zianigo - Madonna col Bambino adorata da San Girolamo Miani e da San Giacomo apostolo - Giandomenico Tiepolo.jpg",
+      "evidence": "Exact 1759 Giandomenico Tiepolo fresco; verify Italian heritage reproduction conditions before clearance."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "San Rufino (Assisi) 06 05 2026 46.jpg",
+      "sha256": "0592f16539734886e6fbcb85023a49fe248d704ad3dd0a26207ab3e0da139205",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Rufino_(Assisi)_06_05_2026_46.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Giuseppe Fali (1697-1772)-Sant'Angela Merici pellegrina.jpg",
+      "sha256": "53df46e2d88e9596e9cd34cd860c6fe9f57f5065bbe81921ea659317ca1d728b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Fali_(1697-1772)-Sant%27Angela_Merici_pellegrina.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Sant Antoni Maria Calret.JPG",
+      "sha256": "de63402e3db8157239619ca646375d182aa29b3f2ce16c6f8b11c0cf41ab3992",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sant_Antoni_Maria_Calret.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "09837jfHighway Churches Pangasinan Bridges Santa Barbara Calasiao Landmarksfvf 15.JPG",
+      "sha256": "565f99ed7af4bb243903852e45e936325f25790d7905278939c41e06317f8cc0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:09837jfHighway_Churches_Pangasinan_Bridges_Santa_Barbara_Calasiao_Landmarksfvf_15.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "4113Barangays of Quezon City Landmarks Roads 25.jpg",
+      "sha256": "a0c456e0dbeb5744639a1ce7fb0cbdf6ba005c2bd1a0f28dca0e6cfa25842683",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4113Barangays_of_Quezon_City_Landmarks_Roads_25.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "4113Barangays of Quezon City Landmarks Roads 26.jpg",
+      "sha256": "3c5268b4d0ef9e40a3f924843216ba7478eacef79019ca2aa8a44f4ceeeecc36",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4113Barangays_of_Quezon_City_Landmarks_Roads_26.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "columban",
+      "title": "Locminé Cayot-Delandre.jpg",
+      "sha256": "76de770888de8698bd57cc10c4b9070a46dcb41a0c5823184bc51aa706910e8c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Locmin%C3%A9_Cayot-Delandre.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "columban",
+      "title": "Annegray.JPG",
+      "sha256": "1de5ae236523b8bf84b6d651a8dfde7ada43f873fd4971ae06c3373f518ef33b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Annegray.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "columban",
+      "title": "06296jfHighway Churches Pangasinan Bridges Labrador Sual Alaminos Landmarksfvf 06.JPG",
+      "sha256": "60edd75d464cf96b707a13a46241b63350ce9455a389f6eba9da0ab81d82ee2f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:06296jfHighway_Churches_Pangasinan_Bridges_Labrador_Sual_Alaminos_Landmarksfvf_06.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "columban",
+      "title": "06296jfHighway Churches Pangasinan Bridges Labrador Sual Alaminos Landmarksfvf 07.JPG",
+      "sha256": "5db43bbc7099966fe0797aff9fa1b8bed4a7a8739447f474b529495aaaa1084a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:06296jfHighway_Churches_Pangasinan_Bridges_Labrador_Sual_Alaminos_Landmarksfvf_07.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Window - Cathedral Basilica of Saint Joseph, San Jose, California - DSC03711.JPG",
+      "sha256": "10889691249cc8b3f32a014536f7a667351f42b5cefc735191dec378d8fd2cd2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Window_-_Cathedral_Basilica_of_Saint_Joseph,_San_Jose,_California_-_DSC03711.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "TorreSantuario.jpg",
+      "sha256": "164fae21325e52e9f5eb41baf9837c880be5aaaae0a9508c9a67f940a8f7ef78",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TorreSantuario.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Santuario (4).jpg",
+      "sha256": "409aa74da3f02a2f6ca972d1c9a50a2bf30c8acec8fa60c7c109ac4fd6ad83bc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santuario_(4).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "1985 Carmen Loera Saucedo Reina.jpg",
+      "sha256": "78b090fee8ceda3f0668cb5e9e7b8fd2b0b3fb75c98aee78dd1b5a4c194ed02f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1985_Carmen_Loera_Saucedo_Reina.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Miguel Pro's execution (1927).jpg",
+      "sha256": "8e20b1d6b8f35cf99dd13bee25e2bc88b5ba481fbc29ab5cefba999c0d29268e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Pro%27s_execution_(1927).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Leanne Bowen, Saint Josephine Bakhita.webp",
+      "sha256": "184f5f3a09fbb88a983706875c4394b9069293664b85f59c608738e0d4e21ab2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leanne_Bowen,_Saint_Josephine_Bakhita.webp",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Photograph of Saint Josephine Bakhita (c. 1910).jpg",
+      "sha256": "145168685a87cef4602140376f3e39fa778fc356ff67c384842179435d991259",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Saint_Josephine_Bakhita_(c._1910).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Timothy Schmalz, Let the Oppressed Go Free (detail) (2023).jpg",
+      "sha256": "10fb8390757ea514e273b7f6129005287116ab2c0103581c1a7aca42d9ea440e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Timothy_Schmalz,_Let_the_Oppressed_Go_Free_(detail)_(2023).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "652Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 24.jpg",
+      "sha256": "b85d57f81a488bd4a517bfe85bf3411920e3c8774cbb67000700e1707e4b2c13",
+      "source_url": "https://commons.wikimedia.org/wiki/File:652Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_24.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Charbel.jpg",
+      "sha256": "48a3a0101b9ae3e4f773d3b86593ea498e43b7af5964987808fee7e05a66926d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charbel.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "ZaccariaVatican.JPG",
+      "sha256": "504e84c5c1da7f3f5ff23ea1bdc462adf4e808523ae408bb64d80ab789e0b033",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZaccariaVatican.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "6743Rodriguez, Rizal Barangays Landmarks 38.jpg",
+      "sha256": "dd4d5fa676516c328d6aa6a43c0593f8f53cd9dfebacf84019efd52f38ec0ada",
+      "source_url": "https://commons.wikimedia.org/wiki/File:6743Rodriguez,_Rizal_Barangays_Landmarks_38.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Ca'Rezzonico - Cappella di Zianigo - Madonna col Bambino adorata da San Girolamo Miani e da San Giacomo apostolo - Giandomenico Tiepolo.jpg",
+      "sha256": "96eb804e5d423bad6a0f008b4d1aeddf1bcfb4bee11012ad2f4c475f817d3816",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ca%27Rezzonico_-_Cappella_di_Zianigo_-_Madonna_col_Bambino_adorata_da_San_Girolamo_Miani_e_da_San_Giacomo_apostolo_-_Giandomenico_Tiepolo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "S.IaeroniumsAemiliani.JPG",
+      "sha256": "05b2f653a6c617be7df0ac6895bba789a77f251e466041eb425e046dc75d4904",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S.IaeroniumsAemiliani.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Girolamo emiliani santino.jpg",
+      "sha256": "6559dacf3af2a32161b9c1c42124088c68082af66caa14bd0b1adaddcc137aff",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Girolamo_emiliani_santino.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Beeld van heilige Pancratius, RP-P-OB-4480(R).jpg",
+      "sha256": "43afaad23c86628cc119c004957c72659e8727378af8880da83e5b333e315029",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beeld_van_heilige_Pancratius,_RP-P-OB-4480(R).jpg",
+      "decision": "cleared",
+      "reason": "Exact Rijksmuseum subject and CC0 reproduction reviewed; see clearance record."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Pankratius (2).jpg",
+      "sha256": "5d48d1b3e163c9a29391178faa8ceab9912aa6bbe9911815683735d02c07f0e6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pankratius_(2).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "GriesheimSouffel StPancrace 28.JPG",
+      "sha256": "2f01b9d5f09f05db1b0251b4000e24e95c8a02200b62ad0de171b6c0473ac8d8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GriesheimSouffel_StPancrace_28.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: wrong/partial subject, weak provenance, or unresolved underlying/reproduction rights."
+    }
+  ],
+  "held": [
+    {
+      "id": "carlo-acutis",
+      "reason": "Modern portraits, reliquary and sculptures have unresolved original copyright. Seek explicit permission from family or official cause; no generated likeness."
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Calzavacca pastel source is Italian museum website; original reproduction/heritage reuse conditions unresolved. Seek early published portrait."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "reason": "Photographer death and 1928 postcard series identified; exact image match still required."
+    },
+    {
+      "id": "columban",
+      "reason": "Bobbio Missal scan is historical PD underlying work but BnF Gallica commercial reuse requires license (https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica). Seek alternative unrestricted institutional manuscript."
+    },
+    {
+      "id": "john-eudes",
+      "reason": "1925 engraving exact edition unidentified; 1909 Francisi painting display documented but not US publication or creator term. Seek original published book."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "reason": "Historic portrait source and publication unverified, low resolution. Seek contemporary publication or licensed contextual site."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "1925 portrait archive and photographer identified, but Commons license conflicts with named creator. Seek archive publication/rights record."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "Known photographs often 1931 or later, original photographer/publication terms unresolved. Seek authorized Canossian archive or historic contextual image."
+    },
+    {
+      "id": "maria-goretti",
+      "reason": "Widely circulated photo identity disputed; Italian residence photograph rights/heritage conditions unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Annaya panorama includes 1974 church, Lebanese Art.31 media-only exception not sufficient for unrestricted app reuse. Seek verified old hermitage exterior."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "reason": "BnF medieval manuscript reproduction terms unresolved; seek open-access historical print."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "reason": "Historical paintings lack documented creator, date and reproduction provenance."
+    },
+    {
+      "id": "jerome-emiliani",
+      "reason": "Auction painting and tomb/display underlying rights unresolved; seek institutional historical print."
+    },
+    {
+      "id": "john-leonardi",
+      "reason": "Devotional portraits lack reliable original artist/date and reproduction rights."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "reason": "Modern Wider artwork permission chain unverified; new licensed exterior shrine targets pending exact review."
+    },
+    {
+      "id": "pancras-of-rome",
+      "reason": "Rijksmuseum woodcut selected and cleared; alternatives remain unselected."
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Giuseppe Fali eighteenth-century painting is subject-specific, but museum-origin photograph/reuse terms under Italian cultural heritage law need verification."
+    },
+    {
+      "id": "columban",
+      "reason": "Annegray site photo is promising contextual imagery but exact source metadata and local reuse rights require further review; Bobbio Missal reproduction restrictions remain."
+    },
+    {
+      "id": "jerome-emiliani",
+      "reason": "1759 Giandomenico Tiepolo fresco is an exact depiction and photographer uses CC BY-SA 4.0, but Italian cultural heritage reproduction terms need checking."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "A staged c.1910 photograph has implausible creator metadata; modern devotional illustration and sculpture are not authentic portraits."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Old portrait file lists unknown author and uncertain source-country copyright term; monastery panorama includes later church."
+    },
+    {
+      "id": "carlo-acutis",
+      "reason": "Relics/poster display photo has modern printed portraits and reliquary whose underlying rights are unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "reason": "Portrait attribution may match a historic Trinquart image, but exact 1928 postcard match and reproduction rights need confirmation."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "1925 portrait archive and photographer identified, but Commons anonymous PD claim conflicts with named creator."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "reason": "Shrine images are modern buildings and the 1962 Albert Wider painting's permission chain is not independently verified."
+    }
+  ],
+  "strategy": "Install the exact Rijksmuseum Pancras woodcut. Next search prioritizes exact historical publication and documented sites. Met Collection API now returns HTTP 410; skip its dead search endpoint. All acquisitions remain research-only."
+}

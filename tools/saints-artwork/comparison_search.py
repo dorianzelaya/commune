@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageOps
 from acquire import IMAGE_HOSTS, MET, api, commons_candidate, met_candidate, mwquery, norm, stage
 
 ROOT = Path(__file__).resolve().parents[2]
-PLAN_PATH = ROOT / "tools/saints-artwork/review-7-manuscript-plan.json"
+PLAN_PATH = ROOT / "tools/saints-artwork/review-28-plan.json"
 RESEARCH = ROOT / "docs/saints-artwork-research"
 MAX_STAGED_PER_ID = 4
 MAX_CANDIDATES_PER_ID = 16
@@ -175,18 +175,7 @@ def process_entry(row, plan, image_dir):
         except Exception as error:
             errors.append({"discovery": "commons", "term": term, "error": str(error)[:240]})
 
-        staged_count = sum(bool(item.get("local_image")) for item in candidates)
-        if staged_count < 2 and len(candidates) < MAX_CANDIDATES_PER_ID:
-            try:
-                result = api(MET + "/search", hasImages="true", q=term)
-                for object_id in (result.get("objectIDs") or [])[:8]:
-                    obj = api(MET + "/objects/" + str(object_id))
-                    candidate = met_candidate(obj)
-                    add(candidate, "Met open-access catalog discovery; exact subject still requires review.")
-                    if sum(bool(item.get("local_image")) for item in candidates) >= MAX_STAGED_PER_ID:
-                        break
-            except Exception as error:
-                errors.append({"discovery": "met", "term": term, "error": str(error)[:240]})
+        # Met Collection API currently returns HTTP 410; use Commons exact-source searches for this round.
 
     return {
         "id": entry_id,
