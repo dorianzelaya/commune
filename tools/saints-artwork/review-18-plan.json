@@ -1,0 +1,490 @@
+{
+  "source_report_commit": "0d76a8d449f6cee35afbda859ea8ff298cd90168",
+  "source_run_head": "bfa19addb367493b4df45e683a7b2a0687bc0113",
+  "prior_cleared_count": 239,
+  "new_cleared": [
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "provider": "commons",
+      "title": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg",
+      "artist": "Laureano Atlas, after Domingo de la Cruz",
+      "credit": "Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752",
+      "date": "1752",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_Mateo_Alonso_Leciniana.jpg",
+      "source_sha1": "95b9e067c1948b75f70ce84ecf17b421e2f97b9a",
+      "downloaded_sha256": "a9bc8ac00c6720e0db343b59657b37dfcb02a7e6d9705065ba66a32aff3da996",
+      "artifact": "followup",
+      "artifact_path": "images/andrew-dung-lac-and-companions-1.webp",
+      "sha256": "dbb9d0561b71b5b9097ac8a6b542cb3dab800a822774cab3bf9c5e76e3dcf7a6",
+      "asset_path": "frontend/public/saints-artwork/andrew-dung-lac-and-companions.webp",
+      "url": "/saints-artwork/andrew-dung-lac-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet inspected at 0d76a8d449f6cee35afbda859ea8ff298cd90168. Historical engraving of Saint Mateo Alonso Leciniana, one of the Vietnamese martyrs, published in 1752. Andrew Dung-Lac and the other companions are not depicted.",
+      "rights_evidence": "Exact signed engraving identified in the Commons file as published in Madrid in 1752, drawn by Domingo de la Cruz and engraved in Manila by Laureano Atlas. Historical publication outside Spanish, Philippine and US copyright terms; faithful scan. Edition catalog https://buscador.adabi.org.mx/vufind/Record/1111888 . Vatican's official list of 117 Vietnamese martyrs explicitly names Mateo Alonso Leciniana, no. 11: https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_19880619_martiri_vietnam_sp.html .",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Mateo Alonso Leciniana, one of the Vietnamese martyrs, published in 1752. Andrew Dung-Lac and the other companions are not depicted.",
+        "es": "Grabado histórico de san Mateo Alonso Leciniana, uno de los mártires de Vietnam, publicado en 1752. No aparecen san Andrés Dung-Lac ni los demás compañeros."
+      },
+      "credit_bilingual": {
+        "en": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Public domain.",
+        "es": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Dominio público."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ],
+      "categories": [
+        "Carlo Acutis"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ],
+      "categories": [
+        "Angela Merici"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ],
+      "categories": [
+        "Antoni Maria Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ],
+      "categories": [
+        "Columbanus"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ],
+      "categories": [
+        "Jean Eudes"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ],
+      "categories": [
+        "Cristóbal Magallanes Jara",
+        "Mexican martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ],
+      "categories": [
+        "Miguel Pro"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ],
+      "categories": [
+        "Rose Philippine Duchesne",
+        "Sacred Heart Academy (St. Charles, Missouri)"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ],
+      "categories": [
+        "Josephine Bakhita"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ],
+      "categories": [
+        "Maria Goretti"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ],
+      "categories": [
+        "Charbel Makhlouf"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ],
+      "categories": [
+        "Eusebius of Vercelli"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ],
+      "categories": [
+        "Anthony Mary Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ],
+      "categories": [
+        "Jerome Emiliani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ],
+      "categories": [
+        "Saint Giovanni Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ],
+      "categories": [
+        "Saint Pancratius"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ],
+      "categories": [
+        "Charles Lwanga",
+        "Martyrs of Uganda"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "rose-philippine-duchesne",
+      "provider": "gutenberg",
+      "url": "https://www.gutenberg.org/files/32165/32165-h/images/saint_duchesne.jpg",
+      "source_url": "https://www.gutenberg.org/files/32165/32165-h/32165-h.htm",
+      "evidence": "Exact frontispiece link labeled Mother Philippine Duchesne, G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914. Original US copyright 1914, expired. Acquire exact image; review visual identity and image quality; no automatic clearance."
+    },
+    {
+      "id": "columban",
+      "provider": "commons",
+      "file": "Missel de Bobbio - BNF Lat13246 f11v.jpeg",
+      "expected_sha1": "153a81b9c19b608541cac85f908ae2f6982deba6",
+      "verified_description": "Bobbio Missal, folio 11 verso, ca. 700–725, BnF Latin 13246, Gallica btv1b550103970/f26.",
+      "evidence": "Exact Commons record revision 1071407014 identifies BnF folio, date and faithful planar reproduction, PD-old-100-expired and US public-domain claim. LOC https://www.loc.gov/item/2021668241/ confirms the manuscript was discovered at Bobbio Abbey founded by Columban in 614; contextual manuscript, not his own writing or portrait. Check Gallica institutional reuse conditions before clearance."
+    },
+    {
+      "id": "columban",
+      "provider": "commons",
+      "file": "Missel de Bobbio - BNF Lat13246 f10r.jpeg",
+      "evidence": "Alternative folio of same manuscript; inspect exact metadata and image."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "provider": "commons",
+      "file": "Pan Annaya in Winter.JPG",
+      "evidence": "Paul Saad own photograph, 2012, panorama of monastery and church at Annaya, where Charbel lived. Verify exact architectural subjects, date, photographer license and Lebanese reuse law; contextual only."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "commons",
+      "file": "Image NDdesCoeurs.jpg",
+      "evidence": "Previously inspected contextual engraving, claimed published 1925. Scholarship identifies same devotional composition in Oeuvres complètes vol VI (1908), https://www.liberius.net/livres/La_spiritualite_de_saint_Jean_Eudes_000000427.pdf#page=39 . Need exact original printed edition/image, not merely similar composition."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "commons",
+      "file": "EudisteFund.jpg",
+      "evidence": "Eudist congregation historical research identifies painter Francisi and documented 1909 and 1925 public displays, https://stjamesandleo.org/wp-content/uploads/2020/05/95-years-of-the-canonization-of-saint-John-Eudes.pdf#page=6 . Verify exact painting and US publication/creator death basis; do not equate display with publication."
+    },
+    {
+      "id": "pancras-of-rome",
+      "provider": "commons",
+      "file": "1896-12-maggio-lunedi.jpg",
+      "evidence": "Exact calendar front previously visually reviewed; weekday and year conflict (12 May 1896 was Tuesday). Need independently verified publication year or alternative historical print; do not clear solely on filename."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "provider": "commons",
+      "file": "P Claret241.jpg",
+      "evidence": "Historic photograph of Claret writing, Antoine René Trinquart, Paris 1868; uploader scan CC BY-SA 4.0. Seek original printed postcard/edition and photographer death evidence before clearance."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "Vergolden und Staffieren, Skulptur \"Carlo Acutis\" in Arbeit.jpg",
+      "sha256": "e30d51b8ca2ce7c3d6ecdf2253571256e78599192467fa1c566e6afb001c8211",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vergolden_und_Staffieren,_Skulptur_%22Carlo_Acutis%22_in_Arbeit.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Desenhos de crianças durante Corpus Christi de 2026.2.jpg",
+      "sha256": "2570390990c96fb63633c1371b46d2f5559e5c829947532d613a9028057b1fb9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Desenhos_de_crian%C3%A7as_durante_Corpus_Christi_de_2026.2.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Image NDdesCoeurs.jpg",
+      "sha256": "10f6a0f74118f18247487d1c1657a56df7af1f1cd83b3c65fe0b914113b769ae",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Image_NDdesCoeurs.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Vitrail au sud de la nef de l'église Saint-Pierre de Lasson.jpg",
+      "sha256": "323bdc037eaf7e569b762c0ddbb69c466d6e782e4879e0e3294f99da71dfd86e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vitrail_au_sud_de_la_nef_de_l%27%C3%A9glise_Saint-Pierre_de_Lasson.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Lyon 3e - Église de l'Immaculée-Conception - Fresque du Sacré-Cœur - Panneaux à droite.jpg",
+      "sha256": "8666caa81a54a924cd750b42f8dc9157b26f332868beb3490c3a1268e1293d7d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lyon_3e_-_%C3%89glise_de_l%27Immacul%C3%A9e-Conception_-_Fresque_du_Sacr%C3%A9-C%C5%93ur_-_Panneaux_%C3%A0_droite.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Pancratiuskerk s-Heerenberg Pankratiusfenster.jpg",
+      "sha256": "14da9a725d5faacc1431d376f0d55c83b5640b41af946f0fa35bc3b42c3d758e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pancratiuskerk_s-Heerenberg_Pankratiusfenster.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Stubai-Telfes-Kirche-4.jpg",
+      "sha256": "3dadfab8f57465bb0c54c1ae0b80462a776290b3667830d6dc12ded28d1bb2a0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stubai-Telfes-Kirche-4.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Stubai-Telfes-Kirche-I6.jpg",
+      "sha256": "cfd9741c778ebd275a07125bfa42529dc683a6e5c66be81d5bc5149cfef33200",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stubai-Telfes-Kirche-I6.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "IJsheiligen, RP-T-2015-41-1585.jpg",
+      "sha256": "66c3aefe02edd540297bd746107d36370625dc9fd8100575877c0441f7085908",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IJsheiligen,_RP-T-2015-41-1585.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Alcalá de Guadaíra - Convento de las Clarisas 4.jpg",
+      "sha256": "fe08a8ccf70098f484b0c154529672c47ac3db774a26e0414554aaa207045177",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Guada%C3%ADra_-_Convento_de_las_Clarisas_4.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Plaça Sant Joaquim 6-7 - Septimània 42 - Vallirana 67- 20240317 172716.jpg",
+      "sha256": "0754b175a18130c4cadfbf96f657caa137938bb8fdf50fa577302acbe4604085",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Sant_Joaquim_6-7_-_Septim%C3%A0nia_42_-_Vallirana_67-_20240317_172716.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "5402RomaSPancrazioInside.jpg",
+      "sha256": "14cacdee414bd047d8fc1c201741cb1dd87fecdeaf131302df6f57cfbbe5a63c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:5402RomaSPancrazioInside.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "1896-12-maggio-lunedi.jpg",
+      "sha256": "2491d8a3732723824fc2ca7d056d8f5dbcf592e9da0922f9973dae89b98e5e80",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1896-12-maggio-lunedi.jpg",
+      "decision": "not_selected",
+      "reason": "Calendar weekday and year conflict; original publication date unverified."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "1896-12-maggio-lunedi-retro.jpg",
+      "sha256": "146e0f8991d191d4fb9719b5c5ae3df039ad15f59812309622a4f39a53a0fba6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1896-12-maggio-lunedi-retro.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Saint Pancras 100 01.jpg",
+      "sha256": "46a7644cc2f0894dc57f6abe824a662db957506b52f25eba03bd5fb7bb329297",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Pancras_100_01.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Holzschrein (15. Jh.) mit Gebeinen des hl. Pankratius, Altar der Schreiner-Zunft, St. Lambertus (Düsseldorf).jpg",
+      "sha256": "620a9298b238e46a1a1f5242907d10314f62a5a013378db16bda25131042fdc9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Holzschrein_(15._Jh.)_mit_Gebeinen_des_hl._Pankratius,_Altar_der_Schreiner-Zunft,_St._Lambertus_(D%C3%BCsseldorf).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Gezicht op de Porta San Pancrazio in Rome (Modern) Roma.- (titel op object), RP-F-00-2814.jpg",
+      "sha256": "d7401312bbe252a01ceda936e1e006134ad5a04608a6bab6d3684ba0b7a59c7a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Porta_San_Pancrazio_in_Rome_(Modern)_Roma.-_(titel_op_object),_RP-F-00-2814.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or subject, underlying work, or original publication rights insufficient."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg",
+      "sha256": "dbb9d0561b71b5b9097ac8a6b542cb3dab800a822774cab3bf9c5e76e3dcf7a6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_Mateo_Alonso_Leciniana.jpg",
+      "decision": "cleared",
+      "reason": "Exact subject and rights reviewed; see clearance row."
+    }
+  ],
+  "held": [
+    {
+      "id": "pancras-of-rome",
+      "reason": "Calendar filename says 1896, printed Monday conflicts with 12 May 1896 (Tuesday). Rijksmuseum ice saints cartoon is satirical and date range 1892–1940 does not establish US publication; reliquary photo requires identification of exact saint and shrine."
+    },
+    {
+      "id": "john-eudes",
+      "reason": "1925 devotional engraving publication source unspecified; Lyon fresco and stained glass original artist/date unresolved. Seek original historical book image."
+    },
+    {
+      "id": "carlo-acutis",
+      "reason": "Modern sculpture under construction and children's drawings have unresolved underlying artwork rights; do not use as portrait."
+    }
+  ],
+  "strategy": "Exact historical publication and institutional acquisition; no repeated broad searches. Preserve all unresolved IDs and use actual frontispiece image rather than unverified online portrait."
+}
