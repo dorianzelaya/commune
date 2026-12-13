@@ -1,0 +1,490 @@
+[
+  {
+    "id": "most-holy-name-of-mary",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "carlo-acutis",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "angela-merici",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-mary-claret",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "columban",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-eudes",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "martin-de-porres",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "frances-xavier-cabrini",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "christopher-magallanes-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "miguel-agustin-pro",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "marianne-cope",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "rose-philippine-duchesne",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "francis-xavier-seelos",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "padre-pio",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "faustina-kowalska",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Faustyna Kowalska.png",
+        "artist": "Unknown author Unknown author",
+        "description": "St. Faustina Kowalska before 1938",
+        "credit": "http://www.jezuufamtobie.pl/zyciorys.php",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska.png",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Faustyna_Kowalska.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Faustyna_Kowalska.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "7c25822bb379e2897b5529889966fb08b3175256",
+        "original_width": 768,
+        "original_height": 1099,
+        "license": "Public domain",
+        "license_url": "",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Black and white portrait photographs of Christian nuns",
+          "Category:Faustyna Kowalska",
+          "Category:PD-Poland",
+          "Category:Template Unknown (author)",
+          "Category:Women with necklaces with crosses"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "PD claim without visible supporting category",
+        "source_evidence": "Polish photo with claimed PD-Poland and URAA status but original publication unspecified; do not clear based on template alone."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "maximilian-kolbe",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "josephine-bakhita",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "edith-stein",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Göttingen Rotes Zentrum (02).jpg",
+        "artist": "Reise Reise",
+        "description": "Rotes Zentrum Göttingen. Wohnhaus Edith Stein (1913-1916)",
+        "credit": "Own work",
+        "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Rotes_Zentrum_(02).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/G%C3%B6ttingen_Rotes_Zentrum_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/G%C3%B6ttingen_Rotes_Zentrum_%2802%29.jpg/1280px-G%C3%B6ttingen_Rotes_Zentrum_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "399771c9b7a25c688a6fa3849b087316cb0cdc18",
+        "original_width": 2100,
+        "original_height": 2800,
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "true",
+        "categories": [
+          "Category:2011 in Lower Saxony",
+          "Category:Buildings with addresses",
+          "Category:CC-BY-SA-3.0,2.5,2.0,1.0",
+          "Category:December 2011 Germany photographs",
+          "Category:Files by User:Reise Reise",
+          "Category:Files with coordinates missing SDC location of creation (51° N, 9° E)",
+          "Category:Lange-Geismar-Straße 2 (Göttingen)",
+          "Category:Photographs taken on 2011-12-10",
+          "Category:Self-published work"
+        ],
+        "rights_screen": "source_claim_cc_attribution",
+        "approval": "not_approved",
+        "source_evidence": "Reise Reise own photograph of Edith Stein residence, 1913–16, taken 2011, CC BY-SA 3.0; verify house identity, architectural age and German panorama rights. Contextual only.",
+        "local_image": "images/edith-stein-1.webp",
+        "downloaded_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/G%C3%B6ttingen_Rotes_Zentrum_%2802%29.jpg/1280px-G%C3%B6ttingen_Rotes_Zentrum_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "downloaded_sha256": "1f91bc14254f04d1ef347d30d87b911c2d6af212aaf0d38404cc4a7d2ab2a2e0",
+        "optimized_sha256": "9eb235fe2c8ad16618481f2a1e5f79c3da62cf1f4f537033f5133050ab164ecc",
+        "width": 900,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "commons",
+        "title": "Edith Stein-Student at Breslau (1913-1914).jpg",
+        "artist": "Unknown author Unknown author",
+        "description": "Edith Stein , student at Breslau (1913-1914).",
+        "credit": "Monasterio Santa Teresa de Jesús, Buenos Aires. Self-scanned.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edith_Stein-Student_at_Breslau_(1913-1914).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Edith_Stein-Student_at_Breslau_%281913-1914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Edith_Stein-Student_at_Breslau_%281913-1914%29.jpg/1280px-Edith_Stein-Student_at_Breslau_%281913-1914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "16553ee65324d0e3c81be3cd5e83f16b144de485",
+        "original_width": 1559,
+        "original_height": 2023,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Edith Stein",
+          "Category:PD US expired",
+          "Category:Template Unknown (author)"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Actual early photograph, Commons US expired claim; original publication and German rights need independent evidence.",
+        "local_image": "images/edith-stein-2.webp",
+        "downloaded_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Edith_Stein-Student_at_Breslau_%281913-1914%29.jpg/1280px-Edith_Stein-Student_at_Breslau_%281913-1914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "downloaded_sha256": "299e4a2cd58d74dcda92ee7275b02de755e8e65968cc48b591ced81d4e02c06c",
+        "optimized_sha256": "a6b47b6930ff2d38a6a6597074c16684dc21550314299835eb8682321ee2a37c",
+        "width": 925,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "commons",
+        "title": "Edith Stein in Red Cross 1915.jpg",
+        "artist": "Anonymous photograph",
+        "description": "Edith Stein at a free-time activity at the Military Reserve Hospital",
+        "credit": "on web",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edith_Stein_in_Red_Cross_1915.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Edith_Stein_in_Red_Cross_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Edith_Stein_in_Red_Cross_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "e5fa225ee03d67739c1a2149971931fc9cfee718",
+        "original_width": 734,
+        "original_height": 1052,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Edith Stein",
+          "Category:PD-Germany-§134-KUG",
+          "Category:PD-US missing SDC copyright status",
+          "Category:PD US expired",
+          "Category:World War I"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Historical photograph, anonymous, Commons US pre-1931 claim but source on web; publication basis requires independent verification.",
+        "local_image": "images/edith-stein-3.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Edith_Stein_in_Red_Cross_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "1d2bb9ee4b1260e790d1c1aea568febdc124179d0c49760a93cac45b041db0cb",
+        "optimized_sha256": "bcc7779177e52a4745da6022f1f7438d3874e0d3160b7b8473699504900dbbb4",
+        "width": 734,
+        "height": 1052,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "maria-goretti",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Photograph of Saint Maria Goretti, 1902.jpg",
+        "artist": "Unknown author Unknown author",
+        "description": "Hl. Maria Goretti mit ihrer Familie, 1902",
+        "credit": "http://www.famigliacristiana.it/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Saint_Maria_Goretti,_1902.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Photograph_of_Saint_Maria_Goretti%2C_1902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Photograph_of_Saint_Maria_Goretti%2C_1902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "48b21ae1dcc622fa8c302efd26a4b0ebd3e5ab89",
+        "original_width": 300,
+        "original_height": 378,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:Maria Goretti",
+          "Category:PD Old (assumed)",
+          "Category:Template Unknown (author)"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Photo identity disputed and original publication unverified; hold unless both established.",
+        "local_image": "images/maria-goretti-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Photograph_of_Saint_Maria_Goretti%2C_1902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "6f9cf7635387aa449563834418282bd1fce1e05a6ab40e03119c5eb0f3430c9c",
+        "optimized_sha256": "d8dedde49f985dd47bccd46f5427c600b32cba041364bd0d8abaf6c203b1481f",
+        "width": 300,
+        "height": 378,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "commons",
+        "title": "Cascina Antica.jpg",
+        "artist": "No machine-readable author provided. Torvindus~commonswiki assumed (based on copyright claims).",
+        "description": "La Casa di Santa Maria Goretti, detta la \"Cascina Antica\" (a destra). Le Ferriere. Picture by Torvindus .",
+        "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cascina_Antica.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cascina_Antica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cascina_Antica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "20257a0b2980a816bb3e196c9a63e0a91c3dc5ad",
+        "original_width": 1174,
+        "original_height": 756,
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "true",
+        "categories": [
+          "Category:Architecture in Latina (Italy)",
+          "Category:Assumed own work",
+          "Category:CC-BY-SA-2.5,2.0,1.0",
+          "Category:CC-BY-SA-3.0-migrated",
+          "Category:Cascina a corte",
+          "Category:Files with no machine-readable source",
+          "Category:GFDL",
+          "Category:Le Ferriere",
+          "Category:License migration redundant",
+          "Category:Maria Goretti",
+          "Category:Self-published work"
+        ],
+        "rights_screen": "source_claim_cc_attribution",
+        "approval": "not_approved",
+        "source_evidence": "Contextual historical residence, verify ownership, photographer, architecture and applicable rights; no portrait claim.",
+        "local_image": "images/maria-goretti-2.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cascina_Antica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "20569afb3ef00fd3f23debea501b3811eb31820f8b7b89c64fe41dc8f0a48ab0",
+        "optimized_sha256": "034918513b81408ae4b16de6ef17b2be24032cb04713bf08c56d533261e7da85",
+        "width": 1174,
+        "height": 756,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "charbel-makhlouf",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-xxiii",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "eusebius-of-vercelli",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "apollinaris-of-ravenna",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-zaccaria",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "jerome-emiliani",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-leonardi",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "pancras-of-rome",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "andrew-dung-lac-and-companions",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Tonkin Dominikan-martyrs.jpg",
+        "artist": "jesuits",
+        "description": "Pic of Martyrs from Tonking (now Tonkin) in Northern Vietnam, beatified in year 1900 from Pope Leon XIII.",
+        "credit": "Die katholischen Missionen",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tonkin_Dominikan-martyrs.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Tonkin_Dominikan-martyrs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tonkin_Dominikan-martyrs.jpg/1280px-Tonkin_Dominikan-martyrs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "0cc1b16a9a23526549f841cee838f008c7ccdd08",
+        "original_width": 1749,
+        "original_height": 2067,
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "true",
+        "categories": [
+          "Category:CC-BY-3.0",
+          "Category:Die katholischen Missionen",
+          "Category:People of the Nguyễn Dynasty",
+          "Category:Tonkin",
+          "Category:Vietnamese Martyrs"
+        ],
+        "rights_screen": "source_claim_cc_attribution",
+        "approval": "not_approved",
+        "source_evidence": "Alternate image from Die katholischen Missionen August 1903, with inscription potentially intact. Compare to prior cropped candidate and verify publisher, original image and names.",
+        "local_image": "images/andrew-dung-lac-and-companions-1.webp",
+        "downloaded_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tonkin_Dominikan-martyrs.jpg/1280px-Tonkin_Dominikan-martyrs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "downloaded_sha256": "e442fc5267a6ab3487089884e6720a4a7ec2ac2a534100332cf1160be1738688",
+        "optimized_sha256": "1c77392cfce32dc2022d05d7524f0c5c16f5dc226372e5296856d6e12c254818",
+        "width": 1015,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "augustine-zhao-rong-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "charles-lwanga-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "lawrence-ruiz-and-companions",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg",
+        "artist": "Federico Ruiz / Enrique Laporta Valor",
+        "description": "Iglesia parroquial del barrio de Binondo, Manila, en la revista española El Museo Universal .",
+        "credit": "( 18 January 1868 ). \" Iglesia parroquial del barrio de Binondo, en Manila \". El Museo Universal 12 (3): 21. ISSN 1889-8440 .",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_parroquial_del_barrio_de_Binondo,_en_Manila,_de_Ruiz.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Iglesia_parroquial_del_barrio_de_Binondo%2C_en_Manila%2C_de_Ruiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Iglesia_parroquial_del_barrio_de_Binondo%2C_en_Manila%2C_de_Ruiz.jpg/1280px-Iglesia_parroquial_del_barrio_de_Binondo%2C_en_Manila%2C_de_Ruiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "9a02a0fda60b097affeda337e9948104652f7136",
+        "original_width": 1450,
+        "original_height": 1534,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:1868 in the Philippines",
+          "Category:CC-PD-Mark",
+          "Category:El Museo Universal, 1868",
+          "Category:Enrique Laporta",
+          "Category:Federico Ruiz",
+          "Category:History of Binondo Church",
+          "Category:PD-old-100-expired",
+          "Category:PD-scan (PD-old-auto-expired)"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "El Museo Universal 12(3), 18 January 1868, p. 21; exact historical Spanish print of Binondo church, biographically relevant to Lorenzo Ruiz, not a depiction of any martyrs. Verify source/artist and publication. https://commons.wikimedia.org/wiki/File:Iglesia_parroquial_del_barrio_de_Binondo,_en_Manila,_de_Ruiz.jpg",
+        "local_image": "images/lawrence-ruiz-and-companions-1.webp",
+        "downloaded_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Iglesia_parroquial_del_barrio_de_Binondo%2C_en_Manila%2C_de_Ruiz.jpg/1280px-Iglesia_parroquial_del_barrio_de_Binondo%2C_en_Manila%2C_de_Ruiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "downloaded_sha256": "ddf04a122ebd977bd57c17b8a447d5f0bb5364b94cabedf2b0438fb83e9971d9",
+        "optimized_sha256": "097bafdecff6f3f4682d41cebc47e9324ee2bbf7ffbd4ed62b3a1c646fe3ea1c",
+        "width": 1134,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "seven-holy-founders-servites",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  }
+]
