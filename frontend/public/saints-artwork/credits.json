@@ -3143,5 +3143,43 @@
       "en": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg — Federico Ruiz (drawing); Enrique Laporta (engraving). El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica. Public domain.",
       "es": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg — Federico Ruiz (drawing); Enrique Laporta (engraving). El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica. Dominio público."
     }
+  },
+  {
+    "asset": "/saints-artwork/marianne-cope.webp",
+    "title": "Scale for medicine 1880s.jpg",
+    "creator": "FA2010 (photographer)",
+    "credit": "Wikimedia Commons; Women & Spirit: Catholic Sisters in America exhibition, The Women's Museum, Dallas",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Scale_for_medicine_1880s.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "bb0ac499e9068aaf7d75ba77b848ffd1bdcebf62b38bad5a21abc06011493ea4",
+    "caption": {
+      "en": "Medicine scales identified by the source as used by Saint Marianne Cope and her sisters at Kalaupapa in the late 1880s; photographed at the 2009 Women & Spirit exhibition.",
+      "es": "Balanza de medicina identificada por la fuente como utilizada por santa Mariana Cope y sus hermanas en Kalaupapa a finales de la década de 1880; fotografiada en la exposición Women & Spirit de 2009."
+    },
+    "credit_bilingual": {
+      "en": "Scale for medicine 1880s.jpg — FA2010 (photographer). Wikimedia Commons; Women & Spirit: Catholic Sisters in America exhibition, The Women's Museum, Dallas. Public domain.",
+      "es": "Scale for medicine 1880s.jpg — FA2010 (photographer). Wikimedia Commons; Women & Spirit: Catholic Sisters in America exhibition, The Women's Museum, Dallas. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/faustina-kowalska.webp",
+    "title": "Faustyna Kowalska-Wilno.JPG",
+    "creator": "Bonio",
+    "credit": "Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+    "sha256": "10f82ca4d7630ac4b588641e61f946fa50053f86d07ded2d4f574770e9367c4b",
+    "caption": {
+      "en": "The historic wooden convent house in Vilnius where Saint Faustina Kowalska lived and experienced visions; contextual photograph, not a portrait.",
+      "es": "Casa histórica de madera del convento de Vilna donde santa Faustina Kowalska vivió y tuvo visiones; fotografía contextual, no retrato."
+    },
+    "credit_bilingual": {
+      "en": "Faustyna Kowalska-Wilno.JPG — Bonio. Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+      "es": "Faustyna Kowalska-Wilno.JPG — Bonio. Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+    }
   }
 ]
