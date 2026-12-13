@@ -6927,6 +6927,37 @@
         "en": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Public domain.",
         "es": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Dominio público."
       }
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "provider": "gutenberg",
+      "title": "Mother Philippine Duchesne",
+      "artist": "Unidentified portrait artist",
+      "credit": "G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165",
+      "date": "Published 1914",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://www.gutenberg.org/files/32165/32165-h/32165-h.htm",
+      "downloaded_url": "https://www.gutenberg.org/files/32165/32165-h/images/saint_duchesne.jpg",
+      "downloaded_sha256": "e1d5fad18695f4829c368ef02c6dcca76d5ffaafd71dde51d9b782eedb898b69",
+      "artifact": "manuscript",
+      "artifact_path": "images/rose-philippine-duchesne-1.webp",
+      "sha256": "d947eb5a35bee070a58a98143a3ea8f40aca78bf797fd93f34a29a35a306a9be",
+      "asset_path": "frontend/public/saints-artwork/rose-philippine-duchesne.webp",
+      "url": "/saints-artwork/rose-philippine-duchesne.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound manuscript contact sheet inspected at e76d129cb90a429c7cbc525922974c2538f83524. Historical portrait of Saint Rose Philippine Duchesne, reproduced as the frontispiece of her 1914 biography; not identified as a photograph from life.",
+      "rights_evidence": "Exact linked frontispiece is labeled MOTHER PHILIPPINE DUCHESNE in the digitized original edition. Title page and copyright page identify New York, The America Press, 1914. US published work copyright expired; source-country US. The historical printed reproduction is used, not a claim of rights in an independently sourced original painting. No Project Gutenberg trademark or license text reproduced. https://www.gutenberg.org/files/32165/32165-h/32165-h.htm",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical portrait of Saint Rose Philippine Duchesne, reproduced as the frontispiece of her 1914 biography; not identified as a photograph from life.",
+        "es": "Retrato histórico de santa Rosa Filipina Duchesne, reproducido como frontispicio de su biografía de 1914; no se identifica como fotografía tomada en vida."
+      },
+      "credit_bilingual": {
+        "en": "Mother Philippine Duchesne — Unidentified portrait artist. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Public domain.",
+        "es": "Madre Filipina Duchesne — artista no identificado. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Dominio público."
+      }
     }
   ],
   "shared_artwork": [
@@ -7499,5 +7530,6 @@
   "review_8_clearance_commit": "a70d743f00dece2cbb7f4fbcba2250b724eb6a54",
   "review_9_clearance_commit": "33489f8c8d6b16271a7f51c9e7af8d6dc469e584",
   "review_157_clearance_commit": "d279c41d91a02980bb5c3bfea300fe85a808873a",
-  "review_18_clearance_commit": "0d76a8d449f6cee35afbda859ea8ff298cd90168"
+  "review_18_clearance_commit": "0d76a8d449f6cee35afbda859ea8ff298cd90168",
+  "review_7_manuscript_clearance_commit": "e76d129cb90a429c7cbc525922974c2538f83524"
 }

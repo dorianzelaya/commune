@@ -3390,5 +3390,24 @@
       "en": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Public domain.",
       "es": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Dominio público."
     }
+  },
+  {
+    "asset": "/saints-artwork/rose-philippine-duchesne.webp",
+    "title": "Mother Philippine Duchesne",
+    "creator": "Unidentified portrait artist",
+    "credit": "G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165",
+    "source_url": "https://www.gutenberg.org/files/32165/32165-h/32165-h.htm",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "d947eb5a35bee070a58a98143a3ea8f40aca78bf797fd93f34a29a35a306a9be",
+    "caption": {
+      "en": "Historical portrait of Saint Rose Philippine Duchesne, reproduced as the frontispiece of her 1914 biography; not identified as a photograph from life.",
+      "es": "Retrato histórico de santa Rosa Filipina Duchesne, reproducido como frontispicio de su biografía de 1914; no se identifica como fotografía tomada en vida."
+    },
+    "credit_bilingual": {
+      "en": "Mother Philippine Duchesne — Unidentified portrait artist. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Public domain.",
+      "es": "Madre Filipina Duchesne — artista no identificado. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Dominio público."
+    }
   }
 ]
