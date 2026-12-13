@@ -1,0 +1,2933 @@
+{
+  "source_report_commit": "b4b82bb3509c5c0bf353097744a7519f270542dd",
+  "source_run_head": "4f4ee493e02a50120e1c9b1aacde26b4126fcca7",
+  "prior_cleared_count": 206,
+  "new_cleared": [
+    {
+      "id": "peter-julian-eymard",
+      "provider": "cleveland",
+      "object_id": null,
+      "title": "Father Pierre-Julien Eymard",
+      "artist": "Auguste Rodin (1840–1917)",
+      "credit": "Cleveland Museum of Art, Bequest of Edgar A. Hahn, 1972.279",
+      "date": "ca. 1863 (original model)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://clevelandart.org/art/1972.279",
+      "downloaded_sha256": "abf434c739d0e0d46789bd3ed5ad02475d36bad7acf667f5bcb3f4b545db0204",
+      "artifact": "broad",
+      "artifact_path": "images/peter-julian-eymard-1.webp",
+      "sha256": "b9c6660c2ad2a761ee6df895392fff365c4697728ee2386abf5601c20f7cf7e6",
+      "asset_path": "frontend/public/saints-artwork/peter-julian-eymard.webp",
+      "url": "/saints-artwork/peter-julian-eymard.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Historical bronze bust of Saint Peter Julian Eymard by Auguste Rodin.",
+      "rights_evidence": "CMA catalog identifies the bust and explicitly authorizes copying, modification and distribution; CC0 API image of public-domain underlying sculpture. Rodin died 1917; historical original model. https://www.clevelandart.org/art/1972.279 ; https://www.clevelandart.org/open-access",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical bronze bust of Saint Peter Julian Eymard by Auguste Rodin.",
+        "es": "Busto histórico en bronce de san Pedro Julián Eymard, por Auguste Rodin."
+      },
+      "credit_bilingual": {
+        "en": "Father Pierre-Julien Eymard — Auguste Rodin (1840–1917). Cleveland Museum of Art, Bequest of Edgar A. Hahn, 1972.279. CC0 1.0. ",
+        "es": "Father Pierre-Julien Eymard — Auguste Rodin (1840–1917). Cleveland Museum of Art, Bequest of Edgar A. Hahn, 1972.279. CC0 1.0. "
+      }
+    },
+    {
+      "id": "timothy-and-titus",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V - Obverse Detail.jpg",
+      "artist": "Unknown Byzantine illuminator",
+      "credit": "Walters Art Museum, W.521.203V, acquired by Henry Walters, 1930",
+      "date": "ca. 1025–1050",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_Martyrdom_of_Saint_Timothy_-_Walters_W521203V_-_Obverse_Detail.jpg",
+      "source_sha1": "52aaa3878a85576d85d6d73805971173749423a9",
+      "downloaded_sha256": "011bdbe4fc1d4c5c1bf8194064041278311d515236a857a0f65754e4e7c80a6f",
+      "artifact": "broad",
+      "artifact_path": "images/timothy-and-titus-2.webp",
+      "sha256": "54033f4cf97ad63b532cd7ea16fda7fe7c5de7f265ff1e1fe629e5c375b36908",
+      "asset_path": "frontend/public/saints-artwork/timothy-and-titus.webp",
+      "url": "/saints-artwork/timothy-and-titus.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Medieval illumination of Saint Timothy's martyrdom and burial or translation of his remains; Saint Titus is not shown.",
+      "rights_evidence": "Exact museum catalog identifies Timothy and dates the medieval illumination; Commons exact file records Walters institutional release of the faithful two-dimensional reproduction into worldwide public domain, VRT ticket 2012021710000834, with unconditional use fallback. Underlying medieval work outside source-country and US terms. https://art.thewalters.org/object/W.521.203V/",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Existing source detail of illumination.",
+      "caption": {
+        "en": "Medieval illumination of Saint Timothy's martyrdom and burial or translation of his remains; Saint Titus is not shown.",
+        "es": "Iluminación medieval del martirio de san Timoteo y de su sepultura o traslado de sus restos; san Tito no aparece."
+      },
+      "credit_bilingual": {
+        "en": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V - Obverse Detail.jpg — Unknown Byzantine illuminator. Walters Art Museum, W.521.203V, acquired by Henry Walters, 1930. Public domain. ",
+        "es": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V - Obverse Detail.jpg — Unknown Byzantine illuminator. Walters Art Museum, W.521.203V, acquired by Henry Walters, 1930. Dominio público. "
+      }
+    },
+    {
+      "id": "north-american-martyrs",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Jean de Brébeuf uncropped.jpg",
+      "artist": "After Donald Guthrie McNab; unknown photo-engraver",
+      "credit": "Frontispiece, The Jesuit Relations and Allied Documents, vol. IV, edited by Reuben Gold Thwaites, Cleveland: Burrows Brothers",
+      "date": "1897",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_de_Br%C3%A9beuf_uncropped.jpg",
+      "source_sha1": "98aaab5bf976d96057d8694fe63b0e1a9ea18e5c",
+      "downloaded_sha256": "87b5e89252c04e81674700040b00e9efe1d87bdcf83ca1ec127962d945312ff2",
+      "artifact": "broad",
+      "artifact_path": "images/north-american-martyrs-4.webp",
+      "sha256": "6f5b507af891a6f44f1082164e0c123d0844487d4f8bce0639e44580e55febd9",
+      "asset_path": "frontend/public/saints-artwork/north-american-martyrs.webp",
+      "url": "/saints-artwork/north-american-martyrs.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Historical portrait of Saint Jean de Brébeuf; contextual image for the North American Martyrs, not a depiction of all eight.",
+      "rights_evidence": "Exact source scan links to volume IV, and the 1897 printed edition identifies the frontispiece as a photo-engraving after Donald Guthrie McNab's oil portrait. US publication 1897, source country US; faithful scan of historical printed image, not a claim about a separate unpublished original. https://www.gutenberg.org/files/47577/47577-h/47577-h.htm ; https://archive.org/details/jesuits04jesuuoft",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical portrait of Saint Jean de Brébeuf; contextual image for the North American Martyrs, not a depiction of all eight.",
+        "es": "Retrato histórico de san Juan de Brébeuf; imagen contextual de los mártires de América del Norte, no representa a los ocho."
+      },
+      "credit_bilingual": {
+        "en": "Jean de Brébeuf uncropped.jpg — After Donald Guthrie McNab; unknown photo-engraver. Frontispiece, The Jesuit Relations and Allied Documents, vol. IV, edited by Reuben Gold Thwaites, Cleveland: Burrows Brothers. Public domain. ",
+        "es": "Jean de Brébeuf uncropped.jpg — After Donald Guthrie McNab; unknown photo-engraver. Frontispiece, The Jesuit Relations and Allied Documents, vol. IV, edited by Reuben Gold Thwaites, Cleveland: Burrows Brothers. Dominio público. "
+      }
+    },
+    {
+      "id": "marie-rose-durocher",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Maison Marie-Rose-Durocher 01.jpg",
+      "artist": "Jeangagnon",
+      "credit": "Wikimedia Commons; Maison Marie-Rose-Durocher, Longueuil, Québec",
+      "date": "2014-09-28",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_01.jpg",
+      "source_sha1": "5dcce785a70c3c41923efba7b9561b1271a51ad4",
+      "downloaded_sha256": "a11777fc60a919bb33f54638a56dd3fb7347fc0debf6c3e186de19b3a63f35f3",
+      "artifact": "broad",
+      "artifact_path": "images/marie-rose-durocher-4.webp",
+      "sha256": "86dbd958373301d2e64ae2890f4070c900ea90cd6ed72d7d68d153dc94fd01f6",
+      "asset_path": "frontend/public/saints-artwork/marie-rose-durocher.webp",
+      "url": "/saints-artwork/marie-rose-durocher.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. The historic house in Longueuil where Blessed Marie-Rose Durocher lived and began her congregation in 1843; contextual photograph, not a portrait.",
+      "rights_evidence": "Exact Commons photograph is own work CC BY-SA 3.0, attribution required. Québec government heritage inventory confirms 1812 house occupied by Eulalie Durocher in 1843, reconstructed in 1959, and foundation of her congregation. Canadian Copyright Act s.32.2(1)(b)(i) permits photos of architecture; US 17 USC 120(a) permits pictorial representation of publicly visible buildings. No independent modern artwork is focal. https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=92728&methode=consulter&type=bien ; https://laws-lois.justice.gc.ca/eng/acts/C-42/section-32.2.html ; https://www.copyright.gov/title17/92chap1.html",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized image remains under CC BY-SA 3.0.",
+      "caption": {
+        "en": "The historic house in Longueuil where Blessed Marie-Rose Durocher lived and began her congregation in 1843; contextual photograph, not a portrait.",
+        "es": "Casa histórica de Longueuil donde la beata María Rosa Durocher vivió e inició su congregación en 1843; fotografía contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Maison Marie-Rose-Durocher 01.jpg — Jeangagnon. Wikimedia Commons; Maison Marie-Rose-Durocher, Longueuil, Québec. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_01.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Maison Marie-Rose-Durocher 01.jpg — Jeangagnon. Wikimedia Commons; Maison Marie-Rose-Durocher, Longueuil, Québec. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_01.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "john-vianney",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG",
+      "artist": "Benoît Prieur",
+      "credit": "Wikimedia Commons, historic presbytery at Ars-sur-Formans",
+      "date": "March 2022",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuisine_du_prebyt%C3%A8re_du_cur%C3%A9_d%27Ars_en_mars_2022_(2).JPG",
+      "source_sha1": "2007016d29cae004874352daf83d58483592c1a6",
+      "downloaded_sha256": "0dfdb342731ea1c9468d2fec27e1bf2797d5a04346a8153de471790f8dcdfa2c",
+      "artifact": "broad",
+      "artifact_path": "images/john-vianney-6.webp",
+      "sha256": "7ee0a835125a38b83dc0b0ab06c4d68b1044087835df46ddc902d1f634ebc3bd",
+      "asset_path": "frontend/public/saints-artwork/john-vianney.webp",
+      "url": "/saints-artwork/john-vianney.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Kitchen of the historic presbytery of the Curé of Ars, Saint John Vianney; contextual photograph.",
+      "rights_evidence": "Exact source record declares photographer's own work under CC0. Visible historic domestic interior and ordinary functional furniture, no independently identifiable modern artwork as focal subject; historical architecture and antique furnishings outside copyright terms. Contextual historic site, not a likeness. Exact file identifies kitchen of Curé d'Ars presbytery.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Kitchen of the historic presbytery of the Curé of Ars, Saint John Vianney; contextual photograph.",
+        "es": "Cocina de la histórica casa parroquial del cura de Ars, san Juan María Vianney; fotografía contextual."
+      },
+      "credit_bilingual": {
+        "en": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG — Benoît Prieur. Wikimedia Commons, historic presbytery at Ars-sur-Formans. CC0 1.0. ",
+        "es": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG — Benoît Prieur. Wikimedia Commons, historic presbytery at Ars-sur-Formans. CC0 1.0. "
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ],
+      "terms": [
+        "Name of Mary",
+        "Ave Maria monogram",
+        "Maria monogram",
+        "Holy Name of Mary"
+      ]
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg"
+        }
+      ],
+      "terms": [
+        "Hildegard",
+        "Hildegard von Bingen",
+        "Scivias",
+        "Hildegardis"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ]
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "seeds": [],
+      "terms": [
+        "Three Church Fathers",
+        "Three Holy Hierarchs",
+        "Three Hierarchs",
+        "Basil of Caesarea",
+        "Gregory of Nazianzus"
+      ]
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "seeds": [],
+      "terms": [
+        "Cornelius and Cyprian",
+        "Saint Cornelius",
+        "Saint Cyprian",
+        "Corneille",
+        "Cyprien"
+      ]
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "seeds": [],
+      "terms": [
+        "Pontian and Hippolytus",
+        "Saint Pontian",
+        "Saint Hippolytus",
+        "Pontien",
+        "Hippolyte"
+      ]
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "seeds": [],
+      "terms": [
+        "First Martyrs of Rome",
+        "Nero persecution",
+        "Christian martyrs Rome",
+        "Catacomb of Callixtus"
+      ]
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": [],
+      "terms": [
+        "Gregory of Narek",
+        "Grigor Narekatsi",
+        "Book of Lamentations",
+        "Grégoire de Narek"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ]
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle",
+      "seeds": [],
+      "terms": [
+        "Jean Baptiste de La Salle",
+        "Jean-Baptiste de La Salle",
+        "John Baptist de La Salle"
+      ]
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": [],
+      "terms": [
+        "Paul of the Cross",
+        "Paul de la Croix",
+        "Paolo della Croce"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ],
+      "terms": [
+        "Martín de Porres",
+        "Martin de Porres",
+        "Martín de Porras"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": [],
+      "terms": [
+        "Francesca Cabrini",
+        "Mother Cabrini",
+        "Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": [],
+      "terms": [
+        "Katharine Drexel",
+        "Katherine Drexel",
+        "Mother Katharine"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ]
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": [],
+      "terms": [
+        "Marianne Cope",
+        "Mother Marianne",
+        "Kapiolani Home"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ]
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": [],
+      "terms": [
+        "Francis Xavier Seelos",
+        "Franz Xaver Seelos"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ],
+      "terms": [
+        "Padre Pio",
+        "Pio da Pietrelcina",
+        "Pius of Pietrelcina",
+        "San Giovanni Rotondo"
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": [],
+      "terms": [
+        "Faustyna Kowalska",
+        "Faustina Kowalska",
+        "Helena Kowalska"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ],
+      "terms": [
+        "Maksymilian Kolbe",
+        "Maximilian Kolbe",
+        "Niepokalanów"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ]
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": [],
+      "terms": [
+        "Edith Stein",
+        "Teresa Benedicta",
+        "Theresia Benedicta"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ]
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": [],
+      "terms": [
+        "Louis Marie Grignion de Montfort",
+        "Louis de Montfort",
+        "Grignion de Montfort"
+      ]
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": [],
+      "terms": [
+        "Rita of Cascia",
+        "Rita da Cascia",
+        "Rita de Cascia",
+        "Rita van Cascia"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": [],
+      "terms": [
+        "John XXIII",
+        "Giovanni XXIII",
+        "Angelo Roncalli",
+        "Pope John XXIII"
+      ]
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions",
+      "seeds": [],
+      "terms": [
+        "Sixtus II",
+        "Saint Sixtus",
+        "Sixte",
+        "Felicissimus Agapitus"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": [],
+      "terms": [
+        "Apollinaris of Ravenna",
+        "Sant'Apollinare in Classe",
+        "Apollinaire de Ravenne"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ]
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer",
+      "seeds": [],
+      "terms": [
+        "Isidore the Farmer",
+        "Isidore the Labourer",
+        "San Isidro Labrador",
+        "Saint Isidore"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ]
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Kim Taegon",
+        "Paul Chong Hasang",
+        "Korean martyrs",
+        "Martyrs of Korea"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": [],
+      "terms": [
+        "Augustine Zhao Rong",
+        "Chinese martyrs",
+        "Martyrs of China",
+        "Martyrs de Chine"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ]
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": [],
+      "terms": [
+        "Lorenzo Ruiz",
+        "Lawrence Ruiz",
+        "Martyrs of Nagasaki"
+      ]
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": [],
+      "terms": [
+        "Seven Holy Founders",
+        "Seven Founders Servites",
+        "Servite founders",
+        "Sette santi fondatori"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "hildegard-of-bingen",
+      "provider": "heidelberg",
+      "object": "salX16",
+      "page": "0009",
+      "evidence": "Acquire from Heidelberg University Library Cod. Sal. X,16, Scivias, fol. 3v (author at desk). Confirm exact page/folio before clearance; public domain digital facsimile. https://digi.ub.uni-heidelberg.de/diglit/salX16"
+    },
+    {
+      "id": "isidore-the-farmer",
+      "provider": "nga",
+      "object": 75541,
+      "evidence": "NGA Plate 30: Saint Isidore, from the portfolio Spanish Colonial Designs in New Mexico, exact catalog https://www.nga.gov/artworks/75541-plate-30-saint-isidore-portfolio-spanish-colonial-designs-new-mexico; check underlying work and actual image."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "provider": "loc",
+      "object": "2017648511",
+      "title": "Blessed Frances Xavier Cabrini",
+      "digital_id": "cph.3a35595",
+      "evidence": "Verify resource through LOC catalog API and use alternate image host if available; prior CDN HTTP 525. Copyright nonrenewal noted by catalog."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Name of Mary Church (Novi Sad).jpg",
+      "sha256": "764657da3c80c692a6ed5bc3374555a731042706b9d0f60abc3fe6c13dc24a98",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Name_of_Mary_Church_(Novi_Sad).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Santa Maria of Loreto church and Holy Name of Mary church in Rome.jpg",
+      "sha256": "dce9b28f47d0fd492fff72b89bedb0df18bb09bdf45cc300cd5f3f3c163ccfef",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_of_Loreto_church_and_Holy_Name_of_Mary_church_in_Rome.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Holy Name of Mary church in Rome (2).jpg",
+      "sha256": "d63af5a9802caf582dc9ed91040171036188c2e7d77c3919540b8f510d7acbda",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Holy_Name_of_Mary_church_in_Rome_(2).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Santa Maria of Loreto church and Holy Name of Mary church in Rome (2).jpg",
+      "sha256": "7760b3fcc027a666c7c39743ac6a785f73f5796889f24dbad01663b04a5bde52",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_of_Loreto_church_and_Holy_Name_of_Mary_church_in_Rome_(2).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Santa Maria of Loreto church and Holy Name of Mary church in Rome (1).jpg",
+      "sha256": "2173b6025ff5dfdc2e77c9e458fe06d23455bd9490ec014fb2553821478a796b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_of_Loreto_church_and_Holy_Name_of_Mary_church_in_Rome_(1).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Santa Maria of Loreto church and Holy Name of Mary church in Rome (3).jpg",
+      "sha256": "f35189e45422c77d26f77a9411d7b9f45fd9d80eaaedb557833cbb982608d7cc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_of_Loreto_church_and_Holy_Name_of_Mary_church_in_Rome_(3).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Abtei St. Hildegard, Rüdesheim, Nave and Sanctuary b 20140922 1.jpg",
+      "sha256": "9f2d74754d761741de8359353a3a770e269124a12b376d35c077421adc52a76a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Abtei_St._Hildegard,_R%C3%BCdesheim,_Nave_and_Sanctuary_b_20140922_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Abtei St. Hildegard, Rüdesheim, Southwest view 20140922 1.jpg",
+      "sha256": "e49b4d96d7f7ab405dcfa3255a02118930bd61c76e072309125f73666695627c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Abtei_St._Hildegard,_R%C3%BCdesheim,_Southwest_view_20140922_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "CSilvia Hildegard Haneklaus.jpg",
+      "sha256": "512baa9b07ce1e4becce89406cfa460098f86685f896083da22f4c3ad28b8e2c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSilvia_Hildegard_Haneklaus.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Grave of Hildegard Hamm-Brücher 01.jpg",
+      "sha256": "6618c26c2dbbbc059ea2bd006a930fbcef80dedb5b43890642c24ed59cc9ad24",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grave_of_Hildegard_Hamm-Br%C3%BCcher_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Hildegard-Hamm-Brücher-Straße in Freiham 03.jpg",
+      "sha256": "6c646be3aab6073c233b3974a5a4f4702016b331b3cc1c8e19ef296ad1103a65",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hildegard-Hamm-Br%C3%BCcher-Stra%C3%9Fe_in_Freiham_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "St. Hildegard von Bingen (attr. Wilhelm Fassbinder, 1898).webp",
+      "sha256": "5ba4ee3c04fd327ad78afd307ea9f697b0e224dcffaaa8c4e4cd191b6fef264b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Hildegard_von_Bingen_(attr._Wilhelm_Fassbinder,_1898).webp",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Tumba Carlo Acutis (cropped).jpg",
+      "sha256": "8bceda944b576798bb35547b6f6ce5ac78fc038d19e5ce794c8ddfe0b4638252",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tumba_Carlo_Acutis_(cropped).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 05.jpg",
+      "sha256": "dbaabc1548009202362fd0a16f12363fd5b857e317bbdfc634035f0f365bd9dc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_05.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 04.jpg",
+      "sha256": "cf8092e2fba52e9a939539b65a545a3de7ed6e40e151b9146532d2c16d410b86",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 06.jpg",
+      "sha256": "ae88dced00c7f7eaadbf805986ac957c33689d9870b8e53712a391188accecc6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_06.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 07.jpg",
+      "sha256": "addf4c370518660554037da6c6975ed5a792d4cbf1298e6e89094c3b5c1fe588",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_07.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 09.jpg",
+      "sha256": "5fbb34774e1e740af5acc669d1449e8f55d053fbc86076ef15b8abc4b748a547",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_09.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "Saint Timothy.jpg",
+      "sha256": "216fd7a436e035e01614035279154742fc237853adecbdbdeda8a1e5c28ae7d3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Timothy.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V - Obverse Detail.jpg",
+      "sha256": "54033f4cf97ad63b532cd7ea16fda7fe7c5de7f265ff1e1fe629e5c375b36908",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_Martyrdom_of_Saint_Timothy_-_Walters_W521203V_-_Obverse_Detail.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V.jpg",
+      "sha256": "f9876555eff106f45e0a45d0db9a47273118c27e4c440daf16c6f84b64b35661",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_Martyrdom_of_Saint_Timothy_-_Walters_W521203V.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "Saint Timothy (Menologion of Basil II).jpg",
+      "sha256": "7c5d14b28e97e11369a4f22d0f37bdf63d486ad864da4d1ecad6b802c8fd2e69",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Timothy_(Menologion_of_Basil_II).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "Saint Timothy Church (Columbus, Ohio) - exterior.jpg",
+      "sha256": "d24a2eff800fa7404c412e33ce5ff07f502ab100d539edd9c87f5af65d9ee39e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Timothy_Church_(Columbus,_Ohio)_-_exterior.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "timothy-and-titus",
+      "title": "Saint Timothy Church (Columbus, Ohio) - interior, baptistery.jpg",
+      "sha256": "769a523b9a1be6e8d6513ab43a9229d51347237bfa17c27f4c422f6aa6fe7bf1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Timothy_Church_(Columbus,_Ohio)_-_interior,_baptistery.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Three Church Fathers, by an unknown Greek artist, 1600s, from the Hood Museum of Art - P.894.7.jpg",
+      "sha256": "9af161145f0924e2d66344c72512abe66406437380ca3ee7fda0160ae8feb976",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Three_Church_Fathers,_by_an_unknown_Greek_artist,_1600s,_from_the_Hood_Museum_of_Art_-_P.894.7.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Three Holy Hierarchs (Novgorod).jpg",
+      "sha256": "b589d378345324f16815b83edabce3d9891f78b22a5d95c0859a699b26b228c2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Three_Holy_Hierarchs_(Novgorod).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Skopje, North Macedonia 2022-08 - Church of the Three Holy Hierarchs.jpg",
+      "sha256": "4ae07b72861aaa22e22a36a1c34d3d50569d7b4ae1f169f47be493207a6e4ecd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skopje,_North_Macedonia_2022-08_-_Church_of_the_Three_Holy_Hierarchs.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Church of the Three Holy Hierarchs in Vieliž.png",
+      "sha256": "a855fe3ba697db93d38a9d33e0ea229276d719875c63f151661969156ccff861",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Three_Holy_Hierarchs_in_Vieli%C5%BE.png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Three Holy Hierarchs Church in Prejmer 03.jpg",
+      "sha256": "ff2ccfbf55b6318682cd08d1edfc55ca6e30f427fe91d015463c1ba174d2e295",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Three_Holy_Hierarchs_Church_in_Prejmer_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Church of the Three Holy Hierarchs, Pryluky 03.jpg",
+      "sha256": "ca755a7e508fb1b48e168e3d792fab7091a0d7f852bc72b8f52f4d30336d8bdb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Three_Holy_Hierarchs,_Pryluky_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Sts Cornelius and Cyprian School Leslie.jpg",
+      "sha256": "2a2ffb1ecf877c176f6bdad27bfa02bdc1b3b105675950bc64ce0a5831ebb600",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sts_Cornelius_and_Cyprian_School_Leslie.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Sts Cornelius and Cyprian Church Leslie.jpg",
+      "sha256": "d86b85a63e20cd88c33edaa59389afab8a46f4227c9d91dafe07b9f22e3c4615",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sts_Cornelius_and_Cyprian_Church_Leslie.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "Eglise Sainte-Catherine et Saint-Cornélius de Diegem - Façade sud 08.JPG",
+      "sha256": "a21b86d90e1c3c6c9186af3f1ff9d6edc1c26ad2e118eacb74256390f37cda6c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise_Sainte-Catherine_et_Saint-Corn%C3%A9lius_de_Diegem_-_Fa%C3%A7ade_sud_08.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "België - Diegem - Sint-Catharina en Sint-Corneliuskerk - 03.jpg",
+      "sha256": "97754b99c84b40c1e6687ed4b5abf692c8ad123621c2ba463a1be78741ebc509",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Belgi%C3%AB_-_Diegem_-_Sint-Catharina_en_Sint-Corneliuskerk_-_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "België - Diegem - Sint-Catharina en Sint-Corneliuskerk - 01.jpg",
+      "sha256": "16d90cd8384e3a3c0f36c41ff03ce9237009c8cbc1ec7ef56477f8caf9f3e1db",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Belgi%C3%AB_-_Diegem_-_Sint-Catharina_en_Sint-Corneliuskerk_-_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "België - Diegem - Sint-Catharina en Sint-Corneliuskerk - 02.jpg",
+      "sha256": "008ffa25eabe6f99d65885ad83ef2cbc63c71dfe50f21a48599a83ce63596a1d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Belgi%C3%AB_-_Diegem_-_Sint-Catharina_en_Sint-Corneliuskerk_-_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Saint Hippolytus Church (Zell am See) 02.JPG",
+      "sha256": "7b6477042f689220ec262f7f6f223982fe64a680d6e976daecdd34182494846d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Hippolytus_Church_(Zell_am_See)_02.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Saint Hippolytus Church (Zell am See) 03.JPG",
+      "sha256": "0fceca00aa5ffb60d14d759f1f69031c03b961152f314e71c0245be27cdce37f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Hippolytus_Church_(Zell_am_See)_03.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Saint Hippolytus Church (Zell am See) 04.JPG",
+      "sha256": "9df4cb769435d71ad469cdb4404c6617759cadea628c043dd3a3572b8b986605",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Hippolytus_Church_(Zell_am_See)_04.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Saint Hippolytus Church (Zell am See) 06.JPG",
+      "sha256": "9bb5fbf3c4fab7c23b59d6e522928205adbeff777a27af55ca7b435481dfcb6a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Hippolytus_Church_(Zell_am_See)_06.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Saint Hippolytus Church (Zell am See) 07.JPG",
+      "sha256": "0e266f196bec0b0ce4de90f469e0addea2a3e38ab528b80157b68fb622cbdf83",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Hippolytus_Church_(Zell_am_See)_07.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "Saint Hippolytus Church (Zell am See) 09.JPG",
+      "sha256": "ed052f82fc403faefd6015feda0708b83402ad9718b9299cd3ed7738d5b91b7d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Hippolytus_Church_(Zell_am_See)_09.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "St Gregory of Narek Church in Vaghashen Village.jpg",
+      "sha256": "e679a9b0ad0cb8e62bc1b84fbf1aba8519095c6611ad16e81f7c86d0912b34ff",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Gregory_of_Narek_Church_in_Vaghashen_Village.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "Saint Gregory Of Narek.jpg",
+      "sha256": "6fece320fcb3f24e0f70432a7ec67d0fd08cdd1016bfff44dc4b8a00faaa2345",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Gregory_Of_Narek.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "Gregory of Narek 1851 Venice.jpg",
+      "sha256": "e9aa8622c6384e14f6f18e696b21e496c6e6ada2a0e17eefcc1df7187c1d1314",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gregory_of_Narek_1851_Venice.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "San Lazzaro degli Armeni-2023-Gregory of Narek.jpg",
+      "sha256": "3086c76cc64ab674895130f221783b49cfb1e1245d345f675368fde9d5946d77",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Lazzaro_degli_Armeni-2023-Gregory_of_Narek.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "San Lazzaro degli Armeni-2023-Gregory of Narek-cropped.jpg",
+      "sha256": "3d1da03fd4faedb40d693c4fb3c752c932034fb7b82e9882b8755ce8951efd2e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Lazzaro_degli_Armeni-2023-Gregory_of_Narek-cropped.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "Grigor Narekatsi 1.jpg",
+      "sha256": "7ffd614aa57f76f360412011161e7b18dff9ed7c0c533fea3ea799a09c2409d4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grigor_Narekatsi_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Q05 - s Angela Merici occhio 1150063.JPG",
+      "sha256": "59aa498f42ab4c3189305cff8ee3041886e389cccc26e10ca050be28b89ea470",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Q05_-_s_Angela_Merici_occhio_1150063.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Aarle-Rixtel H. Angela Merici Frans Cox.jpg",
+      "sha256": "4d51c51656a22d81034289793ae17914e153b473fcfa9380af1c53a4d555bbe9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aarle-Rixtel_H._Angela_Merici_Frans_Cox.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Altare Angela Merici Battista chiesa di Santa Maria Assunta Manerba del Garda.jpg",
+      "sha256": "a7ec1f33c5116f2c44a52713d8c00c2811b61f0a9d1d16af95b0fecc7a84d444",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altare_Angela_Merici_Battista_chiesa_di_Santa_Maria_Assunta_Manerba_del_Garda.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Cimasa altare Angela Merici Battista chiesa di Santa Maria Assunta Manerba del Garda.jpg",
+      "sha256": "6109786ab0fb3c8031e884a1df2d3763e2b3a35b4edac61234262486a0f70905",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cimasa_altare_Angela_Merici_Battista_chiesa_di_Santa_Maria_Assunta_Manerba_del_Garda.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Colegio Parroquial Santa Angela Merici.jpg",
+      "sha256": "b34ce58dc17fe5e6e1a51285e8513687bbfd3e1792aca0914c3f4f044b43acfb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colegio_Parroquial_Santa_Angela_Merici.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Germany Rhineland-Palatinate Trier Neustr. 35 Angela Merici Portal.jpg",
+      "sha256": "06d0698dc963def82bfc8dae00f3ba10b3e40c8b9f128769011222216f73428b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Germany_Rhineland-Palatinate_Trier_Neustr._35_Angela_Merici_Portal.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Fragment de la pierre tombale de Saint Jean Baptiste de La Salle.jpg",
+      "sha256": "7f3d9baaf1ac88b05e432983fe14d024d64ff269f07ad763bc8f9a0a130d68b7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fragment_de_la_pierre_tombale_de_Saint_Jean_Baptiste_de_La_Salle.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Église Saint-Jean-Baptiste-de-la-Salle (Paris) 10.jpg",
+      "sha256": "06f26cc4fb0852b7d99ae83358db70fba59a727ffff253568ce0e46d7f1f8b5d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Jean-Baptiste-de-la-Salle_(Paris)_10.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "P1030320 Paris XV église Saint-Jean-Baptiste-de-la-Salle rue Falguière rwk.JPG",
+      "sha256": "3780adf8a6e3ddebcea3248bb44de5049012d5678289da607b60fb6414b1ba6a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P1030320_Paris_XV_%C3%A9glise_Saint-Jean-Baptiste-de-la-Salle_rue_Falgui%C3%A8re_rwk.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Saint Jean-Baptiste de la Salle medaille.jpg",
+      "sha256": "eb4453d545d06015f72c34fb21a63407cfbbd45ca6121be4eb12ea628a9413d3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Jean-Baptiste_de_la_Salle_medaille.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Edifice Jean-Baptiste-De La Salle 04.JPG",
+      "sha256": "728b0ccff9560fd18fc157eb080e44b45f93c7b106690160c252a759aa9741cf",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edifice_Jean-Baptiste-De_La_Salle_04.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Paroisse Saint Jean Baptiste de la Salle @ Paris (31267027326).jpg",
+      "sha256": "cc31c2eb582f58d23736083c200ca8824e190e3b319e31b9e96be5bea23bfc33",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paroisse_Saint_Jean_Baptiste_de_la_Salle_@_Paris_(31267027326).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross Monastery Church, South Side Slopes, Pittsburgh, interior, 2015-04-19, 03.jpg",
+      "sha256": "7b1df663abf159a1db87c7c8ead3fd6e0a536a75a4f767d9cbc9bea16dac3d8a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_of_the_Cross_Monastery_Church,_South_Side_Slopes,_Pittsburgh,_interior,_2015-04-19,_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross church and monastery, South Side Slopes, 2022-09-27, 01.jpg",
+      "sha256": "8315adf81644b44fe8051f6d66e0105e1d47c1933b5f8ef162598910cd201f6d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_of_the_Cross_church_and_monastery,_South_Side_Slopes,_2022-09-27,_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross Cathedral Dodoma, DODOMA, Tanzania.png",
+      "sha256": "63d029e2481353da6d888a288718a436da48435804ea977b93f6e78f30dbc76c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_of_the_Cross_Cathedral_Dodoma,_DODOMA,_Tanzania.png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross Cathedral Dodoma, DODOMA, Tanzania.jpg",
+      "sha256": "d46e342fbc26974e1f9626dc8c9bc20d2aa7b5faa41894c29b201657b61db075",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_of_the_Cross_Cathedral_Dodoma,_DODOMA,_Tanzania.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross Cathedral Dodoma, Tanzania.jpg",
+      "sha256": "5467837c3acea933c6ca902729346bc2dae46f3138dad35f5452112375baf319",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_of_the_Cross_Cathedral_Dodoma,_Tanzania.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross Cathedral Dodoma Parish.jpg",
+      "sha256": "4aae3ee7f03cf54c1a7eb82fc4555393b77311b58380cf14d83cdb197750c8c0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_of_the_Cross_Cathedral_Dodoma_Parish.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Pamplona - Iglesia de San Antonio María Claret 2.jpg",
+      "sha256": "a037923f6b115448c0135f4bd39cf3342fc07096d836471f734aaaa7fba3fdea",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pamplona_-_Iglesia_de_San_Antonio_Mar%C3%ADa_Claret_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Pamplona - Iglesia de San Antonio María Claret 1.jpg",
+      "sha256": "552b35aefc8d93b2e54937d0409c4fd477f5bc65647cb677e17e4bd240911737",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pamplona_-_Iglesia_de_San_Antonio_Mar%C3%ADa_Claret_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Sevilla - Parroquia de San Antonio María Claret 01.jpg",
+      "sha256": "59c385c3a33ce922c711f6b24a3a2fb0f6c032347c9b32b990df88860e2a5a66",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Parroquia_de_San_Antonio_Mar%C3%ADa_Claret_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Sevilla - Parroquia de San Antonio María Claret 03.jpg",
+      "sha256": "9172ecc43d873c37f59423fedd75cde728543cd88c556336b439f97d7c180f68",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Parroquia_de_San_Antonio_Mar%C3%ADa_Claret_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Sevilla - Parroquia de San Antonio María Claret 09.jpg",
+      "sha256": "7fa95cfdee4d20e901315e4b91bbc0560be4b623c8049ef2585360fa5fa32fdc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Parroquia_de_San_Antonio_Mar%C3%ADa_Claret_09.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Sevilla - Parroquia de San Antonio María Claret 08.jpg",
+      "sha256": "da5640650b44afabbbb0a6a2d81a1556ad218175017e040d8708e55e41591502",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Parroquia_de_San_Antonio_Mar%C3%ADa_Claret_08.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "columban",
+      "title": "Schussenried Chorgestühl 48 Laurentius Columbanus.jpg",
+      "sha256": "baee7e048ff3e106f0fd377fa67c4a76df500c53c962b81bef60ba748003b07c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schussenried_Chorgest%C3%BChl_48_Laurentius_Columbanus.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "columban",
+      "title": "Saint Columbanus window at Abbey of Bobbio.jpg",
+      "sha256": "a1552dc3b1b183cfec744bd7121da563245f6c9cf28a47b4a484d4a73961c39c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Columbanus_window_at_Abbey_of_Bobbio.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "columban",
+      "title": "Columbanus at Bobbio.jpg",
+      "sha256": "1d571594f4a7f10e9b3d21d902a84ae6164e2ea43a338c988b6f00cc359a5063",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Columbanus_at_Bobbio.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "columban",
+      "title": "Associate Knights of St Columbanus Logo.png",
+      "sha256": "1a8eeb4068f17b6c2b0f7db015b8118c780da2ae2506f6bfdd3a2bf0f957791c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Associate_Knights_of_St_Columbanus_Logo.png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "columban",
+      "title": "Ballivor - St Columbanus' Church Graveyard - 20180909142947.jpg",
+      "sha256": "62695b22649df7957c0c8584a943f4021bcc105200c824fea3e1f9f9e1b9a217",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ballivor_-_St_Columbanus%27_Church_Graveyard_-_20180909142947.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "columban",
+      "title": "Ballivor - St Columbanus' Church - 20180909143306.jpg",
+      "sha256": "8ac7482f99b100510a9afeda0092b5dfaf9914f09e00a4896c09a7fbaf970f63",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ballivor_-_St_Columbanus%27_Church_-_20180909143306.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Jean-Eudes Maurice.jpg",
+      "sha256": "4e1995ea9dd24e954d05b2b3e8841a72006343d2731e27c16f6e9c762987a6c1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Eudes_Maurice.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Jean Eudes Maurice (PSG).png",
+      "sha256": "474cb8f4bf4568256ef9dd4d6ce08306a1a6f929bd8b79ab54755f2ac4592f72",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Eudes_Maurice_(PSG).png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Caen Saint-Jean Eudes bains et lavoirs.JPG",
+      "sha256": "323aef85de55b452d9274a8121e1520a8dbaa07c4c1f4d5f3461fd1c970fd2f6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caen_Saint-Jean_Eudes_bains_et_lavoirs.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Caen buste de Saint-Jean Eudes.JPG",
+      "sha256": "e59307ac6e668d332d78780517196f4314c867b29593c1cc0bbde7ade1326a8d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caen_buste_de_Saint-Jean_Eudes.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Église Saint Jean-Eudes de Saint-Lô.JPG",
+      "sha256": "fa1c9fc0b68b82f094dceb3089d0817661f4cc867b6fc9bb0d75c9ef72208c3f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_Jean-Eudes_de_Saint-L%C3%B4.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Marines (95), église Saint-Rémi, plaque commémorative pour saint Jean Eudes.JPG",
+      "sha256": "672971434b23f3f873a1f5b5427a863234db59714193fc68a5c6e1fb321f7584",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marines_(95),_%C3%A9glise_Saint-R%C3%A9mi,_plaque_comm%C3%A9morative_pour_saint_Jean_Eudes.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "peter-julian-eymard",
+      "title": "Father Pierre-Julien Eymard",
+      "sha256": "b9c6660c2ad2a761ee6df895392fff365c4697728ee2386abf5601c20f7cf7e6",
+      "source_url": "https://clevelandart.org/art/1972.279",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "peter-julian-eymard",
+      "title": "66 Cabeza del padre Pierre-Julien Eymard.jpg",
+      "sha256": "870e0422dc757ccc67fc06d0c59815daab68df107ccf5ffae9835aed3ed4a971",
+      "source_url": "https://commons.wikimedia.org/wiki/File:66_Cabeza_del_padre_Pierre-Julien_Eymard.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "peter-julian-eymard",
+      "title": "Standbeeld van Heilige Pierre-Julien Eymard, Oude Diestersebaan, Lommel-Kattenbos. Plaquette.jpg",
+      "sha256": "0dfecb68dea44a8a23d15361365bd1dd59b5b1ca05b68ad3c94c0c24a79a4dea",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Standbeeld_van_Heilige_Pierre-Julien_Eymard,_Oude_Diestersebaan,_Lommel-Kattenbos._Plaquette.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "peter-julian-eymard",
+      "title": "Medaille met de zalige Pierre Julien Eymard en opschrift 'bienheureux Pierre Julien Eymard', asset DbMaEVuNZXknmVqFmdPW48tT.tif",
+      "sha256": "81c5c58c21d3d904d65fc920acb74d59366755f6321055590611fe66d92fde62",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medaille_met_de_zalige_Pierre_Julien_Eymard_en_opschrift_%27bienheureux_Pierre_Julien_Eymard%27,_asset_DbMaEVuNZXknmVqFmdPW48tT.tif",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "peter-julian-eymard",
+      "title": "Medaille met de zalige Pierre Julien Eymard en opschrift 'bienheureux Pierre Julien Eymard', asset KSL6hWaMCKUGI4WiXuOs97Pc.tif",
+      "sha256": "a6a16b06f50dcdf8b2b8a927c3df2a01e33520653fd1f336d8c5c053f356a1a7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medaille_met_de_zalige_Pierre_Julien_Eymard_en_opschrift_%27bienheureux_Pierre_Julien_Eymard%27,_asset_KSL6hWaMCKUGI4WiXuOs97Pc.tif",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "peter-julian-eymard",
+      "title": "Medaille met de zalige Pierre Julien Eymard en opschrift 'bienheureux Pierre Julien Eymard', asset qPOJY1IsYdsMYTLCI3fKM2z6.tif",
+      "sha256": "16394869f082c74927cf2bd32cdb7c1ca9030f8a60230db7b13ae5568f9f4a5d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medaille_met_de_zalige_Pierre_Julien_Eymard_en_opschrift_%27bienheureux_Pierre_Julien_Eymard%27,_asset_qPOJY1IsYdsMYTLCI3fKM2z6.tif",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Parroquia de San Martín de Porres y retablo de Tañabueyes.jpg",
+      "sha256": "15a2bc66fdca9ccac6f8b409ae8fd8300f572acb75862515cbb1b80336bfe26c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parroquia_de_San_Mart%C3%ADn_de_Porres_y_retablo_de_Ta%C3%B1abueyes.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Escudo San Martín de Porres.png",
+      "sha256": "30784b0226f882ab55c0a084e0683f6516314483206e8642a8ae3fbae6d24661",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Escudo_San_Mart%C3%ADn_de_Porres.png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Bandera San Martín de Porres.png",
+      "sha256": "0912fa51e284cb911fa5b8964e0a80a79ebbce4e1efcfcd11ad2881ca8e3de5e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bandera_San_Mart%C3%ADn_de_Porres.png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Calle de San Martín de Porres.JPG",
+      "sha256": "1b7d499fc5a0d8c9dfa779ee56218c968812ef4a6ab1d6bb6cd9bc997917ad80",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Calle_de_San_Mart%C3%ADn_de_Porres.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Césped artificial para la dotación deportiva San Martín de Porres en Carabanchel 01.jpg",
+      "sha256": "dcdd84f9b85ed10930557072bcd8249de0801dc09abb56fa9c01576849246db1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:C%C3%A9sped_artificial_para_la_dotaci%C3%B3n_deportiva_San_Mart%C3%ADn_de_Porres_en_Carabanchel_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Visita al Hospital San Martín de Porres de Apizaco 11.jpg",
+      "sha256": "e9caed5f23aa2d870afe3e8a6b0ed52f8685e070335cc29d91f65ca4790ebee0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Visita_al_Hospital_San_Mart%C3%ADn_de_Porres_de_Apizaco_11.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "Nomentano - Santa Francesca Cabrini.JPG",
+      "sha256": "8cf51a0bb6d3002b155b2e64f9b51899a8a0c377386cbd91d2fa38f5b942e4f0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nomentano_-_Santa_Francesca_Cabrini.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "S.Francesca Cabrini - Roma organo.jpg",
+      "sha256": "a9c885656b8604c0b4eb58a6b44ce5c4ca7a6a7a2f1995eee9ed66101e1eedb2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S.Francesca_Cabrini_-_Roma_organo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "S.Francesca Cabrini - Roma consolle dell'organo.jpg",
+      "sha256": "efcbab019e551b0629d26715ee8ae204f5e3962c2da9d8ff9ba8bd0598aa09be",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S.Francesca_Cabrini_-_Roma_consolle_dell%27organo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "St Francesca Cabrini Primary School - geograph.org.uk - 3190008.jpg",
+      "sha256": "2d6cc1d881fc8c5a131ab79ca619790f182f6b68bee6ff3372ac20f61fe17b24",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Francesca_Cabrini_Primary_School_-_geograph.org.uk_-_3190008.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "Targa commemorativa di Santa Francesca Cabrini nella Stazione di Milano Centrale - Milano.jpg",
+      "sha256": "2e76d40bf88fd52ab0385d36d00a8f9f8d74e4e95e0666cb4fca34268016c30e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Targa_commemorativa_di_Santa_Francesca_Cabrini_nella_Stazione_di_Milano_Centrale_-_Milano.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "Sant'Angelo Lodigiano Basilica di Sant'Antonio e Santa Francesca Cabrini Esterno Facciata 1.jpg",
+      "sha256": "ec57b1c78d4932fa3b767e8f43748e0fe8483cecfc86e4e320e4abf28b84252f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sant%27Angelo_Lodigiano_Basilica_di_Sant%27Antonio_e_Santa_Francesca_Cabrini_Esterno_Facciata_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "St. Katharine Drexel Parish, Lansford, PA.JPG",
+      "sha256": "6d24601b39f3eeaabb29f289b092b17ef76d65a524c79a7f68d5e04a6bdd16bb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Katharine_Drexel_Parish,_Lansford,_PA.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Entrance to the Katharine Drexel Shrine.jpg",
+      "sha256": "e402b246afbcddf668fb4a56dd1601a0e0a09496790a403de1a8bbfc9f019602",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Katharine_Drexel_Shrine.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "St. Katharine Drexel RC Church - fmr St. Francis of Assisi RC Church - Buffalo, New York - 20200528.jpg",
+      "sha256": "e68fbc5209c49abf6739b3e5d2488a59572d264495ce787009f0f93bc06a57bc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Katharine_Drexel_RC_Church_-_fmr_St._Francis_of_Assisi_RC_Church_-_Buffalo,_New_York_-_20200528.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Saint Katharine Drexel Chapel (Harpswell, Maine) - exterior 2.jpg",
+      "sha256": "b1f0129814acff5322fe8418fb83653b82e1af2fa8747e05dc030b7da97a4964",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Katharine_Drexel_Chapel_(Harpswell,_Maine)_-_exterior_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Saint Katharine Drexel Chapel (Harpswell, Maine) - exterior.jpg",
+      "sha256": "f7c72a2920fcb15372fcbc616df6417651efb4d9d46baeb3e8cff06159af7138",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Katharine_Drexel_Chapel_(Harpswell,_Maine)_-_exterior.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Saint Katharine Drexel Chapel (Harpswell, Maine) - nave 2.jpg",
+      "sha256": "68cbf5d9e0c89b73d5079b7bac6039ad731e441ca4d34b25bc1a042243900cc7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Katharine_Drexel_Chapel_(Harpswell,_Maine)_-_nave_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Expiatorio del Templo Sagrado Corazón de Jesús (León, Guanajuato) - Mexican Martyrs shrine, detail.jpg",
+      "sha256": "533dcce0c78698c12877146cb6a0a575a06ddf89c1fb1dccb40d2b20a1d271fc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Expiatorio_del_Templo_Sagrado_Coraz%C3%B3n_de_Jes%C3%BAs_(Le%C3%B3n,_Guanajuato)_-_Mexican_Martyrs_shrine,_detail.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Templo Expiatorio del Sagrado Corazón de Jesús (León, Guanajuato) - Mexican Martyrs shrine.jpg",
+      "sha256": "c5f4949934361001a9f251bb4ebacc32de592414f3eae5e89637fb18dc0d79c3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Templo_Expiatorio_del_Sagrado_Coraz%C3%B3n_de_Jes%C3%BAs_(Le%C3%B3n,_Guanajuato)_-_Mexican_Martyrs_shrine.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Pro (1891-1927).jpg",
+      "sha256": "a38d5c05bbd4bddd9e3c58fa5182cf63361baa216a5835fc5bceb885fb736741",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Pro_(1891-1927).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "Grave of St Marianne Cope at Kalaupapa.jpg",
+      "sha256": "0b8e72091ac7202314c125247ec80410bdb1810a2533962262060bb15c79cc5b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grave_of_St_Marianne_Cope_at_Kalaupapa.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "St Marianne Cope Henrietta 1.jpg",
+      "sha256": "454d8ac418939a19d1b15546486b7d0e3075e22dacffd77dee2f17d7342b2bf7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Marianne_Cope_Henrietta_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "St Marianne Cope Henrietta 3.jpg",
+      "sha256": "08ea0c90958890c4e32f73a80553fbbc7cad09d83885b293235fddb48be394e9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Marianne_Cope_Henrietta_3.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "St Marianne Cope Henrietta 4.jpg",
+      "sha256": "a68438e1f8edd8f553c6ff0c5ac8034da9f35fa2509e52ca55af30462115e38b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Marianne_Cope_Henrietta_4.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "title": "Saint Peter the Apostle Church (Joplin, Missouri) - relic of Rose Philippine Duchesne.jpg",
+      "sha256": "df76c9739ee849c003cc19d04fc43118dd4c8f3aaa653ee5032f30050ca1360e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Peter_the_Apostle_Church_(Joplin,_Missouri)_-_relic_of_Rose_Philippine_Duchesne.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Saint Gerard Church (Lima, Ohio) - St. Francis Xavier Seelos relic, detail.jpg",
+      "sha256": "f455fd7924ac4f3f39270e90d6c99c315955d017c50730773e52f5a7075bbc9f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Gerard_Church_(Lima,_Ohio)_-_St._Francis_Xavier_Seelos_relic,_detail.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Saint Gerard Church (Lima, Ohio) - St. Francis Xavier Seelos relic.jpg",
+      "sha256": "1d14422bae1e52ea9d43bdd6af5db88bdd19d1e06c509dd65ac72651ebcb1154",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Gerard_Church_(Lima,_Ohio)_-_St._Francis_Xavier_Seelos_relic.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Gedenktafel Geburtshaus Franz Xaver Seelos.jpg",
+      "sha256": "8c9ec67781c2fb3487122d921f24b2687051bc7e7cb57430e6924cc22a124b3d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Geburtshaus_Franz_Xaver_Seelos.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Gedenkinschrift Franz Xaver Seelos.jpg",
+      "sha256": "3fe1b2c4355eb8725f45ad7d38883e4b5b8fc87133511defbba76d3acab118fe",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gedenkinschrift_Franz_Xaver_Seelos.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "north-american-martyrs",
+      "title": "Condé-sur-Vire - Chapelle Saint-Jean-de-Brébeuf.jpg",
+      "sha256": "9dfc5108bf614b20a8aef0a8ddf9435ac2eceb81afa63dcfe6a8e3a9c7be0361",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cond%C3%A9-sur-Vire_-_Chapelle_Saint-Jean-de-Br%C3%A9beuf.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "north-american-martyrs",
+      "title": "Condé-sur-Vire - Chapelle Saint-Jean-de-Brébeuf (4).jpg",
+      "sha256": "17a7a03bd3ac4333e2c45b951d166bdfcfec8662f264b458e53f1547f37eda47",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cond%C3%A9-sur-Vire_-_Chapelle_Saint-Jean-de-Br%C3%A9beuf_(4).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "north-american-martyrs",
+      "title": "Condé-sur-Vire - Chapelle Saint-Jean-de-Brébeuf (3).jpg",
+      "sha256": "5230235de73fedafdbc6de15523364d00a8cc69ad85e9926fbecaa4d4b160dd3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cond%C3%A9-sur-Vire_-_Chapelle_Saint-Jean-de-Br%C3%A9beuf_(3).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "north-american-martyrs",
+      "title": "Jean de Brébeuf uncropped.jpg",
+      "sha256": "6f5b507af891a6f44f1082164e0c123d0844487d4f8bce0639e44580e55febd9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_de_Br%C3%A9beuf_uncropped.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "north-american-martyrs",
+      "title": "Collège Jean-de-Brébeuf.jpg",
+      "sha256": "ff77bfcf7cb34e5c7ce8cec5d8aa4fff3c53795703cafed38451e92b2034b90e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_Jean-de-Br%C3%A9beuf.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "north-american-martyrs",
+      "title": "Saint-Jean-de-Brébeuf Quebec location diagram.png",
+      "sha256": "e486be0a23e40fc4ba46fc89dc50618fe41d07ae8866bd7286ee006a33850f0a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Jean-de-Br%C3%A9beuf_Quebec_location_diagram.png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "title": "Parc Eulalie-Durocher, plaque toponymique.jpg",
+      "sha256": "6ef2997ff2e243d4ed107d81e3da93668fbb483033f8ccaf43b0154232047a4c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parc_Eulalie-Durocher,_plaque_toponymique.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "title": "Parc Eulalie-Durocher, chalet piscine Réal-Vinet.jpg",
+      "sha256": "5ba7c89439da52d6e5d0c971f52796255c66055717bfe50dbac74b87d098cc9d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parc_Eulalie-Durocher,_chalet_piscine_R%C3%A9al-Vinet.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "title": "Maison Marie-Rose-Durocher 01.jpg",
+      "sha256": "86dbd958373301d2e64ae2890f4070c900ea90cd6ed72d7d68d153dc94fd01f6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_01.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "title": "Maison Marie-Rose-Durocher 02.jpg",
+      "sha256": "546d47437cebce7b89cf39f810ee2d5bb189447f5fdf81b82afdd75969973627",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "title": "Maison Marie-Rose-Durocher 03.jpg",
+      "sha256": "a9f5e131d3053e9675695a9f62b89964bf0b218827858e2bb83b7e44f7ef204c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "title": "Maison Marie-Rose-Durocher 04.jpg",
+      "sha256": "91171fab4616a46e141ee159f186441f420dc0141f400809764e8325f747f4bb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Monumento a Padre Pio 02.jpg",
+      "sha256": "a429019bfe039732637839ec74947498721eb7cc8021d05daacb7c5a96690b19",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monumento_a_Padre_Pio_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Monumento a Padre Pio 06.jpg",
+      "sha256": "e91735dd2213419ea84c8c610232a2f9e6cac39726815ba32493c89155ca4aba",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monumento_a_Padre_Pio_06.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Monumento a Padre Pio 08.jpg",
+      "sha256": "0101c1cae1010d4bb9f2fda3dd4cc4184a6c7195a264f07398855bab6fea273e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monumento_a_Padre_Pio_08.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Monumento a Padre Pio 12.jpg",
+      "sha256": "ed444c83963880f0549dd3d678bfb391cde70c91e462022613c3f96fc0f3b598",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monumento_a_Padre_Pio_12.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Monumento a Padre Pio 15.jpg",
+      "sha256": "71b0d4c186eeb9cfc1b5712e8ba8bb7583eedc5978e3939d5376ce37197331ca",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monumento_a_Padre_Pio_15.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Padre Pio Shrine in Santo Tomas.jpg",
+      "sha256": "a8143a5041ffeae74fef93427b94720bc6666a4321030a332243be772fc5d685",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Pio_Shrine_in_Santo_Tomas.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "faustina-kowalska",
+      "title": "Faustyna Kowalska-Wilno.JPG",
+      "sha256": "10f82ca4d7630ac4b588641e61f946fa50053f86d07ded2d4f574770e9367c4b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "faustina-kowalska",
+      "title": "Plaque Faustyna Kowalska, Cathedral Łódź.jpg",
+      "sha256": "11f36525cb4403cbb61340905082734a21571851d34f921cbe01c879e9c55a71",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plaque_Faustyna_Kowalska,_Cathedral_%C5%81%C3%B3d%C5%BA.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "faustina-kowalska",
+      "title": "Plaque to Faustyna Kowalska, Łódź 104 Piotrkowska Street.jpg",
+      "sha256": "90e43c024ae856208e1cefec0059ddeced69b69b928cefcf4429b13aad7180cd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plaque_to_Faustyna_Kowalska,_%C5%81%C3%B3d%C5%BA_104_Piotrkowska_Street.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "faustina-kowalska",
+      "title": "Stone Faustyna Kowalska, Łódź.jpg",
+      "sha256": "b85119c21600fd961cea4ea82b50b46ab318acc5bb5276396c8e4372a6e1faa2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stone_Faustyna_Kowalska,_%C5%81%C3%B3d%C5%BA.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "faustina-kowalska",
+      "title": "Sacred Heart church in Sanok relief Faustyna Kowalska.jpg",
+      "sha256": "f3d9e54b2780a8f113ada577054f026d9223ed3add6fe6698e576b5beecb4d21",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_church_in_Sanok_relief_Faustyna_Kowalska.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "faustina-kowalska",
+      "title": "Św. Faustyna Kowalska - obraz.JPG",
+      "sha256": "ef2a2b9f6ac7c944878a92612fa64b2bb60fcad2a9c1e54161de89dec108cff7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%9Aw._Faustyna_Kowalska_-_obraz.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Maksymilian Kolbe Ostrzeszów Tablica.jpg",
+      "sha256": "f792a670b94b7556e65c337d0fcc194a7b7663a79dd0d55430ee7ab507fedc41",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maksymilian_Kolbe_Ostrzesz%C3%B3w_Tablica.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Maksymilian Kolbe.jpg",
+      "sha256": "9d5963f929f121b744f04dd8c394ae48f9c653df050d57be81c2620999787068",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maksymilian_Kolbe.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Maksymilian kolbe pomnik park jordana krakow.jpg",
+      "sha256": "9faae860eac296a0effe8dde8e299c65f2141c2aabc60611112f81f4f6a0b4cd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maksymilian_kolbe_pomnik_park_jordana_krakow.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Maksymilian Kolbe Monument in Pabianice, Poland.jpg",
+      "sha256": "b772d56d21061e4e224af81179acf3f03f9ff81ad8723822f19c7bd72a07e024",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maksymilian_Kolbe_Monument_in_Pabianice,_Poland.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Kościół NMPMK Ksawerów Maksymilian Kolbe.jpg",
+      "sha256": "c66c23dc6e7428414b982b720cfc13cbb9106d58ee6228feab67ad28ae6f7ddc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_NMPMK_Ksawer%C3%B3w_Maksymilian_Kolbe.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Left side aisle of Maksymilian Kolbe in Franciscan Church in Sanok.jpg",
+      "sha256": "0e3557ae167372923b8eb29dd1db0ecd9d68efc2ea1bd151f5f377c46561306a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Left_side_aisle_of_Maksymilian_Kolbe_in_Franciscan_Church_in_Sanok.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Via Santa Giuseppina Bakhita Verona.jpg",
+      "sha256": "c5826dbc2b9b20608e1475aa850057ced0da97d2bb95fbb4f9f029429957185a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Via_Santa_Giuseppina_Bakhita_Verona.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Chambre Josephine Bakhita Schio.jpg",
+      "sha256": "1b71e3bf87ac7389fae44332227ab16c40c57ca781149baef13cf08d8114dd6c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chambre_Josephine_Bakhita_Schio.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "St. Josephine Bakhita Church, New Orleans August 2025 - 07.jpg",
+      "sha256": "7451aaf805037db58fa7b273f00d6830a225dbbce0ca3f5620120f37d184ec33",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Josephine_Bakhita_Church,_New_Orleans_August_2025_-_07.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Paris 18e - Rue Jean Cottin - Maison Bakhita 01.jpg",
+      "sha256": "5bf31d00c2da8259bfb2df5f4c66e891daa8516c82a6204a6155e1c6ef24a441",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paris_18e_-_Rue_Jean_Cottin_-_Maison_Bakhita_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Saint Edith Stein.jpg",
+      "sha256": "e9bf6e3db89e302372eb16b754ab6fe885bd93c78371c136598c90bb51d2d3f6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Edith_Stein.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Hamburg-Neuallermöhe Edith-Stein-Kirche 5.jpg",
+      "sha256": "436ee2eebe93ced7793359add40f6b11093643e3e73728bc673a5f10dad9b8d8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg-Neuallerm%C3%B6he_Edith-Stein-Kirche_5.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Gedenktafel für Edith Stein Dürener Straße 89, Köln.jpg",
+      "sha256": "7fc65664df158fe43d63f60bac7340c68656ca5eb344bc32dcd13642e4b73a4c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gedenktafel_f%C3%BCr_Edith_Stein_D%C3%BCrener_Stra%C3%9Fe_89,_K%C3%B6ln.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Gedenktafel für Edith Stein, Dürener Straße 89.jpg",
+      "sha256": "6c5e1d31263d29c9eac7bebfd91805b36b0d63c1de2490ad8bf34b551344cb8b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gedenktafel_f%C3%BCr_Edith_Stein,_D%C3%BCrener_Stra%C3%9Fe_89.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Dom Edith Stein.JPG",
+      "sha256": "c1efcf7aef72d9d2817e608f893cb35f6df95b240cfb29edfd7ca05123298830",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dom_Edith_Stein.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "edith-stein",
+      "title": "Porträt Edith Stein, Edith-Stein-Kapelle, Wien 11.jpg",
+      "sha256": "fe4bb738672f407bf50ca0dc71a38eded5b7f832fcabf98427286aada6f4dedc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_Edith_Stein,_Edith-Stein-Kapelle,_Wien_11.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-vianney",
+      "title": "Presbytère du curé d'Ars - 3.JPG",
+      "sha256": "fd8bf234fd51bdcf0273a967b3d2d118c881c2bcff7685e9cf42317dff1ded2a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Presbyt%C3%A8re_du_cur%C3%A9_d%27Ars_-_3.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-vianney",
+      "title": "Presbytère du curé d'Ars - 4.JPG",
+      "sha256": "c6958274fa251aca72d69d7dec7ee0c8891c33d1012f00fc783282979a479103",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Presbyt%C3%A8re_du_cur%C3%A9_d%27Ars_-_4.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-vianney",
+      "title": "Presbytère du curé d'Ars - 5.JPG",
+      "sha256": "cfe7606459cda4a6fbd69bc2c13b25cd5bf53693929a053f79d0d5f4b8f7c280",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Presbyt%C3%A8re_du_cur%C3%A9_d%27Ars_-_5.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-vianney",
+      "title": "Eglise Saint-Laurent de Paris - curé d'Ars.jpg",
+      "sha256": "4f2f26708a311c8e98794b0a8a005337bb78d3c42eeb259dac63a9a0c386f962",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Laurent_de_Paris_-_cur%C3%A9_d%27Ars.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-vianney",
+      "title": "Vichy - Vitrail curé d'Ars église Saint-Blaise (août 2019).jpg",
+      "sha256": "87255f459d2871eed00bca582d72883692ed9836ca3925859757f9a7cdbf3a70",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vichy_-_Vitrail_cur%C3%A9_d%27Ars_%C3%A9glise_Saint-Blaise_(ao%C3%BBt_2019).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-vianney",
+      "title": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG",
+      "sha256": "7ee0a835125a38b83dc0b0ab06c4d68b1044087835df46ddc902d1f634ebc3bd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuisine_du_prebyt%C3%A8re_du_cur%C3%A9_d%27Ars_en_mars_2022_(2).JPG",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Nettuno - Santuario di Santa Maria Goretti 13.jpg",
+      "sha256": "c7f3cc34ad20b5bf2c2fae23b19600179688d40a0aa9d941dc6f419d7f5c3201",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nettuno_-_Santuario_di_Santa_Maria_Goretti_13.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Chiesa di Santa Maria Goretti a Fonteblanda.jpg",
+      "sha256": "6b2e02082f87c71971a5b22ee971dacf0741d04d61ab286d20fa4bb12568fe75",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_Goretti_a_Fonteblanda.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Sainte-Maria-Goretti, Charlesbourg 1986.jpg",
+      "sha256": "d0092e4f6430ae8b50ca06fcf57544c725f6a72eac463a2f379ffe56680b5d11",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sainte-Maria-Goretti,_Charlesbourg_1986.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "St Maria Goretti Elementary School (Saskatoon).jpg",
+      "sha256": "31acfdf8b3e9402d60db38791e0e42320b72833ab71b5e5fe9aa7ac18743e360",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Maria_Goretti_Elementary_School_(Saskatoon).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Avezzano piazzale Santa Maria Goretti e chiesa.jpg",
+      "sha256": "5f86222e5293fdf3d527e8837f8008ddb1998a17991238dfd21ac599f7d3e06f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Avezzano_piazzale_Santa_Maria_Goretti_e_chiesa.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "St. Maria Goretti Catholic Church - panoramio.jpg",
+      "sha256": "dc1ca5c8ba1c266f3d8baa503189376e0c457357040f6ee7c81ee53a4820ab3a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Maria_Goretti_Catholic_Church_-_panoramio.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Charbel Makhlouf grave.JPG",
+      "sha256": "91cee19b799c5ca732e66915a7415f8ec3e9ecfa0b71981933c3d9e5bb059bcb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charbel_Makhlouf_grave.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "St Charbel Makhlouf Annaya.jpg",
+      "sha256": "939914a91a82777998cf1734b1276b201bf3caf2a9dd16f24c79b349baa06f63",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charbel_Makhlouf_Annaya.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "St. Raymond Maronite Cathedral (St. Louis, Missouri) - relic of Charbel Makhlouf.jpg",
+      "sha256": "3ba041ebdf066f7f09eecf38e01fcb7ecb85054971a6003b403cf8e0e8e561cf",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Raymond_Maronite_Cathedral_(St._Louis,_Missouri)_-_relic_of_Charbel_Makhlouf.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Gárdony, Charbel Makhlouf-mellszobor 2022 01.jpg",
+      "sha256": "809a889dfbf45ccac218028f31d6c86e0f7d608482c426147e89bed66992f029",
+      "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A1rdony,_Charbel_Makhlouf-mellszobor_2022_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Gárdony, Charbel Makhlouf-mellszobor 2022 02.jpg",
+      "sha256": "b035d43021ebcb8a46aa34ce0847f134282ddc7dc6a9da5de7eb62668e16519f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A1rdony,_Charbel_Makhlouf-mellszobor_2022_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Saint Charbel Makhlouf - San Hipolito (Mexico City) - Mexico 2024.jpg",
+      "sha256": "59a968bc38eb0da97a9f32ae35f26987cc2ec856d1c0604e44d760aa763d3d54",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Charbel_Makhlouf_-_San_Hipolito_(Mexico_City)_-_Mexico_2024.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Eglise-St-Louis-Marie-Grignion-de-Montfort 02.jpg",
+      "sha256": "0d3921cd673ba0b57e5eddf043626447a3d100c1e5e32eb7455899d7ebe4c42a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise-St-Louis-Marie-Grignion-de-Montfort_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Eglise-St-Louis-Marie-Grignion-de-Montfort 01.jpg",
+      "sha256": "cd78b5b0883e5506175e4dc3fa070a3fb46a3a8cdde6a650d6cd01989b84978f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise-St-Louis-Marie-Grignion-de-Montfort_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Eglise-St-Louis-Marie-Grignion-de-Montfort 06.jpg",
+      "sha256": "169439271ff2cd3cb0dab64260913efce8b49b1d36570c28daf85d2585c38549",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise-St-Louis-Marie-Grignion-de-Montfort_06.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Eglise-St-Louis-Marie-Grignion-de-Montfort 04.jpg",
+      "sha256": "061030bfc6e0964c809dc1ecfdd3dda0c611b1cbe930dbb84d1671d30f8a1092",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise-St-Louis-Marie-Grignion-de-Montfort_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Eglise-St-Louis-Marie-Grignion-de-Montfort 05.jpg",
+      "sha256": "06d5b4e55b7996506226bf572d910e246718f17ce98d5819e61c667387c70737",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise-St-Louis-Marie-Grignion-de-Montfort_05.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "louis-de-montfort",
+      "title": "Eglise-St-Louis-Marie-Grignion-de-Montfort 07.jpg",
+      "sha256": "42bd16713e4edd3c3f3370b21da322f7dd29607067d1d171c8b158a8e992777d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise-St-Louis-Marie-Grignion-de-Montfort_07.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "National Shrine of St. Rita of Cascia from south.jpg",
+      "sha256": "e7b15533ae71c2d68e2cf43e5e39575fd60f28be5338c617d7557a7b02571b54",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Shrine_of_St._Rita_of_Cascia_from_south.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Saint Rita of Cascia Church, Harahan, Louisiana April 2025.jpg",
+      "sha256": "148680e006639af4fef28c65c51eb89230783b418749f1e17a9477038c0c08e8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Rita_of_Cascia_Church,_Harahan,_Louisiana_April_2025.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Saint Rita of Cascia Catholic Church (Mancos, Colorado).JPG",
+      "sha256": "87412894acaf3d4b92693a07ce3f23e2bc75bb5cde9bd874e29277f9e1f45985",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Rita_of_Cascia_Catholic_Church_(Mancos,_Colorado).JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "St. Rita of Cascia, Pampanga, Aug 2025.jpg",
+      "sha256": "e9e50161a588390a1ddfc8ab55ce647b0f3d8de5568ed141f6aebf3c81e8cfc5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Rita_of_Cascia,_Pampanga,_Aug_2025.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Saint Rita of Cascia Church, Harahan, Louisiana September 2025.jpg",
+      "sha256": "0de3f2cb3c44903948967cc36ebfb0fa0b970448aa084dcf0c4a99fc5fd86ca1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Rita_of_Cascia_Church,_Harahan,_Louisiana_September_2025.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Santa Rita da Cascia alle Vergini (Roma), cantoria.jpg",
+      "sha256": "95a3148193c7c56e6fb8d9a4177e6f679339dbbe13a78573bac0ae4f017aa633",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Rita_da_Cascia_alle_Vergini_(Roma),_cantoria.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Antipope John XXIII tomb 06.JPG",
+      "sha256": "c5cc7e7b95277e8ad20586ebb63bb2d12f0d6ba4f1768c55315fe19d30023ea6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antipope_John_XXIII_tomb_06.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Blessed-John-XXIII-National-Seminary.jpg",
+      "sha256": "c11fb2e8993492b9157439be0b46bb92ca3a2317eb5bd2b2f6c349466eccf470",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blessed-John-XXIII-National-Seminary.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Pope John XXIII High School in Katy TX (7).jpg",
+      "sha256": "0dce37e833c5474b74eba52a8202e70f288a61b1d53843e54f17f145b53c93c4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pope_John_XXIII_High_School_in_Katy_TX_(7).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Pope John XXIII High School in Katy TX.jpg",
+      "sha256": "4a6fda492d2e4368237cec5e22bd404050d71b6c258e64542cf37f3279810f68",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pope_John_XXIII_High_School_in_Katy_TX.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Saint John XXIII Church (Canal Winchester, Ohio) - campus path marker.jpg",
+      "sha256": "921fbfd1d5db0137c219e876311791ddc698677337a17e02aa0d78aaca916317",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_John_XXIII_Church_(Canal_Winchester,_Ohio)_-_campus_path_marker.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Saint John XXIII Church (Canal Winchester, Ohio) - interior, nave 1.jpg",
+      "sha256": "3e271710570a767b4e92ba079dfad0cd32fba0a9a304ae1f3528e162c1969ce5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_John_XXIII_Church_(Canal_Winchester,_Ohio)_-_interior,_nave_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Altenfelden - Hochaltar - Papst Sixtus II. 1858.jpg",
+      "sha256": "327555e706da258b6e52ac4f975738b295a902b008a1b21c122f2a6202b0c8b8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altenfelden_-_Hochaltar_-_Papst_Sixtus_II._1858.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Botticelli, Sixtus II.jpg",
+      "sha256": "afb2bee75aab781e253ae7c8c8811fe800194bee8b206eb315dc2f4d1bf230f6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Botticelli,_Sixtus_II.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Pope Sixtus II.jpg",
+      "sha256": "399de2150e6980886efd34476eb278dcf04615a8832a04da9fada9fc4686ce64",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Sixtus_II.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "Sixtinische Madonna - Papst Sixtus II 1.jpg",
+      "sha256": "813b09ad7588d457de97537f8e7333adc6d6a261115368784942baadc1b93bea",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sixtinische_Madonna_-_Papst_Sixtus_II_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "24-St.Sixtus II.jpg",
+      "sha256": "8ccbed505be90e23b26359bb42c0bc5cbc8e0850af5bf9da1b69532a34a07e07",
+      "source_url": "https://commons.wikimedia.org/wiki/File:24-St.Sixtus_II.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "title": "MCC-41087 Dubbel gaffelkruis met borduurwerk met legende H. Laurentius, met Sixtus II en keizer Valerianus (1).tif",
+      "sha256": "83add92fc5e69dfe48b710e70794ad695b69f68811a4dfce526eeec0dd35234d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MCC-41087_Dubbel_gaffelkruis_met_borduurwerk_met_legende_H._Laurentius,_met_Sixtus_II_en_keizer_Valerianus_(1).tif",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Photosphere of interior of Saint Eusebius of Vercelli (Cinisello Balsamo).jpg",
+      "sha256": "7b0efc3d01c66c3c215dbe9dc02e460bb86eb3bcce3f78f8bff0507421e95431",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Photosphere_of_interior_of_Saint_Eusebius_of_Vercelli_(Cinisello_Balsamo).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Information board on Saint Eusebius of Vercelli Church (Cinisello Balsamo).jpg",
+      "sha256": "3e1a14c713811334b5b2f987f71c94a96320082c37bfa65245189b5240f66be6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Information_board_on_Saint_Eusebius_of_Vercelli_Church_(Cinisello_Balsamo).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Saint Eusebius of Vercelli Church (Cinisello Balsamo).jpg",
+      "sha256": "ebec0eb5fe6b19b6296ca8c764ddee9d168bf2ae0845e2d6edb4999bebc97805",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Eusebius_of_Vercelli_Church_(Cinisello_Balsamo).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Église Saint-Eusèbe-de-Verceil (Montréal)01.JPG",
+      "sha256": "aac7ca13af50189b46dc666fb957ba28a14b639b08417d59d6052d8080c87440",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Eus%C3%A8be-de-Verceil_(Montr%C3%A9al)01.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Église Saint-Eusèbe-de-Verceil (Montréal)02.JPG",
+      "sha256": "7ed2b72017d5eb890d6127e441acf4bf59f8ff7eca08b9b5b0d4e8196de89f8c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Eus%C3%A8be-de-Verceil_(Montr%C3%A9al)02.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Église Saint-Eusèbe-de-Verceil (Montréal)03.JPG",
+      "sha256": "aaaf177701695c51e3e76f39895c048c662ee6d86cae9615b0f1f138270078eb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Eus%C3%A8be-de-Verceil_(Montr%C3%A9al)03.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Saint Apollinaris of Ravenna mosaic - Sant'Apollinare in Classe - Ravenna 2016.jpg",
+      "sha256": "ac45e54f04cdf263da244e876cd9c2e6f40873431d108dbd02a5a871e86bb966",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Apollinaris_of_Ravenna_mosaic_-_Sant%27Apollinare_in_Classe_-_Ravenna_2016.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Ravenna, basilica di Sant'Apollinare in Classe (016).jpg",
+      "sha256": "52f7c2ba0511501dfae2b4451d3f3590d7d1b9b2c1142edc3bac621659027c85",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ravenna,_basilica_di_Sant%27Apollinare_in_Classe_(016).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Ravenna, basilica di Sant'Apollinare in Classe (035).jpg",
+      "sha256": "23e7338fe0b63af0a64257b2d8cf7f0c3236f63c5fefad989496f6770f15db40",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ravenna,_basilica_di_Sant%27Apollinare_in_Classe_(035).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Ravenna, basilica di Sant'Apollinare in Classe (101).jpg",
+      "sha256": "73b8efa54ea1136001c824b0851ebdabe11d7a676853d937ec27554fd3a9e358",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ravenna,_basilica_di_Sant%27Apollinare_in_Classe_(101).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Ravenna, basilica di Sant'Apollinare in Classe (128).jpg",
+      "sha256": "44e8dd2e6e93d99137470d8ce198d6c5f08b1b7ef89f72a34b51f80ac8e41fcf",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ravenna,_basilica_di_Sant%27Apollinare_in_Classe_(128).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "title": "Ravenna, basilica di Sant'Apollinare in Classe (134).jpg",
+      "sha256": "5d88ec82bbe74d2580d25d10b82df812de757507668685a47656d7495e4501c3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ravenna,_basilica_di_Sant%27Apollinare_in_Classe_(134).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "S Barnaba, Antonio Maria Zaccaria P1150928.jpg",
+      "sha256": "11bff5761b29797a2d0e9f9b7141dae05a977f5ce91d28e3f960c2fe438e8451",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S_Barnaba,_Antonio_Maria_Zaccaria_P1150928.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria 001.jpg",
+      "sha256": "276c2dd265c2dfa9edf379fde6e6a5a011b84eec6a7b7c08373e4d82954b3c22",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_001.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria 007.jpg",
+      "sha256": "e4201e529cb8022b3caa6cdc7f15f397cc665000967a3fd8790ae916b11b5437",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_007.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria 003.jpg",
+      "sha256": "60c0b41311a2f2582cca5e99d1ab3ad6677b7ad2185b2bc2a17a6af517533c66",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_003.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-3.jpg",
+      "sha256": "d0b1562a7c8d4228d2e081f2035d7bde7b1018adc74f36367d12e2b7da9310eb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-3.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2.jpg",
+      "sha256": "c501a51bfc3a1e2f71ba0536112e5f9b85a0f3c8f3688c4c1e5eeee6de7a2ad2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Saint Isidore The Farmer Church Tubigon (Tagbilaran North Road, Tubigon, Bohol; 01-13-2023).jpg",
+      "sha256": "45316b75ead222109ae65aaf647c01d806dfa38184011e85f003ee85d126f0fa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Isidore_The_Farmer_Church_Tubigon_(Tagbilaran_North_Road,_Tubigon,_Bohol;_01-13-2023).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Iglesia de San Bartolomé de Tirajana - Gran Canaria - San Isidro Labrador.jpg",
+      "sha256": "570b01676ef90b7bcfc3b155d21b3266da4a28eaf538e75bac48e191bc6161ac",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Bartolom%C3%A9_de_Tirajana_-_Gran_Canaria_-_San_Isidro_Labrador.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Parroquia de San Isidro Labrador, Arteaga, Coahuila- San Isidro Labrador parish (22923361176).jpg",
+      "sha256": "020f3e37c185bd62ce34b28fd96b2fa248ac0d71beeb0c2532a658382f3ccb7f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parroquia_de_San_Isidro_Labrador,_Arteaga,_Coahuila-_San_Isidro_Labrador_parish_(22923361176).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Iglesia de San Isidro Labrador (Sevilla).jpg",
+      "sha256": "f558df1ebdf167c073bad4a8333c8c25a59a5097a88dc5018bbbf296e47878a1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Isidro_Labrador_(Sevilla).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Silveira - San Isidro Labrador (1967). 02.jpg",
+      "sha256": "6debd753e524be5bb02ffe550d75d988fd9fc8ad787694ebd4e980867b41d510",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Silveira_-_San_Isidro_Labrador_(1967)._02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Avenida San Isidro Labrador en Buenos Aires.jpg",
+      "sha256": "c8197dc26e31d1febb849a85d874f851fc242f223634075ceb423a3ce85cd5c0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Avenida_San_Isidro_Labrador_en_Buenos_Aires.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Santuario di San Girolamo Emiliani.jpg",
+      "sha256": "0b1f138cc2905396e2a9ee2dda58ee4f676cc2b1bd98636f5fa0721c9fcb45bc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santuario_di_San_Girolamo_Emiliani.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "San Girolamo Emiliani, la chiesa del collegio Tomadini.jpg",
+      "sha256": "88034dc8ffa523b0170317aaed907dbe728a91e90b107276625ba4c9c6788b3e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Girolamo_Emiliani,_la_chiesa_del_collegio_Tomadini.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Santuario di San Girolamo Emiliani 1906.jpg",
+      "sha256": "58b8eb6311345048fd71e29549985fdf627f88e8c498b1fed74cedfb66fbf6d9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santuario_di_San_Girolamo_Emiliani_1906.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "San Girolamo Emiliani (Somasca, Vercurago) - Interior.jpg",
+      "sha256": "6825cea672aefcbe28b50ce0b475d957eefebb48dc0dae3a2787fb283477cba0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Girolamo_Emiliani_(Somasca,_Vercurago)_-_Interior.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "San Girolamo Emiliani (Somasca, Vercurago) 02.jpg",
+      "sha256": "f5382561e9ade42b67992cdfde9bd357d7c21495149b5450b27b0b7c5f0dd952",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Girolamo_Emiliani_(Somasca,_Vercurago)_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "San Girolamo Emiliani (Somasca, Vercurago) - Fountain of the Miraculous Spring.jpg",
+      "sha256": "e712764b0f22ea53c56a376def98e34901beae840f5daa0c4c36c4a946ade6ee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Girolamo_Emiliani_(Somasca,_Vercurago)_-_Fountain_of_the_Miraculous_Spring.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "S Angelo - s M in Portico s Giovanni Leonardi 1110066.JPG",
+      "sha256": "9a7d3abc8dd0a64e1f05ffeabffbd2d8a8c4d9c61b420fa515231e4957651d02",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S_Angelo_-_s_M_in_Portico_s_Giovanni_Leonardi_1110066.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Rome Santa Maria in Campitelli 2020 P03 Saint Giovanni Leonardi Altar.jpg",
+      "sha256": "1acdb72db538d0df9347e1b1a38865443130661be21fd41628f7c864d1ed8b5d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rome_Santa_Maria_in_Campitelli_2020_P03_Saint_Giovanni_Leonardi_Altar.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Rome Santa Maria in Campitelli 2020 P04 Saint Giovanni Leonardi.jpg",
+      "sha256": "1ec58c212d8c2f55ef2a033a5ea20fb5ec5a7108ffc802fb0e58f64a3ede6ad7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rome_Santa_Maria_in_Campitelli_2020_P04_Saint_Giovanni_Leonardi.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "San Giovanni Leonardi plaque - Via Luigi Petroselli 50 00186 Roma RM Italy.jpg",
+      "sha256": "54aa8eb3d35c1b82b8966179abe7369dc7dd517f0f093e3f4a9dbe1d00ebc7da",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Giovanni_Leonardi_plaque_-_Via_Luigi_Petroselli_50_00186_Roma_RM_Italy.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Plaque Rue Jean Léonardi - Gournay-sur-Marne (FR93) - 2021-10-04 - 1.jpg",
+      "sha256": "5acb11278be26583109396dd85a865fe861e510395d70d5e784565f4d45145a9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plaque_Rue_Jean_L%C3%A9onardi_-_Gournay-sur-Marne_(FR93)_-_2021-10-04_-_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Plaque Rue Jean Léonardi - Gournay-sur-Marne (FR93) - 2021-10-04 - 2.jpg",
+      "sha256": "b34d426ced94d4f7f6849c18221eee4888997c1828989d7e02bd51407ca0f022",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plaque_Rue_Jean_L%C3%A9onardi_-_Gournay-sur-Marne_(FR93)_-_2021-10-04_-_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Saints Theonestus and Albanus; or Saint Pancrace",
+      "sha256": "af3eef0a865b3212ded746318225d00f81c013c6b2c9bcaa9c1ead7454747e1d",
+      "source_url": "https://clevelandart.org/art/1977.107",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Dampvalley-Saint-Pancras, Mairie.jpg",
+      "sha256": "46702ecc3d38ec31face23d1ba103a1915f19ce58f6ba99652b88d6bb2cef4d6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dampvalley-Saint-Pancras,_Mairie.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Betoncourt-Saint-Pancras, Église Saint-Pancras-Saint-Roch 1.jpg",
+      "sha256": "7df2a7b28e85f4012e8694818747a09a8fdcc1dfd02817f0dd9c5cb9014beb73",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Betoncourt-Saint-Pancras,_%C3%89glise_Saint-Pancras-Saint-Roch_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Betoncourt-Saint-Pancras, Église Saint-Pancras-Saint-Roch 2.jpg",
+      "sha256": "c0335cb6c6116bf6ffed39cb45d386ee1736e6711eb7474c3730e6c08dc46901",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Betoncourt-Saint-Pancras,_%C3%89glise_Saint-Pancras-Saint-Roch_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Betoncourt-Saint-Pancras, Église Saint-Pancras-Saint-Roch 3.jpg",
+      "sha256": "5ee1d9a27824d3fdf4edaf3581ba2c5886a7ce0a484c903a29753cff6e102602",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Betoncourt-Saint-Pancras,_%C3%89glise_Saint-Pancras-Saint-Roch_3.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Saint Pancratius Church Kraainem.jpg",
+      "sha256": "6bc73b5ea7e3cb9c5e3e4022e238590e6289d4a4a8e18a5cc0f2ebaa142386b9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Pancratius_Church_Kraainem.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Saint Paul Catholic Church (Westerville, Ohio) - Saint Andrew Dung Lac.jpg",
+      "sha256": "d36cc0c9bfff96db51efe68cb773e3a51f821c4eb49ac9129b4bda65e27c5149",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_Catholic_Church_(Westerville,_Ohio)_-_Saint_Andrew_Dung_Lac.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Vietnamese Martyrs' Shrine.jpg",
+      "sha256": "01492fa03a03d794ce6eb17714c235177a0d779c18a678c87705c930b13c0b73",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Martyrs%27_Shrine.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Chapel of Vietnamese Martyrs in Notre-Dame Cathedral Basilica of Saigon.png",
+      "sha256": "8fee43de225de9793729ad002ec288259220d379daacd3715c5aa391ba5bba53",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chapel_of_Vietnamese_Martyrs_in_Notre-Dame_Cathedral_Basilica_of_Saigon.png",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Vietnamese Martyrs Catholic Church in Sacramento California.jpg",
+      "sha256": "77a8d02073add6eb6fd20963ad1922e104a3cb1f8d7f308855916efa1a91cd56",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Martyrs_Catholic_Church_in_Sacramento_California.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Vietnamese Martyrs Catholic Church in Sacramento California 01.jpg",
+      "sha256": "9df5458ceb8a6d5b24f5f5f300a734f7fba38ae9881585fe18102e6aa654e746",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnamese_Martyrs_Catholic_Church_in_Sacramento_California_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Queen of Vietnamese Martyrs Catholic Church in Wheat Ridge Colorado.jpg",
+      "sha256": "69d608549a0148b3c5330ee48681846fcdaca88c05a22059370372cf68e2e7b4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Queen_of_Vietnamese_Martyrs_Catholic_Church_in_Wheat_Ridge_Colorado.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "korean-martyrs",
+      "title": "Korean priest-Andrew Kim Taegon-02.jpg",
+      "sha256": "f3ff320a62a7759e3815651b6a22e05dbc3e0078d6a81ff5c69c20b53d998452",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_priest-Andrew_Kim_Taegon-02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "korean-martyrs",
+      "title": "Korean martyrs stela MEP.jpg",
+      "sha256": "1ab8e84d28c9a76b6b06c153619ad0685afd317f11422177a5b6f816a175ed15",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_martyrs_stela_MEP.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "korean-martyrs",
+      "title": "Our Lady of the Korean Martyrs (4849042338).jpg",
+      "sha256": "d0de54b43c9497132d647566af508c981482e5c6357dffddbf8bad4649075c95",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_the_Korean_Martyrs_(4849042338).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "korean-martyrs",
+      "title": "Our Lady of the Korean Martyrs - Washington Basilica.jpg",
+      "sha256": "835ba9bb909399e561114c2d43f3a3c43b91f5f8e4f51cbe3ae5a196f1d2dc54",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_the_Korean_Martyrs_-_Washington_Basilica.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Chinese Martyrs' Chapel in the Cathedral of the Immaculate Conception HK.jpg",
+      "sha256": "94bb7cb18b654210283d21400619d9252c5db787d011670e339c6306b289e6ca",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Martyrs%27_Chapel_in_the_Cathedral_of_the_Immaculate_Conception_HK.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Chinese Martyrs Catholic Church7.jpg",
+      "sha256": "16cb692958a29bb079f2d5bd0c698a9cddc77f48fee2a7f5ff2e9edb90288db8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Martyrs_Catholic_Church7.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Chinese Martyrs Catholic Church5.jpg",
+      "sha256": "91fdf9db875669b32d3bc80e01d7a660a1fa366f688b9bec1b4fea06199d28de",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Martyrs_Catholic_Church5.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Chinese Martyrs Catholic Church6.jpg",
+      "sha256": "95c2274e50871d7462bd3058b0c91f8cf573dffe6973d799d93fdb96c755f081",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Martyrs_Catholic_Church6.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Chinese Martyrs Catholic Church4.jpg",
+      "sha256": "24fd734ec37df28e4cc0dbdb2a88b14e51c51ed7fccff2000725e03d33c709e9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Martyrs_Catholic_Church4.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Chinese Martyrs Catholic Church2.jpg",
+      "sha256": "11362b0615b1305c939f5244d93ff1809e2a1c2f74c2f35feeda01a0c183ab15",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Martyrs_Catholic_Church2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "College Charles Lwanga Ferke2.JPG",
+      "sha256": "5c4357952e260228985ca227323424e3610596f82062db35a77e47fd5790d9a3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:College_Charles_Lwanga_Ferke2.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Namugongo Martyrs window Charles Lwanga.jpg",
+      "sha256": "fbf28759ad93e2aa38170f34644ca274e1ffe37d0e362c64efeecd2dffbbe9c2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Namugongo_Martyrs_window_Charles_Lwanga.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Relic Saint Charles Lwanga .jpg",
+      "sha256": "486729de4dfe3506282118f727347f9c02eb9ac9da1c6016f4b881219bcbe7e9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Relic_Saint_Charles_Lwanga_.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St Charles Lwanga - Nyamirambo ( Back Side).jpg",
+      "sha256": "a59b368f70263b91e8ac59629e5af854e0d37a03c845d5969127241fa742c8a3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charles_Lwanga_-_Nyamirambo_(_Back_Side).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St Charles Lwanga Nyamirambo Front side.jpg",
+      "sha256": "ba51ca627abfeb8a0600d3914a12b58acf6c5f9c160893c1765390104ddd4f03",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charles_Lwanga_Nyamirambo_Front_side.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St Charles Lwanga - Nyamirambo ( Right side).jpg",
+      "sha256": "61343d027d457ff94f4929f9d6800ed62a932f408a7ad175e9b55943b6cb1b5b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charles_Lwanga_-_Nyamirambo_(_Right_side).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "title": "San Lorenzo Ruiz Shrine.JPG",
+      "sha256": "5f7132fecdc444f64e7374248986d6cf1d5922bf7a04b92a99c98ef8c22f235a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Lorenzo_Ruiz_Shrine.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "title": "San Lorenzo Ruiz Center of Studies and Schools (Dolores, CSFP) 18.jpg",
+      "sha256": "cdae6e2ecbc6ce215ddaba1c922a1f8b2f277c1aecd55feeefd16642ce347e4b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Lorenzo_Ruiz_Center_of_Studies_and_Schools_(Dolores,_CSFP)_18.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Annunziata, cappella dei sette senti, Sette Santi Fondatori di Niccolò Nannetti (1727).jpg",
+      "sha256": "7587fcb3ce1fb208594392b775c36672a3fbb9ce81c84d33e57b9e6c4dd39c9d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Annunziata,_cappella_dei_sette_senti,_Sette_Santi_Fondatori_di_Niccol%C3%B2_Nannetti_(1727).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Lorenzo lippi, madonna che dona l'abito ai sette santi fondatori, 1660, 04.JPG",
+      "sha256": "570dd948c55b073ad5d6e7398e9aa8bce27feccc465dc971c6f97ea9db23f9d4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lorenzo_lippi,_madonna_che_dona_l%27abito_ai_sette_santi_fondatori,_1660,_04.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Lorenzo lippi, madonna che dona l'abito ai sette santi fondatori, 1660, 03.JPG",
+      "sha256": "acd6e32da637665a2a3abab90807c3bbb7bd23753230022efed6aad54e81f075",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lorenzo_lippi,_madonna_che_dona_l%27abito_ai_sette_santi_fondatori,_1660,_03.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Firenze -Chiesa dei Sette Santi Fondatori- 2.jpg",
+      "sha256": "e8425bcfa1a3c6b132f8056b392fcb832f459c6236bd36afe7cc64041dcde556",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Firenze_-Chiesa_dei_Sette_Santi_Fondatori-_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Firenze -Chiesa dei Sette Santi Fondatori- 1.jpg",
+      "sha256": "9abc497d227503a4341124be0eebfaf07b624bfcb2eaa22f18c9d9f5331fe8c1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Firenze_-Chiesa_dei_Sette_Santi_Fondatori-_1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "View of the Chiesa dei Sette Santi Fondatori.jpg",
+      "sha256": "c07ab0984c003018237d3e31f9d593a2c11aded031dd5cfe7c413713aa22cc73",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Chiesa_dei_Sette_Santi_Fondatori.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected; contextual relevance, source provenance, underlying rights or quality insufficient, or alternative selected."
+    }
+  ],
+  "held": [
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "reason": "Hood catalog identifies both saints but museum policy restricts its digital images to noncommercial use; Novgorod icon is suitable visually but exact source reproduction rights unresolved. Seek Met or other unrestricted institution."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "reason": "Historic Roman church linked to feast, but Italian cultural heritage reuse restrictions need separate review; prefer historical printed Marian monogram."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "reason": "Nannetti and Lippi paintings are historical and correctly identified, but Italian cultural heritage reuse rules and original image rights need review; seek institutional open-access art."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "reason": "Correct ancient mosaic, but Italian heritage-site reproduction rules need review; prefer historical watercolor from open-access collection."
+    },
+    {
+      "id": "edith-stein",
+      "reason": "Actual photograph but publication and creator not sufficiently substantiated."
+    },
+    {
+      "id": "gregory-of-narek",
+      "reason": "Manuscript portrait visually plausible, Matenadaran provenance but exact reproduction rights unverified."
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-name: Saints artwork broad institutional catalog acquisition
+name: Saints artwork reviewed broad batch and targeted archival acquisition
 on:
   push:
     branches: [research/saints-artwork]
@@ -23,37 +23,37 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=4ec556d88ac724eb64ac42b6bdca34d5df1f7f37&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=4f4ee493e02a50120e1c9b1aacde26b4126fcca7&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
           echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-precise-review
+          name: commune-saints-artwork-broad-review
           run-id: ${{ steps.prior.outputs.run }}
           github-token: ${{ github.token }}
-          path: precise-review
+          path: broad-review
       - name: Install reviewed asset and validate inventory
-        run: python tools/saints-artwork/review_23_install.py precise-review broad-review --install-only
+        run: python tools/saints-artwork/review_274_install.py broad-review archival-review --install-only
       - name: Persist validated installation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install 6 reviewed historical and institutional artworks'
+          git commit -m 'Install 5 reviewed historical and contextual artworks'
           git push origin HEAD:research/saints-artwork
       - name: Acquire exact and title-constrained candidates
-        run: python tools/saints-artwork/broad_search.py broad-review
+        run: python tools/saints-artwork/archival_search.py archival-review
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: commune-saints-artwork-broad-review
-          path: broad-review/
+          name: commune-saints-artwork-archival-review
+          path: archival-review/
           retention-days: 14
       - name: Persist review evidence
         run: |
-          mkdir -p docs/saints-artwork-research/broad-contact
-          cp broad-review/contact/* docs/saints-artwork-research/broad-contact/ || true
-          cp broad-review/report.json docs/saints-artwork-research/broad-report.json
-          cp broad-review/summary.json docs/saints-artwork-research/broad-summary.json
+          mkdir -p docs/saints-artwork-research/archival-contact
+          cp archival-review/contact/* docs/saints-artwork-research/archival-contact/ || true
+          cp archival-review/report.json docs/saints-artwork-research/archival-report.json
+          cp archival-review/summary.json docs/saints-artwork-research/archival-summary.json
           git add docs/saints-artwork-research
-          git commit -m 'Record broad institutional artwork acquisition evidence'
+          git commit -m 'Record archival artwork acquisition evidence'
           git push origin HEAD:research/saints-artwork
