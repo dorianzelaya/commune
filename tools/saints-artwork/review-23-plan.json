@@ -1,0 +1,990 @@
+{
+  "source_report_commit": "494a51b03706befa4ada254ffa7768ea70e69567",
+  "source_run_head": "4ec556d88ac724eb64ac42b6bdca34d5df1f7f37",
+  "prior_cleared_count": 200,
+  "new_cleared": [
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "provider": "met",
+      "object_id": 419549,
+      "title": "Dédicace des Basiliques S. Pierre et S. Paul (Dedication of Basilicas St. Peter and St. Paul), November 18th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419549",
+      "downloaded_sha256": "3c14d0adc4376ab2e8d6a2599f4512e2963f79ec07ecb9cf61ed779c7378697a",
+      "artifact": "precise",
+      "artifact_path": "images/dedication-peter-paul-basilicas-1.webp",
+      "sha256": "d40ed380d0da33ef15a19839b68c94901432bde0cb55c12456d4427ab185dcca",
+      "asset_path": "frontend/public/saints-artwork/dedication-peter-paul-basilicas.webp",
+      "url": "/saints-artwork/dedication-peter-paul-basilicas.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Historical etching of the November 18 dedication feast of the basilicas of Saints Peter and Paul; not an architectural view of both buildings.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/419549",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical etching of the November 18 dedication feast of the basilicas of Saints Peter and Paul; not an architectural view of both buildings.",
+        "es": "Grabado histórico de la fiesta del 18 de noviembre de la dedicación de las basílicas de san Pedro y san Pablo; no es una vista arquitectónica de ambos edificios."
+      },
+      "credit_bilingual": {
+        "en": "Dédicace des Basiliques S. Pierre et S. Paul (Dedication of Basilicas St. Peter and St. Paul), November 18th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "Dédicace des Basiliques S. Pierre et S. Paul (Dedication of Basilicas St. Peter and St. Paul), November 18th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "denis-and-companions",
+      "provider": "met",
+      "object_id": 420113,
+      "title": "S. Denis, S. Rustique et S. Eleuthère (St. Denis, St. Rusticus, and St. Eleutherius), October 9th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/420113",
+      "downloaded_sha256": "a1bacf93fe177a13ac1caeb726f3f410becef6b4bb3aa9fabe34a8632b42398e",
+      "artifact": "precise",
+      "artifact_path": "images/denis-and-companions-1.webp",
+      "sha256": "c060b854b8615adde1c71de9b9af013690d5a43f9d663237482c90847e25519b",
+      "asset_path": "frontend/public/saints-artwork/denis-and-companions.webp",
+      "url": "/saints-artwork/denis-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Historical devotional print commemorating Saints Denis, Rusticus and Eleutherius, named in the inscription; individual figures are not independently identified.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/420113",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical devotional print commemorating Saints Denis, Rusticus and Eleutherius, named in the inscription; individual figures are not independently identified.",
+        "es": "Grabado devocional histórico que conmemora a santos Dionisio, Rústico y Eleuterio, nombrados en la inscripción; las figuras no se identifican individualmente."
+      },
+      "credit_bilingual": {
+        "en": "S. Denis, S. Rustique et S. Eleuthère (St. Denis, St. Rusticus, and St. Eleutherius), October 9th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "S. Denis, S. Rustique et S. Eleuthère (St. Denis, St. Rusticus, and St. Eleutherius), October 9th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "provider": "met",
+      "object_id": 334936,
+      "title": "Saint Stephen of Hungary Presenting his Son, Saint Emeric, to the Virgin",
+      "artist": "Franz Xavier Karl Palko",
+      "credit": "Harry G. Sperling Fund, 1974",
+      "date": "1740–67",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/334936",
+      "downloaded_sha256": "c8ef7a058088c92a219dd0513996026e7a8d8488a18525ed4bd4fd85ff69b2ae",
+      "artifact": "precise",
+      "artifact_path": "images/stephen-i-of-hungary-1.webp",
+      "sha256": "8b7c4e4e9566033bbc88c5a9bea02c1f1aa237a7c5d8f8227afe47d7ee9e82ce",
+      "asset_path": "frontend/public/saints-artwork/stephen-i-of-hungary.webp",
+      "url": "/saints-artwork/stephen-i-of-hungary.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Saint Stephen of Hungary presenting his son Saint Emeric to the Virgin, historical drawing.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/334936",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Stephen of Hungary presenting his son Saint Emeric to the Virgin, historical drawing.",
+        "es": "San Esteban de Hungría presenta a su hijo san Emerico a la Virgen, dibujo histórico."
+      },
+      "credit_bilingual": {
+        "en": "Saint Stephen of Hungary Presenting his Son, Saint Emeric, to the Virgin — Franz Xavier Karl Palko. Harry G. Sperling Fund, 1974. CC0 1.0.",
+        "es": "Saint Stephen of Hungary Presenting his Son, Saint Emeric, to the Virgin — Franz Xavier Karl Palko. Harry G. Sperling Fund, 1974. CC0 1.0."
+      }
+    },
+    {
+      "id": "all-souls",
+      "provider": "met",
+      "object_id": 419510,
+      "title": "La Commémoration des Morts (All Souls' Day), from November 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419510",
+      "downloaded_sha256": "96e382e5a0c549bcd4128f9f88f613826b8bc6747a2ac144ec0cf29f587251c4",
+      "artifact": "precise",
+      "artifact_path": "images/all-souls-1.webp",
+      "sha256": "5f4a3c0a3808fea174964ebde2cf158ca6a2c56fa9ac8990d53404284e839fdd",
+      "asset_path": "frontend/public/saints-artwork/all-souls.webp",
+      "url": "/saints-artwork/all-souls.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Historical engraving for All Souls' Day, commemorating the faithful departed.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/419510",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving for All Souls' Day, commemorating the faithful departed.",
+        "es": "Grabado histórico para la conmemoración de todos los fieles difuntos."
+      },
+      "credit_bilingual": {
+        "en": "La Commémoration des Morts (All Souls' Day), from November 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "La Commémoration des Morts (All Souls' Day), from November 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "provider": "met",
+      "object_id": 469047,
+      "title": "Manuscript Leaf with the Dedication of a Church in an Initial T, from a Gradual",
+      "artist": "Mariano del Buono",
+      "credit": "Gift of Louis L. Lorillard, 1896, transferred from the Library",
+      "date": "second half 15th century",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/469047",
+      "downloaded_sha256": "29451cd5e03b3c3f7a0225049fc51de6d29f2c204780b30445842b21456fc35b",
+      "artifact": "precise",
+      "artifact_path": "images/dedication-of-consecrated-churches-on-october-25-1.webp",
+      "sha256": "2e3555970f7dd4bb6b5cc54c2aa154792a5f6dd053ce9686d1da10349fb9ceee",
+      "asset_path": "frontend/public/saints-artwork/dedication-of-consecrated-churches-on-october-25.webp",
+      "url": "/saints-artwork/dedication-of-consecrated-churches-on-october-25.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Medieval manuscript illumination of the dedication of a church; contextual representation of the rite, not a specific October 25 ceremony.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/469047",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Medieval manuscript illumination of the dedication of a church; contextual representation of the rite, not a specific October 25 ceremony.",
+        "es": "Iluminación medieval de la dedicación de una iglesia; representación contextual del rito, no de una ceremonia específica del 25 de octubre."
+      },
+      "credit_bilingual": {
+        "en": "Manuscript Leaf with the Dedication of a Church in an Initial T, from a Gradual — Mariano del Buono. Gift of Louis L. Lorillard, 1896, transferred from the Library. CC0 1.0.",
+        "es": "Manuscript Leaf with the Dedication of a Church in an Initial T, from a Gradual — Mariano del Buono. Gift of Louis L. Lorillard, 1896, transferred from the Library. CC0 1.0."
+      }
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners",
+      "artist": "Unknown illuminator, Silesia",
+      "credit": "J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction",
+      "date": "1353",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Court_workshop_of_Duke_Ludwig_I_of_Liegnitz_and_Brieg_(Polish_-_Hedwig_Caring_for_the_Sick;_Hedwig_Caring_for_Prisoners_-_Google_Art_Project.jpg",
+      "source_sha1": "00cc0ca7e89f660ecfdd6948aea3cbbea6b3135b",
+      "downloaded_sha256": "e17d4bb61b0e2276d83fbc8612531983d730084faf9405f9af46b0705e3c6eff",
+      "artifact": "precise",
+      "artifact_path": "images/hedwig-of-silesia-1.webp",
+      "sha256": "b65b39d4242d1691b198f963d770a37c586fc9b65438e4597d2fd2f97958250f",
+      "asset_path": "frontend/public/saints-artwork/hedwig-of-silesia.webp",
+      "url": "/saints-artwork/hedwig-of-silesia.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Saint Hedwig caring for the sick and prisoners, from the illustrated Vita beatae Hedwigis.",
+      "rights_evidence": "Getty catalog https://www.getty.edu/art/collection/object/103RVM identifies the manuscript, date 1353, unknown illuminator and the precise folio title. Exact Commons source SHA1 00cc0ca7e89f660ecfdd6948aea3cbbea6b3135b and PD-Art (PD-old-100-expired) record; faithful reproduction of medieval planar work, underlying work outside source-country and US terms. Blank Commons API description resolved against catalog; exact staged image inspected.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Hedwig caring for the sick and prisoners, from the illustrated Vita beatae Hedwigis.",
+        "es": "Santa Eduviges atiende a los enfermos y presos, del manuscrito ilustrado Vita beatae Hedwigis."
+      },
+      "credit_bilingual": {
+        "en": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners — Unknown illuminator, Silesia. J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction. Public domain.",
+        "es": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners — Unknown illuminator, Silesia. J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction. Dominio público."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ],
+      "terms": [
+        "Name of Mary",
+        "Ave Maria monogram",
+        "Maria monogram",
+        "Holy Name of Mary"
+      ]
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg"
+        }
+      ],
+      "terms": [
+        "Hildegard",
+        "Hildegard von Bingen",
+        "Scivias",
+        "Hildegardis"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ]
+    },
+    {
+      "id": "timothy-and-titus",
+      "query": "Saints Timothy and Titus",
+      "seeds": [],
+      "terms": [
+        "Saint Timothy",
+        "Saint Titus",
+        "Timothée",
+        "Tite évêque"
+      ]
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "seeds": [],
+      "terms": [
+        "Three Church Fathers",
+        "Three Holy Hierarchs",
+        "Three Hierarchs",
+        "Basil of Caesarea",
+        "Gregory of Nazianzus"
+      ]
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "seeds": [],
+      "terms": [
+        "Cornelius and Cyprian",
+        "Saint Cornelius",
+        "Saint Cyprian",
+        "Corneille",
+        "Cyprien"
+      ]
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "seeds": [],
+      "terms": [
+        "Pontian and Hippolytus",
+        "Saint Pontian",
+        "Saint Hippolytus",
+        "Pontien",
+        "Hippolyte"
+      ]
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "seeds": [],
+      "terms": [
+        "First Martyrs of Rome",
+        "Nero persecution",
+        "Christian martyrs Rome",
+        "Catacomb of Callixtus"
+      ]
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": [],
+      "terms": [
+        "Gregory of Narek",
+        "Grigor Narekatsi",
+        "Book of Lamentations",
+        "Grégoire de Narek"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ]
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle",
+      "seeds": [],
+      "terms": [
+        "Jean Baptiste de La Salle",
+        "Jean-Baptiste de La Salle",
+        "John Baptist de La Salle"
+      ]
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": [],
+      "terms": [
+        "Paul of the Cross",
+        "Paul de la Croix",
+        "Paolo della Croce"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ]
+    },
+    {
+      "id": "peter-julian-eymard",
+      "query": "Saint Peter Julian Eymard",
+      "seeds": [],
+      "terms": [
+        "Pierre Julien Eymard",
+        "Peter Julian Eymard",
+        "Pierre-Julien Eymard"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ],
+      "terms": [
+        "Martín de Porres",
+        "Martin de Porres",
+        "Martín de Porras"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": [],
+      "terms": [
+        "Francesca Cabrini",
+        "Mother Cabrini",
+        "Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": [],
+      "terms": [
+        "Katharine Drexel",
+        "Katherine Drexel",
+        "Mother Katharine"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ]
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": [],
+      "terms": [
+        "Marianne Cope",
+        "Mother Marianne",
+        "Kapiolani Home"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ]
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": [],
+      "terms": [
+        "Francis Xavier Seelos",
+        "Franz Xaver Seelos"
+      ]
+    },
+    {
+      "id": "north-american-martyrs",
+      "query": "Saints John de Brébeuf, Isaac Jogues and Companions",
+      "seeds": [],
+      "terms": [
+        "Jean de Brébeuf",
+        "Isaac Jogues",
+        "Canadian Martyrs",
+        "Jesuit martyrs Canada"
+      ]
+    },
+    {
+      "id": "marie-rose-durocher",
+      "query": "Blessed Marie-Rose Durocher",
+      "seeds": [],
+      "terms": [
+        "Eulalie Durocher",
+        "Marie Rose Durocher",
+        "Marie-Rose Durocher"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ],
+      "terms": [
+        "Padre Pio",
+        "Pio da Pietrelcina",
+        "Pius of Pietrelcina",
+        "San Giovanni Rotondo"
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": [],
+      "terms": [
+        "Faustyna Kowalska",
+        "Faustina Kowalska",
+        "Helena Kowalska"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ],
+      "terms": [
+        "Maksymilian Kolbe",
+        "Maximilian Kolbe",
+        "Niepokalanów"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ]
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": [],
+      "terms": [
+        "Edith Stein",
+        "Teresa Benedicta",
+        "Theresia Benedicta"
+      ]
+    },
+    {
+      "id": "john-vianney",
+      "query": "Saint John Mary Vianney",
+      "seeds": [],
+      "terms": [
+        "Curé d'Ars",
+        "Jean Marie Vianney",
+        "Jean-Marie Vianney",
+        "John Vianney"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ]
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": [],
+      "terms": [
+        "Louis Marie Grignion de Montfort",
+        "Louis de Montfort",
+        "Grignion de Montfort"
+      ]
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": [],
+      "terms": [
+        "Rita of Cascia",
+        "Rita da Cascia",
+        "Rita de Cascia",
+        "Rita van Cascia"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": [],
+      "terms": [
+        "John XXIII",
+        "Giovanni XXIII",
+        "Angelo Roncalli",
+        "Pope John XXIII"
+      ]
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions",
+      "seeds": [],
+      "terms": [
+        "Sixtus II",
+        "Saint Sixtus",
+        "Sixte",
+        "Felicissimus Agapitus"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": [],
+      "terms": [
+        "Apollinaris of Ravenna",
+        "Sant'Apollinare in Classe",
+        "Apollinaire de Ravenne"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ]
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer",
+      "seeds": [],
+      "terms": [
+        "Isidore the Farmer",
+        "Isidore the Labourer",
+        "San Isidro Labrador",
+        "Saint Isidore"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ]
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Kim Taegon",
+        "Paul Chong Hasang",
+        "Korean martyrs",
+        "Martyrs of Korea"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": [],
+      "terms": [
+        "Augustine Zhao Rong",
+        "Chinese martyrs",
+        "Martyrs of China",
+        "Martyrs de Chine"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ]
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": [],
+      "terms": [
+        "Lorenzo Ruiz",
+        "Lawrence Ruiz",
+        "Martyrs of Nagasaki"
+      ]
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": [],
+      "terms": [
+        "Seven Holy Founders",
+        "Seven Founders Servites",
+        "Servite founders",
+        "Sette santi fondatori"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "provider": "commons",
+      "file": "Icon with Three Church Fathers MET sf17-190-130s1.jpg",
+      "evidence": "Met accession 17.190.130; inspect actual icon and verify museum open-access record; includes John Chrysostom."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "provider": "commons",
+      "file": "Icon with Three Church Fathers MET sf17-190-130s2.jpg",
+      "evidence": "Alternative view of exact Met accession 17.190.130; group depiction."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "provider": "loc",
+      "object": "2017648511",
+      "title": "Blessed Frances Xavier Cabrini",
+      "digital_id": "cph.3a35595",
+      "evidence": "Retry direct LOC record; previous cdn.loc.gov download HTTP 525. Copyright nonrenewal per catalog; no clearance before exact image inspection."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "title": "Dédicace des Basiliques S. Pierre et S. Paul (Dedication of Basilicas St. Peter and St. Paul), November 18th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "sha256": "d40ed380d0da33ef15a19839b68c94901432bde0cb55c12456d4427ab185dcca",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419549",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Tympanum, St. Paul of the Cross Church, South Side Slopes, 2024-07-17.jpg",
+      "sha256": "554e299fee8259d7b1e4fe7771fbe51b7c1d55222b5f9c16c44e4f4bf9400688",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tympanum,_St._Paul_of_the_Cross_Church,_South_Side_Slopes,_2024-07-17.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross statue, St. Paul of the Cross Church, South Side Slopes, 2024-07-17-1.jpg",
+      "sha256": "3604e91fa1fd5a9c01157c6b5cc2ab68ebde79de4a2e3f248433e5c62786895d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_of_the_Cross_statue,_St._Paul_of_the_Cross_Church,_South_Side_Slopes,_2024-07-17-1.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Minor Basilica of Saint Paul of the Cross Marikina - May 12 2024.jpg",
+      "sha256": "c053d898ef78b46ae52adbc83869cb91ae3f85be17d4bde119d5c83ae251ffa7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Minor_Basilica_of_Saint_Paul_of_the_Cross_Marikina_-_May_12_2024.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "9424Saint Columban Parish Church Olongapo 17.jpg",
+      "sha256": "937e05e235920bd0c29ca2e582d0349bdb66452b73e3597748e7da763f05c573",
+      "source_url": "https://commons.wikimedia.org/wiki/File:9424Saint_Columban_Parish_Church_Olongapo_17.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 45.jpg",
+      "sha256": "01f2942de47ab2565ffbfd8eae37c29b1596f9ae08db58260c20f28249724a79",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4308Saint_Maximilian_Mary_Kolbe_Parish_Church_45.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 48.jpg",
+      "sha256": "44f9b6d899192504fa2d80d09ff9aa5fc3615ab6adf72ff9869d370f41cb5e1f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4308Saint_Maximilian_Mary_Kolbe_Parish_Church_48.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "701Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 47.jpg",
+      "sha256": "247fd166814b84a1a031226d4d52317e0975b2ca86210406dc86507e2071ee5c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:701Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_47.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "752Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 02.jpg",
+      "sha256": "fc52f1ff4be370cfbddf04ece015119aafc1cdce4678c106507b70fe8ac9eac7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:752Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_02.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "752Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 04.jpg",
+      "sha256": "e3ef05ce2998a9cbf91715d6e26dae4b9a87368f9b18d994983afdee74e195f9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:752Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_04.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "john-vianney",
+      "title": "9891Saint John Mary Vianney Parish Church of Antipolo 04.jpg",
+      "sha256": "5f408f8f12cac55d3af7228f5a96fa8af5f4306ce7a68ab9de42521cb3846035",
+      "source_url": "https://commons.wikimedia.org/wiki/File:9891Saint_John_Mary_Vianney_Parish_Church_of_Antipolo_04.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "john-vianney",
+      "title": "9837Saint John Mary Vianney Parish Church of Antipolo City 45.jpg",
+      "sha256": "48a2ca2517d1850ce566929cdee09e6b7ed271573696f78f2aab6e2f3484ccdd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:9837Saint_John_Mary_Vianney_Parish_Church_of_Antipolo_City_45.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "john-vianney",
+      "title": "9891Saint John Mary Vianney Parish Church of Antipolo 14.jpg",
+      "sha256": "d4f4d37cccd32dd7cb231c10c941be66441e66a7116f3d7f5ac2333cb28e5d6b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:9891Saint_John_Mary_Vianney_Parish_Church_of_Antipolo_14.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Chiesa dei Santi Maria Goretti e Gregorio Barbarigo - Facciata - Mestre (VE).jpg",
+      "sha256": "f7e4af6735c568a8d94d7c7a51964802f5e5f5293acc4819e64ae2fc2e88582f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chiesa_dei_Santi_Maria_Goretti_e_Gregorio_Barbarigo_-_Facciata_-_Mestre_(VE).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Santi Sebastiano e Anna (Bisuschio) - statue of Saint Rita of Cascia.jpg",
+      "sha256": "bc1d9870779afadb04b13dd2776fd37371b399c8713e75b86c524af3ed4f8add",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santi_Sebastiano_e_Anna_(Bisuschio)_-_statue_of_Saint_Rita_of_Cascia.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "denis-and-companions",
+      "title": "S. Denis, S. Rustique et S. Eleuthère (St. Denis, St. Rusticus, and St. Eleutherius), October 9th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "sha256": "c060b854b8615adde1c71de9b9af013690d5a43f9d663237482c90847e25519b",
+      "source_url": "https://www.metmuseum.org/art/collection/search/420113",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "title": "Court workshop of Duke Ludwig I of Liegnitz and Brieg (Polish - Hedwig Caring for the Sick; Hedwig Caring for Prisoners - Google Art Project.jpg",
+      "sha256": "b65b39d4242d1691b198f963d770a37c586fc9b65438e4597d2fd2f97958250f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Court_workshop_of_Duke_Ludwig_I_of_Liegnitz_and_Brieg_(Polish_-_Hedwig_Caring_for_the_Sick;_Hedwig_Caring_for_Prisoners_-_Google_Art_Project.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Maria Madre degli Orfani (Somasca, Vercurago) - Head of Saint Jerome Emiliani.jpg",
+      "sha256": "2ad180ca3e456f11e8502933fb2e0986ff9417d5edbec9c9ac05d778e8e43a77",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Madre_degli_Orfani_(Somasca,_Vercurago)_-_Head_of_Saint_Jerome_Emiliani.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "San Giovanni Battista (Airuno) - painting of Saint Jerome Emiliani.jpg",
+      "sha256": "95a874b162c859563856a68275dffa4e60145e4822b65257c667655693ad9ce2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Giovanni_Battista_(Airuno)_-_painting_of_Saint_Jerome_Emiliani.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "title": "Saint Stephen of Hungary Presenting his Son, Saint Emeric, to the Virgin",
+      "sha256": "8b7c4e4e9566033bbc88c5a9bea02c1f1aa237a7c5d8f8227afe47d7ee9e82ce",
+      "source_url": "https://www.metmuseum.org/art/collection/search/334936",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "title": "The Glorification of the Royal Hungarian Saints",
+      "sha256": "779651821f437e749e4a49ae52a4ae5e6271d208169eea59f9f13010c18ec00b",
+      "source_url": "https://www.metmuseum.org/art/collection/search/439117",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated parish imagery, or underlying rights unresolved."
+    },
+    {
+      "id": "all-souls",
+      "title": "La Commémoration des Morts (All Souls' Day), from November 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "sha256": "5f4a3c0a3808fea174964ebde2cf158ca6a2c56fa9ac8990d53404284e839fdd",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419510",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "title": "Manuscript Leaf with the Dedication of a Church in an Initial T, from a Gradual",
+      "sha256": "2e3555970f7dd4bb6b5cc54c2aa154792a5f6dd053ce9686d1da10349fb9ceee",
+      "source_url": "https://www.metmuseum.org/art/collection/search/469047",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    }
+  ],
+  "held": [
+    {
+      "id": "frances-xavier-cabrini",
+      "reason": "LOC exact image download HTTP 525; retry alternative catalog host."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "reason": "NGA 75481 / 75541 catalog media marked public domain; exact image acquisition and underlying work review pending."
+    }
+  ],
+  "strategy": "Parallelized multi-institution catalog searches using multilingual aliases; stage up to six relevant candidates per ID, separate source evidence and review, no automatic clearance. Avoid generic parish imagery."
+}
