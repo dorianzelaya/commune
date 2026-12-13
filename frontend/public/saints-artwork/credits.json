@@ -3067,5 +3067,43 @@
       "en": "Louis-Marie Grignon de Montfort — Van de Vyvere-Petyt workshop (museum catalog: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Public domain.",
       "es": "Louis-Marie Grignon de Montfort — Taller Van de Vyvere-Petyt (catálogo del museo: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Dominio público."
     }
+  },
+  {
+    "asset": "/saints-artwork/korean-martyrs.webp",
+    "title": "Launay, Dallet - La Corée et les missionnaires, 1901-p267.jpg",
+    "creator": "Unidentified illustrator",
+    "credit": "Adrien Launay, La Corée et les missionnaires français, Tours: Alfred Mame et fils, 1901, p. 267",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Launay,_Dallet_-_La_Cor%C3%A9e_et_les_missionnaires,_1901-p267.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Existing source extraction from printed page.",
+    "sha256": "8e37673d36105528e25d9d6c39d13a5557a803e2b178f6c7966114e5b4f51edc",
+    "caption": {
+      "en": "Historical illustration of Saint Andrew Kim Taegon, published in 1901; contextual image for the Korean martyrs. Paul Chong Hasang and the other companions are not depicted.",
+      "es": "Ilustración histórica de san Andrés Kim Taegon, publicada en 1901; imagen contextual de los mártires de Corea. No aparecen san Pablo Chong Hasang ni los demás compañeros."
+    },
+    "credit_bilingual": {
+      "en": "Launay, Dallet - La Corée et les missionnaires, 1901-p267.jpg — Unidentified illustrator. Adrien Launay, La Corée et les missionnaires français, Tours: Alfred Mame et fils, 1901, p. 267. Public domain.",
+      "es": "Launay, Dallet - La Corée et les missionnaires, 1901-p267.jpg — Unidentified illustrator. Adrien Launay, La Corée et les missionnaires français, Tours: Alfred Mame et fils, 1901, p. 267. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/katharine-drexel.webp",
+    "title": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg",
+    "creator": "Unidentified photographer",
+    "credit": "New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_land_of_sunshine,_a_handbook_of_the_resources,_products,_industries_and_climate_of_New_Mexico_(1904)_(14595909629).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Existing source extraction from printed book.",
+    "sha256": "3674a527d5500c3f0c9e45246447ec8bf6c087ffc7b70db3310a3c02bf9337b3",
+    "caption": {
+      "en": "St. Catherine’s Indian School in Santa Fe, photographed for a 1904 publication. Funded by Saint Katharine Drexel, it was part of the historical Indigenous boarding-school system. Contextual image, not a portrait.",
+      "es": "Escuela indígena de Santa Catalina en Santa Fe, fotografiada para una publicación de 1904. Financiada por santa Catalina Drexel, formó parte del sistema histórico de internados indígenas. Imagen contextual, no un retrato."
+    },
+    "credit_bilingual": {
+      "en": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Public domain.",
+      "es": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Dominio público."
+    }
   }
 ]

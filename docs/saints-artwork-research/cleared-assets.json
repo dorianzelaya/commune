@@ -6400,6 +6400,68 @@
         "en": "Louis-Marie Grignon de Montfort — Van de Vyvere-Petyt workshop (museum catalog: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Public domain.",
         "es": "Louis-Marie Grignon de Montfort — Taller Van de Vyvere-Petyt (catálogo del museo: Jacques Petyt), 1890. Musea Brugge, Prentenkabinet – Ancot, 0020.GRO0336.III. Dominio público."
       }
+    },
+    {
+      "id": "korean-martyrs",
+      "provider": "commons",
+      "title": "Launay, Dallet - La Corée et les missionnaires, 1901-p267.jpg",
+      "artist": "Unidentified illustrator",
+      "credit": "Adrien Launay, La Corée et les missionnaires français, Tours: Alfred Mame et fils, 1901, p. 267",
+      "date": "1901",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Launay,_Dallet_-_La_Cor%C3%A9e_et_les_missionnaires,_1901-p267.jpg",
+      "source_sha1": "f8478512e145771ccb5b8cefa1333674fbe3a176",
+      "downloaded_sha256": "72b7c5986cbdf983507baaaf7e5a0474313122a6ef58891c3448b5756b3c830b",
+      "artifact": "publication",
+      "artifact_path": "images/korean-martyrs-2.webp",
+      "sha256": "8e37673d36105528e25d9d6c39d13a5557a803e2b178f6c7966114e5b4f51edc",
+      "asset_path": "frontend/public/saints-artwork/korean-martyrs.webp",
+      "url": "/saints-artwork/korean-martyrs.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound publication contact sheet reviewed at 2b0c7b1f18006f63ed87af59430616a3edc14a18. Historical illustration of Saint Andrew Kim Taegon, published in 1901; contextual image for the Korean martyrs. Paul Chong Hasang and the other companions are not depicted.",
+      "rights_evidence": "Original French edition and chapter XIV independently verified at https://fr.wikisource.org/wiki/La_Cor%C3%A9e_et_les_Missionnaires_fran%C3%A7ais/Les_Missionnaires_fran%C3%A7ais/14 (caption Le Père André Kim). Anonymous illustration published in France in 1901; French anonymous-publication term and US publication term expired. Exact Commons file marked PD and US expired; faithful extracted illustration from historical book, no modern creative alteration claimed.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Existing source extraction from printed page.",
+      "caption": {
+        "en": "Historical illustration of Saint Andrew Kim Taegon, published in 1901; contextual image for the Korean martyrs. Paul Chong Hasang and the other companions are not depicted.",
+        "es": "Ilustración histórica de san Andrés Kim Taegon, publicada en 1901; imagen contextual de los mártires de Corea. No aparecen san Pablo Chong Hasang ni los demás compañeros."
+      },
+      "credit_bilingual": {
+        "en": "Launay, Dallet - La Corée et les missionnaires, 1901-p267.jpg — Unidentified illustrator. Adrien Launay, La Corée et les missionnaires français, Tours: Alfred Mame et fils, 1901, p. 267. Public domain.",
+        "es": "Launay, Dallet - La Corée et les missionnaires, 1901-p267.jpg — Unidentified illustrator. Adrien Launay, La Corée et les missionnaires français, Tours: Alfred Mame et fils, 1901, p. 267. Dominio público."
+      }
+    },
+    {
+      "id": "katharine-drexel",
+      "provider": "commons",
+      "title": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg",
+      "artist": "Unidentified photographer",
+      "credit": "New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267",
+      "date": "1904",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_land_of_sunshine,_a_handbook_of_the_resources,_products,_industries_and_climate_of_New_Mexico_(1904)_(14595909629).jpg",
+      "source_sha1": "45d746bbab00945fff60ffe72c3b9e019d0d03b2",
+      "downloaded_sha256": "f82a6070d56c0b6482e2f6f7a21e6882f2c6dc1159cb623949145c43df23e77d",
+      "artifact": "publication",
+      "artifact_path": "images/katharine-drexel-1.webp",
+      "sha256": "3674a527d5500c3f0c9e45246447ec8bf6c087ffc7b70db3310a3c02bf9337b3",
+      "asset_path": "frontend/public/saints-artwork/katharine-drexel.webp",
+      "url": "/saints-artwork/katharine-drexel.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound publication contact sheet reviewed at 2b0c7b1f18006f63ed87af59430616a3edc14a18. St. Catherine’s Indian School in Santa Fe, photographed for a 1904 publication. Funded by Saint Katharine Drexel, it was part of the historical Indigenous boarding-school system. Contextual image, not a portrait.",
+      "rights_evidence": "Exact book-derived file SHA1 45d746bbab00945fff60ffe72c3b9e019d0d03b2. Visible printed caption identifies St Catherine's Indian School at Santa Fe; file metadata identifies the 1904 US publication and LOC contributing library: https://archive.org/stream/landofsunshineha02newm/landofsunshineha02newm#page/n267/mode/1up . Public domain based on US publication in 1904, not merely Flickr no-restrictions claim. Vatican confirms Drexel established the school in 1887: https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20001001_katharine-drexel_en.html . Historic Santa Fe Foundation documents its role in the contested assimilation-oriented boarding school system: https://www.historicsantafe.org/saint-catherines-industrial-indian-school . Historical printed photograph, faithful digitization.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Existing source extraction from printed book.",
+      "caption": {
+        "en": "St. Catherine’s Indian School in Santa Fe, photographed for a 1904 publication. Funded by Saint Katharine Drexel, it was part of the historical Indigenous boarding-school system. Contextual image, not a portrait.",
+        "es": "Escuela indígena de Santa Catalina en Santa Fe, fotografiada para una publicación de 1904. Financiada por santa Catalina Drexel, formó parte del sistema histórico de internados indígenas. Imagen contextual, no un retrato."
+      },
+      "credit_bilingual": {
+        "en": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Public domain.",
+        "es": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Dominio público."
+      }
     }
   ],
   "shared_artwork": [
@@ -6966,5 +7028,6 @@
   "review_61_clearance_commit": "6e893332f6d8aa72a77e9b573c172092c854a2ab",
   "review_11_clearance_commit": "4e27db8721b49e83c7134cf376bc08d3c2890c72",
   "review_10_clearance_commit": "0f4cdd728a3530a973bc77f321a416514903c42b",
-  "review_4_clearance_commit": "c8f4ae3aaecda2ae5b4bb3c10d64cb8c2c0c10cf"
+  "review_4_clearance_commit": "c8f4ae3aaecda2ae5b4bb3c10d64cb8c2c0c10cf",
+  "review_12_clearance_commit": "2b0c7b1f18006f63ed87af59430616a3edc14a18"
 }
