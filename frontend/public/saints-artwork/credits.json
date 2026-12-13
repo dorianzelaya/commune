@@ -3371,5 +3371,24 @@
       "en": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
       "es": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
     }
+  },
+  {
+    "asset": "/saints-artwork/andrew-dung-lac-and-companions.webp",
+    "title": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg",
+    "creator": "Laureano Atlas, after Domingo de la Cruz",
+    "credit": "Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_Mateo_Alonso_Leciniana.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "dbb9d0561b71b5b9097ac8a6b542cb3dab800a822774cab3bf9c5e76e3dcf7a6",
+    "caption": {
+      "en": "Historical engraving of Saint Mateo Alonso Leciniana, one of the Vietnamese martyrs, published in 1752. Andrew Dung-Lac and the other companions are not depicted.",
+      "es": "Grabado histórico de san Mateo Alonso Leciniana, uno de los mártires de Vietnam, publicado en 1752. No aparecen san Andrés Dung-Lac ni los demás compañeros."
+    },
+    "credit_bilingual": {
+      "en": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Public domain.",
+      "es": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Dominio público."
+    }
   }
 ]

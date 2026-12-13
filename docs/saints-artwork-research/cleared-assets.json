@@ -6896,6 +6896,37 @@
         "en": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
         "es": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
       }
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "provider": "commons",
+      "title": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg",
+      "artist": "Laureano Atlas, after Domingo de la Cruz",
+      "credit": "Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752",
+      "date": "1752",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_Mateo_Alonso_Leciniana.jpg",
+      "source_sha1": "95b9e067c1948b75f70ce84ecf17b421e2f97b9a",
+      "downloaded_sha256": "a9bc8ac00c6720e0db343b59657b37dfcb02a7e6d9705065ba66a32aff3da996",
+      "artifact": "followup",
+      "artifact_path": "images/andrew-dung-lac-and-companions-1.webp",
+      "sha256": "dbb9d0561b71b5b9097ac8a6b542cb3dab800a822774cab3bf9c5e76e3dcf7a6",
+      "asset_path": "frontend/public/saints-artwork/andrew-dung-lac-and-companions.webp",
+      "url": "/saints-artwork/andrew-dung-lac-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet inspected at 0d76a8d449f6cee35afbda859ea8ff298cd90168. Historical engraving of Saint Mateo Alonso Leciniana, one of the Vietnamese martyrs, published in 1752. Andrew Dung-Lac and the other companions are not depicted.",
+      "rights_evidence": "Exact signed engraving identified in the Commons file as published in Madrid in 1752, drawn by Domingo de la Cruz and engraved in Manila by Laureano Atlas. Historical publication outside Spanish, Philippine and US copyright terms; faithful scan. Edition catalog https://buscador.adabi.org.mx/vufind/Record/1111888 . Vatican's official list of 117 Vietnamese martyrs explicitly names Mateo Alonso Leciniana, no. 11: https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_19880619_martiri_vietnam_sp.html .",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Mateo Alonso Leciniana, one of the Vietnamese martyrs, published in 1752. Andrew Dung-Lac and the other companions are not depicted.",
+        "es": "Grabado histórico de san Mateo Alonso Leciniana, uno de los mártires de Vietnam, publicado en 1752. No aparecen san Andrés Dung-Lac ni los demás compañeros."
+      },
+      "credit_bilingual": {
+        "en": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Public domain.",
+        "es": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg — Laureano Atlas, after Domingo de la Cruz. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid, 1752. Dominio público."
+      }
     }
   ],
   "shared_artwork": [
@@ -7467,5 +7498,6 @@
   "review_7_clearance_commit": "5e3dacb6b8c399ee18de20d3154bdb76bd6b4098",
   "review_8_clearance_commit": "a70d743f00dece2cbb7f4fbcba2250b724eb6a54",
   "review_9_clearance_commit": "33489f8c8d6b16271a7f51c9e7af8d6dc469e584",
-  "review_157_clearance_commit": "d279c41d91a02980bb5c3bfea300fe85a808873a"
+  "review_157_clearance_commit": "d279c41d91a02980bb5c3bfea300fe85a808873a",
+  "review_18_clearance_commit": "0d76a8d449f6cee35afbda859ea8ff298cd90168"
 }
