@@ -6275,6 +6275,99 @@
         "en": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul — Unknown Roman or Byzantine maker. The Metropolitan Museum of Art, Rogers Fund, 1911. CC0 1.0.",
         "es": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul — Unknown Roman or Byzantine maker. Museo Metropolitano de Arte, Rogers Fund, 1911. CC0 1.0."
       }
+    },
+    {
+      "id": "paul-of-the-cross",
+      "provider": "commons",
+      "title": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg",
+      "artist": "Giovanni Battista Leonetti (d. ca. 1830), after Agostino Tofanelli (1770–1834)",
+      "credit": "Wellcome Collection, 6765i / V0032822",
+      "date": "early 19th century",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg",
+      "source_sha1": "ed0a052aa3cea3c8e5ac05779abf179cbbec7984",
+      "downloaded_sha256": "1dc4740e46845c99449c636aa7e0da7afa4b404f1a9bef1d9ec3abac1594b1ca",
+      "artifact": "historical",
+      "artifact_path": "images/paul-of-the-cross-1.webp",
+      "sha256": "def1915926cb6500ccca2aca862f795c51aa9b5130353d8df3f6d6a484c50292",
+      "asset_path": "frontend/public/saints-artwork/paul-of-the-cross.webp",
+      "url": "/saints-artwork/paul-of-the-cross.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound historical contact sheet reviewed at 0f4cdd728a3530a973bc77f321a416514903c42b. Historical engraved portrait of Saint Paul of the Cross, founder of the Passionists.",
+      "rights_evidence": "Exact image and inscription correspond to Wellcome 6765i catalog https://wellcomecollection.org/works/xtn3fack which identifies Leonetti and Tofanelli, dedication to Carlo Emanuele IV and lettering. Historic print created by artists deceased by 1834, Italian and US copyright expired. Legacy institutional digital image V0032822 explicitly released CC BY 4.0 at exact file source, https://wellcomecollection.org/works/tr9n4k2b (legacy viewer inaccessible in current session). Retain Wellcome credit and license, note conversion.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized file distributed under the same license.",
+      "caption": {
+        "en": "Historical engraved portrait of Saint Paul of the Cross, founder of the Passionists.",
+        "es": "Retrato histórico grabado de san Pablo de la Cruz, fundador de los pasionistas."
+      },
+      "credit_bilingual": {
+        "en": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg — Giovanni Battista Leonetti (d. ca. 1830), after Agostino Tofanelli (1770–1834). Wellcome Collection, 6765i / V0032822. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg | https://creativecommons.org/licenses/by/4.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg — Giovanni Battista Leonetti (d. ca. 1830), after Agostino Tofanelli (1770–1834). Wellcome Collection, 6765i / V0032822. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg | https://creativecommons.org/licenses/by/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "rita-of-cascia",
+      "provider": "commons",
+      "title": "Rita de Casia, Manuel Navarro.jpg",
+      "artist": "Manuel Navarro (active ca. 1790–1850)",
+      "credit": "Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; digital record 0000164580",
+      "date": "19th century",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rita_de_Casia,_Manuel_Navarro.jpg",
+      "source_sha1": "754199f115adde20480dca8b9ba0538d879e68aa",
+      "downloaded_sha256": "ea66bdb4c2e8fb2ecaeb69c67f7159047d3c17769a078d05a5781316a9410da8",
+      "artifact": "historical",
+      "artifact_path": "images/rita-of-cascia-2.webp",
+      "sha256": "5535651976c9985fc79e733674a102d2f445c0adbfe8a60d91d8f5fa25f86f26",
+      "asset_path": "frontend/public/saints-artwork/rita-of-cascia.webp",
+      "url": "/saints-artwork/rita-of-cascia.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound historical contact sheet reviewed at 0f4cdd728a3530a973bc77f321a416514903c42b. Historical engraving of Saint Rita of Cascia, venerated at Santa María Magdalena in Madrid.",
+      "rights_evidence": "Exact Commons file cites BNE 0000164580 and identifies Manuel Navarro, deceased ca. 1850, 19th-century printed engraving, faithful planar scan; explicitly CC BY 4.0 in file license section and public domain underlying art in source country. Historic Spanish published print outside US and Spanish terms; BNE public-domain image reuse permits commercial and noncommercial use with attribution, https://sede.bne.gob.es/en/node/2440. Preserve BNE credit and assess foreign publication copy provision before production. https://commons.wikimedia.org/wiki/File:Rita_de_Casia,_Manuel_Navarro.jpg",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized file distributed under the same license.",
+      "caption": {
+        "en": "Historical engraving of Saint Rita of Cascia, venerated at Santa María Magdalena in Madrid.",
+        "es": "Grabado histórico de santa Rita de Casia, venerada en Santa María Magdalena de Madrid."
+      },
+      "credit_bilingual": {
+        "en": "Rita de Casia, Manuel Navarro.jpg — Manuel Navarro (active ca. 1790–1850). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; digital record 0000164580. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Rita_de_Casia,_Manuel_Navarro.jpg | https://creativecommons.org/licenses/by/4.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Rita de Casia, Manuel Navarro.jpg — Manuel Navarro (active ca. 1790–1850). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; digital record 0000164580. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Rita_de_Casia,_Manuel_Navarro.jpg | https://creativecommons.org/licenses/by/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "gregory-of-narek",
+      "provider": "commons",
+      "title": "Narek Matenadaran manuscript.jpg",
+      "artist": "Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination)",
+      "credit": "Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568",
+      "date": "1173 (manuscript); modern photograph",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg",
+      "source_sha1": "1131adb541f1fb1946483e62cd2a64e8111e6c06",
+      "downloaded_sha256": "faf56a1847791fb2b3bdae51b67255df5e2962b78fa0fd0df12b16cb17af814c",
+      "artifact": "historical",
+      "artifact_path": "images/gregory-of-narek-1.webp",
+      "sha256": "34c7192d92e428aa66312dae42dc9416386a4d2531fe96ae1df4ff72bd080c72",
+      "asset_path": "frontend/public/saints-artwork/gregory-of-narek.webp",
+      "url": "/saints-artwork/gregory-of-narek.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound historical contact sheet reviewed at 0f4cdd728a3530a973bc77f321a416514903c42b. The 1173 illuminated manuscript of Saint Gregory of Narek’s Book of Lamentations, open to a portrait of the saint in prayer; photograph of the manuscript on display.",
+      "rights_evidence": "Exact source file own-work photographer declaration CC BY-SA 4.0, smartphone camera metadata, underlying 1173 manuscript by medieval illuminator outside Armenian and US copyright terms. Museum identifies manuscript via https://www.matenadaran.am/ftp/el_gradaran/Dimankar.pdf; Met scholarly catalogue Armenia: Art, Religion and Trade in the Middle Ages independently confirms MS 1568, author and illuminated portrait. Museum published photo contest recognizes visitor photographers' copyright and current ticket policy requires permission for professional cameras, not ordinary smartphone photos: https://matenadaran.am/en/2023/04/08/photo-contest-matenadaran-through-my-eyes/ and https://matenadaran.am/en/matenadaran/museum-and-gallery/working-hours-and-tickets/. Exact photograph depicts manuscript opened in display case; no other modern work is focal. Preserve photographer credit and share-alike; verify any separate institutional access conditions before publication.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized file distributed under the same license.",
+      "caption": {
+        "en": "The 1173 illuminated manuscript of Saint Gregory of Narek’s Book of Lamentations, open to a portrait of the saint in prayer; photograph of the manuscript on display.",
+        "es": "Manuscrito iluminado de 1173 del Libro de las lamentaciones de san Gregorio de Narek, abierto en un retrato del santo en oración; fotografía del manuscrito expuesto."
+      },
+      "credit_bilingual": {
+        "en": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
     }
   ],
   "shared_artwork": [
@@ -6839,5 +6932,6 @@
   "review_23_clearance_commit": "494a51b03706befa4ada254ffa7768ea70e69567",
   "review_274_clearance_commit": "b4b82bb3509c5c0bf353097744a7519f270542dd",
   "review_61_clearance_commit": "6e893332f6d8aa72a77e9b573c172092c854a2ab",
-  "review_11_clearance_commit": "4e27db8721b49e83c7134cf376bc08d3c2890c72"
+  "review_11_clearance_commit": "4e27db8721b49e83c7134cf376bc08d3c2890c72",
+  "review_10_clearance_commit": "0f4cdd728a3530a973bc77f321a416514903c42b"
 }

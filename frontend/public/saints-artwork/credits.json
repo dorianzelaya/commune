@@ -2991,5 +2991,62 @@
       "en": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul — Unknown Roman or Byzantine maker. The Metropolitan Museum of Art, Rogers Fund, 1911. CC0 1.0.",
       "es": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul — Unknown Roman or Byzantine maker. Museo Metropolitano de Arte, Rogers Fund, 1911. CC0 1.0."
     }
+  },
+  {
+    "asset": "/saints-artwork/paul-of-the-cross.webp",
+    "title": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg",
+    "creator": "Giovanni Battista Leonetti (d. ca. 1830), after Agostino Tofanelli (1770–1834)",
+    "credit": "Wellcome Collection, 6765i / V0032822",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized file distributed under the same license.",
+    "sha256": "def1915926cb6500ccca2aca862f795c51aa9b5130353d8df3f6d6a484c50292",
+    "caption": {
+      "en": "Historical engraved portrait of Saint Paul of the Cross, founder of the Passionists.",
+      "es": "Retrato histórico grabado de san Pablo de la Cruz, fundador de los pasionistas."
+    },
+    "credit_bilingual": {
+      "en": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg — Giovanni Battista Leonetti (d. ca. 1830), after Agostino Tofanelli (1770–1834). Wellcome Collection, 6765i / V0032822. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg | https://creativecommons.org/licenses/by/4.0/ | Converted to WebP and proportionally resized; same license.",
+      "es": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg — Giovanni Battista Leonetti (d. ca. 1830), after Agostino Tofanelli (1770–1834). Wellcome Collection, 6765i / V0032822. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg | https://creativecommons.org/licenses/by/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+    }
+  },
+  {
+    "asset": "/saints-artwork/rita-of-cascia.webp",
+    "title": "Rita de Casia, Manuel Navarro.jpg",
+    "creator": "Manuel Navarro (active ca. 1790–1850)",
+    "credit": "Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; digital record 0000164580",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rita_de_Casia,_Manuel_Navarro.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized file distributed under the same license.",
+    "sha256": "5535651976c9985fc79e733674a102d2f445c0adbfe8a60d91d8f5fa25f86f26",
+    "caption": {
+      "en": "Historical engraving of Saint Rita of Cascia, venerated at Santa María Magdalena in Madrid.",
+      "es": "Grabado histórico de santa Rita de Casia, venerada en Santa María Magdalena de Madrid."
+    },
+    "credit_bilingual": {
+      "en": "Rita de Casia, Manuel Navarro.jpg — Manuel Navarro (active ca. 1790–1850). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; digital record 0000164580. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Rita_de_Casia,_Manuel_Navarro.jpg | https://creativecommons.org/licenses/by/4.0/ | Converted to WebP and proportionally resized; same license.",
+      "es": "Rita de Casia, Manuel Navarro.jpg — Manuel Navarro (active ca. 1790–1850). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; digital record 0000164580. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Rita_de_Casia,_Manuel_Navarro.jpg | https://creativecommons.org/licenses/by/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+    }
+  },
+  {
+    "asset": "/saints-artwork/gregory-of-narek.webp",
+    "title": "Narek Matenadaran manuscript.jpg",
+    "creator": "Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination)",
+    "credit": "Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized file distributed under the same license.",
+    "sha256": "34c7192d92e428aa66312dae42dc9416386a4d2531fe96ae1df4ff72bd080c72",
+    "caption": {
+      "en": "The 1173 illuminated manuscript of Saint Gregory of Narek’s Book of Lamentations, open to a portrait of the saint in prayer; photograph of the manuscript on display.",
+      "es": "Manuscrito iluminado de 1173 del Libro de las lamentaciones de san Gregorio de Narek, abierto en un retrato del santo en oración; fotografía del manuscrito expuesto."
+    },
+    "credit_bilingual": {
+      "en": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
+      "es": "Narek Matenadaran manuscript.jpg — Yerevantsi (photograph); Grigor Mlichetsi (medieval illumination). Matenadaran, Mesrop Mashtots Institute-Museum of Ancient Manuscripts, Yerevan, MS 1568. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Narek_Matenadaran_manuscript.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+    }
   }
 ]
