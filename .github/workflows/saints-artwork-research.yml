@@ -1,4 +1,4 @@
-name: Saints artwork historical frontispiece clearance and archival comparison
+name: Saints artwork follow-up acquisition (syntax-fixed)
 on:
   push:
     branches: [research/saints-artwork]
@@ -11,37 +11,21 @@ permissions:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: research/saints-artwork
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install 'Pillow==11.3.0'
-      - name: Resolve prior successful workflow by reviewed head
-        id: prior
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Install image tooling
+        run: python -m pip install 'Pillow==11.3.0'
+      - name: Validate acquisition scripts before network work
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=d04f503e2bcd1264b607d258db9e3a39942ba56e&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" --jq 'select(.conclusion=="success" and .path==".github/workflows/saints-artwork-research.yml") | .id' | grep -x "$run"
-          echo "run=$run" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
-        with:
-          name: commune-saints-artwork-manuscript-review
-          run-id: ${{ steps.prior.outputs.run }}
-          github-token: ${{ github.token }}
-          path: manuscript-review
-      - name: Install reviewed asset and validate inventory
-        run: python tools/saints-artwork/review_7_manuscript_install.py manuscript-review comparison-review --install-only
-      - name: Persist validated installation
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install reviewed Duchesne historical portrait'
-          git push origin HEAD:research/saints-artwork
-      - name: Acquire exact and title-constrained candidates
+          python -m py_compile tools/saints-artwork/acquire.py tools/saints-artwork/comparison_search.py
+          python tools/saints-artwork/acquire.py --self-test
+      - name: Acquire and stage remaining candidates
         run: python tools/saints-artwork/comparison_search.py comparison-review
       - uses: actions/upload-artifact@v4
         if: always()
@@ -50,11 +34,20 @@ jobs:
           path: comparison-review/
           retention-days: 14
       - name: Persist review evidence
+        if: always()
         run: |
           mkdir -p docs/saints-artwork-research/comparison-contact
-          cp comparison-review/contact/* docs/saints-artwork-research/comparison-contact/ || true
-          cp comparison-review/report.json docs/saints-artwork-research/comparison-report.json
-          cp comparison-review/summary.json docs/saints-artwork-research/comparison-summary.json
+          if [ -f comparison-review/report.json ]; then
+            cp comparison-review/contact/* docs/saints-artwork-research/comparison-contact/ 2>/dev/null || true
+            cp comparison-review/report.json docs/saints-artwork-research/comparison-report.json
+          fi
+          if [ -f comparison-review/summary.json ]; then
+            cp comparison-review/summary.json docs/saints-artwork-research/comparison-summary.json
+          fi
           git add docs/saints-artwork-research
-          git commit -m 'Record archival comparison artwork evidence'
-          git push origin HEAD:research/saints-artwork
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Record follow-up Saints artwork candidate research'
+            git push origin HEAD:research/saints-artwork
+          fi
