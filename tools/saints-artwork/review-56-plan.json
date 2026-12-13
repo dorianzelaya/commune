@@ -1,0 +1,1000 @@
+{
+  "source_report_commit": "80fb87c16188981a288de27bf1f59e265172b2f3",
+  "source_run_head": "959e646f0fbca22e28702c01c52e5ca968083469",
+  "prior_cleared_count": 193,
+  "new_cleared": [
+    {
+      "id": "peter-claver",
+      "provider": "commons",
+      "title": "San Pedro Claver, PA00624.jpg",
+      "artist": "Bartolomé Maura Montaner (1842–1926)",
+      "credit": "KU Leuven Libraries, PA00624, catalog lbsn9980982430101471; V. e H. de J. Subirana, Barcelona",
+      "date": "1887",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Pedro_Claver,_PA00624.jpg",
+      "source_sha1": "45e9101b4dced1cabe0fc10f388b29fb8ecb6915",
+      "downloaded_sha256": "bdd97cceb7310797211e97a90b01808cb4c7692137dbdc7f3f9d29ecfa480051",
+      "artifact": "archive",
+      "artifact_path": "images/peter-claver-1.webp",
+      "sha256": "6df9ec364d194c918df65db732325dce27b876efc832f72f97b7656ea0b80b97",
+      "asset_path": "frontend/public/saints-artwork/peter-claver.webp",
+      "url": "/saints-artwork/peter-claver.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound archive contact sheet at 80fb87c16188981a288de27bf1f59e265172b2f3. Historical engraving of Saint Peter Claver holding a crucifix.",
+      "rights_evidence": "Exact KU Leuven catalog transcription identifies artist, subject, 1887 date and Barcelona publisher inscribed on print. Exact Commons record revision 1222921602 marks the scan PDM and source-country life+70. Although the Commons US tag is missing, the documented 1887 commercial publication establishes US public domain independently; Spanish historical author term (even life+80) expired. Faithful scan of planar print.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Peter Claver holding a crucifix.",
+        "es": "Grabado histórico de san Pedro Claver con un crucifijo."
+      },
+      "credit_bilingual": {
+        "en": "San Pedro Claver, PA00624.jpg — Bartolomé Maura Montaner (1842–1926). KU Leuven Libraries, PA00624, catalog lbsn9980982430101471; V. e H. de J. Subirana, Barcelona. Public domain.",
+        "es": "San Pedro Claver, PA00624.jpg — Bartolomé Maura Montaner (1842–1926). KU Leuven Libraries, PA00624, catalog lbsn9980982430101471; V. e H. de J. Subirana, Barcelona. Dominio público."
+      }
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "provider": "commons",
+      "title": "Mis opgedragen door Turibius de Mogrovejo Leven van de heilige Turibius de Mogrovejo (serietitel), RP-P-OB-38.636.jpg",
+      "artist": "Anonymous Italian printmaker, after Carlo Maratti (1625–1713)",
+      "credit": "Rijksmuseum, RP-P-OB-38.636; https://hdl.handle.net/10934/RM0001.COLLECT.225138",
+      "date": "1625 or later; acquired 1816",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mis_opgedragen_door_Turibius_de_Mogrovejo_Leven_van_de_heilige_Turibius_de_Mogrovejo_(serietitel),_RP-P-OB-38.636.jpg",
+      "source_sha1": "933687e35c3073ea51f293c115c13a29c474febb",
+      "downloaded_sha256": "62dbf7ef19786f5cab8d04a574dee2c80f72600b5938b704576c041628a35977",
+      "artifact": "archive",
+      "artifact_path": "images/turibius-of-mogrovejo-8.webp",
+      "sha256": "17a5d8d975cbf0179dcfadf75966e67d7527a25be9267d6921940eb5488861db",
+      "asset_path": "frontend/public/saints-artwork/turibius-of-mogrovejo.webp",
+      "url": "/saints-artwork/turibius-of-mogrovejo.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound archive contact sheet at 80fb87c16188981a288de27bf1f59e265172b2f3. Saint Turibius of Mogrovejo celebrating Mass, historical etching.",
+      "rights_evidence": "Exact Rijksmuseum catalog metadata identifies subject, artist attribution, object number, acquisition in 1816, and public-domain status; exact file CC0. Historical etching outside US and Italian/Dutch copyright terms.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Turibius of Mogrovejo celebrating Mass, historical etching.",
+        "es": "San Toribio de Mogrovejo celebra misa, grabado histórico."
+      },
+      "credit_bilingual": {
+        "en": "Mis opgedragen door Turibius de Mogrovejo Leven van de heilige Turibius de Mogrovejo (serietitel), RP-P-OB-38.636.jpg — Anonymous Italian printmaker, after Carlo Maratti (1625–1713). Rijksmuseum, RP-P-OB-38.636; https://hdl.handle.net/10934/RM0001.COLLECT.225138. CC0 1.0.",
+        "es": "Mis opgedragen door Turibius de Mogrovejo Leven van de heilige Turibius de Mogrovejo (serietitel), RP-P-OB-38.636.jpg — Anonymous Italian printmaker, after Carlo Maratti (1625–1713). Rijksmuseum, RP-P-OB-38.636; https://hdl.handle.net/10934/RM0001.COLLECT.225138. CC0 1.0."
+      }
+    },
+    {
+      "id": "paulinus-of-nola",
+      "provider": "commons",
+      "title": "CimitilePaolino.jpg",
+      "artist": "Bocachete",
+      "credit": "Photograph of the ancient basilica of San Felice, Cimitile, Italy",
+      "date": "October 2009",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CimitilePaolino.jpg",
+      "source_sha1": "f20b32f54c6aa572b343f68a1abd9c4c7a719403",
+      "downloaded_sha256": "6a9d989cca55bfdbc41f91e9d5c9e6d63c812afd7d50ada33b93c99f75e34a05",
+      "artifact": "archive",
+      "artifact_path": "images/paulinus-of-nola-3.webp",
+      "sha256": "d044429962b0e3fe41b9cee17ea239d80e2b632f8ffd6837c572b343a16999d4",
+      "asset_path": "frontend/public/saints-artwork/paulinus-of-nola.webp",
+      "url": "/saints-artwork/paulinus-of-nola.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound archive contact sheet at 80fb87c16188981a288de27bf1f59e265172b2f3. Early Christian basilica of San Felice at Cimitile, containing the ancient tombs of Saints Felix and Paulinus of Nola; contextual photograph.",
+      "rights_evidence": "Exact Commons record explicitly declares own photograph and worldwide public-domain dedication with unconditional-use fallback. The visible architecture and ancient tombs are historical works outside copyright terms; no identified modern artwork is the focus. Contextual location, not a portrait. https://commons.wikimedia.org/wiki/File:CimitilePaolino.jpg",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Early Christian basilica of San Felice at Cimitile, containing the ancient tombs of Saints Felix and Paulinus of Nola; contextual photograph.",
+        "es": "Basílica paleocristiana de San Félix en Cimitile, con las antiguas tumbas de san Félix y san Paulino de Nola; fotografía contextual."
+      },
+      "credit_bilingual": {
+        "en": "CimitilePaolino.jpg — Bocachete. Photograph of the ancient basilica of San Felice, Cimitile, Italy. Public domain.",
+        "es": "CimitilePaolino.jpg — Bocachete. Photograph of the ancient basilica of San Felice, Cimitile, Italy. Dominio público."
+      }
+    },
+    {
+      "id": "adalbert-of-prague",
+      "provider": "commons",
+      "title": "Votivni obraz Ocko - Vojtech.jpg",
+      "artist": "Anonymous Bohemian painter",
+      "credit": "National Gallery Prague, Votive Panel of Jan Očko of Vlašim; detail of Saint Adalbert",
+      "date": "Before 1371",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Votivni_obraz_Ocko_-_Vojtech.jpg",
+      "source_sha1": "a801119215ba55ad0fbd025b0b4d4eeb8aa64006",
+      "downloaded_sha256": "c42882f705b2e888180204fe4e990b845b66f8940f85f4c2ad1425eb4720d63d",
+      "artifact": "archive",
+      "artifact_path": "images/adalbert-of-prague-2.webp",
+      "sha256": "6b5cbadc61342663314e295ccae5fc673af2abf0352de3052576d97d1899ec4e",
+      "asset_path": "frontend/public/saints-artwork/adalbert-of-prague.webp",
+      "url": "/saints-artwork/adalbert-of-prague.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound archive contact sheet at 80fb87c16188981a288de27bf1f59e265172b2f3. Saint Adalbert of Prague, detail of the medieval Votive Panel of Jan Očko of Vlašim.",
+      "rights_evidence": "Exact Commons file is non-mirrored crop of Google Art Project reproduction of historical panel, PD-Art life+100 expired. National Gallery Prague/Czech Centres joint exhibition description explicitly identifies Adalbert in lower register: https://london.czechcentres.gov.cz/en/blog/2021/07/krizem-krazem-narodni-galerii-praha-dil-1-karel-iv-a-votivni-obraz-jana-ocka-z-vlasimi . Medieval underlying work outside Czech and US terms; faithful planar reproduction, existing crop not a creative alteration. Exact Commons file page direct web view unavailable, but file API and parent work identification reviewed. Reject mirrored variant.",
+      "modification": "Existing source detail crop; no inversion; proportional resize and WebP conversion by Commune.",
+      "caption": {
+        "en": "Saint Adalbert of Prague, detail of the medieval Votive Panel of Jan Očko of Vlašim.",
+        "es": "San Adalberto de Praga, detalle del panel votivo medieval de Jan Očko de Vlašim."
+      },
+      "credit_bilingual": {
+        "en": "Votivni obraz Ocko - Vojtech.jpg — Anonymous Bohemian painter. National Gallery Prague, Votive Panel of Jan Očko of Vlašim; detail of Saint Adalbert. Public domain.",
+        "es": "Votivni obraz Ocko - Vojtech.jpg — Anonymous Bohemian painter. National Gallery Prague, Votive Panel of Jan Očko of Vlašim; detail of Saint Adalbert. Dominio público."
+      }
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "provider": "commons",
+      "title": "Fidelis von Sigmaringen 3.jpg",
+      "artist": "Unknown historical engraver",
+      "credit": "Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01",
+      "date": "1690",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fidelis_von_Sigmaringen_3.jpg",
+      "source_sha1": "e460b8a544ac64f1697a7a7c677f78c1ca945f38",
+      "downloaded_sha256": "13ef39679946a3e584cc7836cd08c1dbff504aa784eae0b5201155e2a4b86063",
+      "artifact": "archive",
+      "artifact_path": "images/fidelis-of-sigmaringen-3.webp",
+      "sha256": "e2dbe2e449e36a0e05e7c762050cfc6e408db4ab97c10c9b9cba3454bab860e7",
+      "asset_path": "frontend/public/saints-artwork/fidelis-of-sigmaringen.webp",
+      "url": "/saints-artwork/fidelis-of-sigmaringen.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound archive contact sheet at 80fb87c16188981a288de27bf1f59e265172b2f3. Historical engraving of Saint Fidelis of Sigmaringen.",
+      "rights_evidence": "Exact file page identifies 1690 engraving from Austrian National Library, with embedded ÖNB credit and PDM life+100 claim. US copyright expired for seventeenth-century published engraving; underlying anonymous historical work also expired in Austria. Faithful planar scan. https://commons.wikimedia.org/wiki/File:Fidelis_von_Sigmaringen_3.jpg",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Fidelis of Sigmaringen.",
+        "es": "Grabado histórico de san Fidel de Sigmaringa."
+      },
+      "credit_bilingual": {
+        "en": "Fidelis von Sigmaringen 3.jpg — Unknown historical engraver. Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01. Public domain.",
+        "es": "Fidelis von Sigmaringen 3.jpg — Unknown historical engraver. Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01. Dominio público."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg"
+        }
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ]
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "query": "Dedication of the Basilicas of Saints Peter and Paul",
+      "seeds": []
+    },
+    {
+      "id": "timothy-and-titus",
+      "query": "Saints Timothy and Titus",
+      "seeds": []
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "seeds": []
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "seeds": []
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "seeds": []
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "seeds": []
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "query": "Saint Lawrence of Brindisi",
+      "seeds": []
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": []
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": []
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle",
+      "seeds": []
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": []
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": []
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": []
+    },
+    {
+      "id": "peter-julian-eymard",
+      "query": "Saint Peter Julian Eymard",
+      "seeds": []
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": []
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": []
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": []
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": []
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": []
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": []
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": []
+    },
+    {
+      "id": "north-american-martyrs",
+      "query": "Saints John de Brébeuf, Isaac Jogues and Companions",
+      "seeds": []
+    },
+    {
+      "id": "marie-rose-durocher",
+      "query": "Blessed Marie-Rose Durocher",
+      "seeds": []
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": []
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": []
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "john-vianney",
+      "query": "Saint John Mary Vianney",
+      "seeds": []
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": []
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": []
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": []
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": []
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": []
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions",
+      "seeds": []
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": []
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": []
+    },
+    {
+      "id": "denis-and-companions",
+      "query": "Saint Denis and Companions",
+      "seeds": []
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": []
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "query": "Saint Hedwig of Silesia",
+      "seeds": []
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer",
+      "seeds": []
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": []
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": []
+    },
+    {
+      "id": "john-of-capistrano",
+      "query": "Saint John of Capistrano",
+      "seeds": []
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": []
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "query": "Saint Stephen of Hungary",
+      "seeds": []
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": []
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": []
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": []
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": []
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": []
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": []
+    },
+    {
+      "id": "all-souls",
+      "query": "Commemoration of All the Faithful Departed",
+      "seeds": []
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "query": "Dedication anniversary of churches with an unknown date",
+      "seeds": []
+    }
+  ],
+  "exact": [
+    {
+      "id": "john-of-capistrano",
+      "provider": "met",
+      "object": 463543,
+      "evidence": "Met 11.50.2, 1450–60, Manuscript Illumination with All Saints in an Initial V, attributed to Cosmè Tura. Museum explicitly identifies John of Capistrano at left with red cross on habit; contextual group image. https://www.metmuseum.org/art/collection/search/463543"
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "provider": "commons",
+      "file": "Court workshop of Duke Ludwig I of Liegnitz and Brieg (Polish - Hedwig Caring for the Sick; Hedwig Caring for Prisoners - Google Art Project.jpg",
+      "evidence": "Getty 83.MN.126.56v, 1353, open content. Exact file source SHA1 00cc0ca7e89f660ecfdd6948aea3cbbea6b3135b; https://artsandculture.google.com/asset/saint-hedwig-caring-for-the-sick-saint-hedwig-caring-for-prisoners-unknown/xwFCgBBg2xA2iw"
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "provider": "commons",
+      "file": "Court workshop of Duke Ludwig I of Liegnitz and Brieg (Polish - Hedwig and the New Convent; Nuns from Bamberg Settling at the New Convent - Google Art Project.jpg",
+      "evidence": "Getty 83.MN.126.56, 1353, open content; museum description identifies Hedwig."
+    },
+    {
+      "id": "john-of-capistrano",
+      "provider": "commons",
+      "file": "Kapistran 788 bg.jpg",
+      "evidence": "1883 Das Leben der Heiligen Gottes, Otto Bitschnau, pages 788–789. Visually reviewed prior run, contextual historical illustration; prefer Met."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "Saint Michael Church (Worthington, OH) - St. Carlo Acutis relic tour, relic monstrance - detail.jpg",
+      "sha256": "029db0d9a795eaa5a9218fb21e7ec02483cc94db31a36f60a7fd77f10bdb4608",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Michael_Church_(Worthington,_OH)_-_St._Carlo_Acutis_relic_tour,_relic_monstrance_-_detail.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Saint Michael Church (Worthington, OH) - St. Carlo Acutis relic tour, relic monstrance.jpg",
+      "sha256": "66a472d77edf5e266d4ded6286bc96bc86eb7ae11dd9502933f05408103fc769",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Michael_Church_(Worthington,_OH)_-_St._Carlo_Acutis_relic_tour,_relic_monstrance.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Saint Michael Church (Worthington, OH) - St. Carlo Acutis relic tour, relic monstrance 2.jpg",
+      "sha256": "d908b41f416e2e440b65ca6837a781c6f375ba8ba4e930fd0c5cc6c7941c6312",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Michael_Church_(Worthington,_OH)_-_St._Carlo_Acutis_relic_tour,_relic_monstrance_2.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "title": "Schulenburg Titelblatt.jpg",
+      "sha256": "ea445924add8957ac89d73311350b16a6e32fa6601908342e4729f2affe1ade5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schulenburg_Titelblatt.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "title": "Comunione.png",
+      "sha256": "72b4365c6f8bebaf5fa0de698ed15db16f8faf4c25c46b1f94c2b50bea0bf536",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comunione.png",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "title": "Augusto Mussini - S. Lorenzo da Brindisi - bozzetto - Ancona, convento dei Cappuccini.jpg",
+      "sha256": "ddf7968487d6519ebd10c8e9a06788492aca0f66572627589fdc686dd4a72836",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Augusto_Mussini_-_S._Lorenzo_da_Brindisi_-_bozzetto_-_Ancona,_convento_dei_Cappuccini.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Saint Lawrence Church (Cincinnati, Ohio) - stained glass, St. John Baptist de la Salle Teaching Boys, detail.jpg",
+      "sha256": "4045bd574b385b50e7baaa0657231302c908819a5ffd92de858765482bcae536",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Lawrence_Church_(Cincinnati,_Ohio)_-_stained_glass,_St._John_Baptist_de_la_Salle_Teaching_Boys,_detail.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Saint Lawrence Church (Cincinnati, Ohio) - stained glass, St. John Baptist de la Salle Teaching Boys, portrait.jpg",
+      "sha256": "abb2c60fd270d01df3b37394706d446c81ad9eccc145e5b477fc99b2baf45bfe",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Lawrence_Church_(Cincinnati,_Ohio)_-_stained_glass,_St._John_Baptist_de_la_Salle_Teaching_Boys,_portrait.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "Saint Lawrence Church (Cincinnati, Ohio) - stained glass, St. John Baptist de la Salle Teaching Boys, trefoil angel with scroll.jpg",
+      "sha256": "79ce3e59658c8f16b45f6e51fc776601e84391adda153489d27f64ebdcef6c57",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Lawrence_Church_(Cincinnati,_Ohio)_-_stained_glass,_St._John_Baptist_de_la_Salle_Teaching_Boys,_trefoil_angel_with_scroll.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Paul de la croix.jpg",
+      "sha256": "d5067e529339b83a83a7e1e07d836c7af5caee353eb1424c9062c071689158b6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paul_de_la_croix.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Paulocroce.png",
+      "sha256": "e763f125b6fc94a1189c561e810e9df5b84eae46182665902e19548e7931d7fd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paulocroce.png",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "R-PauCreu-GiovPaolo.JPG",
+      "sha256": "073c8bbe791c9d6ca9b71f98ff876150a5d54e0f7f19d327e66fce4c7fddfaaa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:R-PauCreu-GiovPaolo.JPG",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "columban",
+      "title": "9424Saint Columban Parish Church Olongapo 31.jpg",
+      "sha256": "81ced8bccb00a894ea5fae47c62a2068220b47da435b43b58880ca8d30fc87c0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:9424Saint_Columban_Parish_Church_Olongapo_31.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "columban",
+      "title": "9424Saint Columban Parish Church Olongapo 33.jpg",
+      "sha256": "70ac3da2ed344f281d09525297a623b14b0ccb78282012e3a4c0533473432b9a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:9424Saint_Columban_Parish_Church_Olongapo_33.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Escultura San Martin de Porres de la localidad Leones , distrito de lancones.jpg",
+      "sha256": "153542d0818d522457e5481a0db641ea9a066d11337144d61f5a3cd10af65e08",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Escultura_San_Martin_de_Porres_de_la_localidad_Leones_,_distrito_de_lancones.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Devotieprent van de zalige Miguel Agustín Pro Juárez, asset lUXLYLUNHNWlXjWJZYrj5izj.tif",
+      "sha256": "627ad6db349fd130b7f852e6eb4cb0c7b881602cc11d6686a016a30dcfc00960",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Devotieprent_van_de_zalige_Miguel_Agust%C3%ADn_Pro_Ju%C3%A1rez,_asset_lUXLYLUNHNWlXjWJZYrj5izj.tif",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Devotieprent van de zalige Miguel Agustín Pro Juárez, asset X28HUFmboOBaVcDNkETOXwlG.tif",
+      "sha256": "a9f2857bb3fb0c0ba8b0f46f80827b0a5336a361b6c2867a9c5381a55e0b4115",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Devotieprent_van_de_zalige_Miguel_Agust%C3%ADn_Pro_Ju%C3%A1rez,_asset_X28HUFmboOBaVcDNkETOXwlG.tif",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Devotieprent van de zalige Miguel Agustín Pro Juárez, asset Z1SpcWoZRk4HaoeQlBcEyvm6.tif",
+      "sha256": "56a952123f00642a737d9b7de2ca223905569fe600d5f8ebd5b9928f0ae889dd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Devotieprent_van_de_zalige_Miguel_Agust%C3%ADn_Pro_Ju%C3%A1rez,_asset_Z1SpcWoZRk4HaoeQlBcEyvm6.tif",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "peter-claver",
+      "title": "San Pedro Claver, PA00624.jpg",
+      "sha256": "6df9ec364d194c918df65db732325dce27b876efc832f72f97b7656ea0b80b97",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Pedro_Claver,_PA00624.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "peter-claver",
+      "title": "Santuario de loyola. Detalle interior 4..JPG",
+      "sha256": "7ac1c88a936bdfd82b782d36ef5ab7ada23639046803feccc2ecf9f781138968",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santuario_de_loyola._Detalle_interior_4..JPG",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "peter-claver",
+      "title": "Huesca - Iglesia de San Vicente el Real 20.jpg",
+      "sha256": "8b4c441af226727eee8efc593b2079d3dac56e50be504a80254ee6233b709ed0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huesca_-_Iglesia_de_San_Vicente_el_Real_20.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "title": "Santo Toribio.JPG",
+      "sha256": "104a9b64f356c2512ff1ff3adf4d5901ad3334766901481a5e85ba5233622368",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santo_Toribio.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "title": "S Conca Milagro de San Toribio arzobispo de Lima.jpg",
+      "sha256": "3241afe5470e164fbbaf75b3f6c9e8025b354d493c2d24e30e25009051c1bfe5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S_Conca_Milagro_de_San_Toribio_arzobispo_de_Lima.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "title": "Mis opgedragen door Turibius de Mogrovejo Leven van de heilige Turibius de Mogrovejo (serietitel), RP-P-OB-38.636.jpg",
+      "sha256": "17a5d8d975cbf0179dcfadf75966e67d7527a25be9267d6921940eb5488861db",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mis_opgedragen_door_Turibius_de_Mogrovejo_Leven_van_de_heilige_Turibius_de_Mogrovejo_(serietitel),_RP-P-OB-38.636.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 29.jpg",
+      "sha256": "cc861e0b0b1f1042dacf060db16275c6c04ada93d1cf976e1d5f005bb4a5dd75",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4308Saint_Maximilian_Mary_Kolbe_Parish_Church_29.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 31.jpg",
+      "sha256": "0f01847a5d87cfdf6d77a9eb0142104a4bd92f6e24cfedaf2f3860b70cd04ae8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4308Saint_Maximilian_Mary_Kolbe_Parish_Church_31.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 33.jpg",
+      "sha256": "cb1dbfc0fffc409fbec8fac3f2fc088eaefc7e58f1cac48e1a366fcd4dc28819",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4308Saint_Maximilian_Mary_Kolbe_Parish_Church_33.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "652Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 16.jpg",
+      "sha256": "88ff6e207b5859e07dde95732d3f4c117cdcf9f7853434ed57cf844682e9d2c9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:652Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_16.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "652Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 27.jpg",
+      "sha256": "30f3455950c460f6e9d7d2b67742c6b7cb99251d1b850285fa877add43a8a6a8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:652Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_27.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "701Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 06.jpg",
+      "sha256": "699043da35a60d83bec618a1a4d7c1eb35b25271503efeb646e5ac0dc337d9d8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:701Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_06.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-vianney",
+      "title": "03415jfSaint John Mary Vianney Parish Church Cembo, Makati Cityfvf 07.jpg",
+      "sha256": "782f466e41669bca001872d4af818519e56e7cb561decec738d7a996e0fe8a5a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:03415jfSaint_John_Mary_Vianney_Parish_Church_Cembo,_Makati_Cityfvf_07.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-vianney",
+      "title": "03415jfSaint John Mary Vianney Parish Church Cembo, Makati Cityfvf 15.jpg",
+      "sha256": "b3969ce0a017f2390bc7699ed842de846dcb9ba194c69d7c8d65f494c332e536",
+      "source_url": "https://commons.wikimedia.org/wiki/File:03415jfSaint_John_Mary_Vianney_Parish_Church_Cembo,_Makati_Cityfvf_15.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-vianney",
+      "title": "03415jfSaint John Mary Vianney Parish Church Cembo, Makati Cityfvf 19.jpg",
+      "sha256": "ae115ad29fa2ad37b5c1e4f8272989cff02a271f05adc407b19179fc0a897cb3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:03415jfSaint_John_Mary_Vianney_Parish_Church_Cembo,_Makati_Cityfvf_19.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti.jpg",
+      "sha256": "46630954a33f58b7f651c2a6ee1f54e5b1d56d4d627a38ae0616c876859c6cad",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Goretti.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "MariaGoretti.jpg",
+      "sha256": "826a8308c47d572152557d96099841e86fc92ffea862f0376a77f14f06321d11",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MariaGoretti.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "0101jfSanta Maria Goretti Parish Church Manilafvf 02.jpg",
+      "sha256": "1246e5508cdfb2ca27bb66eb33a12bf1b4bfdfa7196af588146f638e7e81739f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0101jfSanta_Maria_Goretti_Parish_Church_Manilafvf_02.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Rita-ret.jpg",
+      "sha256": "bd0673e2bdb4ddc592893ec10192768af7c71d5a60d79c8c549c3ba82ffe65e5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rita-ret.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "S.Rita da Cascia.jpg",
+      "sha256": "8dd349b62a06660f88542bb4e845d419b07f41d3dc804971d2d7e23f20038b1c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S.Rita_da_Cascia.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Cena religiosa (1874) - António Manuel da Fonseca.png",
+      "sha256": "16f258131d580ef4669722519dde7b53edd117181edc18a97375c4c5f882c3a9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cena_religiosa_(1874)_-_Ant%C3%B3nio_Manuel_da_Fonseca.png",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "paulinus-of-nola",
+      "title": "Church Messina Chiesa di Santa Rita1.jpg",
+      "sha256": "d4ffa9d9055aaabf580f2572d08e16d2a710404060069fa4cdd2a1cf41c001db",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Church_Messina_Chiesa_di_Santa_Rita1.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "paulinus-of-nola",
+      "title": "CimitilePaolino.jpg",
+      "sha256": "d044429962b0e3fe41b9cee17ea239d80e2b632f8ffd6837c572b343a16999d4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CimitilePaolino.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "paulinus-of-nola",
+      "title": "PaolinoNolaUr.jpg",
+      "sha256": "abdc504e81ad127ba25a347926cacdd4b82a1af963fa8c8faeb5449aaed03294",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PaolinoNolaUr.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "adalbert-of-prague",
+      "title": "Votivni obraz Ocko - Vojtech.jpg",
+      "sha256": "6b5cbadc61342663314e295ccae5fc673af2abf0352de3052576d97d1899ec4e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Votivni_obraz_Ocko_-_Vojtech.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "adalbert-of-prague",
+      "title": "Votivni obraz Ocko - Vojtech inverse.jpg",
+      "sha256": "273423d140199737eece111deed6d6ac96e4accc1d1a7f9760b5b10cbdb14fa5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Votivni_obraz_Ocko_-_Vojtech_inverse.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "adalbert-of-prague",
+      "title": "Sanctvs Adalbertvs Archiepiscopvs et Martyr Instemmate Venerabilis Capituli Gnesnen..jpg",
+      "sha256": "33b690a46f195de68d01ad3031f49cd9e1e29ae65029a309461bb0d56b803a91",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanctvs_Adalbertvs_Archiepiscopvs_et_Martyr_Instemmate_Venerabilis_Capituli_Gnesnen..jpg",
+      "decision": "not_selected",
+      "reason": "Alternative not selected."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Antonio Maria Zaccaria.jpg",
+      "sha256": "c2a2f5c24c0e839481c6321f635ce65df9b3d76ee5f57f63175d0708d34dde39",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Maria_Zaccaria.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "San Carlo ai Catinari pic-014.JPG",
+      "sha256": "a46daa70cea11d588069802f47f36360026f72f787b9802f28c7f8ece0d1400c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Carlo_ai_Catinari_pic-014.JPG",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "San Giovanni Battista (Airuno) - Saint Anthony Mary Zaccaria.jpg",
+      "sha256": "781f5107bb942e1cf0fe16e8077ff593984c0131b30d997528640cc303de43c6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Giovanni_Battista_(Airuno)_-_Saint_Anthony_Mary_Zaccaria.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "title": "Fidelis von Sigmaringen 3.jpg",
+      "sha256": "e2dbe2e449e36a0e05e7c762050cfc6e408db4ab97c10c9b9cba3454bab860e7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fidelis_von_Sigmaringen_3.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "St.Isidore The Farmer Parish Church Facade.jpg",
+      "sha256": "7beb6a9929363f775401ce1cf068ead954d622006f3407aa5ff3da0f05abec36",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St.Isidore_The_Farmer_Parish_Church_Facade.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Saint Jerome Emiliani and Santa Susana Parish Church schedule board - 2.jpg",
+      "sha256": "8a4fe163fc65e0ac43cd263a3995d116cbf0c291756a2150d4b8f251dd3d84fd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Jerome_Emiliani_and_Santa_Susana_Parish_Church_schedule_board_-_2.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "1st Station of the Cross outside Saint Jerome Emiliani and Santa Susana Parish Church.jpg",
+      "sha256": "d00c89b6bea51cfb6e313d24b38f4a632d3196724823cad7cf9ac10144b674c9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1st_Station_of_the_Cross_outside_Saint_Jerome_Emiliani_and_Santa_Susana_Parish_Church.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "San Girolamo Emiliani (Somasca, Vercurago) - fresco, Saint Jerome Emiliani bites the ground of the road to stop two blasphemers.jpg",
+      "sha256": "56b209cec2d01d16a0b75ecf955f310957d5a4d38a5d39a22b64d8157717a55c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Girolamo_Emiliani_(Somasca,_Vercurago)_-_fresco,_Saint_Jerome_Emiliani_bites_the_ground_of_the_road_to_stop_two_blasphemers.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-of-capistrano",
+      "title": "59. Kapisztrán János.jpg",
+      "sha256": "262054a8b6b3d04533955648e9415118c4e40202f5ce6796bf243b85edbb40dd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:59._Kapisztr%C3%A1n_J%C3%A1nos.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-of-capistrano",
+      "title": "Kapistran 789bg.jpg",
+      "sha256": "b7868297dfd4b5dac28755cd88ee486e0ee2a824a15195a1b247b89156b1ab17",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kapistran_789bg.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    },
+    {
+      "id": "john-of-capistrano",
+      "title": "Kapistran 788 bg.jpg",
+      "sha256": "41058526e229e8eded4f9ee3c5c4cf9bf6515c6c53aafe453da2260d34fe951e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kapistran_788_bg.jpg",
+      "decision": "not_selected",
+      "reason": "Unresolved rights, provenance, identity or unsuitable contextual quality."
+    }
+  ],
+  "held": [
+    {
+      "id": "carlo-acutis",
+      "reason": "Modern reliquaries and inset portrait rights unverified."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "1929 MAS devotional card has CC0 digitization but original photograph/publisher rights and Mexican source-country publication evidence still require independent verification."
+    },
+    {
+      "id": "maria-goretti",
+      "reason": "Devotional portrait reproduction lacks source and original publication evidence; do not label as photograph."
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "reason": "Raffaele da Roma painting plausible, but exact scan and original attribution require confirmation; Mussini scan from 1991 book lacks US basis."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "reason": "NGA 75481 and 75541 public domain media, plate 30 Spanish Colonial Designs of New Mexico; acquire exact institutional image, verify artwork and underlying work before clearance. https://www.nga.gov/artworks/75541-plate-30-saint-isidore-portfolio-spanish-colonial-designs-new-mexico"
+    },
+    {
+      "id": "rita-of-cascia",
+      "reason": "Auction painting attributed to Fonseca depicts Rita with other figures but exact reproduction/publication basis requires further verification."
+    }
+  ]
+}

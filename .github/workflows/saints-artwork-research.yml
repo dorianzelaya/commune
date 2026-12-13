@@ -1,4 +1,4 @@
-name: Saints artwork reviewed archive batch and targeted follow-up
+name: Saints artwork archive clearance and institutional follow-up
 on:
   push:
     branches: [research/saints-artwork]
@@ -23,37 +23,37 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=ca779f3dc4cf821437a94f489801fd228450b5bf&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=959e646f0fbca22e28702c01c52e5ca968083469&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
           echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-category-review
+          name: commune-saints-artwork-archive-review
           run-id: ${{ steps.prior.outputs.run }}
           github-token: ${{ github.token }}
-          path: category-review
+          path: archive-review
       - name: Install reviewed asset and validate inventory
-        run: python tools/saints-artwork/review_93_install.py category-review archive-review --install-only
+        run: python tools/saints-artwork/review_56_install.py archive-review institutional-followup --install-only
       - name: Persist validated installation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install 6 reviewed archive artwork assets'
+          git commit -m 'Install 5 reviewed historical artworks'
           git push origin HEAD:research/saints-artwork
       - name: Acquire exact and title-constrained candidates
-        run: python tools/saints-artwork/archive_search.py archive-review
+        run: python tools/saints-artwork/institutional_followup.py institutional-followup
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: commune-saints-artwork-archive-review
-          path: archive-review/
+          name: commune-saints-artwork-institutional-followup
+          path: institutional-followup/
           retention-days: 14
       - name: Persist review evidence
         run: |
-          mkdir -p docs/saints-artwork-research/archive-contact
-          cp archive-review/contact/* docs/saints-artwork-research/archive-contact/ || true
-          cp archive-review/report.json docs/saints-artwork-research/archive-report.json
-          cp archive-review/summary.json docs/saints-artwork-research/archive-summary.json
+          mkdir -p docs/saints-artwork-research/institutional-followup-contact
+          cp institutional-followup/contact/* docs/saints-artwork-research/institutional-followup-contact/ || true
+          cp institutional-followup/report.json docs/saints-artwork-research/institutional-followup-report.json
+          cp institutional-followup/summary.json docs/saints-artwork-research/institutional-followup-summary.json
           git add docs/saints-artwork-research
-          git commit -m 'Record archive-targeted artwork acquisition evidence'
+          git commit -m 'Record institutional follow-up artwork acquisition evidence'
           git push origin HEAD:research/saints-artwork
