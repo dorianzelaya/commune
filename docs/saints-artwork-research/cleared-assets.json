@@ -5681,6 +5681,193 @@
         "en": "B.P. Laurentii a Brundusio, PA01429.jpg — Unknown engraver. KU Leuven Libraries, PA01429, catalog lbsn9981107490101471. Public domain.",
         "es": "B.P. Laurentii a Brundusio, PA01429.jpg — Unknown engraver. KU Leuven Libraries, PA01429, catalog lbsn9981107490101471. Dominio público."
       }
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "provider": "met",
+      "object_id": 419549,
+      "title": "Dédicace des Basiliques S. Pierre et S. Paul (Dedication of Basilicas St. Peter and St. Paul), November 18th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419549",
+      "downloaded_sha256": "3c14d0adc4376ab2e8d6a2599f4512e2963f79ec07ecb9cf61ed779c7378697a",
+      "artifact": "precise",
+      "artifact_path": "images/dedication-peter-paul-basilicas-1.webp",
+      "sha256": "d40ed380d0da33ef15a19839b68c94901432bde0cb55c12456d4427ab185dcca",
+      "asset_path": "frontend/public/saints-artwork/dedication-peter-paul-basilicas.webp",
+      "url": "/saints-artwork/dedication-peter-paul-basilicas.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Historical etching of the November 18 dedication feast of the basilicas of Saints Peter and Paul; not an architectural view of both buildings.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/419549",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical etching of the November 18 dedication feast of the basilicas of Saints Peter and Paul; not an architectural view of both buildings.",
+        "es": "Grabado histórico de la fiesta del 18 de noviembre de la dedicación de las basílicas de san Pedro y san Pablo; no es una vista arquitectónica de ambos edificios."
+      },
+      "credit_bilingual": {
+        "en": "Dédicace des Basiliques S. Pierre et S. Paul (Dedication of Basilicas St. Peter and St. Paul), November 18th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "Dédicace des Basiliques S. Pierre et S. Paul (Dedication of Basilicas St. Peter and St. Paul), November 18th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "denis-and-companions",
+      "provider": "met",
+      "object_id": 420113,
+      "title": "S. Denis, S. Rustique et S. Eleuthère (St. Denis, St. Rusticus, and St. Eleutherius), October 9th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/420113",
+      "downloaded_sha256": "a1bacf93fe177a13ac1caeb726f3f410becef6b4bb3aa9fabe34a8632b42398e",
+      "artifact": "precise",
+      "artifact_path": "images/denis-and-companions-1.webp",
+      "sha256": "c060b854b8615adde1c71de9b9af013690d5a43f9d663237482c90847e25519b",
+      "asset_path": "frontend/public/saints-artwork/denis-and-companions.webp",
+      "url": "/saints-artwork/denis-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Historical devotional print commemorating Saints Denis, Rusticus and Eleutherius, named in the inscription; individual figures are not independently identified.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/420113",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical devotional print commemorating Saints Denis, Rusticus and Eleutherius, named in the inscription; individual figures are not independently identified.",
+        "es": "Grabado devocional histórico que conmemora a santos Dionisio, Rústico y Eleuterio, nombrados en la inscripción; las figuras no se identifican individualmente."
+      },
+      "credit_bilingual": {
+        "en": "S. Denis, S. Rustique et S. Eleuthère (St. Denis, St. Rusticus, and St. Eleutherius), October 9th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "S. Denis, S. Rustique et S. Eleuthère (St. Denis, St. Rusticus, and St. Eleutherius), October 9th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "provider": "met",
+      "object_id": 334936,
+      "title": "Saint Stephen of Hungary Presenting his Son, Saint Emeric, to the Virgin",
+      "artist": "Franz Xavier Karl Palko",
+      "credit": "Harry G. Sperling Fund, 1974",
+      "date": "1740–67",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/334936",
+      "downloaded_sha256": "c8ef7a058088c92a219dd0513996026e7a8d8488a18525ed4bd4fd85ff69b2ae",
+      "artifact": "precise",
+      "artifact_path": "images/stephen-i-of-hungary-1.webp",
+      "sha256": "8b7c4e4e9566033bbc88c5a9bea02c1f1aa237a7c5d8f8227afe47d7ee9e82ce",
+      "asset_path": "frontend/public/saints-artwork/stephen-i-of-hungary.webp",
+      "url": "/saints-artwork/stephen-i-of-hungary.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Saint Stephen of Hungary presenting his son Saint Emeric to the Virgin, historical drawing.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/334936",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Stephen of Hungary presenting his son Saint Emeric to the Virgin, historical drawing.",
+        "es": "San Esteban de Hungría presenta a su hijo san Emerico a la Virgen, dibujo histórico."
+      },
+      "credit_bilingual": {
+        "en": "Saint Stephen of Hungary Presenting his Son, Saint Emeric, to the Virgin — Franz Xavier Karl Palko. Harry G. Sperling Fund, 1974. CC0 1.0.",
+        "es": "Saint Stephen of Hungary Presenting his Son, Saint Emeric, to the Virgin — Franz Xavier Karl Palko. Harry G. Sperling Fund, 1974. CC0 1.0."
+      }
+    },
+    {
+      "id": "all-souls",
+      "provider": "met",
+      "object_id": 419510,
+      "title": "La Commémoration des Morts (All Souls' Day), from November 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419510",
+      "downloaded_sha256": "96e382e5a0c549bcd4128f9f88f613826b8bc6747a2ac144ec0cf29f587251c4",
+      "artifact": "precise",
+      "artifact_path": "images/all-souls-1.webp",
+      "sha256": "5f4a3c0a3808fea174964ebde2cf158ca6a2c56fa9ac8990d53404284e839fdd",
+      "asset_path": "frontend/public/saints-artwork/all-souls.webp",
+      "url": "/saints-artwork/all-souls.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Historical engraving for All Souls' Day, commemorating the faithful departed.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/419510",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving for All Souls' Day, commemorating the faithful departed.",
+        "es": "Grabado histórico para la conmemoración de todos los fieles difuntos."
+      },
+      "credit_bilingual": {
+        "en": "La Commémoration des Morts (All Souls' Day), from November 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "La Commémoration des Morts (All Souls' Day), from November 2nd, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "provider": "met",
+      "object_id": 469047,
+      "title": "Manuscript Leaf with the Dedication of a Church in an Initial T, from a Gradual",
+      "artist": "Mariano del Buono",
+      "credit": "Gift of Louis L. Lorillard, 1896, transferred from the Library",
+      "date": "second half 15th century",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/469047",
+      "downloaded_sha256": "29451cd5e03b3c3f7a0225049fc51de6d29f2c204780b30445842b21456fc35b",
+      "artifact": "precise",
+      "artifact_path": "images/dedication-of-consecrated-churches-on-october-25-1.webp",
+      "sha256": "2e3555970f7dd4bb6b5cc54c2aa154792a5f6dd053ce9686d1da10349fb9ceee",
+      "asset_path": "frontend/public/saints-artwork/dedication-of-consecrated-churches-on-october-25.webp",
+      "url": "/saints-artwork/dedication-of-consecrated-churches-on-october-25.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Medieval manuscript illumination of the dedication of a church; contextual representation of the rite, not a specific October 25 ceremony.",
+      "rights_evidence": "Exact Met object API identifies work and isPublicDomain=true; historical underlying work outside US and source-country terms; digitization CC0 under https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/469047",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Medieval manuscript illumination of the dedication of a church; contextual representation of the rite, not a specific October 25 ceremony.",
+        "es": "Iluminación medieval de la dedicación de una iglesia; representación contextual del rito, no de una ceremonia específica del 25 de octubre."
+      },
+      "credit_bilingual": {
+        "en": "Manuscript Leaf with the Dedication of a Church in an Initial T, from a Gradual — Mariano del Buono. Gift of Louis L. Lorillard, 1896, transferred from the Library. CC0 1.0.",
+        "es": "Manuscript Leaf with the Dedication of a Church in an Initial T, from a Gradual — Mariano del Buono. Gift of Louis L. Lorillard, 1896, transferred from the Library. CC0 1.0."
+      }
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners",
+      "artist": "Unknown illuminator, Silesia",
+      "credit": "J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction",
+      "date": "1353",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Court_workshop_of_Duke_Ludwig_I_of_Liegnitz_and_Brieg_(Polish_-_Hedwig_Caring_for_the_Sick;_Hedwig_Caring_for_Prisoners_-_Google_Art_Project.jpg",
+      "source_sha1": "00cc0ca7e89f660ecfdd6948aea3cbbea6b3135b",
+      "downloaded_sha256": "e17d4bb61b0e2276d83fbc8612531983d730084faf9405f9af46b0705e3c6eff",
+      "artifact": "precise",
+      "artifact_path": "images/hedwig-of-silesia-1.webp",
+      "sha256": "b65b39d4242d1691b198f963d770a37c586fc9b65438e4597d2fd2f97958250f",
+      "asset_path": "frontend/public/saints-artwork/hedwig-of-silesia.webp",
+      "url": "/saints-artwork/hedwig-of-silesia.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Inspected exact hash-bound precise contact sheet at 494a51b03706befa4ada254ffa7768ea70e69567. Saint Hedwig caring for the sick and prisoners, from the illustrated Vita beatae Hedwigis.",
+      "rights_evidence": "Getty catalog https://www.getty.edu/art/collection/object/103RVM identifies the manuscript, date 1353, unknown illuminator and the precise folio title. Exact Commons source SHA1 00cc0ca7e89f660ecfdd6948aea3cbbea6b3135b and PD-Art (PD-old-100-expired) record; faithful reproduction of medieval planar work, underlying work outside source-country and US terms. Blank Commons API description resolved against catalog; exact staged image inspected.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Hedwig caring for the sick and prisoners, from the illustrated Vita beatae Hedwigis.",
+        "es": "Santa Eduviges atiende a los enfermos y presos, del manuscrito ilustrado Vita beatae Hedwigis."
+      },
+      "credit_bilingual": {
+        "en": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners — Unknown illuminator, Silesia. J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction. Public domain.",
+        "es": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners — Unknown illuminator, Silesia. J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction. Dominio público."
+      }
     }
   ],
   "shared_artwork": [
@@ -6241,5 +6428,6 @@
   "review_96_clearance_commit": "13fccbf1ee38d317ca58e0a8a073c0f71a9a5615",
   "review_93_clearance_commit": "963542584055b65d018428d5a4bf578303154182",
   "review_56_clearance_commit": "80fb87c16188981a288de27bf1f59e265172b2f3",
-  "review_31_clearance_commit": "9f51fecbef583191539c49ced798a340acd2e803"
+  "review_31_clearance_commit": "9f51fecbef583191539c49ced798a340acd2e803",
+  "review_23_clearance_commit": "494a51b03706befa4ada254ffa7768ea70e69567"
 }
