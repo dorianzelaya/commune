@@ -1,0 +1,1548 @@
+{
+  "source_report_commit": "13fccbf1ee38d317ca58e0a8a073c0f71a9a5615",
+  "source_run_head": "38c9af9cf52ce86b07585c6512e575f1e7f8661f",
+  "prior_cleared_count": 175,
+  "new_cleared": [
+    {
+      "id": "our-lady-of-fatima",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg",
+      "artist": "Attributed to Joshua Benoliel (1873–1932)",
+      "credit": "Ilustração Portuguesa, issue 610, 29 October 1917; Sister Lúcia beatification cause archive",
+      "date": "1917",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Children_of_F%C3%A1tima_portrait_(Attributed_to_Joshua_Benoliel)_%E2%80%93_Ilustra%C3%A7%C3%A3o_Portuguesa,_1917.jpg",
+      "source_sha1": "4a678fb6db32b160bcdf472445a694b009157efb",
+      "downloaded_sha256": "6d9ffa57bfef7f97cf005e12e7d60ac9893648e1e56517e08d676d3067fba0cc",
+      "artifact": "exact",
+      "artifact_path": "images/our-lady-of-fatima-1.webp",
+      "sha256": "418bf715204dd26aeee5ffcf847e4e4100e6637791239b28476f23f1e234e2c6",
+      "asset_path": "frontend/public/saints-artwork/our-lady-of-fatima.webp",
+      "url": "/saints-artwork/our-lady-of-fatima.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical photograph of Lúcia dos Santos, Francisco and Jacinta Marto, the three Fátima visionaries; not a depiction of Mary.",
+      "rights_evidence": "The exact Commons record identifies publication in issue 610 on 29 October 1917 and the attributed photographer died in 1932. Portuguese copyright term expired; US pre-1931 publication. Source scan from https://lucia.pt/wp-content/uploads/2020/11/foto-pastorinhos-1917.jpg; no new creative work claimed. Existing reproduction/crop from source.",
+      "modification": "Existing source crop/reproduction; proportional resize and WebP conversion by Commune.",
+      "caption": {
+        "en": "Historical photograph of Lúcia dos Santos, Francisco and Jacinta Marto, the three Fátima visionaries; not a depiction of Mary.",
+        "es": "Fotografía histórica de Lucía dos Santos, Francisco y Jacinta Marto, los tres videntes de Fátima; no representa a María."
+      },
+      "credit_bilingual": {
+        "en": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg — Attributed to Joshua Benoliel (1873–1932). Ilustração Portuguesa, issue 610, 29 October 1917; Sister Lúcia beatification cause archive. Public domain.",
+        "es": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg — Attributed to Joshua Benoliel (1873–1932). Ilustração Portuguesa, issue 610, 29 October 1917; Sister Lúcia beatification cause archive. Dominio público."
+      }
+    },
+    {
+      "id": "alphonsus-liguori",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg",
+      "artist": "Xaver Steifensand, after Emanuel Kratky",
+      "credit": "Rijksmuseum, RP-P-1913-3036; http://hdl.handle.net/10934/RM0001.COLLECT.390386",
+      "date": "1834–1876",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heilige_Alfonso_Maria_de%27_Liguori,_RP-P-1913-3036.jpg",
+      "source_sha1": "a7c14616ee2efb15403c8df81dacfc22fc4d57e2",
+      "downloaded_sha256": "d635faa6737f185fe2647b48cf60fb9a779c710bc917f416382b166c75c8c634",
+      "artifact": "exact",
+      "artifact_path": "images/alphonsus-liguori-1.webp",
+      "sha256": "824e59d6beceb384b01051cac82b10b69024c0bd9dfa04e02342019cf7253f1c",
+      "asset_path": "frontend/public/saints-artwork/alphonsus-liguori.webp",
+      "url": "/saints-artwork/alphonsus-liguori.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical steel engraving of Saint Alphonsus Liguori.",
+      "rights_evidence": "Rijksmuseum catalog metadata embedded in exact file gives maker, subject, date, acquisition 1913 and public-domain status. CC0 reproduction; historical nineteenth-century print outside source-country and US terms.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical steel engraving of Saint Alphonsus Liguori.",
+        "es": "Grabado histórico en acero de san Alfonso María de Ligorio."
+      },
+      "credit_bilingual": {
+        "en": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg — Xaver Steifensand, after Emanuel Kratky. Rijksmuseum, RP-P-1913-3036; http://hdl.handle.net/10934/RM0001.COLLECT.390386. CC0 1.0.",
+        "es": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg — Xaver Steifensand, after Emanuel Kratky. Rijksmuseum, RP-P-1913-3036; http://hdl.handle.net/10934/RM0001.COLLECT.390386. CC0 1.0."
+      }
+    },
+    {
+      "id": "isidore-of-seville",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Isidore of Seville, Etymologiae, Vercelli.jpg",
+      "artist": "Unknown medieval scribe; text by Isidore of Seville (d. 636)",
+      "credit": "Biblioteca capitolare, Vercelli, manuscript CCII, fol. 66r",
+      "date": "9th century",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isidore_of_Seville,_Etymologiae,_Vercelli.jpg",
+      "source_sha1": "dd22e2c4bf5155d9e8b8be30299d0b4581c97520",
+      "downloaded_sha256": "eee8318853116a0de5359fa63b95035ff6c48322690dd9b562bfd0fea85842af",
+      "artifact": "exact",
+      "artifact_path": "images/isidore-of-seville-1.webp",
+      "sha256": "8a721631661b974059ef5728d23ce11205a0ec1f8302c69c7c527333b0e1f344",
+      "asset_path": "frontend/public/saints-artwork/isidore-of-seville.webp",
+      "url": "/saints-artwork/isidore-of-seville.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Ninth-century manuscript of Isidore’s Etymologiae; contextual image of his writings, not a portrait.",
+      "rights_evidence": "Exact record identifies folio and ninth-century manuscript; explicit life+100 and US pre-1931 public-domain tags, faithful two-dimensional reproduction. No portrait claim.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Ninth-century manuscript of Isidore’s Etymologiae; contextual image of his writings, not a portrait.",
+        "es": "Manuscrito del siglo IX de las Etimologías de san Isidoro; imagen contextual de su obra, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Isidore of Seville, Etymologiae, Vercelli.jpg — Unknown medieval scribe; text by Isidore of Seville (d. 636). Biblioteca capitolare, Vercelli, manuscript CCII, fol. 66r. Public domain.",
+        "es": "Isidore of Seville, Etymologiae, Vercelli.jpg — Unknown medieval scribe; text by Isidore of Seville (d. 636). Biblioteca capitolare, Vercelli, manuscript CCII, fol. 66r. Dominio público."
+      }
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Perpetua and Felicity.jpg",
+      "artist": "Mojaveprincess",
+      "credit": "Original acrylic painting, Wikimedia Commons",
+      "date": "2012-12-30",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Perpetua_and_Felicity.jpg",
+      "source_sha1": "013f45c1103a3cdbe459c89fdf48be140d606f40",
+      "downloaded_sha256": "a0f25224862d610b0e7f2edefd10fdedb469d2c378d6e37625a8015293fbd1de",
+      "artifact": "exact",
+      "artifact_path": "images/perpetua-and-felicity-1.webp",
+      "sha256": "74d5774d074f00f3cd8d3720c5afe2b870058083aba95cdf899d3a3f9da240e4",
+      "asset_path": "frontend/public/saints-artwork/perpetua-and-felicity.webp",
+      "url": "/saints-artwork/perpetua-and-felicity.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Modern devotional painting of Saints Perpetua and Felicity; not historical likenesses.",
+      "rights_evidence": "Exact file record: artist declares own original acrylic painting of both martyrs and dedicates it worldwide under CC0 1.0. Underlying painting and reproduction covered by same author declaration.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Modern devotional painting of Saints Perpetua and Felicity; not historical likenesses.",
+        "es": "Pintura devocional moderna de santas Perpetua y Felicidad; no son retratos históricos."
+      },
+      "credit_bilingual": {
+        "en": "Perpetua and Felicity.jpg — Mojaveprincess. Original acrylic painting, Wikimedia Commons. CC0 1.0.",
+        "es": "Perpetua and Felicity.jpg — Mojaveprincess. Original acrylic painting, Wikimedia Commons. CC0 1.0."
+      }
+    },
+    {
+      "id": "chair-of-saint-peter",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Altar of the Chair of Saint Peter 3.jpg",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "credit": "Photograph of Bernini’s altar in St. Peter’s Basilica, Vatican City",
+      "date": "2024-02-10",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altar_of_the_Chair_of_Saint_Peter_3.jpg",
+      "source_sha1": "dbf855252fa3d0036afda1929eca4a0fc03340a8",
+      "downloaded_sha256": "3a22cfc3fc77b69694726a23c18d0360ac143c036a81933333a303f3ff00c3c1",
+      "artifact": "exact",
+      "artifact_path": "images/chair-of-saint-peter-12.webp",
+      "sha256": "6b456642d0c52e9ab82c725b72efa8265b91cada1fa337a282b653247ccac7d5",
+      "asset_path": "frontend/public/saints-artwork/chair-of-saint-peter.webp",
+      "url": "/saints-artwork/chair-of-saint-peter.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Bernini’s Altar of the Chair of Saint Peter, enclosing the Cathedra Petri; the original chair is not visible.",
+      "rights_evidence": "Exact file record declares photographer's own work and CC0 worldwide dedication. Underlying gilded bronze monument and surrounding historical artwork by Bernini (d. 1680) are public domain in source country and US. No claim that enclosed original chair is visible.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Bernini’s Altar of the Chair of Saint Peter, enclosing the Cathedra Petri; the original chair is not visible.",
+        "es": "Altar de la Cátedra de San Pedro de Bernini, que contiene la Cathedra Petri; la silla original no es visible."
+      },
+      "credit_bilingual": {
+        "en": "Altar of the Chair of Saint Peter 3.jpg — Wilfredo Rodríguez (Wilfredor). Photograph of Bernini’s altar in St. Peter’s Basilica, Vatican City. CC0 1.0.",
+        "es": "Altar of the Chair of Saint Peter 3.jpg — Wilfredo Rodríguez (Wilfredor). Photograph of Bernini’s altar in St. Peter’s Basilica, Vatican City. CC0 1.0."
+      }
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Irenaeus Contra haereses 1526 title page.jpg",
+      "artist": "Irenaeus of Lyons (text); Erasmus (editor); Johannes Froben (printer)",
+      "credit": "Biblioteca Nazionale Centrale di Roma, 14.18.P.9; https://archive.org/details/bub_gb_a5azND-SvoMC/page/n2",
+      "date": "1526",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Irenaeus_Contra_haereses_1526_title_page.jpg",
+      "source_sha1": "2d30995018643bdc3eae757cefcfec2d8ea1a545",
+      "downloaded_sha256": "8509918e3d4ea6920a9424037004dafb5542a085497471718d3fec7efeae4b3e",
+      "artifact": "exact",
+      "artifact_path": "images/irenaeus-of-lyons-9.webp",
+      "sha256": "a376e96565953106279a6fea041baf8b9f09aaa3775430461a770cdffc8b9fa8",
+      "asset_path": "frontend/public/saints-artwork/irenaeus-of-lyons.webp",
+      "url": "/saints-artwork/irenaeus-of-lyons.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Title page of the 1526 edition of Saint Irenaeus’s Against Heresies; contextual image of his writings.",
+      "rights_evidence": "Exact file records first edition printed in Basel August 1526, source scan and shelfmark, life+70 and US pre-1931 publication; faithful digitization. No portrait claim.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Title page of the 1526 edition of Saint Irenaeus’s Against Heresies; contextual image of his writings.",
+        "es": "Portada de la edición de 1526 de Contra las herejías de san Ireneo; imagen contextual de su obra."
+      },
+      "credit_bilingual": {
+        "en": "Irenaeus Contra haereses 1526 title page.jpg — Irenaeus of Lyons (text); Erasmus (editor); Johannes Froben (printer). Biblioteca Nazionale Centrale di Roma, 14.18.P.9; https://archive.org/details/bub_gb_a5azND-SvoMC/page/n2. Public domain.",
+        "es": "Irenaeus Contra haereses 1526 title page.jpg — Irenaeus of Lyons (text); Erasmus (editor); Johannes Froben (printer). Biblioteca Nazionale Centrale di Roma, 14.18.P.9; https://archive.org/details/bub_gb_a5azND-SvoMC/page/n2. Dominio público."
+      }
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Romanelli - The Meeting of the Countess Matilda and Anselm of Canterbury in the Presence of Pope Urban II.jpg",
+      "artist": "Giovanni Francesco Romanelli (1610–1662)",
+      "credit": "Galleria dei Romanelli, Vatican; source reproduction credited in exact file",
+      "date": "1637–1642",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Romanelli_-_The_Meeting_of_the_Countess_Matilda_and_Anselm_of_Canterbury_in_the_Presence_of_Pope_Urban_II.jpg",
+      "source_sha1": "3f96c6cb5ade8044845a4910dc82705f6bfa13c2",
+      "downloaded_sha256": "61dca33480244a2bac30b03002bf231d4a0835c3a71d74b5f0ae6fd3b83046ed",
+      "artifact": "exact",
+      "artifact_path": "images/anselm-of-canterbury-4.webp",
+      "sha256": "26402505f040e9db3e5a0b99cb83ec6a3a7ac6fe1c70cb980a86ce8ed4fe28fa",
+      "asset_path": "frontend/public/saints-artwork/anselm-of-canterbury.webp",
+      "url": "/saints-artwork/anselm-of-canterbury.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Anselm of Canterbury meeting Countess Matilda in the presence of Pope Urban II, a historical painting.",
+      "rights_evidence": "Exact Commons record identifies painting, artist, dates and location, annotates Anselm, Matilda and Urban II; explicit life+100 and US pre-1931 PD-Art claim. Faithful reproduction of two-dimensional historical art; not the held colorized portrait.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Anselm of Canterbury meeting Countess Matilda in the presence of Pope Urban II, a historical painting.",
+        "es": "San Anselmo de Canterbury se reúne con la condesa Matilde en presencia del papa Urbano II, pintura histórica."
+      },
+      "credit_bilingual": {
+        "en": "Romanelli - The Meeting of the Countess Matilda and Anselm of Canterbury in the Presence of Pope Urban II.jpg — Giovanni Francesco Romanelli (1610–1662). Galleria dei Romanelli, Vatican; source reproduction credited in exact file. Public domain.",
+        "es": "Romanelli - The Meeting of the Countess Matilda and Anselm of Canterbury in the Presence of Pope Urban II.jpg — Giovanni Francesco Romanelli (1610–1662). Galleria dei Romanelli, Vatican; source reproduction credited in exact file. Dominio público."
+      }
+    },
+    {
+      "id": "gregory-vii",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Pope Gregory VII Illustration.jpg",
+      "artist": "Artaud de Montor (1772–1849), publication attribution",
+      "credit": "The Lives and Times of the Popes, 1911; https://archive.org/details/thelivesandtimes00montuoft",
+      "date": "1842; 1911 edition",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Gregory_VII_Illustration.jpg",
+      "source_sha1": "4c8978bc9be19bf69a14d16778bd1a558b6704a0",
+      "downloaded_sha256": "9ba3a345d91209159ee064a7ef8105d2b505cbcfb39eaa28720ff6cab042c252",
+      "artifact": "exact",
+      "artifact_path": "images/gregory-vii-5.webp",
+      "sha256": "5130cd5ae39fae921b02b1f13651fab54a7fb7bad57a70042304744d952873f9",
+      "asset_path": "frontend/public/saints-artwork/gregory-vii.webp",
+      "url": "/saints-artwork/gregory-vii.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical book illustration of Pope Saint Gregory VII.",
+      "rights_evidence": "Exact record identifies original publication 1842 and scanned New York 1911 edition; US pre-1931 publication, source-country author and nineteenth-century work outside copyright terms. Historical illustration, not contemporary likeness.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical book illustration of Pope Saint Gregory VII.",
+        "es": "Ilustración histórica del papa san Gregorio VII."
+      },
+      "credit_bilingual": {
+        "en": "Pope Gregory VII Illustration.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/thelivesandtimes00montuoft. Public domain.",
+        "es": "Pope Gregory VII Illustration.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/thelivesandtimes00montuoft. Dominio público."
+      }
+    },
+    {
+      "id": "sylvester-i",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Pope Sylvester I.jpg",
+      "artist": "Artaud de Montor (1772–1849), publication attribution",
+      "credit": "The Lives and Times of the Popes, 1911; https://archive.org/details/livesofpopes01artauoft",
+      "date": "1842; 1911 edition",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Sylvester_I.jpg",
+      "source_sha1": "58c60ab52143398f156ea5e5c7db029525d8cbca",
+      "downloaded_sha256": "6533318b2585033c6e7cb571ff6df82ed423d8a0bef38a1ddcf9261714dd8356",
+      "artifact": "exact",
+      "artifact_path": "images/sylvester-i-3.webp",
+      "sha256": "e22be796ea503a027bea1778ae44a000ed8d6dbf02bfa4ba2e5502485cc2152e",
+      "asset_path": "frontend/public/saints-artwork/sylvester-i.webp",
+      "url": "/saints-artwork/sylvester-i.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical book illustration of Pope Saint Sylvester I.",
+      "rights_evidence": "Exact file identifies printed illustration originally published 1842, New York 1911 scan, hence US pre-1931 publication and expired source-country term. Historical illustration, not contemporary likeness.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical book illustration of Pope Saint Sylvester I.",
+        "es": "Ilustración histórica del papa san Silvestre I."
+      },
+      "credit_bilingual": {
+        "en": "Pope Sylvester I.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/livesofpopes01artauoft. Public domain.",
+        "es": "Pope Sylvester I.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/livesofpopes01artauoft. Dominio público."
+      }
+    },
+    {
+      "id": "callistus-i",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Callistus I. Callisto I, santo e papa.jpg",
+      "artist": "Oleografia Panigati e Meneghini, Milan",
+      "credit": "Biblioteca comunale di Trento, catalog 778504; L. Tripepi, Ritratti e biografie dei romani pontefici",
+      "date": "1879",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Callistus_I._Callisto_I,_santo_e_papa.jpg",
+      "source_sha1": "4dd60fec9ff4485c9f4af6c2394509cd9f87d1a4",
+      "downloaded_sha256": "221375799f0b600b900a382cd1498fe301df7e3c78a6cda6c62458da654bd2b3",
+      "artifact": "exact",
+      "artifact_path": "images/callistus-i-2.webp",
+      "sha256": "787d210b0a8b515afe38b54c6e844ea0589f9512cbce5b54fa7c5e6467238fa1",
+      "asset_path": "frontend/public/saints-artwork/callistus-i.webp",
+      "url": "/saints-artwork/callistus-i.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical chromolithograph of Pope Saint Callistus I.",
+      "rights_evidence": "Exact file uploaded by Municipal Library of Trento with explicit CC0 dedication; 1879 Rome published chromolithograph, source-country and US public domain. Inscription identifies S. Callistus M.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical chromolithograph of Pope Saint Callistus I.",
+        "es": "Cromolitografía histórica del papa san Calixto I."
+      },
+      "credit_bilingual": {
+        "en": "Callistus I. Callisto I, santo e papa.jpg — Oleografia Panigati e Meneghini, Milan. Biblioteca comunale di Trento, catalog 778504; L. Tripepi, Ritratti e biografie dei romani pontefici. CC0 1.0.",
+        "es": "Callistus I. Callisto I, santo e papa.jpg — Oleografia Panigati e Meneghini, Milan. Biblioteca comunale di Trento, catalog 778504; L. Tripepi, Ritratti e biografie dei romani pontefici. CC0 1.0."
+      }
+    },
+    {
+      "id": "januarius",
+      "provider": "met",
+      "object_id": 343955,
+      "title": "Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius. Verso: Small sketch of similar scene",
+      "artist": "Anton Domenico Gabbiani",
+      "credit": "The Metropolitan Museum of Art, Gift of Mrs. John H. Wright, 1949",
+      "date": "1724",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/343955",
+      "downloaded_sha256": "978f43fb86adb6f47f57230096587a1d459c59cf2fec3c321e3cbbdaa2858906",
+      "artifact": "exact",
+      "artifact_path": "images/januarius-1.webp",
+      "sha256": "192903f825419d979acc673cac48803382a15e1fc2f0c7ece02a986bf52d899e",
+      "asset_path": "frontend/public/saints-artwork/januarius.webp",
+      "url": "/saints-artwork/januarius.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Saint Januarius saving Naples from an eruption of Mount Vesuvius, historical drawing.",
+      "rights_evidence": "Met object 343955 API confirms isPublicDomain=true, CC0 digitization; historical underlying artwork outside US and source-country terms. https://www.metmuseum.org/policies/image-resources",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Januarius saving Naples from an eruption of Mount Vesuvius, historical drawing.",
+        "es": "San Jenaro salva a Nápoles de una erupción del Vesubio, dibujo histórico."
+      },
+      "credit_bilingual": {
+        "en": "Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius. Verso: Small sketch of similar scene — Anton Domenico Gabbiani. The Metropolitan Museum of Art, Gift of Mrs. John H. Wright, 1949. CC0 1.0.",
+        "es": "Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius. Verso: Small sketch of similar scene — Anton Domenico Gabbiani. The Metropolitan Museum of Art, Gift of Mrs. John H. Wright, 1949. CC0 1.0."
+      }
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "provider": "met",
+      "object_id": 340039,
+      "title": "Saint Cajetan of Thiene Holding the Infant Jesus",
+      "artist": "Gaetano Gherardo Zompini",
+      "credit": "The Metropolitan Museum of Art, Rogers Fund, 1966",
+      "date": "1730–40",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/340039",
+      "downloaded_sha256": "65d21cf4742c4533888c63ccefafb1069c3c77763e7c82ea8274ffedf65fb81e",
+      "artifact": "exact",
+      "artifact_path": "images/cajetan-of-thiene-1.webp",
+      "sha256": "dff199b8275b350d02fb7713968bf87f4981220a33ba4aeb61dc7a36335434cf",
+      "asset_path": "frontend/public/saints-artwork/cajetan-of-thiene.webp",
+      "url": "/saints-artwork/cajetan-of-thiene.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Saint Cajetan holding the Infant Jesus, historical drawing.",
+      "rights_evidence": "Met object 340039 API confirms isPublicDomain=true and CC0 digitization; historical underlying work outside US and source-country terms. https://www.metmuseum.org/policies/image-resources",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Cajetan holding the Infant Jesus, historical drawing.",
+        "es": "San Cayetano sostiene al Niño Jesús, dibujo histórico."
+      },
+      "credit_bilingual": {
+        "en": "Saint Cajetan of Thiene Holding the Infant Jesus — Gaetano Gherardo Zompini. The Metropolitan Museum of Art, Rogers Fund, 1966. CC0 1.0.",
+        "es": "Saint Cajetan of Thiene Holding the Infant Jesus — Gaetano Gherardo Zompini. The Metropolitan Museum of Art, Rogers Fund, 1966. CC0 1.0."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "our-lady-of-lourdes",
+      "query": "our lady of lourdes",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Statue of Our Lady of Lourdes.jpg"
+        }
+      ]
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "query": "hildegard of bingen",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg"
+        }
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ]
+    },
+    {
+      "id": "dedication-peter-paul-basilicas",
+      "query": "Dedication of the Basilicas of Saints Peter and Paul",
+      "seeds": []
+    },
+    {
+      "id": "timothy-and-titus",
+      "query": "Saints Timothy and Titus",
+      "seeds": []
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "query": "Saints Basil the Great and Gregory Nazianzen",
+      "seeds": []
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "query": "Saints Cornelius and Cyprian",
+      "seeds": []
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "query": "Saints Pontian and Hippolytus",
+      "seeds": []
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "query": "First Martyrs of the Holy Roman Church",
+      "seeds": []
+    },
+    {
+      "id": "lawrence-of-brindisi",
+      "query": "Saint Lawrence of Brindisi",
+      "seeds": []
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": []
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": []
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "query": "Saint John Baptist de La Salle",
+      "seeds": []
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": []
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": []
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": []
+    },
+    {
+      "id": "peter-julian-eymard",
+      "query": "Saint Peter Julian Eymard",
+      "seeds": []
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": []
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": []
+    },
+    {
+      "id": "john-neumann",
+      "query": "Saint John Neumann",
+      "seeds": []
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": []
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": []
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": []
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": []
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": []
+    },
+    {
+      "id": "north-american-martyrs",
+      "query": "Saints John de Brébeuf, Isaac Jogues and Companions",
+      "seeds": []
+    },
+    {
+      "id": "peter-claver",
+      "query": "Saint Peter Claver",
+      "seeds": []
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "query": "Saint Turibius of Mogrovejo",
+      "seeds": []
+    },
+    {
+      "id": "andre-bessette",
+      "query": "Saint André Bessette",
+      "seeds": []
+    },
+    {
+      "id": "marie-rose-durocher",
+      "query": "Blessed Marie-Rose Durocher",
+      "seeds": []
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": []
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": []
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": []
+    },
+    {
+      "id": "john-vianney",
+      "query": "Saint John Mary Vianney",
+      "seeds": []
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": []
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": []
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": []
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": []
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": []
+    },
+    {
+      "id": "paul-vi",
+      "query": "Saint Paul VI",
+      "seeds": []
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "query": "Saint Sixtus II and Companions",
+      "seeds": []
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": []
+    },
+    {
+      "id": "paulinus-of-nola",
+      "query": "Saint Paulinus of Nola",
+      "seeds": []
+    },
+    {
+      "id": "adalbert-of-prague",
+      "query": "Saint Adalbert of Prague",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Votivni obraz Ocko - Vojtech inverse.jpg",
+          "review": "hold",
+          "evidence": "Historic identified depiction, PD-art/US PD, but explicitly inverse. Find non-inverted reproduction."
+        }
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": []
+    },
+    {
+      "id": "josaphat-kuntsevych",
+      "query": "Saint Josaphat Kuntsevych",
+      "seeds": []
+    },
+    {
+      "id": "denis-and-companions",
+      "query": "Saint Denis and Companions",
+      "seeds": []
+    },
+    {
+      "id": "john-fisher-and-thomas-more",
+      "query": "Saints John Fisher and Thomas More",
+      "seeds": []
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": []
+    },
+    {
+      "id": "fidelis-of-sigmaringen",
+      "query": "Saint Fidelis of Sigmaringen",
+      "seeds": []
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "query": "Saint Hedwig of Silesia",
+      "seeds": []
+    },
+    {
+      "id": "isidore-the-farmer",
+      "query": "Saint Isidore the Farmer",
+      "seeds": []
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": []
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": []
+    },
+    {
+      "id": "john-of-capistrano",
+      "query": "Saint John of Capistrano",
+      "seeds": []
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": []
+    },
+    {
+      "id": "stephen-i-of-hungary",
+      "query": "Saint Stephen of Hungary",
+      "seeds": []
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": []
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": []
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": []
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": []
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": []
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": []
+    },
+    {
+      "id": "all-souls",
+      "query": "Commemoration of All the Faithful Departed",
+      "seeds": []
+    },
+    {
+      "id": "dedication-of-consecrated-churches-on-october-25",
+      "query": "Dedication anniversary of churches with an unknown date",
+      "seeds": []
+    }
+  ],
+  "exact": [
+    {
+      "id": "paul-vi",
+      "provider": "commons",
+      "file": "President Richard Nixon Meeting with Pope Paul VI during a Visit to the Vatican - NARA - 7262220 (cropped).jpg",
+      "evidence": "Official White House photograph cropped; archive https://catalog.archives.gov/id/7262220, verify rights and crop."
+    },
+    {
+      "id": "john-fisher-and-thomas-more",
+      "provider": "commons",
+      "file": "Cavalieri-juan fisher tomas moro y margarita-Ecclesiae Anglicanae trophaea siue Sanctorum martyrum.jpg",
+      "evidence": "1583 engraving, Biblioteca Nacional de España; depicts Fisher, More and Margaret Pole. Verify exact catalog record and rights."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "commons",
+      "file": "Saint Angela Merici.jpg",
+      "evidence": "Pietro Calzavacca (1855–1890), Merician Museum, Brescia, historic pastel; existing color balance adjustment; verify original and reproduction."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "commons",
+      "file": "Angèle Mérici.jpg",
+      "evidence": "Anonymous 17th century painting; verify museum and photo license."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "commons",
+      "file": "Devotieprent van de heilige Angela Merici, asset Y2UrMJYQJaSRWWSjUlfLPlWB.tif",
+      "evidence": "Institutional devotional print; verify source and rights."
+    },
+    {
+      "id": "peter-julian-eymard",
+      "provider": "commons",
+      "file": "Eymard.jpg",
+      "evidence": "Historical photo before 1868, Blessed Sacrament Fathers; US publication basis requires review."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "provider": "commons",
+      "file": "DuchesneRSCJ.jpg",
+      "evidence": "Historic portrait, late 19th/early 20th century; verify artist/publication and source-country term."
+    },
+    {
+      "id": "marie-rose-durocher",
+      "provider": "commons",
+      "file": "Eulalie Durocher (painting).jpg",
+      "evidence": "After Théophile Hamel; verify date of copy by Carisima Dabrowska; not cleared."
+    },
+    {
+      "id": "john-fisher-and-thomas-more",
+      "provider": "commons",
+      "file": "Sir Thomas More and Bishop John Fisher.jpg",
+      "evidence": "English School 1600s, provenance/US PD-Art basis requires review."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "our-lady-of-lourdes",
+      "title": "Our Lady of Lourdes Basilica (Brestanica) 39.jpg",
+      "sha256": "a1c586ddaa35ba10f1c9271a609327334d63e8e6e0158f5b911ca4c4a01816d3",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "our-lady-of-lourdes",
+      "title": "Saint Joseph Church (Macon, GA) - stained glass, Our Lady of Lourdes & St. Bernadette - detail, Our Lady of Lourdes.jpg",
+      "sha256": "73824966dd8b923b9a03c42d6d80f8ab393efe174d0e8f99c8e138d6700df25a",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "our-lady-of-lourdes",
+      "title": "Saint Joseph Church (Macon, GA) - stained glass, Our Lady of Lourdes & St. Bernadette - detail, St. Bernadette.jpg",
+      "sha256": "5551f6e21f3e001218cac94b2fb88cdcdaa30e9fd756eb9060beeb7a22138855",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "our-lady-of-fatima",
+      "title": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg",
+      "sha256": "418bf715204dd26aeee5ffcf847e4e4100e6637791239b28476f23f1e234e2c6",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "St. Hildegard von Bingen, The Salem Scivias (1200), detail.jpg",
+      "sha256": "b45ecfe2aca468262c713b789408ef2b869e0a969669563e33739c830b771884",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Hildegard of Bingen.png",
+      "sha256": "cdcf729f57a95c4d3bc3b3bc7fd7c85786e9819f9ef146f811eacf0d996c4450",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "title": "Musicians from The Book of Divine Works - Liber divinorum operum, written by Hildegard of Bingen.jpg",
+      "sha256": "45578920fd442ea0359cc8388f850f49b7924db2dac6131d81329075884e424d",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "alphonsus-liguori",
+      "title": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg",
+      "sha256": "824e59d6beceb384b01051cac82b10b69024c0bd9dfa04e02342019cf7253f1c",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "alphonsus-liguori",
+      "title": "Catholic Encyclopedia - St. Alphonsus Liguori.png",
+      "sha256": "63829921964cb8dceecdc195db2d78d850682f779375c1477aa9d48f2b36f3df",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "alphonsus-liguori",
+      "title": "Saint Alphonsus Liguori Church, Limerick (1).jpg",
+      "sha256": "68a589f49bb46e79e50cf54f80e915f0a1d4aba00d25edff0c2a72527b916ead",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "isidore-of-seville",
+      "title": "Isidore of Seville, Etymologiae, Vercelli.jpg",
+      "sha256": "8a721631661b974059ef5728d23ce11205a0ec1f8302c69c7c527333b0e1f344",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "isidore-of-seville",
+      "title": "Isidore of Seville Four elements.jpg",
+      "sha256": "5bc4f8e4aa445b0e50905a4d09effc879cc2b116b1b5d506bbebaae2f5053b7a",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "isidore-of-seville",
+      "title": "Isidore of Seville holding a book.jpg",
+      "sha256": "17592d9af4befbcfd6b63d1dc5dd6aa4e616b7e48207eed5b7f3b11e8f44cc05",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "title": "Perpetua and Felicity.jpg",
+      "sha256": "74d5774d074f00f3cd8d3720c5afe2b870058083aba95cdf899d3a3f9da240e4",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Exposição de relíquia de Carlo Acutis no Rio de Janeiro.jpg",
+      "sha256": "a9e94fc1d98a38db12d43dcedf27e5773da5d8ae83f8fbd5e32facd5f5d0d61e",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Saint Michael Church (Worthington, OH) - St. Carlo Acutis relic tour 3.jpg",
+      "sha256": "e8837e1bf3472787f523fcb4a0e6a7e6e158a905a7f3a767fd9effcd08558b9e",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Saint Michael Church (Worthington, OH) - St. Carlo Acutis relic tour, relic monstrance - detail.jpg",
+      "sha256": "029db0d9a795eaa5a9218fb21e7ec02483cc94db31a36f60a7fd77f10bdb4608",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "chair-of-saint-peter",
+      "title": "Altar of the Chair of Saint Peter 3.jpg",
+      "sha256": "6b456642d0c52e9ab82c725b72efa8265b91cada1fa337a282b653247ccac7d5",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "title": "Ulmer Münster Epitaph Irenaeus Germanus Schad 1723.jpg",
+      "sha256": "c6368e696d4776db8689062642821e39ca4b9961623aee167ba6a8841d025c1f",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "title": "Irenaeus of Cassandria Mount Athos 30 September 1910.jpg",
+      "sha256": "2d8f3ce7110c319a4c7f4bc2b101027261e9be14c6a77977c02043b017989a2c",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "title": "Irenaeus Contra haereses 1526 title page.jpg",
+      "sha256": "a376e96565953106279a6fea041baf8b9f09aaa3775430461a770cdffc8b9fa8",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "title": "Anselm of Canterbury's \"Cur Deus Homo\" mid 12th century manuscript.jpg",
+      "sha256": "6a223aa30760b6c4fa07e66f4295df703bae94dee609e160fc178c3cc8226914",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "title": "Anselm of Canterbury.jpg",
+      "sha256": "c2b5fb09f765a2efb24eb39a0cb2d71b91fcd07295b3e30dd862c72246a303b6",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "title": "Romanelli - The Meeting of the Countess Matilda and Anselm of Canterbury in the Presence of Pope Urban II.jpg",
+      "sha256": "26402505f040e9db3e5a0b99cb83ec6a3a7ac6fe1c70cb980a86ce8ed4fe28fa",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "gregory-of-narek",
+      "title": "Gregory of Narek ; Origen of Alexandria ; Arewelts'i, Vardan ; Gregory of Tat'ew. Four commentaries on King Solomon’s Song of Songs. Ejmiadzin, Armenia, 1787 CE.jpg",
+      "sha256": "994dd3a8804c6be10963a711e053590c2ba8ec49e7472fa7bd27d947a6450905",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "John baptist de la salle 1.jpg",
+      "sha256": "122ddf367cca7769823c0f8422390d2b0d62a067a5358b71a0912446d34b9739",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "John baptist de la salle-relics.jpg",
+      "sha256": "0de0537c68a53c52901f51838d3148336a3dc2dc508d2742d798105f7f95976d",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "title": "John baptist de la salle-cannon.jpg",
+      "sha256": "1e484e9bd2c46d83312148bdf96fb6dd4884fc94341cc4c5e22a82bc089653a7",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross Monastery graveyard, 2022-09-27.jpg",
+      "sha256": "e00b2389aa8511b59b5161f4261a886f9254a66654695a9fe256d21f6c155d13",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "Monastery Avenue and St. Paul of the Cross Church, South Side Slopes, 2024-07-17.jpg",
+      "sha256": "4585084d8b03b0615f71f8ac7e7ff57380928da128de67710bb4013940f618e7",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "paul-of-the-cross",
+      "title": "St. Paul of the Cross Monastery, South Side Slopes, 2024-07-17-1.jpg",
+      "sha256": "109529423c86d9abd1b62d8ae2e29620dad8218d9156460b2b7347c24f11d989",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "St-anthony-mary-claret.webp",
+      "sha256": "24afb3a5000bad7f9ec9e6c3569e2e91e77824d3fa2ecd621628136e0699f170",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "columban",
+      "title": "9398Saint Columban Parish Church Olongapo 12.jpg",
+      "sha256": "19ee647c6dcf0691e78c5d45aa56b2034b0a291a0bf3ca582f0d9896afe9fcb8",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "columban",
+      "title": "9398Saint Columban Parish Church Olongapo 23.jpg",
+      "sha256": "3896732136d5765c7a459e5427c117f4c281bd0488d2f87f4e9d9518b547a281",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "columban",
+      "title": "9398Saint Columban Parish Church Olongapo 25.jpg",
+      "sha256": "ea36988b18b6c59570e2da914f36eb54922b98fe893d93d915d58c412dee114e",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "St. Martin de Porres.jpg",
+      "sha256": "de16ff441141a5459521c9311b2bd17f58557415d176577d35430d1534ba4274",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Burgos - Parroquia de San Martín de Porres 03.jpg",
+      "sha256": "661df0d5fc9d26165cbef63b8ea47b0daa3d98589f2ecf8d3c429151008d2b4b",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Katharine Drexel.jpg",
+      "sha256": "4da2123f01f4bc3fbf4c866fb238eefc8ecb199de63afd1c2f91f820b47046d8",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "katharine-drexel",
+      "title": "Saint Mary of the Cataract Church (Niagara Falls, NY) - decorative medallion, St. Katharine Drexel.jpg",
+      "sha256": "3ac5283404ea92803af4b825eb2f285a69c04a32ba86ff709053094c8620b68b",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-neumann",
+      "title": "Shrine of St. John Neumann.jpg",
+      "sha256": "feabef8c4ab291c0ad685d54e0037c97057e5d871e32fb2bc34525d9677957bc",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-neumann",
+      "title": "Saint Mary of the Cataract Church (Niagara Falls, NY) - St. John Neumann shrine.jpg",
+      "sha256": "bf04504e05de7ca4b6b0fe52a5e8b3ca9c2786c4940a96575c18cc471df34ff2",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-neumann",
+      "title": "Saint Mary of the Cataract Church (Niagara Falls, NY) - relics - Saint John Neumann.jpg",
+      "sha256": "2991538085e18e3e2145e55ec9c8a208d87ea94faee4faf15a95266d54784f16",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Agustín Pro praying before his execution -November 23 1927.jpg",
+      "sha256": "1d66b2e957210aae4160219c0a48570fc8468a06779856e72ac9d16d763dbfcf",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Agustín Pro (1891-1927) held his arms out in imitation of the crucified Christ.jpg",
+      "sha256": "f7b9f8c6068378deca17692d7b2371db04d26089aad91b356fcc2174dc820566",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Agustín Pro - Coup de grâce.jpg",
+      "sha256": "998fc55b9747f5d5e0aeb4487d67231bfde53021c833921b1872f9848b5bf477",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "Gibson and Mother Marianne Cope.jpg",
+      "sha256": "ac224f6958becec43054d1ff748f55d53e8a1bf2d8a7859995155490758eddb5",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "Father Damien on his funeral bier with Mother Marianne Cope by his side.jpg",
+      "sha256": "2f52c4b5f625786da05203f7b35961512aa0da86f25db6e77aa6cbc2a5e502d3",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "marianne-cope",
+      "title": "Gibson and Mother Marianne Cope (full).jpg",
+      "sha256": "6b2030686b2e293aeacef1a8ae00c39dbff0b195931ab5ab139e4c5222f5d963",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Blessed Francis Xavier Seelos.jpg",
+      "sha256": "563f7f19623d4b167ee28637fec8e977ea5c3578d55140e65b59de3cd2149c49",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "peter-claver",
+      "title": "Saint Peter Claver Catholic Church School Auditorium, 1401 N. Carey Street, Baltimore, MD 21217 (39231000340).jpg",
+      "sha256": "fcbcf0dbb73d680c290055bada8c67a9a3ed60e078a02707db668a43b4260bb7",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "peter-claver",
+      "title": "Saint Joseph Church (Macon, GA) - stained glass, Ss. Peter Claver & Vincent de Paul.jpg",
+      "sha256": "222f9be8cf202de25baf06679c6d097fb9618d2808ac0f6a70f2c4cc61d3f229",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "padre-pio",
+      "title": "8007Saint Pio of Pietrelcina Parish Church 13.jpg",
+      "sha256": "5fa7fda2e7968a16020d150b22cfa9d007eab9ab4e825e596224677d366a760d",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "padre-pio",
+      "title": "8007Saint Pio of Pietrelcina Parish Church 29.jpg",
+      "sha256": "92407622486587e311945b8b49dc3df3e28ea32ceb0ed7213ef89d597b478302",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 08.jpg",
+      "sha256": "01a5012788af813c29cb0045be6a449c86ba0a09617078624b43815dc2c4a8c9",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 11.jpg",
+      "sha256": "3a80ec274e076c255ad01a40150726ed80103e7d20eccf68fa27de5bb8a8ea17",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "4308Saint Maximilian Mary Kolbe Parish Church 17.jpg",
+      "sha256": "befdc1493922c2306cc6a8fa2817bf4602ebafba7cac1471574c737930e1a3a5",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "652Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 13.jpg",
+      "sha256": "7d9a0dffbc3ed9eee7f3a64b4419a8c65945a80a803362c15ac0ee318775f822",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "652Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 16.jpg",
+      "sha256": "88ff6e207b5859e07dde95732d3f4c117cdcf9f7853434ed57cf844682e9d2c9",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "652Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 27.jpg",
+      "sha256": "30f3455950c460f6e9d7d2b67742c6b7cb99251d1b850285fa877add43a8a6a8",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-vianney",
+      "title": "03390jfSaint John Mary Vianney Parish Church Cembo, Makati Cityfvf 01.jpg",
+      "sha256": "3223fb2362a829ffce4c1c3107de5bdb1d1c930817c1b4a0d4d5808a67f2b62d",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-vianney",
+      "title": "03390jfSaint John Mary Vianney Parish Church Cembo, Makati Cityfvf 20.jpg",
+      "sha256": "55ec1a1d62b235666a485d9daf414445c9271b1033bc537784d49b367863e609",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-vianney",
+      "title": "03415jfSaint John Mary Vianney Parish Church Cembo, Makati Cityfvf 03.jpg",
+      "sha256": "a77d77c422de76a953acae7e0a76b061c9722a9a34bc0239bc7d03568f1ebd39",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "0101jfSanta Maria Goretti Parish Church Manilafvf 02.jpg",
+      "sha256": "1246e5508cdfb2ca27bb66eb33a12bf1b4bfdfa7196af588146f638e7e81739f",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "0126jfSanta Maria Goretti Parish Church Manilafvf 09.jpg",
+      "sha256": "20d16778b831a9057c7b8e155e64aaf2d8e912601cb20458c844bf765ff58f5b",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Parc Maria-Goretti, St-Charles-Borromée, terrain de baseball, bâtiment.jpg",
+      "sha256": "5a5ab4de1410fbec416db0ddda68325a85794aa8d2a4fd8209cf476728c0c659",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "Saint Rita of Cascia by Juan Pedro López.jpg",
+      "sha256": "9ba6bc98e9f9b96fbf251f20998c20eb91fc54749d69e8b4269c001de3686f80",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "San Martino in Greco (Milan) - Painting of Saint Rita of Cascia 01.jpg",
+      "sha256": "098daae90cc33c680e0c54c7902ed4946aa80ac2596b81d8cb0323f1c7e6270f",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "rita-of-cascia",
+      "title": "San Martino in Greco (Milan) - poem to Saint Rita of Cascia.jpg",
+      "sha256": "dfa277dcb73308b819fb00d416c58bbc905c6243d6d1f40a9818eb45e226871e",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "paul-vi",
+      "title": "Milton Obote and Paul VI 1969.jpg",
+      "sha256": "d97bb9f9ac0188b8fc2a100cb0e9dab11df4410feaa528271487a3f4947f7125",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "paul-vi",
+      "title": "President Richard Nixon Meeting with Pope Paul VI during a Visit to the Vatican - DPLA - 7a05d930fe62c6172f1fadd13b986efe.jpg",
+      "sha256": "5a73e2bf1afa4ee8854a682562d0dfca616c32524c2e98fa577cff820661986c",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "paul-vi",
+      "title": "President Richard Nixon Meeting with Pope Paul VI during a Visit to the Vatican - DPLA - 9e33ec8d0d61e8d0f8e6572c39521bec.jpg",
+      "sha256": "610ac29a3f7588678730ae8b47772c79ad425350ad0428d8a26aca264451bb0c",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "gregory-vii",
+      "title": "Seal of Pope Gregory VII.jpg",
+      "sha256": "c5ef0059667c6ceb593082911867e664ea56aabf19fe4599afaddc5e0bb38074",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "gregory-vii",
+      "title": "Gregory VII saying Mass.JPG",
+      "sha256": "df53a964d42d7f40e27b06d1cd74622807e99578308fe802dc474fd87b46dea5",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "gregory-vii",
+      "title": "Pope Gregory VII Illustration.jpg",
+      "sha256": "5130cd5ae39fae921b02b1f13651fab54a7fb7bad57a70042304744d952873f9",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "sylvester-i",
+      "title": "Reliquary of Pope Sylvester I PEAE Zadar.jpg",
+      "sha256": "236793a21a1b9ae85577817c1f923ae665ecb52e99f6bbb06fcf8b26e387956b",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "sylvester-i",
+      "title": "Pope Sylvester I.jpg",
+      "sha256": "e22be796ea503a027bea1778ae44a000ed8d6dbf02bfa4ba2e5502485cc2152e",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "sylvester-i",
+      "title": "33-St.Sylvester I.jpg",
+      "sha256": "3ad4b58f675359b6b6105b0c7953c8897426b8d5ebe398f27826aa90a8566cb2",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "callistus-i",
+      "title": "Callistus I. Callisto I, santo e papa.jpg",
+      "sha256": "787d210b0a8b515afe38b54c6e844ea0589f9512cbce5b54fa7c5e6467238fa1",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "callistus-i",
+      "title": "Callistus I of Constantinople - 18th Century Icon Detail.jpg",
+      "sha256": "c5bcae9d07b81d8d5fb87e5aa949f2a2b7f9b34a45547a883fe41c5a3c32fd26",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "callistus-i",
+      "title": "Callistus I of Constantinople - Detail of a miniature fom a 14th century mnuscript, National Library in Paris.jpg",
+      "sha256": "cd2ccb5b010df852f309f2dffd05acecccf42cc4c909f051eaaca5cbee9e1f12",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "adalbert-of-prague",
+      "title": "Saint Adalbert of Prague Church entrance, South Side, Pittsburgh, 2019-09-23.jpg",
+      "sha256": "a9ec78dad2678151c78407f829280a75a9aadb51ea4d0cef6824917b1601ce9f",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "januarius",
+      "title": "Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius. Verso: Small sketch of similar scene",
+      "sha256": "192903f825419d979acc673cac48803382a15e1fc2f0c7ece02a986bf52d899e",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "januarius",
+      "title": "Bust of Saint Januarius.png",
+      "sha256": "ea503a4d6d2a19ea360f686d9ad59d08c15fbdc2c846e44f3fc7b5aaabb55865",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "januarius",
+      "title": "Januarius Zick - Kreuzabnahme Christi - 9669 - Bavarian State Painting Collections.jpg",
+      "sha256": "3b389c284d0f15eccaa872e4da96c463e93e3717261127450e84a0618f2f1e67",
+      "decision": "not_selected",
+      "reason": "Alternative not selected; not independently cleared."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "San Giovanni Battista (Airuno) - Saint Anthony Mary Zaccaria.jpg",
+      "sha256": "781f5107bb942e1cf0fe16e8077ff593984c0131b30d997528640cc303de43c6",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "title": "Saint Cajetan of Thiene Holding the Infant Jesus",
+      "sha256": "dff199b8275b350d02fb7713968bf87f4981220a33ba4aeb61dc7a36335434cf",
+      "decision": "cleared",
+      "reason": "Reviewed subject and rights; see clearance row."
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "title": "Legend of Saint Hedwig of Silesia Triptych (wings).jpg",
+      "sha256": "881c3545a5aa4cf43b8aeb80daf40457b040f35731feb81957996499a7e7dbb8",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "title": "Legend of Saint Hedwig of Silesia Triptych (right panel).jpg",
+      "sha256": "d4f1713cbb2d4792043bdfc1f56b5e3cbfe1d8109dd86373d5f8e3b9d23fb399",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "title": "Legend of Saint Hedwig of Silesia Triptych (left panel).jpg",
+      "sha256": "1ce2857ad114db392dd02992c3d4a0032e25221099ffcd8af26ca7f9483abbb0",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "'Saint Isidore the Farmer' by Donaciano Aguilar, oil in tin retablo, 1841, El Paso Museum of Art.JPG",
+      "sha256": "e3efee923db0da228adbaec3d2614b180ce84fc96d085e8b01238dee766b1a56",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Saint Mary's-of-the-Rock Church (Saint Marys, Indiana) - relic, St. Isidore the Farmer - detail.jpg",
+      "sha256": "36ab04aef1921b006f7c7229caca42acd87982c91c3cb4e15d42356b923c5362",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "isidore-the-farmer",
+      "title": "Saint Mary's-of-the-Rock Church (Saint Marys, Indiana) - relic, St. Isidore the Farmer.jpg",
+      "sha256": "3ea190e94d080c04bbbfd2a814befd6b43f9e7eea386d0cc4d04eb434f059c83",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Divine Mercy image at Saint Jerome Emiliani and Santa Susana Parish Church - 2.jpg",
+      "sha256": "c9a3646e399e7796dc1524ba42f24b24999e44961826d55195d2dd50566f4c70",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Divine Mercy image at Saint Jerome Emiliani and Santa Susana Parish Church - 1.jpg",
+      "sha256": "07b0cc1c5b8edd045b58b306de448f010b14a6ee462c85cb3b0c126f02acc17d",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Saint Jerome Emiliani and Santa Susana Parish Church schedule board - 1.jpg",
+      "sha256": "96b0a8578b30018fe9ec78050176f75e4e84cf68e7d0011df919444d559f53e3",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    },
+    {
+      "id": "john-of-capistrano",
+      "title": "Statues of Julian Cesarini, John Hunyadi and John of Capistrano in the Szeged Pantheon.jpg",
+      "sha256": "565d7adcf76877ada9d6b715fd3b807bbddef02bc6df676be5af4cd36e0a3222",
+      "decision": "not_selected",
+      "reason": "Subject, quality, provenance or rights not sufficiently established; not cleared."
+    }
+  ],
+  "held": [
+    {
+      "id": "paul-vi",
+      "reason": "Official DPLA photos visually correct but exact catalog pages inaccessible; seek NARA 7262220 cropped portrait."
+    },
+    {
+      "id": "carlo-acutis",
+      "reason": "Relic photo with portrait/modern reliquary underlying rights unestablished; church context not sufficiently specific."
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "reason": "Salem Scivias detail identity/scan provenance unclear; Lucca manuscript image lacks reliable original reproduction record."
+    },
+    {
+      "id": "rita-of-cascia",
+      "reason": "Historical painting visually correct; source-country term expired but exact reproduction and US basis still require verification."
+    },
+    {
+      "id": "hedwig-of-silesia",
+      "reason": "Warsaw museum confirms triptych subject, but exact reproduction rights not independently resolved."
+    },
+    {
+      "id": "katharine-drexel",
+      "reason": "Historical photo US publication basis remains unverified; modern medallion underlying rights not cleared."
+    }
+  ]
+}

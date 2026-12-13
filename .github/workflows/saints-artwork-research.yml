@@ -1,4 +1,4 @@
-name: Saints artwork exact-source acquisition
+name: Saints artwork reviewed batch and category acquisition
 on:
   push:
     branches: [research/saints-artwork]
@@ -23,37 +23,37 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=c5157b6bd6943639669506e3510e769d159045b3&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=38c9af9cf52ce86b07585c6512e575f1e7f8661f&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
           echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-targeted-review
+          name: commune-saints-artwork-exact-review
           run-id: ${{ steps.prior.outputs.run }}
           github-token: ${{ github.token }}
-          path: targeted-review
+          path: exact-review
       - name: Install reviewed asset and validate inventory
-        run: python tools/saints-artwork/exact_source_install.py targeted-review exact-review --install-only
+        run: python tools/saints-artwork/review_96_install.py exact-review category-review --install-only
       - name: Persist validated installation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install verified contextual Therese artwork'
+          git commit -m 'Install 12 reviewed artwork assets'
           git push origin HEAD:research/saints-artwork
       - name: Acquire exact and title-constrained candidates
-        run: python tools/saints-artwork/exact_source_search.py exact-review
+        run: python tools/saints-artwork/category_search.py category-review
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: commune-saints-artwork-exact-review
-          path: exact-review/
+          name: commune-saints-artwork-category-review
+          path: category-review/
           retention-days: 14
       - name: Persist review evidence
         run: |
-          mkdir -p docs/saints-artwork-research/exact-contact
-          cp exact-review/contact/* docs/saints-artwork-research/exact-contact/ || true
-          cp exact-review/report.json docs/saints-artwork-research/exact-report.json
-          cp exact-review/summary.json docs/saints-artwork-research/exact-summary.json
+          mkdir -p docs/saints-artwork-research/category-contact
+          cp category-review/contact/* docs/saints-artwork-research/category-contact/ || true
+          cp category-review/report.json docs/saints-artwork-research/category-report.json
+          cp category-review/summary.json docs/saints-artwork-research/category-summary.json
           git add docs/saints-artwork-research
-          git commit -m 'Record exact-source artwork acquisition evidence'
+          git commit -m 'Record category-based artwork acquisition evidence'
           git push origin HEAD:research/saints-artwork
