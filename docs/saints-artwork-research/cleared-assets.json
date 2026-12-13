@@ -5868,6 +5868,165 @@
         "en": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners — Unknown illuminator, Silesia. J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction. Public domain.",
         "es": "Saint Hedwig Caring for the Sick; Saint Hedwig Caring for Prisoners — Unknown illuminator, Silesia. J. Paul Getty Museum, Ms. Ludwig XI 7 (83.MN.126), fol. 56v; Google Art Project reproduction. Dominio público."
       }
+    },
+    {
+      "id": "peter-julian-eymard",
+      "provider": "cleveland",
+      "object_id": null,
+      "title": "Father Pierre-Julien Eymard",
+      "artist": "Auguste Rodin (1840–1917)",
+      "credit": "Cleveland Museum of Art, Bequest of Edgar A. Hahn, 1972.279",
+      "date": "ca. 1863 (original model)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://clevelandart.org/art/1972.279",
+      "downloaded_sha256": "abf434c739d0e0d46789bd3ed5ad02475d36bad7acf667f5bcb3f4b545db0204",
+      "artifact": "broad",
+      "artifact_path": "images/peter-julian-eymard-1.webp",
+      "sha256": "b9c6660c2ad2a761ee6df895392fff365c4697728ee2386abf5601c20f7cf7e6",
+      "asset_path": "frontend/public/saints-artwork/peter-julian-eymard.webp",
+      "url": "/saints-artwork/peter-julian-eymard.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Historical bronze bust of Saint Peter Julian Eymard by Auguste Rodin.",
+      "rights_evidence": "CMA catalog identifies the bust and explicitly authorizes copying, modification and distribution; CC0 API image of public-domain underlying sculpture. Rodin died 1917; historical original model. https://www.clevelandart.org/art/1972.279 ; https://www.clevelandart.org/open-access",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical bronze bust of Saint Peter Julian Eymard by Auguste Rodin.",
+        "es": "Busto histórico en bronce de san Pedro Julián Eymard, por Auguste Rodin."
+      },
+      "credit_bilingual": {
+        "en": "Father Pierre-Julien Eymard — Auguste Rodin (1840–1917). Cleveland Museum of Art, Bequest of Edgar A. Hahn, 1972.279. CC0 1.0. ",
+        "es": "Father Pierre-Julien Eymard — Auguste Rodin (1840–1917). Cleveland Museum of Art, Bequest of Edgar A. Hahn, 1972.279. CC0 1.0. "
+      }
+    },
+    {
+      "id": "timothy-and-titus",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V - Obverse Detail.jpg",
+      "artist": "Unknown Byzantine illuminator",
+      "credit": "Walters Art Museum, W.521.203V, acquired by Henry Walters, 1930",
+      "date": "ca. 1025–1050",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_Martyrdom_of_Saint_Timothy_-_Walters_W521203V_-_Obverse_Detail.jpg",
+      "source_sha1": "52aaa3878a85576d85d6d73805971173749423a9",
+      "downloaded_sha256": "011bdbe4fc1d4c5c1bf8194064041278311d515236a857a0f65754e4e7c80a6f",
+      "artifact": "broad",
+      "artifact_path": "images/timothy-and-titus-2.webp",
+      "sha256": "54033f4cf97ad63b532cd7ea16fda7fe7c5de7f265ff1e1fe629e5c375b36908",
+      "asset_path": "frontend/public/saints-artwork/timothy-and-titus.webp",
+      "url": "/saints-artwork/timothy-and-titus.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Medieval illumination of Saint Timothy's martyrdom and burial or translation of his remains; Saint Titus is not shown.",
+      "rights_evidence": "Exact museum catalog identifies Timothy and dates the medieval illumination; Commons exact file records Walters institutional release of the faithful two-dimensional reproduction into worldwide public domain, VRT ticket 2012021710000834, with unconditional use fallback. Underlying medieval work outside source-country and US terms. https://art.thewalters.org/object/W.521.203V/",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Existing source detail of illumination.",
+      "caption": {
+        "en": "Medieval illumination of Saint Timothy's martyrdom and burial or translation of his remains; Saint Titus is not shown.",
+        "es": "Iluminación medieval del martirio de san Timoteo y de su sepultura o traslado de sus restos; san Tito no aparece."
+      },
+      "credit_bilingual": {
+        "en": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V - Obverse Detail.jpg — Unknown Byzantine illuminator. Walters Art Museum, W.521.203V, acquired by Henry Walters, 1930. Public domain. ",
+        "es": "Byzantine - The Martyrdom of Saint Timothy - Walters W521203V - Obverse Detail.jpg — Unknown Byzantine illuminator. Walters Art Museum, W.521.203V, acquired by Henry Walters, 1930. Dominio público. "
+      }
+    },
+    {
+      "id": "north-american-martyrs",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Jean de Brébeuf uncropped.jpg",
+      "artist": "After Donald Guthrie McNab; unknown photo-engraver",
+      "credit": "Frontispiece, The Jesuit Relations and Allied Documents, vol. IV, edited by Reuben Gold Thwaites, Cleveland: Burrows Brothers",
+      "date": "1897",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_de_Br%C3%A9beuf_uncropped.jpg",
+      "source_sha1": "98aaab5bf976d96057d8694fe63b0e1a9ea18e5c",
+      "downloaded_sha256": "87b5e89252c04e81674700040b00e9efe1d87bdcf83ca1ec127962d945312ff2",
+      "artifact": "broad",
+      "artifact_path": "images/north-american-martyrs-4.webp",
+      "sha256": "6f5b507af891a6f44f1082164e0c123d0844487d4f8bce0639e44580e55febd9",
+      "asset_path": "frontend/public/saints-artwork/north-american-martyrs.webp",
+      "url": "/saints-artwork/north-american-martyrs.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Historical portrait of Saint Jean de Brébeuf; contextual image for the North American Martyrs, not a depiction of all eight.",
+      "rights_evidence": "Exact source scan links to volume IV, and the 1897 printed edition identifies the frontispiece as a photo-engraving after Donald Guthrie McNab's oil portrait. US publication 1897, source country US; faithful scan of historical printed image, not a claim about a separate unpublished original. https://www.gutenberg.org/files/47577/47577-h/47577-h.htm ; https://archive.org/details/jesuits04jesuuoft",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical portrait of Saint Jean de Brébeuf; contextual image for the North American Martyrs, not a depiction of all eight.",
+        "es": "Retrato histórico de san Juan de Brébeuf; imagen contextual de los mártires de América del Norte, no representa a los ocho."
+      },
+      "credit_bilingual": {
+        "en": "Jean de Brébeuf uncropped.jpg — After Donald Guthrie McNab; unknown photo-engraver. Frontispiece, The Jesuit Relations and Allied Documents, vol. IV, edited by Reuben Gold Thwaites, Cleveland: Burrows Brothers. Public domain. ",
+        "es": "Jean de Brébeuf uncropped.jpg — After Donald Guthrie McNab; unknown photo-engraver. Frontispiece, The Jesuit Relations and Allied Documents, vol. IV, edited by Reuben Gold Thwaites, Cleveland: Burrows Brothers. Dominio público. "
+      }
+    },
+    {
+      "id": "marie-rose-durocher",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Maison Marie-Rose-Durocher 01.jpg",
+      "artist": "Jeangagnon",
+      "credit": "Wikimedia Commons; Maison Marie-Rose-Durocher, Longueuil, Québec",
+      "date": "2014-09-28",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_01.jpg",
+      "source_sha1": "5dcce785a70c3c41923efba7b9561b1271a51ad4",
+      "downloaded_sha256": "a11777fc60a919bb33f54638a56dd3fb7347fc0debf6c3e186de19b3a63f35f3",
+      "artifact": "broad",
+      "artifact_path": "images/marie-rose-durocher-4.webp",
+      "sha256": "86dbd958373301d2e64ae2890f4070c900ea90cd6ed72d7d68d153dc94fd01f6",
+      "asset_path": "frontend/public/saints-artwork/marie-rose-durocher.webp",
+      "url": "/saints-artwork/marie-rose-durocher.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. The historic house in Longueuil where Blessed Marie-Rose Durocher lived and began her congregation in 1843; contextual photograph, not a portrait.",
+      "rights_evidence": "Exact Commons photograph is own work CC BY-SA 3.0, attribution required. Québec government heritage inventory confirms 1812 house occupied by Eulalie Durocher in 1843, reconstructed in 1959, and foundation of her congregation. Canadian Copyright Act s.32.2(1)(b)(i) permits photos of architecture; US 17 USC 120(a) permits pictorial representation of publicly visible buildings. No independent modern artwork is focal. https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=92728&methode=consulter&type=bien ; https://laws-lois.justice.gc.ca/eng/acts/C-42/section-32.2.html ; https://www.copyright.gov/title17/92chap1.html",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Optimized image remains under CC BY-SA 3.0.",
+      "caption": {
+        "en": "The historic house in Longueuil where Blessed Marie-Rose Durocher lived and began her congregation in 1843; contextual photograph, not a portrait.",
+        "es": "Casa histórica de Longueuil donde la beata María Rosa Durocher vivió e inició su congregación en 1843; fotografía contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Maison Marie-Rose-Durocher 01.jpg — Jeangagnon. Wikimedia Commons; Maison Marie-Rose-Durocher, Longueuil, Québec. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_01.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Maison Marie-Rose-Durocher 01.jpg — Jeangagnon. Wikimedia Commons; Maison Marie-Rose-Durocher, Longueuil, Québec. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Maison_Marie-Rose-Durocher_01.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "john-vianney",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG",
+      "artist": "Benoît Prieur",
+      "credit": "Wikimedia Commons, historic presbytery at Ars-sur-Formans",
+      "date": "March 2022",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuisine_du_prebyt%C3%A8re_du_cur%C3%A9_d%27Ars_en_mars_2022_(2).JPG",
+      "source_sha1": "2007016d29cae004874352daf83d58483592c1a6",
+      "downloaded_sha256": "0dfdb342731ea1c9468d2fec27e1bf2797d5a04346a8153de471790f8dcdfa2c",
+      "artifact": "broad",
+      "artifact_path": "images/john-vianney-6.webp",
+      "sha256": "7ee0a835125a38b83dc0b0ab06c4d68b1044087835df46ddc902d1f634ebc3bd",
+      "asset_path": "frontend/public/saints-artwork/john-vianney.webp",
+      "url": "/saints-artwork/john-vianney.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound broad contact sheet reviewed at b4b82bb3509c5c0bf353097744a7519f270542dd. Kitchen of the historic presbytery of the Curé of Ars, Saint John Vianney; contextual photograph.",
+      "rights_evidence": "Exact source record declares photographer's own work under CC0. Visible historic domestic interior and ordinary functional furniture, no independently identifiable modern artwork as focal subject; historical architecture and antique furnishings outside copyright terms. Contextual historic site, not a likeness. Exact file identifies kitchen of Curé d'Ars presbytery.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Kitchen of the historic presbytery of the Curé of Ars, Saint John Vianney; contextual photograph.",
+        "es": "Cocina de la histórica casa parroquial del cura de Ars, san Juan María Vianney; fotografía contextual."
+      },
+      "credit_bilingual": {
+        "en": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG — Benoît Prieur. Wikimedia Commons, historic presbytery at Ars-sur-Formans. CC0 1.0. ",
+        "es": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG — Benoît Prieur. Wikimedia Commons, historic presbytery at Ars-sur-Formans. CC0 1.0. "
+      }
     }
   ],
   "shared_artwork": [
@@ -6429,5 +6588,6 @@
   "review_93_clearance_commit": "963542584055b65d018428d5a4bf578303154182",
   "review_56_clearance_commit": "80fb87c16188981a288de27bf1f59e265172b2f3",
   "review_31_clearance_commit": "9f51fecbef583191539c49ced798a340acd2e803",
-  "review_23_clearance_commit": "494a51b03706befa4ada254ffa7768ea70e69567"
+  "review_23_clearance_commit": "494a51b03706befa4ada254ffa7768ea70e69567",
+  "review_274_clearance_commit": "b4b82bb3509c5c0bf353097744a7519f270542dd"
 }
