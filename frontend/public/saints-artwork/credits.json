@@ -2383,5 +2383,119 @@
       "en": "Saint Cajetan of Thiene Holding the Infant Jesus — Gaetano Gherardo Zompini. The Metropolitan Museum of Art, Rogers Fund, 1966. CC0 1.0.",
       "es": "Saint Cajetan of Thiene Holding the Infant Jesus — Gaetano Gherardo Zompini. The Metropolitan Museum of Art, Rogers Fund, 1966. CC0 1.0."
     }
+  },
+  {
+    "asset": "/saints-artwork/our-lady-of-lourdes.webp",
+    "title": "Statue of Our Lady of Lourdes.jpg",
+    "creator": "Unknown photographer; sculpture by Joseph-Hugues Fabisch (1812–1886)",
+    "credit": "Bibliothèque nationale de France, Gallica, ark:/12148/bpt6k145414m/f24.item",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Our_Lady_of_Lourdes.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "cc0264d3baf0052a0bf68e796a46d386f7057aaa2262344ff7ca6d26cec238ee",
+    "caption": {
+      "en": "Historical photograph of the statue of Our Lady of Lourdes in the Massabielle grotto, circa 1908.",
+      "es": "Fotografía histórica de la estatua de Nuestra Señora de Lourdes en la gruta de Massabielle, hacia 1908."
+    },
+    "credit_bilingual": {
+      "en": "Statue of Our Lady of Lourdes.jpg — Unknown photographer; sculpture by Joseph-Hugues Fabisch (1812–1886). Bibliothèque nationale de France, Gallica, ark:/12148/bpt6k145414m/f24.item. Public domain.",
+      "es": "Statue of Our Lady of Lourdes.jpg — Unknown photographer; sculpture by Joseph-Hugues Fabisch (1812–1886). Bibliothèque nationale de France, Gallica, ark:/12148/bpt6k145414m/f24.item. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/john-neumann.webp",
+    "title": "Rt. Rev. John N. Neumann D.D. C. SS. R LCCN2003655339.jpg",
+    "creator": "Christian Inger (lithographer); P. S. Duval & Son (printer)",
+    "credit": "Library of Congress, Prints and Photographs Division, LC-DIG-pga-10362, LCCN 2003655339",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rt._Rev._John_N._Neumann_D.D._C._SS._R_LCCN2003655339.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "508245266899973df73ae79798b052e3bc51a53100d189c0f38347e5fc3cee68",
+    "caption": {
+      "en": "Historical lithograph of Saint John Neumann, fourth bishop of Philadelphia.",
+      "es": "Litografía histórica de san Juan Neumann, cuarto obispo de Filadelfia."
+    },
+    "credit_bilingual": {
+      "en": "Rt. Rev. John N. Neumann D.D. C. SS. R LCCN2003655339.jpg — Christian Inger (lithographer); P. S. Duval & Son (printer). Library of Congress, Prints and Photographs Division, LC-DIG-pga-10362, LCCN 2003655339. Public domain.",
+      "es": "Rt. Rev. John N. Neumann D.D. C. SS. R LCCN2003655339.jpg — Christian Inger (lithographer); P. S. Duval & Son (printer). Library of Congress, Prints and Photographs Division, LC-DIG-pga-10362, LCCN 2003655339. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/andre-bessette.webp",
+    "title": "Reverend Frere Andre (HS85-10-25993).jpg",
+    "creator": "Laprés et Lavergne",
+    "credit": "British Library, Canadian Copyright Collection, HS85/10/25993; Picturing Canada project; copyright deposit 25993",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reverend_Frere_Andre_(HS85-10-25993).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "506f1c8f8dfb7f0c28dd1d376aef39c51f13c53d6217b96392e67764ec97bb89",
+    "caption": {
+      "en": "Historical photograph of Saint Brother André Bessette, 1912.",
+      "es": "Fotografía histórica de san hermano Andrés Bessette, 1912."
+    },
+    "credit_bilingual": {
+      "en": "Reverend Frere Andre (HS85-10-25993).jpg — Laprés et Lavergne. British Library, Canadian Copyright Collection, HS85/10/25993; Picturing Canada project; copyright deposit 25993. Public domain.",
+      "es": "Reverend Frere Andre (HS85-10-25993).jpg — Laprés et Lavergne. British Library, Canadian Copyright Collection, HS85/10/25993; Picturing Canada project; copyright deposit 25993. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/paul-vi.webp",
+    "title": "President Richard Nixon Meeting with Pope Paul VI during a Visit to the Vatican - NARA - 7262220 (cropped).jpg",
+    "creator": "Robert LeRoy Knudsen (White House Photo Office)",
+    "credit": "Richard Nixon Presidential Library and Museum / U.S. National Archives, NAID 7262220, C4584-14",
+    "source_url": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Meeting_with_Pope_Paul_VI_during_a_Visit_to_the_Vatican_-_NARA_-_7262220_(cropped).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Existing documented source crop; proportional resize and WebP conversion by Commune.",
+    "sha256": "c24484232badc53bbf80d1754c730e0afef467359969fda713cbc450df102129",
+    "caption": {
+      "en": "Pope Saint Paul VI during the Nixon visit to the Vatican in September 1970; cropped from an official White House photograph.",
+      "es": "El papa san Pablo VI durante la visita de Nixon al Vaticano en septiembre de 1970; recorte de una fotografía oficial de la Casa Blanca."
+    },
+    "credit_bilingual": {
+      "en": "President Richard Nixon Meeting with Pope Paul VI during a Visit to the Vatican - NARA - 7262220 (cropped).jpg — Robert LeRoy Knudsen (White House Photo Office). Richard Nixon Presidential Library and Museum / U.S. National Archives, NAID 7262220, C4584-14. Public domain.",
+      "es": "President Richard Nixon Meeting with Pope Paul VI during a Visit to the Vatican - NARA - 7262220 (cropped).jpg — Robert LeRoy Knudsen (White House Photo Office). Richard Nixon Presidential Library and Museum / U.S. National Archives, NAID 7262220, C4584-14. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/josaphat-kuntsevych.webp",
+    "title": "Iosaphat Martyr (miedzioryt).jpg",
+    "creator": "Aleksander Tarasowicz (c. 1640–1727)",
+    "credit": "National Library of Poland / Polona; B. Iosaphat Martyr",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iosaphat_Martyr_(miedzioryt).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "01e90f917fcefe92a4e59ef368d5246e47cbce39d0c5385a8fce65f8bb4e54e8",
+    "caption": {
+      "en": "Historical engraving of Saint Josaphat Kuntsevych, titled B. Iosaphat Martyr.",
+      "es": "Grabado histórico de san Josafat Kuncewicz, titulado B. Iosaphat Martyr."
+    },
+    "credit_bilingual": {
+      "en": "Iosaphat Martyr (miedzioryt).jpg — Aleksander Tarasowicz (c. 1640–1727). National Library of Poland / Polona; B. Iosaphat Martyr. Public domain.",
+      "es": "Iosaphat Martyr (miedzioryt).jpg — Aleksander Tarasowicz (c. 1640–1727). National Library of Poland / Polona; B. Iosaphat Martyr. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/john-fisher-and-thomas-more.webp",
+    "title": "Cavalieri-juan fisher tomas moro y margarita-Ecclesiae Anglicanae trophaea siue Sanctorum martyrum.jpg",
+    "creator": "Giovanni Battista de' Cavalieri, after Niccolò Circignani",
+    "credit": "Biblioteca Nacional de España, Ecclesiae Anglicanae trophaea, 1584, digital record 0000167692",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cavalieri-juan_fisher_tomas_moro_y_margarita-Ecclesiae_Anglicanae_trophaea_siue_Sanctorum_martyrum.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "531756d2f87d4243b8c4f8d29d3b409e819cc07362031ac46aa4d6343f8fe0fc",
+    "caption": {
+      "en": "Historical engraving depicting the martyrdoms of Saints John Fisher and Thomas More, and Margaret Pole.",
+      "es": "Grabado histórico que representa los martirios de santos Juan Fisher y Tomás Moro, y de Margarita Pole."
+    },
+    "credit_bilingual": {
+      "en": "Cavalieri-juan fisher tomas moro y margarita-Ecclesiae Anglicanae trophaea siue Sanctorum martyrum.jpg — Giovanni Battista de' Cavalieri, after Niccolò Circignani. Biblioteca Nacional de España, Ecclesiae Anglicanae trophaea, 1584, digital record 0000167692. Public domain.",
+      "es": "Cavalieri-juan fisher tomas moro y margarita-Ecclesiae Anglicanae trophaea siue Sanctorum martyrum.jpg — Giovanni Battista de' Cavalieri, after Niccolò Circignani. Biblioteca Nacional de España, Ecclesiae Anglicanae trophaea, 1584, digital record 0000167692. Dominio público."
+    }
   }
 ]
