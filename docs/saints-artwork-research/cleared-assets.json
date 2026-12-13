@@ -6462,6 +6462,68 @@
         "en": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Public domain.",
         "es": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Dominio público."
       }
+    },
+    {
+      "id": "edith-stein",
+      "provider": "commons",
+      "title": "Göttingen Rotes Zentrum (02).jpg",
+      "artist": "Reise Reise",
+      "credit": "Wikimedia Commons; Lange-Geismar-Straße 2, Göttingen",
+      "date": "2011-12-10",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Rotes_Zentrum_(02).jpg",
+      "source_sha1": "399771c9b7a25c688a6fa3849b087316cb0cdc18",
+      "downloaded_sha256": "1f91bc14254f04d1ef347d30d87b911c2d6af212aaf0d38404cc4a7d2ab2a2e0",
+      "artifact": "context",
+      "artifact_path": "images/edith-stein-1.webp",
+      "sha256": "9eb235fe2c8ad16618481f2a1e5f79c3da62cf1f4f537033f5133050ab164ecc",
+      "asset_path": "frontend/public/saints-artwork/edith-stein.webp",
+      "url": "/saints-artwork/edith-stein.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound context contact sheet reviewed at 5e3dacb6b8c399ee18de20d3154bdb76bd6b4098. Historic house at Lange-Geismar-Straße 2, Göttingen, where Saint Edith Stein first lived during her university years; contextual photograph, not a portrait.",
+      "rights_evidence": "Exact Commons own-work photograph by Reise Reise, CC BY-SA 3.0. Edith-Stein-Kreis and Catholic deanery independently identify the building as her first Göttingen residence https://www.edith-stein-kreis.de/edith-stein-in-goettingen/ and https://www.katholische-kirche-goettingen.de/ueber-uns/nachrichten/artikel/edith-stein-und-goettingen/. Historic building exterior photographed from public street; German UrhG §59 permits reproduction of permanently situated works from public streets (architecture exterior), US 17 USC 120(a) permits publicly visible architectural depiction. No modern artwork focal; photograph retained under same license. https://www.gesetze-im-internet.de/urhg/__59.html",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Historic house at Lange-Geismar-Straße 2, Göttingen, where Saint Edith Stein first lived during her university years; contextual photograph, not a portrait.",
+        "es": "Casa histórica en Lange-Geismar-Straße 2, Gotinga, primera residencia de santa Edith Stein durante sus años universitarios; fotografía contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Göttingen Rotes Zentrum (02).jpg — Reise Reise. Wikimedia Commons; Lange-Geismar-Straße 2, Göttingen. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Rotes_Zentrum_(02).jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Göttingen Rotes Zentrum (02).jpg — Reise Reise. Wikimedia Commons; Lange-Geismar-Straße 2, Göttingen. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Rotes_Zentrum_(02).jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "provider": "commons",
+      "title": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg",
+      "artist": "Federico Ruiz (drawing); Enrique Laporta (engraving)",
+      "credit": "El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica",
+      "date": "1868-01-18",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_parroquial_del_barrio_de_Binondo,_en_Manila,_de_Ruiz.jpg",
+      "source_sha1": "9a02a0fda60b097affeda337e9948104652f7136",
+      "downloaded_sha256": "ddf04a122ebd977bd57c17b8a447d5f0bb5364b94cabedf2b0438fb83e9971d9",
+      "artifact": "context",
+      "artifact_path": "images/lawrence-ruiz-and-companions-1.webp",
+      "sha256": "097bafdecff6f3f4682d41cebc47e9324ee2bbf7ffbd4ed62b3a1c646fe3ea1c",
+      "asset_path": "frontend/public/saints-artwork/lawrence-ruiz-and-companions.webp",
+      "url": "/saints-artwork/lawrence-ruiz-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound context contact sheet reviewed at 5e3dacb6b8c399ee18de20d3154bdb76bd6b4098. 1868 engraving of Binondo Church, Manila, parish associated with Saint Lorenzo Ruiz; contextual image, not a depiction of the martyrs.",
+      "rights_evidence": "Exact Commons scan SHA1 9a02a0fda60b097affeda337e9948104652f7136, printed source and date stated. Spanish 1868 commercial publication, source-country and US terms expired; faithful planar scan. Source https://commons.wikimedia.org/wiki/File:Iglesia_parroquial_del_barrio_de_Binondo,_en_Manila,_de_Ruiz.jpg . Church is the parish traditionally associated with Lorenzo Ruiz's service as an altar boy; image depicts nineteenth-century church, not the seventeenth-century original building nor any martyr. Historical contextual use.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "1868 engraving of Binondo Church, Manila, parish associated with Saint Lorenzo Ruiz; contextual image, not a depiction of the martyrs.",
+        "es": "Grabado de 1868 de la iglesia de Binondo, Manila, parroquia vinculada a san Lorenzo Ruiz; imagen contextual, no representa a los mártires."
+      },
+      "credit_bilingual": {
+        "en": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg — Federico Ruiz (drawing); Enrique Laporta (engraving). El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica. Public domain.",
+        "es": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg — Federico Ruiz (drawing); Enrique Laporta (engraving). El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica. Dominio público."
+      }
     }
   ],
   "shared_artwork": [
@@ -7029,5 +7091,6 @@
   "review_11_clearance_commit": "4e27db8721b49e83c7134cf376bc08d3c2890c72",
   "review_10_clearance_commit": "0f4cdd728a3530a973bc77f321a416514903c42b",
   "review_4_clearance_commit": "c8f4ae3aaecda2ae5b4bb3c10d64cb8c2c0c10cf",
-  "review_12_clearance_commit": "2b0c7b1f18006f63ed87af59430616a3edc14a18"
+  "review_12_clearance_commit": "2b0c7b1f18006f63ed87af59430616a3edc14a18",
+  "review_7_clearance_commit": "5e3dacb6b8c399ee18de20d3154bdb76bd6b4098"
 }

@@ -3105,5 +3105,43 @@
       "en": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Public domain.",
       "es": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg — Unidentified photographer. New Mexico Bureau of Immigration, The Land of Sunshine, Santa Fe: J. S. Duncan, public printer, 1904; Library of Congress copy digitized by Internet Archive, page n267. Dominio público."
     }
+  },
+  {
+    "asset": "/saints-artwork/edith-stein.webp",
+    "title": "Göttingen Rotes Zentrum (02).jpg",
+    "creator": "Reise Reise",
+    "credit": "Wikimedia Commons; Lange-Geismar-Straße 2, Göttingen",
+    "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Rotes_Zentrum_(02).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+    "sha256": "9eb235fe2c8ad16618481f2a1e5f79c3da62cf1f4f537033f5133050ab164ecc",
+    "caption": {
+      "en": "Historic house at Lange-Geismar-Straße 2, Göttingen, where Saint Edith Stein first lived during her university years; contextual photograph, not a portrait.",
+      "es": "Casa histórica en Lange-Geismar-Straße 2, Gotinga, primera residencia de santa Edith Stein durante sus años universitarios; fotografía contextual, no retrato."
+    },
+    "credit_bilingual": {
+      "en": "Göttingen Rotes Zentrum (02).jpg — Reise Reise. Wikimedia Commons; Lange-Geismar-Straße 2, Göttingen. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Rotes_Zentrum_(02).jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+      "es": "Göttingen Rotes Zentrum (02).jpg — Reise Reise. Wikimedia Commons; Lange-Geismar-Straße 2, Göttingen. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Rotes_Zentrum_(02).jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+    }
+  },
+  {
+    "asset": "/saints-artwork/lawrence-ruiz-and-companions.webp",
+    "title": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg",
+    "creator": "Federico Ruiz (drawing); Enrique Laporta (engraving)",
+    "credit": "El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_parroquial_del_barrio_de_Binondo,_en_Manila,_de_Ruiz.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "097bafdecff6f3f4682d41cebc47e9324ee2bbf7ffbd4ed62b3a1c646fe3ea1c",
+    "caption": {
+      "en": "1868 engraving of Binondo Church, Manila, parish associated with Saint Lorenzo Ruiz; contextual image, not a depiction of the martyrs.",
+      "es": "Grabado de 1868 de la iglesia de Binondo, Manila, parroquia vinculada a san Lorenzo Ruiz; imagen contextual, no representa a los mártires."
+    },
+    "credit_bilingual": {
+      "en": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg — Federico Ruiz (drawing); Enrique Laporta (engraving). El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica. Public domain.",
+      "es": "Iglesia parroquial del barrio de Binondo, en Manila, de Ruiz.jpg — Federico Ruiz (drawing); Enrique Laporta (engraving). El Museo Universal, Madrid, vol. 12 no. 3, p. 21; Biblioteca Virtual de Prensa Histórica. Dominio público."
+    }
   }
 ]
