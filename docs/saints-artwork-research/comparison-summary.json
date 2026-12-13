@@ -1,0 +1,9 @@
+{
+  "expected_remaining": 16,
+  "processed": 16,
+  "entries_with_staged_images": 11,
+  "staged_images": 28,
+  "candidates": 253,
+  "entries_with_errors": 8,
+  "production_approved": 0
+}
