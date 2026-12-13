@@ -2592,5 +2592,43 @@
       "en": "Fidelis von Sigmaringen 3.jpg — Unknown historical engraver. Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01. Public domain.",
       "es": "Fidelis von Sigmaringen 3.jpg — Unknown historical engraver. Austrian National Library, Bildarchiv Austria, image 8168423, PORT_00113967_01. Dominio público."
     }
+  },
+  {
+    "asset": "/saints-artwork/john-of-capistrano.webp",
+    "title": "Manuscript Illumination with All Saints in an Initial V, from an Antiphonary",
+    "creator": "Attributed to Cosmè Tura (c. 1433–1495)",
+    "credit": "Metropolitan Museum of Art, Rogers Fund, 1911; 11.50.2",
+    "source_url": "https://www.metmuseum.org/art/collection/search/463543",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "2097c9f0e7b6b1cb39738da0a94fd45215a7714869aba605a273a44027ef119d",
+    "caption": {
+      "en": "All Saints in an illuminated antiphonary initial; John of Capistrano is identified at the left, wearing a small red cross on his Franciscan habit.",
+      "es": "Todos los Santos en una inicial iluminada de un antifonario; san Juan de Capistrano aparece a la izquierda, con una pequeña cruz roja en su hábito franciscano."
+    },
+    "credit_bilingual": {
+      "en": "Manuscript Illumination with All Saints in an Initial V, from an Antiphonary — Attributed to Cosmè Tura (c. 1433–1495). Metropolitan Museum of Art, Rogers Fund, 1911; 11.50.2. CC0 1.0.",
+      "es": "Manuscript Illumination with All Saints in an Initial V, from an Antiphonary — Attributed to Cosmè Tura (c. 1433–1495). Metropolitan Museum of Art, Rogers Fund, 1911; 11.50.2. CC0 1.0."
+    }
+  },
+  {
+    "asset": "/saints-artwork/lawrence-of-brindisi.webp",
+    "title": "B.P. Laurentii a Brundusio, PA01429.jpg",
+    "creator": "Unknown engraver",
+    "credit": "KU Leuven Libraries, PA01429, catalog lbsn9981107490101471",
+    "source_url": "https://commons.wikimedia.org/wiki/File:B.P._Laurentii_a_Brundusio,_PA01429.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "74ced3c9de83c810f473bc5615d04c8879215eff66ffd95efcc913222f7c359c",
+    "caption": {
+      "en": "Historical engraving of Saint Lawrence of Brindisi praying before a crucifix.",
+      "es": "Grabado histórico de san Lorenzo de Brindis orando ante un crucifijo."
+    },
+    "credit_bilingual": {
+      "en": "B.P. Laurentii a Brundusio, PA01429.jpg — Unknown engraver. KU Leuven Libraries, PA01429, catalog lbsn9981107490101471. Public domain.",
+      "es": "B.P. Laurentii a Brundusio, PA01429.jpg — Unknown engraver. KU Leuven Libraries, PA01429, catalog lbsn9981107490101471. Dominio público."
+    }
   }
 ]
