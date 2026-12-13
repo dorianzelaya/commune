@@ -1,4 +1,4 @@
-name: Saints artwork reviewed archival batch and exact catalog acquisition
+name: Saints artwork exact historical catalog follow-up
 on:
   push:
     branches: [research/saints-artwork]
@@ -23,37 +23,37 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=7d51603821f65255f692dff00546b86146a33347&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=23effc2a07e8727762c1273cda6f3b1180bf9695&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else error("prior run not unique") end')
           echo "run=$run" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
-          name: commune-saints-artwork-archival-review
+          name: commune-saints-artwork-catalog-review
           run-id: ${{ steps.prior.outputs.run }}
           github-token: ${{ github.token }}
-          path: archival-review
+          path: catalog-review
       - name: Install reviewed asset and validate inventory
-        run: python tools/saints-artwork/review_61_install.py archival-review catalog-review --install-only
+        run: python tools/saints-artwork/review_11_install.py catalog-review historical-review --install-only
       - name: Persist validated installation
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install 4 reviewed historical prints'
+          git commit -m 'Install 4 reviewed Met artworks'
           git push origin HEAD:research/saints-artwork
       - name: Acquire exact and title-constrained candidates
-        run: python tools/saints-artwork/catalog_search.py catalog-review
+        run: python tools/saints-artwork/historical_search.py historical-review
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: commune-saints-artwork-catalog-review
-          path: catalog-review/
+          name: commune-saints-artwork-historical-review
+          path: historical-review/
           retention-days: 14
       - name: Persist review evidence
         run: |
-          mkdir -p docs/saints-artwork-research/catalog-contact
-          cp catalog-review/contact/* docs/saints-artwork-research/catalog-contact/ || true
-          cp catalog-review/report.json docs/saints-artwork-research/catalog-report.json
-          cp catalog-review/summary.json docs/saints-artwork-research/catalog-summary.json
+          mkdir -p docs/saints-artwork-research/historical-contact
+          cp historical-review/contact/* docs/saints-artwork-research/historical-contact/ || true
+          cp historical-review/report.json docs/saints-artwork-research/historical-report.json
+          cp historical-review/summary.json docs/saints-artwork-research/historical-summary.json
           git add docs/saints-artwork-research
-          git commit -m 'Record exact catalog artwork acquisition evidence'
+          git commit -m 'Record historical artwork acquisition evidence'
           git push origin HEAD:research/saints-artwork

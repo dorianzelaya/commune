@@ -1,0 +1,757 @@
+{
+  "source_report_commit": "4e27db8721b49e83c7134cf376bc08d3c2890c72",
+  "source_run_head": "23effc2a07e8727762c1273cda6f3b1180bf9695",
+  "prior_cleared_count": 215,
+  "new_cleared": [
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "provider": "met",
+      "object_id": 464011,
+      "title": "Icon with Three Church Fathers",
+      "artist": "Greek, unknown maker",
+      "credit": "Gift of J. Pierpont Morgan, 1917",
+      "date": "ca. 1500 or later",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/464011",
+      "downloaded_sha256": "9ab8b96922d2ad785d77ca472a785bf6220f2aa9bb084922046f0c34795656ba",
+      "artifact": "catalog",
+      "artifact_path": "images/basil-and-gregory-nazianzen-1.webp",
+      "sha256": "006afdd7fc4ce1a9f9ff4c3965fadb927082ec148f4a1aab393a5c5921c5ea35",
+      "asset_path": "frontend/public/saints-artwork/basil-and-gregory-nazianzen.webp",
+      "url": "/saints-artwork/basil-and-gregory-nazianzen.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet reviewed at 4e27db8721b49e83c7134cf376bc08d3c2890c72. Historical Greek icon depicting Saints Basil the Great, Gregory of Nazianzus and John Chrysostom, identified by inscriptions.",
+      "rights_evidence": "Met catalog explicitly identifies all three by inscriptions. Greek ivory, ca. 1500 or later, acquired 1917; historical underlying work outside source-country and US terms. Exact Met API isPublicDomain=true; digitization under CC0, https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/464011",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical Greek icon depicting Saints Basil the Great, Gregory of Nazianzus and John Chrysostom, identified by inscriptions.",
+        "es": "Icono griego histórico de santos Basilio Magno, Gregorio Nacianceno y Juan Crisóstomo, identificados por las inscripciones."
+      },
+      "credit_bilingual": {
+        "en": "Icon with Three Church Fathers — Greek, unknown maker. The Metropolitan Museum of Art, Gift of J. Pierpont Morgan, 1917. CC0 1.0.",
+        "es": "Icon with Three Church Fathers — Greek, unknown maker. Museo Metropolitano de Arte, Gift of J. Pierpont Morgan, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "provider": "met",
+      "object_id": 420040,
+      "title": "S. Corneille, pape et martyr (St. Cornelius, Pope and Martyr), September 14th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot (1592–1635)",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/420040",
+      "downloaded_sha256": "654c5569fd26ff3e1060222addc757aa8ba834bc97712fa3f771470463580559",
+      "artifact": "catalog",
+      "artifact_path": "images/cornelius-and-cyprian-1.webp",
+      "sha256": "77d200a0f63fa41a04914fa6fb25212565ab841e9f2cf299834f67aa91b242cf",
+      "asset_path": "frontend/public/saints-artwork/cornelius-and-cyprian.webp",
+      "url": "/saints-artwork/cornelius-and-cyprian.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet reviewed at 4e27db8721b49e83c7134cf376bc08d3c2890c72. Historical devotional etching of Pope Saint Cornelius for September 14; Saint Cyprian is not depicted.",
+      "rights_evidence": "Met calendar print explicitly names Cornelius, pope and martyr. Published 1636; contextual for shared memorial. Exact Met API isPublicDomain=true; digitization under CC0, https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/420040",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical devotional etching of Pope Saint Cornelius for September 14; Saint Cyprian is not depicted.",
+        "es": "Grabado devocional histórico del papa san Cornelio para el 14 de septiembre; no aparece san Cipriano."
+      },
+      "credit_bilingual": {
+        "en": "S. Corneille, pape et martyr (St. Cornelius, Pope and Martyr), September 14th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot (1592–1635). The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "S. Corneille, pape et martyr (St. Cornelius, Pope and Martyr), September 14th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot (1592–1635). Museo Metropolitano de Arte, Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "provider": "met",
+      "object_id": 419889,
+      "title": "St. Hippolyte, martyr (St. Hippolytus, Martyr), August 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "artist": "Jacques Callot (1592–1635)",
+      "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+      "date": "1636",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419889",
+      "downloaded_sha256": "3dea71a2e45939d23bafaad703bd75b31a8db38c39e19639c6d82099aa4b942a",
+      "artifact": "catalog",
+      "artifact_path": "images/pontian-and-hippolytus-1.webp",
+      "sha256": "a248a3fbea7028afe2c3ac03b0e9bd9b369dec05f3ed392d52f5865214fc2547",
+      "asset_path": "frontend/public/saints-artwork/pontian-and-hippolytus.webp",
+      "url": "/saints-artwork/pontian-and-hippolytus.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet reviewed at 4e27db8721b49e83c7134cf376bc08d3c2890c72. Historical devotional print for the August 13 feast of Saint Hippolytus; Pontian is not depicted. Traditional iconography, not a historical account of the Roman priest’s death.",
+      "rights_evidence": "Met identifies historical calendar etching for August 13; published 1636. Traditional Hippolytus iconography may conflate the Roman priest with the legendary soldier; caption makes no historical martyrdom claim. Exact Met API isPublicDomain=true; digitization under CC0, https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/419889",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical devotional print for the August 13 feast of Saint Hippolytus; Pontian is not depicted. Traditional iconography, not a historical account of the Roman priest’s death.",
+        "es": "Grabado devocional histórico para la fiesta del 13 de agosto de san Hipólito; no aparece san Ponciano. Iconografía tradicional, no relato histórico de la muerte del sacerdote romano."
+      },
+      "credit_bilingual": {
+        "en": "St. Hippolyte, martyr (St. Hippolytus, Martyr), August 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot (1592–1635). The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0.",
+        "es": "St. Hippolyte, martyr (St. Hippolytus, Martyr), August 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot (1592–1635). Museo Metropolitano de Arte, Purchase, Joseph Pulitzer Bequest, 1917. CC0 1.0."
+      }
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "provider": "met",
+      "object_id": 463547,
+      "title": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul",
+      "artist": "Unknown Roman or Byzantine maker",
+      "credit": "Rogers Fund, 1911",
+      "date": "ca. 350",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/463547",
+      "downloaded_sha256": "0f4c4045bef21cbaf1b4735f5d713a65569d642d4e1e3e829550acefa7c68da3",
+      "artifact": "catalog",
+      "artifact_path": "images/first-martyrs-of-rome-1.webp",
+      "sha256": "22d6a0b2b5a25f7531c704db55d4ddf34971327fb3cf12efe761b91ce4cf634d",
+      "asset_path": "frontend/public/saints-artwork/first-martyrs-of-rome.webp",
+      "url": "/saints-artwork/first-martyrs-of-rome.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet reviewed at 4e27db8721b49e83c7134cf376bc08d3c2890c72. Ancient gold glass showing Christ crowning Saints Peter and Paul, probably made in Rome around 350; contextual evidence of early Roman martyr devotion, not a depiction of the Neronian martyrs.",
+      "rights_evidence": "Met object 11.91.4 identifies both apostles and probable Roman manufacture circa 350. Ancient artifact; contextual not a depiction of the group. Exact Met API isPublicDomain=true; digitization under CC0, https://www.metmuseum.org/policies/image-resources. https://www.metmuseum.org/art/collection/search/463547",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Ancient gold glass showing Christ crowning Saints Peter and Paul, probably made in Rome around 350; contextual evidence of early Roman martyr devotion, not a depiction of the Neronian martyrs.",
+        "es": "Vidrio dorado antiguo que muestra a Cristo coronando a santos Pedro y Pablo, probablemente realizado en Roma hacia 350; testimonio contextual de la devoción a los mártires romanos, no representa a los mártires de Nerón."
+      },
+      "credit_bilingual": {
+        "en": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul — Unknown Roman or Byzantine maker. The Metropolitan Museum of Art, Rogers Fund, 1911. CC0 1.0.",
+        "es": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul — Unknown Roman or Byzantine maker. Museo Metropolitano de Arte, Rogers Fund, 1911. CC0 1.0."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ],
+      "terms": [
+        "Name of Mary",
+        "Ave Maria monogram",
+        "Maria monogram",
+        "Holy Name of Mary"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ]
+    },
+    {
+      "id": "gregory-of-narek",
+      "query": "Saint Gregory of Narek",
+      "seeds": [],
+      "terms": [
+        "Gregory of Narek",
+        "Grigor Narekatsi",
+        "Book of Lamentations",
+        "Grégoire de Narek"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ]
+    },
+    {
+      "id": "paul-of-the-cross",
+      "query": "Saint Paul of the Cross",
+      "seeds": [],
+      "terms": [
+        "Paul of the Cross",
+        "Paul de la Croix",
+        "Paolo della Croce"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ],
+      "terms": [
+        "Martín de Porres",
+        "Martin de Porres",
+        "Martín de Porras"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": [],
+      "terms": [
+        "Francesca Cabrini",
+        "Mother Cabrini",
+        "Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "katharine-drexel",
+      "query": "Saint Katharine Drexel",
+      "seeds": [],
+      "terms": [
+        "Katharine Drexel",
+        "Katherine Drexel",
+        "Mother Katharine"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ]
+    },
+    {
+      "id": "marianne-cope",
+      "query": "Saint Marianne Cope",
+      "seeds": [],
+      "terms": [
+        "Marianne Cope",
+        "Mother Marianne",
+        "Kapiolani Home"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ]
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": [],
+      "terms": [
+        "Francis Xavier Seelos",
+        "Franz Xaver Seelos"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ],
+      "terms": [
+        "Padre Pio",
+        "Pio da Pietrelcina",
+        "Pius of Pietrelcina",
+        "San Giovanni Rotondo"
+      ]
+    },
+    {
+      "id": "faustina-kowalska",
+      "query": "Saint Faustina Kowalska",
+      "seeds": [],
+      "terms": [
+        "Faustyna Kowalska",
+        "Faustina Kowalska",
+        "Helena Kowalska"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ],
+      "terms": [
+        "Maksymilian Kolbe",
+        "Maximilian Kolbe",
+        "Niepokalanów"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ]
+    },
+    {
+      "id": "edith-stein",
+      "query": "Saint Teresa Benedicta of the Cross",
+      "seeds": [],
+      "terms": [
+        "Edith Stein",
+        "Teresa Benedicta",
+        "Theresia Benedicta"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ]
+    },
+    {
+      "id": "louis-de-montfort",
+      "query": "Saint Louis Mary Grignion de Montfort",
+      "seeds": [],
+      "terms": [
+        "Louis Marie Grignion de Montfort",
+        "Louis de Montfort",
+        "Grignion de Montfort"
+      ]
+    },
+    {
+      "id": "rita-of-cascia",
+      "query": "Saint Rita of Cascia",
+      "seeds": [],
+      "terms": [
+        "Rita of Cascia",
+        "Rita da Cascia",
+        "Rita de Cascia",
+        "Rita van Cascia"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": [],
+      "terms": [
+        "John XXIII",
+        "Giovanni XXIII",
+        "Angelo Roncalli",
+        "Pope John XXIII"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": [],
+      "terms": [
+        "Apollinaris of Ravenna",
+        "Sant'Apollinare in Classe",
+        "Apollinaire de Ravenne"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ]
+    },
+    {
+      "id": "korean-martyrs",
+      "query": "Saints Andrew Kim Tae-gŏn, Paul Chŏng Ha-sang and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Kim Taegon",
+        "Paul Chong Hasang",
+        "Korean martyrs",
+        "Martyrs of Korea"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": [],
+      "terms": [
+        "Augustine Zhao Rong",
+        "Chinese martyrs",
+        "Martyrs of China",
+        "Martyrs de Chine"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ]
+    },
+    {
+      "id": "lawrence-ruiz-and-companions",
+      "query": "Saint Lawrence Ruiz and Companions",
+      "seeds": [],
+      "terms": [
+        "Lorenzo Ruiz",
+        "Lawrence Ruiz",
+        "Martyrs of Nagasaki"
+      ]
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": [],
+      "terms": [
+        "Seven Holy Founders",
+        "Seven Founders Servites",
+        "Servite founders",
+        "Sette santi fondatori"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "paul-of-the-cross",
+      "provider": "commons",
+      "file": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg",
+      "verified_creator": "Giovanni Battista Leonetti, after Agostino Tofanelli (1770–1834)",
+      "verified_creator_sha1": "ed0a052aa3cea3c8e5ac05779abf179cbbec7984",
+      "evidence": "Wellcome 6765i https://wellcomecollection.org/works/xtn3fack identifies engraver and draughtsman; exact legacy record https://wellcomecollection.org/works/tr9n4k2b, CC BY 4.0. Italian national catalogue https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900465170 identifies historic print dated 1800–1834. Stage only, compare exact lettering and image before clearance."
+    },
+    {
+      "id": "rita-of-cascia",
+      "provider": "commons",
+      "file": "Sta. Rita de Casia - Ste. Ritte de Casia LCCN2001706265.jpg",
+      "evidence": "LOC pga.09871, historical print, no known restrictions, verify publication and exact creator."
+    },
+    {
+      "id": "rita-of-cascia",
+      "provider": "commons",
+      "file": "Rita de Casia, Manuel Navarro.jpg",
+      "evidence": "BNE digital record 0000164580, Manuel Navarro historical engraving; BNE attribution terms."
+    },
+    {
+      "id": "rita-of-cascia",
+      "provider": "commons",
+      "file": "Sta. Rita de Cassia.jpg",
+      "evidence": "National Library of Brazil historical engraving; verify source and US rights."
+    },
+    {
+      "id": "gregory-of-narek",
+      "provider": "commons",
+      "file": "Narek Matenadaran manuscript.jpg",
+      "evidence": "Yerevantsi own photo CC BY-SA 4.0, 1173 manuscript of Gregory's Book of Lamentations, Matenadaran MS 1568; examine image, underlying work and any institutional restrictions."
+    },
+    {
+      "id": "gregory-of-narek",
+      "provider": "commons",
+      "file": "Grigor Narekatsi Prostrate before Christ.jpg",
+      "evidence": "1173 manuscript MS 1568; inspect exact source and reproduction terms."
+    },
+    {
+      "id": "columban",
+      "provider": "commons",
+      "file": "SaintColumbanus.jpg",
+      "evidence": "Historical depiction claimed; source site and original provenance need confirmation, source crop and contrast adjustment; do not clear automatically."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "commons",
+      "file": "JeanEudes.png",
+      "evidence": "17th-century anonymous painting claimed; missing collection/date requires review."
+    },
+    {
+      "id": "jerome-emiliani",
+      "provider": "commons",
+      "file": "SAINT JEROME EMILIANI).jpeg",
+      "evidence": "Attributed to Giovanni Battista Piazzetta; verify original artwork source and exact reproduction, existing crop."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "provider": "commons",
+      "file": "Antonio Maria Zaccaria.jpg",
+      "evidence": "Subject-specific historic portrait candidate, verify source and rights."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "provider": "commons",
+      "file": "ZaccariaFerrariMorigia.jpg",
+      "evidence": "Subject-specific historical painting candidate; verify source and identity."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "provider": "commons",
+      "file": "EusebiodiVercelli.jpg",
+      "evidence": "BnF Français 185 folio 238, Richard de Montbaston, 14th century; uploader PD-self is inadequate, seek direct BnF reproduction."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "Tumba Carlo Acutis (cropped).jpg",
+      "sha256": "8bceda944b576798bb35547b6f6ce5ac78fc038d19e5ce794c8ddfe0b4638252",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tumba_Carlo_Acutis_(cropped).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: alternate contextual work or exact provenance/rights unresolved."
+    },
+    {
+      "id": "basil-and-gregory-nazianzen",
+      "title": "Icon with Three Church Fathers",
+      "sha256": "006afdd7fc4ce1a9f9ff4c3965fadb927082ec148f4a1aab393a5c5921c5ea35",
+      "source_url": "https://www.metmuseum.org/art/collection/search/464011",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "cornelius-and-cyprian",
+      "title": "S. Corneille, pape et martyr (St. Cornelius, Pope and Martyr), September 14th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "sha256": "77d200a0f63fa41a04914fa6fb25212565ab841e9f2cf299834f67aa91b242cf",
+      "source_url": "https://www.metmuseum.org/art/collection/search/420040",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "pontian-and-hippolytus",
+      "title": "St. Hippolyte, martyr (St. Hippolytus, Martyr), August 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+      "sha256": "a248a3fbea7028afe2c3ac03b0e9bd9b369dec05f3ed392d52f5865214fc2547",
+      "source_url": "https://www.metmuseum.org/art/collection/search/419889",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "title": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul",
+      "sha256": "22d6a0b2b5a25f7531c704db55d4ddf34971327fb3cf12efe761b91ce4cf634d",
+      "source_url": "https://www.metmuseum.org/art/collection/search/463547",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance record."
+    },
+    {
+      "id": "first-martyrs-of-rome",
+      "title": "Abdon and Sennen carrying the early Christian martyrs off for burial",
+      "sha256": "1cdd2fe045caa73fdcbb11d4e1696aab8af6e48b31828243a245f91b45b2a033",
+      "source_url": "https://www.metmuseum.org/art/collection/search/819364",
+      "decision": "not_selected",
+      "reason": "Not selected: alternate contextual work or exact provenance/rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Saint Angela Merici.jpg",
+      "sha256": "a252deb49ab6af0d1ed95acd71609dd398121226a6126338019d55cb3a84b021",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Angela_Merici.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: alternate contextual work or exact provenance/rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "San Antonio María Claret (Museo Nacional del Romanticismo de Madrid).jpg",
+      "sha256": "cefd2bcd8cdebae31599cb6cb912252c7f79a75c7391360824d431fc16413570",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_Mar%C3%ADa_Claret_(Museo_Nacional_del_Romanticismo_de_Madrid).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: alternate contextual work or exact provenance/rights unresolved."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "title": "DuchesneRSCJ.jpg",
+      "sha256": "f9fb496638b569ceb08285d71cce6156acbc31fe017f01203d3ffde3f73bb91d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DuchesneRSCJ.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: alternate contextual work or exact provenance/rights unresolved."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Blessed Francis Xavier Seelos.jpg",
+      "sha256": "563f7f19623d4b167ee28637fec8e977ea5c3578d55140e65b59de3cd2149c49",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blessed_Francis_Xavier_Seelos.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: alternate contextual work or exact provenance/rights unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Young Pope John XXIII.jpg",
+      "sha256": "a828db910a0486a907cef7f56eaf7761899b6d9960bac0cd06aa1a702deffb2f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_Pope_John_XXIII.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: alternate contextual work or exact provenance/rights unresolved."
+    }
+  ],
+  "held": [
+    {
+      "id": "anthony-mary-claret",
+      "reason": "Museum of Romanticism requires specific reproduction permission for its archive photographs; exact source file provenance and rights unresolved. https://www.cultura.gob.es/mromanticismo/colecciones/solicitud-de-imagenes.html"
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Exact museum reproduction and Italian heritage reuse basis unresolved."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "reason": "Anonymous devotional painting, exact creator/date not established."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "reason": "Historical portrait publication basis not established."
+    },
+    {
+      "id": "john-xxiii",
+      "reason": "Youth photograph original source and publication basis not established."
+    },
+    {
+      "id": "carlo-acutis",
+      "reason": "Modern tomb design underlying rights unresolved."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "reason": "Städel historical watercolor, public domain exact institutional record https://sammlung.staedelmuseum.de/en/work/ein-mosaik-in-santapollinare-in-classe-bei-ravenna ; direct download endpoint still needed."
+    }
+  ],
+  "strategy": "Exact-source acquisition; no automatic approvals."
+}
