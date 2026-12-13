@@ -3181,5 +3181,81 @@
       "en": "Faustyna Kowalska-Wilno.JPG — Bonio. Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
       "es": "Faustyna Kowalska-Wilno.JPG — Bonio. Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
     }
+  },
+  {
+    "asset": "/saints-artwork/padre-pio.webp",
+    "title": "Padre Pio.jpg",
+    "creator": "Roberto Dughetti",
+    "credit": "Lucia Dughetti / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+    "sha256": "f0c2ac77f18b49b07c02d1fadd705c5b55bf8097404f1ba6912c5859dc4bd4a8",
+    "caption": {
+      "en": "Signed 1966 portrait drawing of Saint Pio of Pietrelcina by Roberto Dughetti.",
+      "es": "Retrato dibujado y firmado de san Pío de Pietrelcina, por Roberto Dughetti, de 1966."
+    },
+    "credit_bilingual": {
+      "en": "Padre Pio.jpg — Roberto Dughetti. Lucia Dughetti / Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+      "es": "Padre Pio.jpg — Roberto Dughetti. Lucia Dughetti / Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+    }
+  },
+  {
+    "asset": "/saints-artwork/apollinaris-of-ravenna.webp",
+    "title": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png",
+    "creator": "Johann Anton Ramboux (1790–1866)",
+    "credit": "Städel Museum, Frankfurt am Main, Bib. 2472 I 98B",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ein_Mosaik_in_Sant%E2%80%99Apollinare_in_Classe_bei_Ravenna,_Apollinaris_von_Ravenna_darstellend,_aus_dem_7._Jahrhundert_(SM_bib2472i98b).png",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "3572a1654db75316f339463c2b83cfd99af48b46fbe1d47f014cb04e0e9dd951",
+    "caption": {
+      "en": "Nineteenth-century watercolor study of the ancient mosaic of Saint Apollinaris at Sant’Apollinare in Classe, Ravenna.",
+      "es": "Estudio en acuarela del siglo XIX del antiguo mosaico de san Apolinar en Sant’Apollinare in Classe, Rávena."
+    },
+    "credit_bilingual": {
+      "en": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png — Johann Anton Ramboux (1790–1866). Städel Museum, Frankfurt am Main, Bib. 2472 I 98B. Public domain.",
+      "es": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png — Johann Anton Ramboux (1790–1866). Städel Museum, Frankfurt am Main, Bib. 2472 I 98B. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/francis-xavier-seelos.webp",
+    "title": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif",
+    "creator": "Richard Koch",
+    "credit": "Historic American Buildings Survey, Library of Congress, HABS LA,36-NEWOR,54-1; la0050.photos.072937p",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Richard_Koch,_Photographer_January_1939_EAST_(REAR)_ELEVATION_-_TOWER_SEEN_ABOVE_ROOF_OF_A_PAROCHIAL_BUILDING_-_St._Mary%27s_Assumption_Church,_HABS_LA,36-NEWOR,54-1.tif",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "69d7b1b6b4261c214149cd1854c76c2a38f97bed96b5e1e9c1d871c762550ad3",
+    "caption": {
+      "en": "1939 HABS photograph of St. Mary’s Assumption Church in New Orleans, where Blessed Francis Xavier Seelos served and where his remains are enshrined; contextual photograph.",
+      "es": "Fotografía de 1939 de la iglesia de Santa María de la Asunción en Nueva Orleans, donde ejerció su ministerio el beato Francisco Javier Seelos y donde descansan sus restos; fotografía contextual."
+    },
+    "credit_bilingual": {
+      "en": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif — Richard Koch. Historic American Buildings Survey, Library of Congress, HABS LA,36-NEWOR,54-1; la0050.photos.072937p. Public domain.",
+      "es": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif — Richard Koch. Historic American Buildings Survey, Library of Congress, HABS LA,36-NEWOR,54-1; la0050.photos.072937p. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/seven-holy-founders-servites.webp",
+    "title": "Jeutendorf Pfarrkirche11.jpg",
+    "creator": "BSonne (photograph); Joseph Linck (altarpiece, 1731)",
+    "credit": "Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+    "sha256": "2bcca99dd9239c526855cf520e4d6af0de7697ccbe03cbc12af26d0659b0af3f",
+    "caption": {
+      "en": "Historic altar at Maria Jeutendorf, with Joseph Linck’s 1731 painting of the Seven Holy Founders of the Servite Order and flanking saints; photograph of the full altar.",
+      "es": "Altar histórico de Maria Jeutendorf con el cuadro de 1731 de Joseph Linck de los siete santos fundadores de la Orden de los Siervos de María y santos a los lados; fotografía del altar completo."
+    },
+    "credit_bilingual": {
+      "en": "Jeutendorf Pfarrkirche11.jpg — BSonne (photograph); Joseph Linck (altarpiece, 1731). Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+      "es": "Jeutendorf Pfarrkirche11.jpg — BSonne (photograph); Joseph Linck (altarpiece, 1731). Wikimedia Commons; former Servite monastery church, Maria Jeutendorf, Lower Austria, heritage object 29183. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jeutendorf_Pfarrkirche11.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+    }
   }
 ]
