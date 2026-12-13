@@ -2136,5 +2136,24 @@
       "en": "Thanksgiving in Camp — Winslow Homer (American, 1836–1910). CC0 1.0. Purchase from the J. H. Wade Fund",
       "es": "Thanksgiving in Camp — Winslow Homer (American, 1836–1910). CC0 1.0. Purchase from the J. H. Wade Fund"
     }
+  },
+  {
+    "asset": "/saints-artwork/therese-of-lisieux.webp",
+    "title": "Au Sacré-Cœur",
+    "creator": "Thérèse de Lisieux (1873–1897)",
+    "credit": "Histoire d’une âme, 1912 edition, digitized page 481",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Au_Sacr%C3%A9-C%C5%93ur_(Th%C3%A9r%C3%A8se_de_Lisieux).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "3dcf02e3dd5e3ec5cebd4380bb9a0daf20ec449146c81ce139cc13ee82cd0158",
+    "caption": {
+      "en": "Printed pages of Saint Thérèse’s poem ‘To the Sacred Heart’ (1895), from the 1912 edition of Story of a Soul. Contextual image, not a portrait.",
+      "es": "Páginas impresas del poema «Al Sagrado Corazón» (1895) de santa Teresa de Lisieux, de la edición de 1912 de Historia de un alma. Imagen contextual, no retrato."
+    },
+    "credit_bilingual": {
+      "en": "Thérèse de Lisieux — Au Sacré-Cœur, Histoire d’une âme (1912), public domain.",
+      "es": "Teresa de Lisieux — Au Sacré-Cœur, Historia de un alma (1912), dominio público."
+    }
   }
 ]

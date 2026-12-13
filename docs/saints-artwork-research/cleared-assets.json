@@ -4864,6 +4864,37 @@
         "en": "Thanksgiving in Camp — Winslow Homer (American, 1836–1910). CC0 1.0. Purchase from the J. H. Wade Fund",
         "es": "Thanksgiving in Camp — Winslow Homer (American, 1836–1910). CC0 1.0. Purchase from the J. H. Wade Fund"
       }
+    },
+    {
+      "id": "therese-of-lisieux",
+      "provider": "commons",
+      "title": "Au Sacré-Cœur",
+      "artist": "Thérèse de Lisieux (1873–1897)",
+      "credit": "Histoire d’une âme, 1912 edition, digitized page 481",
+      "date": "October 1895; reproduced in 1912",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Au_Sacr%C3%A9-C%C5%93ur_(Th%C3%A9r%C3%A8se_de_Lisieux).jpg",
+      "source_sha1": "2e11c219f1e4209798350b8bc62b3c4d7ae1e0c6",
+      "downloaded_sha256": "629e5e15c357599a97b0ec4e54ffc3937313f2d38dbe7c845c3eb846ae1fb671",
+      "artifact": "targeted",
+      "artifact_path": "images/therese-of-lisieux-1.webp",
+      "sha256": "3dcf02e3dd5e3ec5cebd4380bb9a0daf20ec449146c81ce139cc13ee82cd0158",
+      "asset_path": "frontend/public/saints-artwork/therese-of-lisieux.webp",
+      "url": "/saints-artwork/therese-of-lisieux.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact targeted contact sheet source-01: two printed pages of the poem; contextual writing, not a photograph or autograph manuscript.",
+      "rights_evidence": "Exact Commons revision 1068674771 explicitly documents life+100 and US pre-1931 publication. Thérèse died 1897; 1912 edition identified in file upload source, page 481. Reproduction of printed text; no new creative image claimed. The portrait by Céline Martin remains held.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Printed pages of Saint Thérèse’s poem ‘To the Sacred Heart’ (1895), from the 1912 edition of Story of a Soul. Contextual image, not a portrait.",
+        "es": "Páginas impresas del poema «Al Sagrado Corazón» (1895) de santa Teresa de Lisieux, de la edición de 1912 de Historia de un alma. Imagen contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Thérèse de Lisieux — Au Sacré-Cœur, Histoire d’une âme (1912), public domain.",
+        "es": "Teresa de Lisieux — Au Sacré-Cœur, Historia de un alma (1912), dominio público."
+      }
     }
   ],
   "shared_artwork": [
@@ -5419,5 +5450,6 @@
       "reason": "Not selected: incomplete rights or provenance, partial group subject, duplicate, or insufficient visual fit. Do not auto-publish."
     }
   ],
-  "institutional_clearance_commit": "0f4eb1ab25a672cdb9a89fc4be0db899aa0736ef"
+  "institutional_clearance_commit": "0f4eb1ab25a672cdb9a89fc4be0db899aa0736ef",
+  "exact_source_clearance_commit": "65df224d543e41c098c5dc95850e3cfe5e68ff9b"
 }
