@@ -1,0 +1,1734 @@
+{
+  "source_report_commit": "d279c41d91a02980bb5c3bfea300fe85a808873a",
+  "source_artifact_name": "commune-saints-artwork-remaining-review",
+  "prior_cleared_count": 233,
+  "new_cleared": [
+    {
+      "id": "frances-xavier-cabrini",
+      "provider": "commons",
+      "title": "Columbus Hospital, Chicago in 1922.png",
+      "artist": "Unknown photographer",
+      "credit": "History of Medicine and Surgery, and Physicians and Surgeons of Chicago, 1922, p. 310",
+      "date": "1922",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Columbus_Hospital,_Chicago_in_1922.png",
+      "source_sha1": "b2c46c14b2eedb8f40280d0f0c0032ac2cba8a44",
+      "downloaded_sha256": "c0f8d8dc65d30859b5c6d8498d197b6ac56c02a2b54f7884a2b71f48e3b1a8b7",
+      "artifact": "remaining",
+      "artifact_path": "images/frances-xavier-cabrini-1.webp",
+      "sha256": "4ec2a56ab67c817176ac13d72ea6986f0eaeacf745575d9e45f5a5170b3940f3",
+      "asset_path": "frontend/public/saints-artwork/frances-xavier-cabrini.webp",
+      "url": "/saints-artwork/frances-xavier-cabrini.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Columbus Hospital in Chicago, founded by Saint Frances Xavier Cabrini in 1905, as pictured in a 1922 publication.",
+      "rights_evidence": "Exact printed US publication, page 310, caption 2548 Lake View Avenue; source record https://commons.wikimedia.org/wiki/File:Columbus_Hospital,_Chicago_in_1922.png. US publication 1922, copyright expired; faithful scan. Archdiocese of Chicago and shrine independently confirm Cabrini established Columbus Hospital in 1905: https://cabrininationalshrine.org/about/ . Contextual image, not a portrait.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Columbus Hospital in Chicago, founded by Saint Frances Xavier Cabrini in 1905, as pictured in a 1922 publication.",
+        "es": "Hospital Columbus de Chicago, fundado por santa Francisca Javier Cabrini en 1905, según una publicación de 1922."
+      },
+      "credit_bilingual": {
+        "en": "Columbus Hospital, Chicago in 1922.png — Unknown photographer. History of Medicine and Surgery, and Physicians and Surgeons of Chicago, 1922, p. 310. Public domain.",
+        "es": "Columbus Hospital, Chicago in 1922.png — Unknown photographer. History of Medicine and Surgery, and Physicians and Surgeons of Chicago, 1922, p. 310. Dominio público."
+      }
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (14 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "artist": "Paco Marí (Francisco María Blanco, 1914–1972)",
+      "credit": "Fondo Marín–Kutxa Fototeka, supplied by Hauxe via GureGipuzkoa, image 14/25",
+      "date": "1954",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(14_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "source_sha1": "2c5f3b9d5c92276421794541f7072fa86c1178c6",
+      "downloaded_sha256": "5c295e7b80c6d2180262050e5de81ed4d82b82b37359916ca1c64736cf110eda",
+      "artifact": "remaining",
+      "artifact_path": "images/john-xxiii-8.webp",
+      "sha256": "41c52c7d8a4e6949357ffd61bac16eb48633b991f9e5a55b2bda561810ace330",
+      "asset_path": "frontend/public/saints-artwork/john-xxiii.webp",
+      "url": "/saints-artwork/john-xxiii.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Cardinal Angelo Roncalli, later Pope Saint John XXIII, at a baptism in Pasai Donibane, Spain, in 1954.",
+      "rights_evidence": "Exact source file revision 1226946660 identifies photographer, date, dry-plate negative, collection acquired in 1973 and supplied by Kutxa Fototeka under CC BY-SA 3.0; original photo licensed, not merely scan. No independent modern artwork focal. https://commons.wikimedia.org/w/index.php?oldid=1226946660 . Retain attribution, source, license and modification notice in both languages.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Cardinal Angelo Roncalli, later Pope Saint John XXIII, at a baptism in Pasai Donibane, Spain, in 1954.",
+        "es": "El cardenal Angelo Roncalli, futuro papa san Juan XXIII, en un bautismo en Pasai Donibane, España, en 1954."
+      },
+      "credit_bilingual": {
+        "en": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (14 de 25) - Fondo Marín-Kutxa Fototeka.jpg — Paco Marí (Francisco María Blanco, 1914–1972). Fondo Marín–Kutxa Fototeka, supplied by Hauxe via GureGipuzkoa, image 14/25. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(14_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (14 de 25) - Fondo Marín-Kutxa Fototeka.jpg — Paco Marí (Francisco María Blanco, 1914–1972). Fondo Marín–Kutxa Fototeka, supplied by Hauxe via GureGipuzkoa, image 14/25. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(14_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "maximilian-kolbe",
+      "provider": "commons",
+      "title": "Stara kaplica N-ow1927 fc30.jpg",
+      "artist": "Fczarnowski",
+      "credit": "Wikimedia Commons; historic wooden chapel, Niepokalanów, Poland",
+      "date": "Modern photograph of 1927 chapel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc30.jpg",
+      "source_sha1": "7b05d8d58b8d1392d3f1dc3426ac9acf30273f98",
+      "downloaded_sha256": "b8fc849007afb3151acdd03b2416e43fbec7fa87967e07c4fd8d3e2adb8e27b5",
+      "artifact": "remaining",
+      "artifact_path": "images/maximilian-kolbe-3.webp",
+      "sha256": "e59ebe75af5fdda22af37acd4307d212c16ef3d6f8cea5cbaa64e253c09db1c3",
+      "asset_path": "frontend/public/saints-artwork/maximilian-kolbe.webp",
+      "url": "/saints-artwork/maximilian-kolbe.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. The original wooden chapel at Niepokalanów, founded by Saint Maximilian Kolbe in 1927; contextual exterior photograph.",
+      "rights_evidence": "Exact file declares own work under CC BY-SA 4.0. Monastery history confirms Kolbe founded Niepokalanów in 1927: https://niepokalanow.pl/klasztor/historia/ ; shrine publication documents first Mass in the wooden chapel in November 1927. Exterior architecture, publicly visible, Poland Art. 33(1) https://www.wipo.int/wipolex/en/legislation/details/22307 and US 17 USC 120(a); historic functional architecture, no focal modern sculpture. Preserve same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "The original wooden chapel at Niepokalanów, founded by Saint Maximilian Kolbe in 1927; contextual exterior photograph.",
+        "es": "Capilla original de madera de Niepokalanów, fundado por san Maximiliano Kolbe en 1927; fotografía contextual del exterior."
+      },
+      "credit_bilingual": {
+        "en": "Stara kaplica N-ow1927 fc30.jpg — Fczarnowski. Wikimedia Commons; historic wooden chapel, Niepokalanów, Poland. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc30.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Stara kaplica N-ow1927 fc30.jpg — Fczarnowski. Wikimedia Commons; historic wooden chapel, Niepokalanów, Poland. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc30.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "provider": "commons",
+      "title": "Laureano Atlas-retrato de fray Francisco Díaz.jpg",
+      "artist": "Laureano Atlas, after Fray José Azcarate",
+      "credit": "Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid: Domingo Fernández de Arrojo, 1752",
+      "date": "1752",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_fray_Francisco_D%C3%ADaz.jpg",
+      "source_sha1": "3b95ed473079b911b220c5cd7b6147713ad35684",
+      "downloaded_sha256": "b2c87e79c323c682bcbb010bfff3ebf8d28c63e06f6a3a661daa019c356d4fad",
+      "artifact": "remaining",
+      "artifact_path": "images/augustine-zhao-rong-and-companions-10.webp",
+      "sha256": "f6406c37b54105d73f041f45316bfe035d780e2145669acc50824fdc13c5224b",
+      "asset_path": "frontend/public/saints-artwork/augustine-zhao-rong-and-companions.webp",
+      "url": "/saints-artwork/augustine-zhao-rong-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Historical engraving of Saint Francisco Díaz, one of the Chinese martyrs, published in 1752; Augustine Zhao Rong and the other companions are not depicted.",
+      "rights_evidence": "Exact file revision 934778487 identifies signed Manila engraving and Madrid publication 1752; edition independently corroborated by library catalog https://buscador.adabi.org.mx/vufind/Record/1111888 . Original historical print outside Spanish/Philippine and US copyright terms; faithful scan. Pontifical Mission Societies identifies Francisco Díaz among the Chinese martyrs: https://www.ppoomm.va/es/notizie-eventi/eventi/eventos/9-07-2024.html . No claim to depict Zhao Rong or whole group.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Francisco Díaz, one of the Chinese martyrs, published in 1752; Augustine Zhao Rong and the other companions are not depicted.",
+        "es": "Grabado histórico de san Francisco Díaz, uno de los mártires de China, publicado en 1752; no aparecen san Agustín Zhao Rong ni los demás compañeros."
+      },
+      "credit_bilingual": {
+        "en": "Laureano Atlas-retrato de fray Francisco Díaz.jpg — Laureano Atlas, after Fray José Azcarate. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid: Domingo Fernández de Arrojo, 1752. Public domain.",
+        "es": "Laureano Atlas-retrato de fray Francisco Díaz.jpg — Laureano Atlas, after Fray José Azcarate. Juan de Navamuel, Cueba de Santo Domingo en Segovia, Madrid: Domingo Fernández de Arrojo, 1752. Dominio público."
+      }
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "provider": "commons",
+      "title": "Baitenhausen Kirche Querhausfresko links Meersburg detail 7.jpg",
+      "artist": "Johann Wolfgang Baumgartner (1712–1761); photograph by Andreas Praefcke",
+      "credit": "Wallfahrtskirche Maria zum Berge Karmel, Baitenhausen, Meersburg, Germany",
+      "date": "1760 fresco; modern photograph",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baitenhausen_Kirche_Querhausfresko_links_Meersburg_detail_7.jpg",
+      "source_sha1": "05a410fc7c7c5407ed967bfad7feec81527d0e18",
+      "downloaded_sha256": "0d4fa318de33f140da0c90895d91fe06aa1406701fcf3fb8fe28d5fbede54d3b",
+      "artifact": "remaining",
+      "artifact_path": "images/most-holy-name-of-mary-4.webp",
+      "sha256": "abdc437c47f3369fc6a5908924c3870f9e14cea2d4eba0e7c088c267b67b2b44",
+      "asset_path": "frontend/public/saints-artwork/most-holy-name-of-mary.webp",
+      "url": "/saints-artwork/most-holy-name-of-mary.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Marian symbolism in a 1760 fresco: a crescent moon and stars, from a composition honoring Mary as beautiful as the moon. Contextual image for the Holy Name of Mary.",
+      "rights_evidence": "Exact source record identifies artist, 1760 fresco and photographer's own public-domain dedication (PD-self); original fresco outside German and US copyright terms. Source describes moon and stars as Marian monogram and contextualizes the fresco's Song of Songs 6:9 inscription. https://commons.wikimedia.org/wiki/File:Baitenhausen_Kirche_Querhausfresko_links_Meersburg_detail_7.jpg . No claim to be specific feast artwork.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Marian symbolism in a 1760 fresco: a crescent moon and stars, from a composition honoring Mary as beautiful as the moon. Contextual image for the Holy Name of Mary.",
+        "es": "Simbolismo mariano en un fresco de 1760: luna creciente y estrellas, de una composición que honra a María como hermosa cual la luna. Imagen contextual del Santo Nombre de María."
+      },
+      "credit_bilingual": {
+        "en": "Baitenhausen Kirche Querhausfresko links Meersburg detail 7.jpg — Johann Wolfgang Baumgartner (1712–1761); photograph by Andreas Praefcke. Wallfahrtskirche Maria zum Berge Karmel, Baitenhausen, Meersburg, Germany. Public domain.",
+        "es": "Baitenhausen Kirche Querhausfresko links Meersburg detail 7.jpg — Johann Wolfgang Baumgartner (1712–1761); photograph by Andreas Praefcke. Wallfahrtskirche Maria zum Berge Karmel, Baitenhausen, Meersburg, Germany. Dominio público."
+      }
+    },
+    {
+      "id": "martin-de-porres",
+      "provider": "commons",
+      "title": "Casa San Martin de Porres01.jpg",
+      "artist": "Pitxiquin",
+      "credit": "Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru",
+      "date": "Modern photograph of historic house",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg",
+      "source_sha1": "75067551045cdd80159dc5ce6e4c894acf4c33a2",
+      "downloaded_sha256": "dee0be9833e3985de5e770a28997f7795adb6c4d38a9a018629193417b2a04eb",
+      "artifact": "remaining",
+      "artifact_path": "images/martin-de-porres-3.webp",
+      "sha256": "2f053483e087fd1dc8123f900dbf9aca816dac4d5ac7799647514af6316d1adb",
+      "asset_path": "frontend/public/saints-artwork/martin-de-porres.webp",
+      "url": "/saints-artwork/martin-de-porres.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound remaining-inventory contact sheet inspected at d279c41d91a02980bb5c3bfea300fe85a808873a. Historic birthplace site of Saint Martin de Porres in Lima; contextual exterior photograph, not a portrait.",
+      "rights_evidence": "Exact own-work photograph CC BY-SA 4.0, source category and facade identify historic Casa natal (LIM-298). World Monuments Fund Lima heritage guide identifies birthplace at Jr. Callao 535, sixteenth-century site: https://www.wmf.org/sites/default/files/article/pdfs/lima%20book-high.pdf#page=45 . File description gives a conflicting street name, not repeated in caption; source category and visual facade identify house. Peru copyright Decree 822 Art. 43(e) permits exterior facade reproduction, credit location and creator if known https://www.wipo.int/wipolex/en/legislation/details/3412 ; US 17 USC 120(a). No focal modern sculpture; retain same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Historic birthplace site of Saint Martin de Porres in Lima; contextual exterior photograph, not a portrait.",
+        "es": "Lugar histórico del nacimiento de san Martín de Porres en Lima; fotografía contextual del exterior, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Casa San Martin de Porres01.jpg — Pitxiquin. Wikimedia Commons; Casa natal de San Martín de Porres, Lima, Peru. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg | https://creativecommons.org/licenses/by-sa/4.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ],
+      "categories": [
+        "Carlo Acutis"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ],
+      "categories": [
+        "Angela Merici"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ],
+      "categories": [
+        "Antoni Maria Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ],
+      "categories": [
+        "Columbanus"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ],
+      "categories": [
+        "Jean Eudes"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ],
+      "categories": [
+        "Cristóbal Magallanes Jara",
+        "Mexican martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ],
+      "categories": [
+        "Miguel Pro"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ],
+      "categories": [
+        "Rose Philippine Duchesne",
+        "Sacred Heart Academy (St. Charles, Missouri)"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ],
+      "categories": [
+        "Josephine Bakhita"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ],
+      "categories": [
+        "Maria Goretti"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ],
+      "categories": [
+        "Charbel Makhlouf"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ],
+      "categories": [
+        "Eusebius of Vercelli"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ],
+      "categories": [
+        "Anthony Mary Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ],
+      "categories": [
+        "Jerome Emiliani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ],
+      "categories": [
+        "Saint Giovanni Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ],
+      "categories": [
+        "Saint Pancratius"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ],
+      "categories": [
+        "Vietnamese Martyrs"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ],
+      "categories": [
+        "Charles Lwanga",
+        "Martyrs of Uganda"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "provider": "commons",
+      "file": "Laureano Atlas-retrato de Mateo Alonso Leciniana.jpg",
+      "evidence": "Exact 1752 Madrid publication by Juan Navamuel, signed Laureano Atlas print; contextual portrait of one Vietnamese martyr, not Andrew or whole group. https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_Mateo_Alonso_Leciniana.jpg ; edition catalog https://buscador.adabi.org.mx/vufind/Record/1111888 . Inspect exact file."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Notre-Dame du Mont-Carmel (39).JPG",
+      "sha256": "2ebd5699fa15fd032440ab97be2bfa73685638811a075f21d81ee264c7b81234",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Notre-Dame_du_Mont-Carmel_(39).JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Baitenhausen Kirche Querhausfresko links Meersburg detail 7.jpg",
+      "sha256": "abdc437c47f3369fc6a5908924c3870f9e14cea2d4eba0e7c088c267b67b2b44",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baitenhausen_Kirche_Querhausfresko_links_Meersburg_detail_7.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance row."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "\" Igreja Sagrada Família em Porto Alegre \" 003.jpg",
+      "sha256": "7d66bf632a3ade35b30d81fa33bb84e7c2a4b04bdbf8008f12f0f3a07cfa6041",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%22_Igreja_Sagrada_Fam%C3%ADlia_em_Porto_Alegre_%22_003.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Basílica de São Francisco das Chagas (Canindé) 026.JPG",
+      "sha256": "d6668fcca082fc677987a854a4d01c436adbdcdcc9995c9dc16ae5941ebfa5a3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_S%C3%A3o_Francisco_das_Chagas_(Canind%C3%A9)_026.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "2007-08-14--Procession of the Epitaphios--Dormition of the Virgin Mary.jpg",
+      "sha256": "cc10a4675cbb05f0cd309800cb30230095e029cc14926a2cd0b21eb46b6183a5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2007-08-14--Procession_of_the_Epitaphios--Dormition_of_the_Virgin_Mary.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "El Puente del Arzobispo Nuestra Señora Virgen de la Bienvenida 942.jpg",
+      "sha256": "2bbaf4eef81fbc1615d2b754cb8d7561aecc701e4994af012a0b88c93e0cd3d2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_Puente_del_Arzobispo_Nuestra_Se%C3%B1ora_Virgen_de_la_Bienvenida_942.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "2013-08-14--Procession of the Epitaphios--Dormition of the Virgin Mary.JPG",
+      "sha256": "f818944133a373da14f5549104c75c87326c52d4c8423acbe6f7f3fa40f7cd5e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013-08-14--Procession_of_the_Epitaphios--Dormition_of_the_Virgin_Mary.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "מנזר האחיות מציון - הכרמל (34).JPG",
+      "sha256": "14a1f7d731ecb40f7d2b624ba69362843c8903ed0cfe0bec9085933bfab2a472",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A0%D7%96%D7%A8_%D7%94%D7%90%D7%97%D7%99%D7%95%D7%AA_%D7%9E%D7%A6%D7%99%D7%95%D7%9F_-_%D7%94%D7%9B%D7%A8%D7%9E%D7%9C_(34).JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Frančiškanska cerkev Marijinega Oznanenja (2763530464).jpg",
+      "sha256": "18740b32904116bb235eb3af8e30faed36da844810ae1d5e4131b3cd7e82c236",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C4%8Di%C5%A1kanska_cerkev_Marijinega_Oznanenja_(2763530464).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Detalle de fachada, Madrid.JPG",
+      "sha256": "c09f6b27a57ce4200541459604e7cd583b592da76f5ddf40b36c44d975fbd0dc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Detalle_de_fachada,_Madrid.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Aurach-0027.jpg",
+      "sha256": "375d80b932527cd262bb96fb6c50f77213469f6a1ea062e8c49495290a77c475",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aurach-0027.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "most-holy-name-of-mary",
+      "title": "Hammerherrnhaus in Kathal 013.jpg",
+      "sha256": "d4d19526b9dc845ef0accad0d1b60ec27b9b9f2a7e94f429dff0f712e8b59ce2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hammerherrnhaus_in_Kathal_013.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Brenno Useria - Oratorio 1049.JPG",
+      "sha256": "b53e8079d4e86a00aef6f6ed2d55353f3800c05586e5b903cde718e08001d14a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brenno_Useria_-_Oratorio_1049.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Chiesa del Carmine (Mesagne) - colonna.jpg",
+      "sha256": "cb7e4cd0011a2169586c3c901125f484589d03f448b22511d5e2c6c49389f030",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chiesa_del_Carmine_(Mesagne)_-_colonna.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Covent Garden, Corpus Christi Catholic Church, Carlo Acutis memorial (cropped).jpg",
+      "sha256": "1fd53ea2f8a7d74bfe4112c22c4d76cb289dd70d60e9d05a4646b8fd222c2a9d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Covent_Garden,_Corpus_Christi_Catholic_Church,_Carlo_Acutis_memorial_(cropped).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "St. Carlo Acutis Church.png",
+      "sha256": "a61d13728220b8e8d5daf0fc4cf9dc6632b85262b5e2b0c64e9626d6c8fd38cd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Carlo_Acutis_Church.png",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Campinas - 13 de setembro-95.jpg",
+      "sha256": "0a8232ca561ca3d8f44a755441d2a819ca8e3bd0fc1a43695a8417afe83c8805",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campinas_-_13_de_setembro-95.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Campinas - 13 de setembro-96.jpg",
+      "sha256": "1ee47ba81a153deb160cfb458bfdfbc6f6197bf72836046a792edc4572bf16d1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campinas_-_13_de_setembro-96.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Oratorio Carlo Acutis en el Instituto Nuestra Señora de Itatí (INSI) de Capioví, Misiones, Argentina.jpg",
+      "sha256": "7c7494b42108db3f89fe0a6604e13ba9606e2d08a7fffc1fa780c782b94e704b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oratorio_Carlo_Acutis_en_el_Instituto_Nuestra_Se%C3%B1ora_de_Itat%C3%AD_(INSI)_de_Capiov%C3%AD,_Misiones,_Argentina.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Oratorio Carlo Acutis en el Instituto Nuestra Señora de Itatí (INSI) de Capioví, Provincia de Misiones, Argentina.jpg",
+      "sha256": "d2c0d47e4ccd6854aed2f9ecbd05add450262a1a8f5992c25ec5bab70cd3351b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oratorio_Carlo_Acutis_en_el_Instituto_Nuestra_Se%C3%B1ora_de_Itat%C3%AD_(INSI)_de_Capiov%C3%AD,_Provincia_de_Misiones,_Argentina.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Campinas - 13 de setembro-96 (cropped).jpg",
+      "sha256": "2d23ee8171d83cad8f9a3aa538ee3c57932e6cd6f7708d5c8bbda3b8cc80116d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campinas_-_13_de_setembro-96_(cropped).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carfin Grotto, 28 January 2026 - Carlo Acutis 03.jpg",
+      "sha256": "752f2700a9e544649aaf8152e8321522be10b263188851bf81a387443db0aa84",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carfin_Grotto,_28_January_2026_-_Carlo_Acutis_03.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "St. Anton (Kempten) 03.jpg",
+      "sha256": "93a645588a9be5dc7b14d2960fd0acf4442ee685efb051e4a0088c5d93b9ea75",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Anton_(Kempten)_03.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "St. Anton (Kempten) 14.jpg",
+      "sha256": "98c328a308f81f2f51f8e6be4b416dba0024d04c128f4e4d7f1fc918d916004d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Anton_(Kempten)_14.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Saint Angela Merici.jpg",
+      "sha256": "a252deb49ab6af0d1ed95acd71609dd398121226a6126338019d55cb3a84b021",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Angela_Merici.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Couvent des Ursulines - Château-Gontier 23.JPG",
+      "sha256": "c0f3ca13855d274f012d63df39f4b36ef98194739acadf3ecc7a539f99d4b775",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Couvent_des_Ursulines_-_Ch%C3%A2teau-Gontier_23.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "319BresciaSAngelaInside.jpg",
+      "sha256": "1f7c9a13956b3379cade915ea6334c0bcf2f49c1833a12cf58796aa699cd0266",
+      "source_url": "https://commons.wikimedia.org/wiki/File:319BresciaSAngelaInside.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "320BresciaSAngelaInside.jpg",
+      "sha256": "4c138f3919800e7c218ed01befb6434d43d04b7b968f8c168169c45eefc6b917",
+      "source_url": "https://commons.wikimedia.org/wiki/File:320BresciaSAngelaInside.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Kapelle St Ursula Schule Geisenheim (002).jpg",
+      "sha256": "be88e0308853d0972dbab6a56189efa877e5043f13e1218f5500661c8b954dc3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kapelle_St_Ursula_Schule_Geisenheim_(002).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "S.-Angela- corpo esposto.jpg",
+      "sha256": "97b00aaf17237ef16dab405af3052ebc7e24b641289a87576f39894b84c708fa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S.-Angela-_corpo_esposto.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "2019 Klasztor Urszulanek Unii Rzymskiej w Bardzie 07.jpg",
+      "sha256": "4099106bb3d9f80023f2d994dd6aab6592bc01ebccb3984092aaa9ae6c374291",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019_Klasztor_Urszulanek_Unii_Rzymskiej_w_Bardzie_07.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Angela Merici (1947) Charles Tangelder terracotta.jpg",
+      "sha256": "a898f7c1df984a0c189408f58f4f906742d299df3f9fa8df57fa97dc24bd670f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Angela_Merici_(1947)_Charles_Tangelder_terracotta.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "P1070843 taller on treballà antoni maria claret.JPG",
+      "sha256": "331eafeba6842e1b2e57a8c6a73bcf750505cdd0b8061a705707f51cc7e3fd1a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P1070843_taller_on_treball%C3%A0_antoni_maria_claret.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Acuarela 21.JPG",
+      "sha256": "907eee943931dea77a195a3f24039ad72993e8032f41a5cb1671fe57b6e6bab0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acuarela_21.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Visita Isabel-II.JPG",
+      "sha256": "4b9ed67598ee5eb88015dd1b970cfd9d59f8d93c20067fe8dbe216a2fcd9662a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Visita_Isabel-II.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Igualada - carrer Sant Antoni Maria Claret.jpg",
+      "sha256": "ebaf8ec23105ffd1bcc90f0abbf378be9b9b165a21e690f7a303aa10f848e987",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Igualada_-_carrer_Sant_Antoni_Maria_Claret.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Antonius Maria Claret y Clará - Santa Lucía de Tirajana.jpg",
+      "sha256": "2469e5beb993f748f48d30532209b9a80de28540cb32cd071b111ef9aaed5149",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antonius_Maria_Claret_y_Clar%C3%A1_-_Santa_Luc%C3%ADa_de_Tirajana.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Azulejo Claret.jpg",
+      "sha256": "432c65d92ea82bb0b96898f2083284f047faf805d2eac5626d37d39eb4d4dfba",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Azulejo_Claret.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "P Claret241.jpg",
+      "sha256": "b91a61cf7379824360036945efda31c3dfbd1293d49c8be95f1b9c920b53142c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P_Claret241.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "CasanatalClaret.jpg",
+      "sha256": "8a75ab919798b24ee9f667c752650140271152fe6d913e0caa01cb3bb1814368",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CasanatalClaret.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Fotos Claret612.jpg",
+      "sha256": "f3df0b02265dde38b16a4a67dd51e8a14445f78a55a95c8948ce8a3fedd1e1cb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fotos_Claret612.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Sepulcro Claret.jpg",
+      "sha256": "7cde2e59a64997333fc655309db1e32a15dcb49debccc671cbff50a291051a39",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sepulcro_Claret.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Despulles del Pare Claret.jpg",
+      "sha256": "86c676742f31d2dae1e4255aac34e7c42c7451b99f733c98d10f96ebdfe26155",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Despulles_del_Pare_Claret.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Granada - Abadía del Sacromonte, claustro 16.jpg",
+      "sha256": "3ed843b3c51cc2d4792596164c0e5d9760871f2cab9a002b367a270693580ee6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Granada_-_Abad%C3%ADa_del_Sacromonte,_claustro_16.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Jean Eudes et son tonneau.jpg",
+      "sha256": "218a136b82161e4e3952d730c8118027d68057005becdba559ac4980ba48f445",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Eudes_et_son_tonneau.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Jeaneudes.JPG",
+      "sha256": "abaf57402067c1c503ac058ad92d2a4ff5635ac50d09bb3fba5ca93fcab16a00",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jeaneudes.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Caen notredamedecharite cpa reliquaires.jpg",
+      "sha256": "c0a88898e2da5d07a189f625fb95b5104e137d3ab5bb07ab9f491f752167c411",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caen_notredamedecharite_cpa_reliquaires.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Caen notredamedecharite cpa autel 1909.jpg",
+      "sha256": "7a03f5958c7e7d4dc4461636fb044212b7cb748948ffc7c0b6691ec2191dad7c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caen_notredamedecharite_cpa_autel_1909.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Chez Petites Soeurs des Pauvres à St Pern.JPG",
+      "sha256": "bea54f08285ffcff23f0fb77ba1b472c1d191061062b56de16aa8dcac382a3dc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chez_Petites_Soeurs_des_Pauvres_%C3%A0_St_Pern.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Sacquenay (21) Église Saint-Pierre et Saint-Paul - Intérieur - Peinture murale - Saint-Jean-Eudes - 01.jpg",
+      "sha256": "f7289b15c2b4649c57cda3b93b09acc4b309c3efda92b1e67e68a4be63ff8a9b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sacquenay_(21)_%C3%89glise_Saint-Pierre_et_Saint-Paul_-_Int%C3%A9rieur_-_Peinture_murale_-_Saint-Jean-Eudes_-_01.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Sacquenay (21) Église Saint-Pierre et Saint-Paul - Intérieur - Peinture murale - Saint-Jean-Eudes - 03.jpg",
+      "sha256": "e167793b6bae15ddc32813ea89d80ebbaa4b04f5ebf5e4358732ddf614a0bead",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sacquenay_(21)_%C3%89glise_Saint-Pierre_et_Saint-Paul_-_Int%C3%A9rieur_-_Peinture_murale_-_Saint-Jean-Eudes_-_03.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Sacquenay (21) Église Saint-Pierre et Saint-Paul - Intérieur - Peinture murale - Saint-Jean-Eudes - 02.jpg",
+      "sha256": "3c13f52765b6847af62e719c232cd5a3a190cdc1b3f64d15037974849749d576",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sacquenay_(21)_%C3%89glise_Saint-Pierre_et_Saint-Paul_-_Int%C3%A9rieur_-_Peinture_murale_-_Saint-Jean-Eudes_-_02.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Intérieur Église Saint Étienne - Caen (FR14) - 2021-11-13 - 38.jpg",
+      "sha256": "4e82120eb28c14efd40e013036b8663c1916132a03f593550415b96b226b358d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_%C3%89glise_Saint_%C3%89tienne_-_Caen_(FR14)_-_2021-11-13_-_38.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Statue de Saint-Jean-Eudes dans l'église Saint-Pierre de Putanges. (Putanges-le-Lac).jpg",
+      "sha256": "03d986d814b2a0d168add1e2a07e6ff3e1be8ed71fcd84cc9a7a028aab653ffe",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Statue_de_Saint-Jean-Eudes_dans_l%27%C3%A9glise_Saint-Pierre_de_Putanges._(Putanges-le-Lac).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Pléneuf-Val-André - Chapelle Notre-Dame (intérieur - statue) 03.jpg",
+      "sha256": "1dc6cd047acb4c39ea992a80b0818207f9e668d1d21ab4da7af762318202f7ad",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pl%C3%A9neuf-Val-Andr%C3%A9_-_Chapelle_Notre-Dame_(int%C3%A9rieur_-_statue)_03.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Mariage mystique.jpg",
+      "sha256": "cdebd6b2c02ef2a3b874160966ea93a8a1f6e0609996b40332983da1534a7ad4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mariage_mystique.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Casa de San Martin de Porres.JPG",
+      "sha256": "cd90fe85c3754ff94fd4c245897103a22e457f790eb5a81d885abbaf040d72be",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_de_San_Martin_de_Porres.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Casa San Martin de Porres01.jpg",
+      "sha256": "2f053483e087fd1dc8123f900dbf9aca816dac4d5ac7799647514af6316d1adb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres01.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance row."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Casa San Martin de Porres.jpg",
+      "sha256": "a6efa1aa8aa64bd7aae18b2a887e53ae68c489f0e261d7488d3942c17b7b269e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "San Martin de Porres in Lima.JPG",
+      "sha256": "a3526af4a77f83058db6040b893f3cf1d217a52a5285990924a088e1e7ae0f5e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Martin_de_Porres_in_Lima.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Casa San Martin de Porres02.jpg",
+      "sha256": "743a87081e6458239d9027b7ade35c83e4adbe7b6a4f90896687aa5559f2bb09",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_San_Martin_de_Porres02.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Primer pati de la casa natal de San Martín de Porres01.jpg",
+      "sha256": "32c19d23995873872e694f2199fbe8ff2fce19c7b063ba67752f6b840d09958f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Primer_pati_de_la_casa_natal_de_San_Mart%C3%ADn_de_Porres01.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Pessebre a la casa de San Martín de Porres.jpg",
+      "sha256": "4318091675dca6e621e413d9368719f22e6d596e0290737f4eb259155854ba7a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pessebre_a_la_casa_de_San_Mart%C3%ADn_de_Porres.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Primer pati de la casa natal de San Martín de Porres02.jpg",
+      "sha256": "649ee7f9f6f6add2c4175c4616c9cc62c54c04846747083d63af8e995ae0d319",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Primer_pati_de_la_casa_natal_de_San_Mart%C3%ADn_de_Porres02.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Interior de la casa natal de San Martín de Porres04.jpg",
+      "sha256": "e68a8ae6b6f8fc93d85d40f932427c7337529605f0f4d31dab6b9aff54250b37",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interior_de_la_casa_natal_de_San_Mart%C3%ADn_de_Porres04.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Capella dedicada a San Martín de Porres a la Casa Natal del sant2.jpg",
+      "sha256": "787f3f51938183c327bace7d2f2afcbd2ae9f2ddee227ba76218c576bb8fd78a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capella_dedicada_a_San_Mart%C3%ADn_de_Porres_a_la_Casa_Natal_del_sant2.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Estàtua de San Martín de Porres situada a la seva capella de la casa natal del sant.jpg",
+      "sha256": "06c2b90cd580f85784aa096cbc7b4c0229a053aec7187e33be16e5601dbbbf3d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Est%C3%A0tua_de_San_Mart%C3%ADn_de_Porres_situada_a_la_seva_capella_de_la_casa_natal_del_sant.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "martin-de-porres",
+      "title": "Capella dedicada a San Martín de Porres a la Casa Natal del sant1.jpg",
+      "sha256": "f18e6970c4dc5bd900c485ef03bba77e96b58ce3712ad0b78e45e4e9cd08435f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capella_dedicada_a_San_Mart%C3%ADn_de_Porres_a_la_Casa_Natal_del_sant1.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "title": "Columbus Hospital, Chicago in 1922.png",
+      "sha256": "4ec2a56ab67c817176ac13d72ea6986f0eaeacf745575d9e45f5a5170b3940f3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Columbus_Hospital,_Chicago_in_1922.png",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance row."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Agustin Pro (1891-1927).jpg",
+      "sha256": "68999450f9b7ffe61d9d5b87f7f31f8d3621f05804f2f354a01520331ce46962",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Agustin_Pro_(1891-1927).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Pro's execution (1927).jpg",
+      "sha256": "8e20b1d6b8f35cf99dd13bee25e2bc88b5ba481fbc29ab5cefba999c0d29268e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Pro%27s_execution_(1927).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Agustin Pro before his execution (November 23, 1927).jpg",
+      "sha256": "25232d848ebe11b4c2647936dcc8e1d31c3c7cdb17de5b08ee33080fcee0acb3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Agustin_Pro_before_his_execution_(November_23,_1927).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "title": "Collégiale Saint-André - Intérieur 03.jpg",
+      "sha256": "1be216b0592bc2cbf464091bcf7f89ddb1c5be54a3818292b6b5a8c5ba10f205",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coll%C3%A9giale_Saint-Andr%C3%A9_-_Int%C3%A9rieur_03.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "title": "Collégiale Saint-André - Intérieur 04.jpg",
+      "sha256": "f930224200469bd775db3850dc755a89fdf49adc3a1f86ea34ceb8c4ae7aac3c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coll%C3%A9giale_Saint-Andr%C3%A9_-_Int%C3%A9rieur_04.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc13.jpg",
+      "sha256": "9a6e6b783cb7c08badf70bfe8a613ad8ac9b435b3bf4315dff444a7b7707f9ea",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc13.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc28.jpg",
+      "sha256": "fc3db76afd8a76f39ba3013de58a327a437484a4588ba3d9d669b058193d059f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc28.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc30.jpg",
+      "sha256": "e59ebe75af5fdda22af37acd4307d212c16ef3d6f8cea5cbaa64e253c09db1c3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc30.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance row."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc03.jpg",
+      "sha256": "7dfc30ec4d9d628f811f4f48919ecc7fde8c67afc467f9f30256828dc96fd6e6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc03.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc01.jpg",
+      "sha256": "9747d6afb64f9b5d691f418c752315949495c2375f4729aa8eb95db3ad278862",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc01.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc02.jpg",
+      "sha256": "aa7ea518f8f49c526cce899de094d4bad722a4a4b01f4606f1807d0147f7ac8a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc02.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc06.jpg",
+      "sha256": "3b69b6508cdb9fdb851348fbb1d7f56f99375babaae910f1d5defa26c6ef7aee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc06.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc04.jpg",
+      "sha256": "856af602bdfcc0c6e4415c0a466bd1e125f531bf9849b5fe6cd9e6a3f942f0ce",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc04.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc08.jpg",
+      "sha256": "698833e28f405301fa37ab0b913bf7902d6d1abaebcd963a686f08752a6203e8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc08.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc09.jpg",
+      "sha256": "135be386d6bc7fc335742abbbc6e32ec25b8da8b93ffe6957f30d139cd9ed49b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc09.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc10.jpg",
+      "sha256": "f2dea2b0e2ab88e0ec0ca3548bd0cde1daeb9253f2512be321a38943471083dc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc10.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maximilian-kolbe",
+      "title": "Stara kaplica N-ow1927 fc11.jpg",
+      "sha256": "c7850cf5a3b52f9aedf6ac1100e1ca3e1a8598cc6ff374463b1aa9541d8a64e7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stara_kaplica_N-ow1927_fc11.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "07934jfSan Pablo Apostol Parish Churches Tondo, Manilafvf 22.jpg",
+      "sha256": "9863d1b0b75fed8daa49315227ca7d34de89130600ca3dd513a5b44e1fc206d7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:07934jfSan_Pablo_Apostol_Parish_Churches_Tondo,_Manilafvf_22.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Amine Bendriouch man's blue suit.jpg",
+      "sha256": "79135972cc1a482bcb076c22cf49f378631fd477bb55d442c45d1e9f1f340010",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amine_Bendriouch_man%27s_blue_suit.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Cascina Antica.jpg",
+      "sha256": "034918513b81408ae4b16de6ef17b2be24032cb04713bf08c56d533261e7da85",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cascina_Antica.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Altare dedicato a Santa Maria Goretti, tomba di Angelina Pirini.jpg",
+      "sha256": "17974b0c2888c24da3f0b00a022c685048dcb82e6b8177258f8bf28629355f6c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altare_dedicato_a_Santa_Maria_Goretti,_tomba_di_Angelina_Pirini.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria-Goretti-Schule Heimbach-Weis.jpg",
+      "sha256": "13f9fb2d5e35c153962007dfb145df88b99026c892ded9effdb18e9f9b2097f1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria-Goretti-Schule_Heimbach-Weis.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Targa goretti stazione colleferro.jpg",
+      "sha256": "128dcf0d3f03261909e7cc7f4e01fe698f9423638df752fac8c0c10215099d65",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Targa_goretti_stazione_colleferro.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti foco - recolorida.jpg",
+      "sha256": "302953a5cbb1410921e5794366eede4914007c23094713fc69e73c20657ec086",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Goretti_foco_-_recolorida.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti - foto recolorida.jpg",
+      "sha256": "34a8bd5dc0b1915a6343f3e8a8a180aab6c50524c03b26cddb58a3ba0e989c3d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Goretti_-_foto_recolorida.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti - foto original.jpg",
+      "sha256": "e5fbb2fe13e2c5d1d012847ffd80dfc877620fe0ec547dce1c062e141f240de9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Goretti_-_foto_original.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Chiesa di San Francesco d'Assisi 36.jpg",
+      "sha256": "2dac2e1daa82397181eb4d39219207b6f05d3733e298e80a76c37c5709edd066",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Francesco_d%27Assisi_36.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Chiesa di San Francesco d'Assisi 37.jpg",
+      "sha256": "a705a42599e7b9de58771e4d888bfa4de32a8053569f296b47674223800d7f20",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Francesco_d%27Assisi_37.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "Familie Roncalli - ouders paus - Italië.jpg",
+      "sha256": "f4df69f5e924f07e7f8ccd3767eeaf880d11add6ef39a5b60f8d8a644cf6fef4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Familie_Roncalli_-_ouders_paus_-_Itali%C3%AB.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (1 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "308d60fe0fca707ef1566078a6ae1a2065fe2dc18f8762ea3e0eccf029f260f5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(1_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (10 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "479ffd4a17754703aa0f58c7625e74e114733a047309aa225d2ebf43ad8da5b7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(10_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (11 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "b7ca91a909ffa653d496cdbffbad713d3fb91797ed7f1c2068af124a72280bc3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(11_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (12 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "4e261d05822c4e2dc327ba9897ec73b05594500d3f6076fb8e5401793b6c5840",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(12_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (13 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "07b8a3ef5a59cca3b891e831facb8e63e551ac2e7e1019eb056e403049b149f6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(13_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (14 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "41c52c7d8a4e6949357ffd61bac16eb48633b991f9e5a55b2bda561810ace330",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(14_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance row."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (15 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "85e8c1f44e6b73554072d0733220bccaad034a3b866a412943bfabcf57e0df9c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(15_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (16 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "31e4e671d414f5a84989635bd32c05adf73ec3c93a335b47be5b56a57abc2d82",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(16_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (17 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "f3157a711d523c8bfa00c51e851dd254c59c7af95196b92ba06621c9cad7244f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(17_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (18 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "faf77bbd62840b215ed9e8586bf76c544a3f4eba70b5135a9c6ba39908ac40c1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(18_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-xxiii",
+      "title": "El entonces cardenal Roncali y posteriormente papa Juan XXIII en Pasai Donibane durante la celebración del bautizo de la sobrina de monseñor Laboa, María Luisita (19 de 25) - Fondo Marín-Kutxa Fototeka.jpg",
+      "sha256": "54728d6ca89ef20571ac5cbe3a1996958e1461b8283a05a57caedf995e5ed7bc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_entonces_cardenal_Roncali_y_posteriormente_papa_Juan_XXIII_en_Pasai_Donibane_durante_la_celebraci%C3%B3n_del_bautizo_de_la_sobrina_de_monse%C3%B1or_Laboa,_Mar%C3%ADa_Luisita_(19_de_25)_-_Fondo_Mar%C3%ADn-Kutxa_Fototeka.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Istituto Suore figlie di Sant'Eusebio.jpg",
+      "sha256": "207ce10ccf9a30037b03dc6523d6c52813e87925b55dd140f05fc7549e3c23fc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Istituto_Suore_figlie_di_Sant%27Eusebio.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Église Saint-Eusèbe Princeville 05-2025 6.jpg",
+      "sha256": "9b9e1c28a2d2c1dbcca071dccf63547ca586ef8fbe0e9a769584723e70765fd0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Eus%C3%A8be_Princeville_05-2025_6.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Angarano, chiesa della Santissima Trinità - San Giorgio e sant'Eusebio, di Giambattista Volpato, 1670.jpg",
+      "sha256": "2a949f3f039db04013b2e01d3b7e75a3ba999757ac297919cb77950a2fe729e9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Angarano,_chiesa_della_Santissima_Trinit%C3%A0_-_San_Giorgio_e_sant%27Eusebio,_di_Giambattista_Volpato,_1670.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Antoni Maria Zaccaria.jpg",
+      "sha256": "4e624d1d30dc6ad7cdc36c5e4ae701686fb076a7e515a019a87ec99b6b25c12b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antoni_Maria_Zaccaria.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "S Agostino in Caminadella, memorie dei Barnabiti LU05275.jpg",
+      "sha256": "75d7ebacd2388a750f14772667d56697f65617908a9eeaa4c2ae8ccf0c53107a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S_Agostino_in_Caminadella,_memorie_dei_Barnabiti_LU05275.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "S Agostino in Caminadella, memoria della fondazione dei Barnabiti LU05277.jpg",
+      "sha256": "645e41c4fcd39d06ab90991fd15371fa41a2a715933cef96f71615d5478f8883",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S_Agostino_in_Caminadella,_memoria_della_fondazione_dei_Barnabiti_LU05277.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "S Agostino, edicola per A M Zaccaria (?) LU05276.jpg",
+      "sha256": "e17e0b1620eb8c5d9415b75e61f10751da67b73957beb4c0d442eae350c4cd3f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S_Agostino,_edicola_per_A_M_Zaccaria_(%3F)_LU05276.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "San Antonio María Zaccaria celebrando la Santa Misa.jpg",
+      "sha256": "d931c2a22611ae9f8a9db849c711f23e8fa861f151dbfa859b63bf00d967c30e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_Mar%C3%ADa_Zaccaria_celebrando_la_Santa_Misa.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "San Antonio María Zaccaria, fundador de los Barnabitas y de las Angélicas.jpg",
+      "sha256": "21b78139a25f4f45fc2d5eab1a1382cf55b7d2d54c7d6ab4f73e36c9f4ce7727",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_Mar%C3%ADa_Zaccaria,_fundador_de_los_Barnabitas_y_de_las_Ang%C3%A9licas.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "SAMZoficial.jpg",
+      "sha256": "e2d0a6b4911aa21c2be81b050a32d7f94d061d568d5ca9f06cebe25ee4be3057",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SAMZoficial.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "S. Antonio 2.jpg",
+      "sha256": "8e9b74ff1ee4cd0106d16a97a236a4b9df17b14ccf81a7fd2069c89ef6c8c96a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S._Antonio_2.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Św. Antoni Maria Zaccaria.jpg",
+      "sha256": "812538006b25029993f90981007378cd514c72c590adcc7b69dd3eaffefe108b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%9Aw._Antoni_Maria_Zaccaria.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "புனித ஜான் லியோனார்தி.jpg",
+      "sha256": "0f0208f4f96b8319b24dc983067203009faf4782b7670dc930d3400bfa61013b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E0%AE%AA%E0%AF%81%E0%AE%A9%E0%AE%BF%E0%AE%A4_%E0%AE%9C%E0%AE%BE%E0%AE%A9%E0%AF%8D_%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AF%8B%E0%AE%A9%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AE%BF.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "San Pancracio Martir.JPG",
+      "sha256": "65464865271a5ddd64303ea4ef5ab97b7c60a3f9e2b8ccb7bd7c15c3dbcaa57b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Pancracio_Martir.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Hostal Sant Pancràs de Bellaterra (16).JPG",
+      "sha256": "4cc44c96670d5bb23105435a8dbcc4d2a76ab183dde8a7945de554165edd11d3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hostal_Sant_Pancr%C3%A0s_de_Bellaterra_(16).JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Oncino - San Pancrazio.jpg",
+      "sha256": "b65bd75289d3ba37cf7ebaec52e72ec2ca30ae48a5f11dd1007eb1250be117cd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oncino_-_San_Pancrazio.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Oncino - Santi Chiaffredo e Pancrazio.jpg",
+      "sha256": "ea5f58da8ca0e38e2d4adbcfa1e9cbd3fd497da321498b33aa499a1ad954f8be",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oncino_-_Santi_Chiaffredo_e_Pancrazio.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Polycarp, Vincent, Pancras and Chrysogonus.jpg",
+      "sha256": "85adcfe869642be2af58d2aa9fb748e88cc274a04bc1e11b88980d340bb96207",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Polycarp,_Vincent,_Pancras_and_Chrysogonus.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Pankratiuskirche Dossenheim Orgel und Deckengemälde.JPG",
+      "sha256": "1dc6ba808b71fedf7f7aab462f2bbb6a1baaf48576b5b7ef734f6efb0d99df4f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pankratiuskirche_Dossenheim_Orgel_und_Deckengem%C3%A4lde.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Deckengemälde über Orgelempore Pankratiuskirche Dossenheim.JPG",
+      "sha256": "6982674aa4c7cd117c901ab61b2fff5a5ff848a95de424c9fe93b46ccebf06f3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deckengem%C3%A4lde_%C3%BCber_Orgelempore_Pankratiuskirche_Dossenheim.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Taufe Pankratius Deckengemälde Pfarrkirche Dossenheim.JPG",
+      "sha256": "3c118083219322b986eaf58297d10190c0befc11bf661ccd80597332a30be945",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taufe_Pankratius_Deckengem%C3%A4lde_Pfarrkirche_Dossenheim.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Dauendorf StCyriaque 11.JPG",
+      "sha256": "a3b26ca7d6a9bde88a36fceabbd5ba0a66f216af90c4b5b7a28d4aae610179ef",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dauendorf_StCyriaque_11.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Dauendorf StCyriaque 35.JPG",
+      "sha256": "c402f0e577e501d485b890d09883fe782f57655a7c179ccd82b8028d2e99d84b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dauendorf_StCyriaque_35.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "St Pankratius - Gimpertshausen -035.JPG",
+      "sha256": "9745b4e4704738446be6fce7644bbcaf799bb8364dc3354cd972ad894f52db4a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Pankratius_-_Gimpertshausen_-035.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "pancras-of-rome",
+      "title": "Santi di ghiaccio.jpg",
+      "sha256": "a048fd465f91f4c99c384e6a5028ca6a02abdd51c449c5dbae5a8bf178154283",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santi_di_ghiaccio.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Tonkin martyrs-napis.jpg",
+      "sha256": "cf8d6b29822f8530069fb382d74fbdf5df6900165f93329db6370bc66dfaf176",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tonkin_martyrs-napis.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Tonkin-martyrs-11.gif",
+      "sha256": "de35706f8bceb2e06ff9f6a6254cd58cea29994ad82546e92bc9357ba7d61f11",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tonkin-martyrs-11.gif",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Vietnam martyrs Paul Mi Pierre Duong Pierre Truat 18 December 1838.jpg",
+      "sha256": "65689e718d32b434e2f76088a71b606a4b46221b598322dd6208788f63b85179",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam_martyrs_Paul_Mi_Pierre_Duong_Pierre_Truat_18_December_1838.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Tonking martyrs-sepia.jpg",
+      "sha256": "64a2fc285cb138dfb36b2dff578d60ee8c96b5009263e1859e264aad2314582f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tonking_martyrs-sepia.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "St. Anne - St. Joseph Hien Catholic Church.JPG",
+      "sha256": "3be284547233f8b2f033792c0f67f31d8b5cd7ee32d29b3a9609913f75104bb0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Anne_-_St._Joseph_Hien_Catholic_Church.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Quan Phuong, Sts. Joseph Hien and Bernard Due.JPG",
+      "sha256": "28e323b39fe3edf16ecd573d0171dbedb640e88743199d04957b22f3d804da29",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quan_Phuong,_Sts._Joseph_Hien_and_Bernard_Due.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Quan Phuong, reliquaries.JPG",
+      "sha256": "97c33f96039cf611d41c295cd4508c9f0985802c48db2c0306355c0fa8daddfd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quan_Phuong,_reliquaries.JPG",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Saint Theresa interior - Honolulu 22.jpg",
+      "sha256": "3e32ca5d2f9bcef36d65a788edecfa4644d4c4bcca26b8fbad9e3bba530d032f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Theresa_interior_-_Honolulu_22.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "title": "Saint Emmanuel Xavier.png",
+      "sha256": "7883b3dc560b145d1458951753c2b160696e051d324b3674351757da1455e241",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Emmanuel_Xavier.png",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Bienheureux Chapdelaine.jpg",
+      "sha256": "217a09ba135ea3e97313bf7d0276e2cd2795d4f875185a0ba66ab0da6536550a",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bienheureux_Chapdelaine.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Boucey (50) Église 03.jpg",
+      "sha256": "c0872f6e0b04567a2b2309f362e67d185ee460bbe854cf4af9a815d27e210697",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boucey_(50)_%C3%89glise_03.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Laureano Atlas-retrato de fray Francisco Díaz.jpg",
+      "sha256": "f6406c37b54105d73f041f45316bfe035d780e2145669acc50824fdc13c5224b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laureano_Atlas-retrato_de_fray_Francisco_D%C3%ADaz.jpg",
+      "decision": "cleared",
+      "reason": "Subject and rights reviewed; see clearance row."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Bienheureuse Lucie Y, vierge martyre setchoanaise.png",
+      "sha256": "51f878ee141e6e45389b039d1b7305d6f0017ebd63044bdcc4e719c0a4c9b205",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bienheureuse_Lucie_Y,_vierge_martyre_setchoanaise.png",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Tombstone of St Remy Isore.jpg",
+      "sha256": "bcaaff15b5feb4393beb5f04b52096de8f3cc999db65b8acfc5cbe7506058cc7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tombstone_of_St_Remy_Isore.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Tombstone of St Modeste Andlauer.jpg",
+      "sha256": "4be7b56153870821da86876fd4e48e35db5ef54565636fecd8728af80617423b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tombstone_of_St_Modeste_Andlauer.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "5 martyrs.jpg",
+      "sha256": "0b6a449e6c4d39ffc7506790eda950c62bd6d9a213ad64ced2dac45a9170979e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:5_martyrs.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "5 martyrs (cropped Royo Pérez).jpg",
+      "sha256": "d8035269de7bb713ab7f92471581ccd50139cf47fca140fa951554efce107b80",
+      "source_url": "https://commons.wikimedia.org/wiki/File:5_martyrs_(cropped_Royo_P%C3%A9rez).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "5 martyrs (cropped Serrano Frias).jpg",
+      "sha256": "4031842f6b70e0e2dcbf67a7f3d34d01f5c7304fa2b2bd48bf369b3fa56ccc26",
+      "source_url": "https://commons.wikimedia.org/wiki/File:5_martyrs_(cropped_Serrano_Frias).jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Martyrerp 2.jpg",
+      "sha256": "100029cfc5f6c9b1f831cf87ca0e22d1934a84d0546e24ad16d8ca839a865c4e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Martyrerp_2.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Boucey (50) Église 04.jpg",
+      "sha256": "ce213b499888fd7f4532e5502d4f46f83abfacff81976b7e19fdc3e631fa7aed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boucey_(50)_%C3%89glise_04.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "title": "Boucey (50) Église 05.jpg",
+      "sha256": "e684d61be8c207111af260957f1a6cb172dd603c250f804031aa709bc7ede833",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boucey_(50)_%C3%89glise_05.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Museum of Catholic Art and History (Columbus, Ohio) - Saints Charles Lwanga and Matthew Malumba relics.jpg",
+      "sha256": "c096a07461cad2207908bf9702cd10b1833628444099c1aff0001534b461d3b4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_Catholic_Art_and_History_(Columbus,_Ohio)_-_Saints_Charles_Lwanga_and_Matthew_Malumba_relics.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "SAINT CHARLES LWANGA AND COMPANIONS.jpg",
+      "sha256": "ac68514c7e84fe57cbe0314eabcdfd24cc996bd0359588ec88d0fc9c2be00ad0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SAINT_CHARLES_LWANGA_AND_COMPANIONS.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or exact subject/underlying rights/provenance unresolved."
+    }
+  ],
+  "held": [
+    {
+      "id": "carlo-acutis",
+      "reason": "Modern portrait, relief and sculpture underlying rights unresolved; UK panorama does not independently establish US rights to modern sculpture."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "reason": "1868 Trinquart photograph is plausible, but source uploader's own-work claim does not establish original photo provenance and publication; seek historical published copy."
+    },
+    {
+      "id": "john-eudes",
+      "reason": "Caen engraving source has no original maker/edition and missing US basis; 1909 postcard requires exact publication evidence."
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "reason": "1903 print with caption promising, but exact publication and underlying original not independently confirmed; acquire 1752 Mateo engraving."
+    },
+    {
+      "id": "pancras-of-rome",
+      "reason": "Ancient mosaic exact Flickr photograph and Italian cultural heritage terms unresolved."
+    }
+  ],
+  "strategy": "Review 157 staged candidates, install six selected; exact historical source for Vietnamese martyr; avoid repeating irrelevant candidates."
+}
