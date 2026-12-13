@@ -4895,6 +4895,388 @@
         "en": "Thérèse de Lisieux — Au Sacré-Cœur, Histoire d’une âme (1912), public domain.",
         "es": "Teresa de Lisieux — Au Sacré-Cœur, Historia de un alma (1912), dominio público."
       }
+    },
+    {
+      "id": "our-lady-of-fatima",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg",
+      "artist": "Attributed to Joshua Benoliel (1873–1932)",
+      "credit": "Ilustração Portuguesa, issue 610, 29 October 1917; Sister Lúcia beatification cause archive",
+      "date": "1917",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Children_of_F%C3%A1tima_portrait_(Attributed_to_Joshua_Benoliel)_%E2%80%93_Ilustra%C3%A7%C3%A3o_Portuguesa,_1917.jpg",
+      "source_sha1": "4a678fb6db32b160bcdf472445a694b009157efb",
+      "downloaded_sha256": "6d9ffa57bfef7f97cf005e12e7d60ac9893648e1e56517e08d676d3067fba0cc",
+      "artifact": "exact",
+      "artifact_path": "images/our-lady-of-fatima-1.webp",
+      "sha256": "418bf715204dd26aeee5ffcf847e4e4100e6637791239b28476f23f1e234e2c6",
+      "asset_path": "frontend/public/saints-artwork/our-lady-of-fatima.webp",
+      "url": "/saints-artwork/our-lady-of-fatima.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical photograph of Lúcia dos Santos, Francisco and Jacinta Marto, the three Fátima visionaries; not a depiction of Mary.",
+      "rights_evidence": "The exact Commons record identifies publication in issue 610 on 29 October 1917 and the attributed photographer died in 1932. Portuguese copyright term expired; US pre-1931 publication. Source scan from https://lucia.pt/wp-content/uploads/2020/11/foto-pastorinhos-1917.jpg; no new creative work claimed. Existing reproduction/crop from source.",
+      "modification": "Existing source crop/reproduction; proportional resize and WebP conversion by Commune.",
+      "caption": {
+        "en": "Historical photograph of Lúcia dos Santos, Francisco and Jacinta Marto, the three Fátima visionaries; not a depiction of Mary.",
+        "es": "Fotografía histórica de Lucía dos Santos, Francisco y Jacinta Marto, los tres videntes de Fátima; no representa a María."
+      },
+      "credit_bilingual": {
+        "en": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg — Attributed to Joshua Benoliel (1873–1932). Ilustração Portuguesa, issue 610, 29 October 1917; Sister Lúcia beatification cause archive. Public domain.",
+        "es": "Children of Fátima portrait (Attributed to Joshua Benoliel) – Ilustração Portuguesa, 1917.jpg — Attributed to Joshua Benoliel (1873–1932). Ilustração Portuguesa, issue 610, 29 October 1917; Sister Lúcia beatification cause archive. Dominio público."
+      }
+    },
+    {
+      "id": "alphonsus-liguori",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg",
+      "artist": "Xaver Steifensand, after Emanuel Kratky",
+      "credit": "Rijksmuseum, RP-P-1913-3036; http://hdl.handle.net/10934/RM0001.COLLECT.390386",
+      "date": "1834–1876",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heilige_Alfonso_Maria_de%27_Liguori,_RP-P-1913-3036.jpg",
+      "source_sha1": "a7c14616ee2efb15403c8df81dacfc22fc4d57e2",
+      "downloaded_sha256": "d635faa6737f185fe2647b48cf60fb9a779c710bc917f416382b166c75c8c634",
+      "artifact": "exact",
+      "artifact_path": "images/alphonsus-liguori-1.webp",
+      "sha256": "824e59d6beceb384b01051cac82b10b69024c0bd9dfa04e02342019cf7253f1c",
+      "asset_path": "frontend/public/saints-artwork/alphonsus-liguori.webp",
+      "url": "/saints-artwork/alphonsus-liguori.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical steel engraving of Saint Alphonsus Liguori.",
+      "rights_evidence": "Rijksmuseum catalog metadata embedded in exact file gives maker, subject, date, acquisition 1913 and public-domain status. CC0 reproduction; historical nineteenth-century print outside source-country and US terms.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical steel engraving of Saint Alphonsus Liguori.",
+        "es": "Grabado histórico en acero de san Alfonso María de Ligorio."
+      },
+      "credit_bilingual": {
+        "en": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg — Xaver Steifensand, after Emanuel Kratky. Rijksmuseum, RP-P-1913-3036; http://hdl.handle.net/10934/RM0001.COLLECT.390386. CC0 1.0.",
+        "es": "Heilige Alfonso Maria de' Liguori, RP-P-1913-3036.jpg — Xaver Steifensand, after Emanuel Kratky. Rijksmuseum, RP-P-1913-3036; http://hdl.handle.net/10934/RM0001.COLLECT.390386. CC0 1.0."
+      }
+    },
+    {
+      "id": "isidore-of-seville",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Isidore of Seville, Etymologiae, Vercelli.jpg",
+      "artist": "Unknown medieval scribe; text by Isidore of Seville (d. 636)",
+      "credit": "Biblioteca capitolare, Vercelli, manuscript CCII, fol. 66r",
+      "date": "9th century",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isidore_of_Seville,_Etymologiae,_Vercelli.jpg",
+      "source_sha1": "dd22e2c4bf5155d9e8b8be30299d0b4581c97520",
+      "downloaded_sha256": "eee8318853116a0de5359fa63b95035ff6c48322690dd9b562bfd0fea85842af",
+      "artifact": "exact",
+      "artifact_path": "images/isidore-of-seville-1.webp",
+      "sha256": "8a721631661b974059ef5728d23ce11205a0ec1f8302c69c7c527333b0e1f344",
+      "asset_path": "frontend/public/saints-artwork/isidore-of-seville.webp",
+      "url": "/saints-artwork/isidore-of-seville.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Ninth-century manuscript of Isidore’s Etymologiae; contextual image of his writings, not a portrait.",
+      "rights_evidence": "Exact record identifies folio and ninth-century manuscript; explicit life+100 and US pre-1931 public-domain tags, faithful two-dimensional reproduction. No portrait claim.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Ninth-century manuscript of Isidore’s Etymologiae; contextual image of his writings, not a portrait.",
+        "es": "Manuscrito del siglo IX de las Etimologías de san Isidoro; imagen contextual de su obra, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Isidore of Seville, Etymologiae, Vercelli.jpg — Unknown medieval scribe; text by Isidore of Seville (d. 636). Biblioteca capitolare, Vercelli, manuscript CCII, fol. 66r. Public domain.",
+        "es": "Isidore of Seville, Etymologiae, Vercelli.jpg — Unknown medieval scribe; text by Isidore of Seville (d. 636). Biblioteca capitolare, Vercelli, manuscript CCII, fol. 66r. Dominio público."
+      }
+    },
+    {
+      "id": "perpetua-and-felicity",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Perpetua and Felicity.jpg",
+      "artist": "Mojaveprincess",
+      "credit": "Original acrylic painting, Wikimedia Commons",
+      "date": "2012-12-30",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Perpetua_and_Felicity.jpg",
+      "source_sha1": "013f45c1103a3cdbe459c89fdf48be140d606f40",
+      "downloaded_sha256": "a0f25224862d610b0e7f2edefd10fdedb469d2c378d6e37625a8015293fbd1de",
+      "artifact": "exact",
+      "artifact_path": "images/perpetua-and-felicity-1.webp",
+      "sha256": "74d5774d074f00f3cd8d3720c5afe2b870058083aba95cdf899d3a3f9da240e4",
+      "asset_path": "frontend/public/saints-artwork/perpetua-and-felicity.webp",
+      "url": "/saints-artwork/perpetua-and-felicity.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Modern devotional painting of Saints Perpetua and Felicity; not historical likenesses.",
+      "rights_evidence": "Exact file record: artist declares own original acrylic painting of both martyrs and dedicates it worldwide under CC0 1.0. Underlying painting and reproduction covered by same author declaration.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Modern devotional painting of Saints Perpetua and Felicity; not historical likenesses.",
+        "es": "Pintura devocional moderna de santas Perpetua y Felicidad; no son retratos históricos."
+      },
+      "credit_bilingual": {
+        "en": "Perpetua and Felicity.jpg — Mojaveprincess. Original acrylic painting, Wikimedia Commons. CC0 1.0.",
+        "es": "Perpetua and Felicity.jpg — Mojaveprincess. Original acrylic painting, Wikimedia Commons. CC0 1.0."
+      }
+    },
+    {
+      "id": "chair-of-saint-peter",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Altar of the Chair of Saint Peter 3.jpg",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "credit": "Photograph of Bernini’s altar in St. Peter’s Basilica, Vatican City",
+      "date": "2024-02-10",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altar_of_the_Chair_of_Saint_Peter_3.jpg",
+      "source_sha1": "dbf855252fa3d0036afda1929eca4a0fc03340a8",
+      "downloaded_sha256": "3a22cfc3fc77b69694726a23c18d0360ac143c036a81933333a303f3ff00c3c1",
+      "artifact": "exact",
+      "artifact_path": "images/chair-of-saint-peter-12.webp",
+      "sha256": "6b456642d0c52e9ab82c725b72efa8265b91cada1fa337a282b653247ccac7d5",
+      "asset_path": "frontend/public/saints-artwork/chair-of-saint-peter.webp",
+      "url": "/saints-artwork/chair-of-saint-peter.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Bernini’s Altar of the Chair of Saint Peter, enclosing the Cathedra Petri; the original chair is not visible.",
+      "rights_evidence": "Exact file record declares photographer's own work and CC0 worldwide dedication. Underlying gilded bronze monument and surrounding historical artwork by Bernini (d. 1680) are public domain in source country and US. No claim that enclosed original chair is visible.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Bernini’s Altar of the Chair of Saint Peter, enclosing the Cathedra Petri; the original chair is not visible.",
+        "es": "Altar de la Cátedra de San Pedro de Bernini, que contiene la Cathedra Petri; la silla original no es visible."
+      },
+      "credit_bilingual": {
+        "en": "Altar of the Chair of Saint Peter 3.jpg — Wilfredo Rodríguez (Wilfredor). Photograph of Bernini’s altar in St. Peter’s Basilica, Vatican City. CC0 1.0.",
+        "es": "Altar of the Chair of Saint Peter 3.jpg — Wilfredo Rodríguez (Wilfredor). Photograph of Bernini’s altar in St. Peter’s Basilica, Vatican City. CC0 1.0."
+      }
+    },
+    {
+      "id": "irenaeus-of-lyons",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Irenaeus Contra haereses 1526 title page.jpg",
+      "artist": "Irenaeus of Lyons (text); Erasmus (editor); Johannes Froben (printer)",
+      "credit": "Biblioteca Nazionale Centrale di Roma, 14.18.P.9; https://archive.org/details/bub_gb_a5azND-SvoMC/page/n2",
+      "date": "1526",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Irenaeus_Contra_haereses_1526_title_page.jpg",
+      "source_sha1": "2d30995018643bdc3eae757cefcfec2d8ea1a545",
+      "downloaded_sha256": "8509918e3d4ea6920a9424037004dafb5542a085497471718d3fec7efeae4b3e",
+      "artifact": "exact",
+      "artifact_path": "images/irenaeus-of-lyons-9.webp",
+      "sha256": "a376e96565953106279a6fea041baf8b9f09aaa3775430461a770cdffc8b9fa8",
+      "asset_path": "frontend/public/saints-artwork/irenaeus-of-lyons.webp",
+      "url": "/saints-artwork/irenaeus-of-lyons.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Title page of the 1526 edition of Saint Irenaeus’s Against Heresies; contextual image of his writings.",
+      "rights_evidence": "Exact file records first edition printed in Basel August 1526, source scan and shelfmark, life+70 and US pre-1931 publication; faithful digitization. No portrait claim.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Title page of the 1526 edition of Saint Irenaeus’s Against Heresies; contextual image of his writings.",
+        "es": "Portada de la edición de 1526 de Contra las herejías de san Ireneo; imagen contextual de su obra."
+      },
+      "credit_bilingual": {
+        "en": "Irenaeus Contra haereses 1526 title page.jpg — Irenaeus of Lyons (text); Erasmus (editor); Johannes Froben (printer). Biblioteca Nazionale Centrale di Roma, 14.18.P.9; https://archive.org/details/bub_gb_a5azND-SvoMC/page/n2. Public domain.",
+        "es": "Irenaeus Contra haereses 1526 title page.jpg — Irenaeus of Lyons (text); Erasmus (editor); Johannes Froben (printer). Biblioteca Nazionale Centrale di Roma, 14.18.P.9; https://archive.org/details/bub_gb_a5azND-SvoMC/page/n2. Dominio público."
+      }
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Romanelli - The Meeting of the Countess Matilda and Anselm of Canterbury in the Presence of Pope Urban II.jpg",
+      "artist": "Giovanni Francesco Romanelli (1610–1662)",
+      "credit": "Galleria dei Romanelli, Vatican; source reproduction credited in exact file",
+      "date": "1637–1642",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Romanelli_-_The_Meeting_of_the_Countess_Matilda_and_Anselm_of_Canterbury_in_the_Presence_of_Pope_Urban_II.jpg",
+      "source_sha1": "3f96c6cb5ade8044845a4910dc82705f6bfa13c2",
+      "downloaded_sha256": "61dca33480244a2bac30b03002bf231d4a0835c3a71d74b5f0ae6fd3b83046ed",
+      "artifact": "exact",
+      "artifact_path": "images/anselm-of-canterbury-4.webp",
+      "sha256": "26402505f040e9db3e5a0b99cb83ec6a3a7ac6fe1c70cb980a86ce8ed4fe28fa",
+      "asset_path": "frontend/public/saints-artwork/anselm-of-canterbury.webp",
+      "url": "/saints-artwork/anselm-of-canterbury.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Anselm of Canterbury meeting Countess Matilda in the presence of Pope Urban II, a historical painting.",
+      "rights_evidence": "Exact Commons record identifies painting, artist, dates and location, annotates Anselm, Matilda and Urban II; explicit life+100 and US pre-1931 PD-Art claim. Faithful reproduction of two-dimensional historical art; not the held colorized portrait.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Anselm of Canterbury meeting Countess Matilda in the presence of Pope Urban II, a historical painting.",
+        "es": "San Anselmo de Canterbury se reúne con la condesa Matilde en presencia del papa Urbano II, pintura histórica."
+      },
+      "credit_bilingual": {
+        "en": "Romanelli - The Meeting of the Countess Matilda and Anselm of Canterbury in the Presence of Pope Urban II.jpg — Giovanni Francesco Romanelli (1610–1662). Galleria dei Romanelli, Vatican; source reproduction credited in exact file. Public domain.",
+        "es": "Romanelli - The Meeting of the Countess Matilda and Anselm of Canterbury in the Presence of Pope Urban II.jpg — Giovanni Francesco Romanelli (1610–1662). Galleria dei Romanelli, Vatican; source reproduction credited in exact file. Dominio público."
+      }
+    },
+    {
+      "id": "gregory-vii",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Pope Gregory VII Illustration.jpg",
+      "artist": "Artaud de Montor (1772–1849), publication attribution",
+      "credit": "The Lives and Times of the Popes, 1911; https://archive.org/details/thelivesandtimes00montuoft",
+      "date": "1842; 1911 edition",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Gregory_VII_Illustration.jpg",
+      "source_sha1": "4c8978bc9be19bf69a14d16778bd1a558b6704a0",
+      "downloaded_sha256": "9ba3a345d91209159ee064a7ef8105d2b505cbcfb39eaa28720ff6cab042c252",
+      "artifact": "exact",
+      "artifact_path": "images/gregory-vii-5.webp",
+      "sha256": "5130cd5ae39fae921b02b1f13651fab54a7fb7bad57a70042304744d952873f9",
+      "asset_path": "frontend/public/saints-artwork/gregory-vii.webp",
+      "url": "/saints-artwork/gregory-vii.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical book illustration of Pope Saint Gregory VII.",
+      "rights_evidence": "Exact record identifies original publication 1842 and scanned New York 1911 edition; US pre-1931 publication, source-country author and nineteenth-century work outside copyright terms. Historical illustration, not contemporary likeness.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical book illustration of Pope Saint Gregory VII.",
+        "es": "Ilustración histórica del papa san Gregorio VII."
+      },
+      "credit_bilingual": {
+        "en": "Pope Gregory VII Illustration.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/thelivesandtimes00montuoft. Public domain.",
+        "es": "Pope Gregory VII Illustration.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/thelivesandtimes00montuoft. Dominio público."
+      }
+    },
+    {
+      "id": "sylvester-i",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Pope Sylvester I.jpg",
+      "artist": "Artaud de Montor (1772–1849), publication attribution",
+      "credit": "The Lives and Times of the Popes, 1911; https://archive.org/details/livesofpopes01artauoft",
+      "date": "1842; 1911 edition",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Sylvester_I.jpg",
+      "source_sha1": "58c60ab52143398f156ea5e5c7db029525d8cbca",
+      "downloaded_sha256": "6533318b2585033c6e7cb571ff6df82ed423d8a0bef38a1ddcf9261714dd8356",
+      "artifact": "exact",
+      "artifact_path": "images/sylvester-i-3.webp",
+      "sha256": "e22be796ea503a027bea1778ae44a000ed8d6dbf02bfa4ba2e5502485cc2152e",
+      "asset_path": "frontend/public/saints-artwork/sylvester-i.webp",
+      "url": "/saints-artwork/sylvester-i.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical book illustration of Pope Saint Sylvester I.",
+      "rights_evidence": "Exact file identifies printed illustration originally published 1842, New York 1911 scan, hence US pre-1931 publication and expired source-country term. Historical illustration, not contemporary likeness.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical book illustration of Pope Saint Sylvester I.",
+        "es": "Ilustración histórica del papa san Silvestre I."
+      },
+      "credit_bilingual": {
+        "en": "Pope Sylvester I.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/livesofpopes01artauoft. Public domain.",
+        "es": "Pope Sylvester I.jpg — Artaud de Montor (1772–1849), publication attribution. The Lives and Times of the Popes, 1911; https://archive.org/details/livesofpopes01artauoft. Dominio público."
+      }
+    },
+    {
+      "id": "callistus-i",
+      "provider": "commons",
+      "object_id": null,
+      "title": "Callistus I. Callisto I, santo e papa.jpg",
+      "artist": "Oleografia Panigati e Meneghini, Milan",
+      "credit": "Biblioteca comunale di Trento, catalog 778504; L. Tripepi, Ritratti e biografie dei romani pontefici",
+      "date": "1879",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Callistus_I._Callisto_I,_santo_e_papa.jpg",
+      "source_sha1": "4dd60fec9ff4485c9f4af6c2394509cd9f87d1a4",
+      "downloaded_sha256": "221375799f0b600b900a382cd1498fe301df7e3c78a6cda6c62458da654bd2b3",
+      "artifact": "exact",
+      "artifact_path": "images/callistus-i-2.webp",
+      "sha256": "787d210b0a8b515afe38b54c6e844ea0589f9512cbce5b54fa7c5e6467238fa1",
+      "asset_path": "frontend/public/saints-artwork/callistus-i.webp",
+      "url": "/saints-artwork/callistus-i.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Historical chromolithograph of Pope Saint Callistus I.",
+      "rights_evidence": "Exact file uploaded by Municipal Library of Trento with explicit CC0 dedication; 1879 Rome published chromolithograph, source-country and US public domain. Inscription identifies S. Callistus M.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical chromolithograph of Pope Saint Callistus I.",
+        "es": "Cromolitografía histórica del papa san Calixto I."
+      },
+      "credit_bilingual": {
+        "en": "Callistus I. Callisto I, santo e papa.jpg — Oleografia Panigati e Meneghini, Milan. Biblioteca comunale di Trento, catalog 778504; L. Tripepi, Ritratti e biografie dei romani pontefici. CC0 1.0.",
+        "es": "Callistus I. Callisto I, santo e papa.jpg — Oleografia Panigati e Meneghini, Milan. Biblioteca comunale di Trento, catalog 778504; L. Tripepi, Ritratti e biografie dei romani pontefici. CC0 1.0."
+      }
+    },
+    {
+      "id": "januarius",
+      "provider": "met",
+      "object_id": 343955,
+      "title": "Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius. Verso: Small sketch of similar scene",
+      "artist": "Anton Domenico Gabbiani",
+      "credit": "The Metropolitan Museum of Art, Gift of Mrs. John H. Wright, 1949",
+      "date": "1724",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/343955",
+      "downloaded_sha256": "978f43fb86adb6f47f57230096587a1d459c59cf2fec3c321e3cbbdaa2858906",
+      "artifact": "exact",
+      "artifact_path": "images/januarius-1.webp",
+      "sha256": "192903f825419d979acc673cac48803382a15e1fc2f0c7ece02a986bf52d899e",
+      "asset_path": "frontend/public/saints-artwork/januarius.webp",
+      "url": "/saints-artwork/januarius.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Saint Januarius saving Naples from an eruption of Mount Vesuvius, historical drawing.",
+      "rights_evidence": "Met object 343955 API confirms isPublicDomain=true, CC0 digitization; historical underlying artwork outside US and source-country terms. https://www.metmuseum.org/policies/image-resources",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Januarius saving Naples from an eruption of Mount Vesuvius, historical drawing.",
+        "es": "San Jenaro salva a Nápoles de una erupción del Vesubio, dibujo histórico."
+      },
+      "credit_bilingual": {
+        "en": "Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius. Verso: Small sketch of similar scene — Anton Domenico Gabbiani. The Metropolitan Museum of Art, Gift of Mrs. John H. Wright, 1949. CC0 1.0.",
+        "es": "Saint Januarius Saving Naples from an Eruption of Mt. Vesuvius. Verso: Small sketch of similar scene — Anton Domenico Gabbiani. The Metropolitan Museum of Art, Gift of Mrs. John H. Wright, 1949. CC0 1.0."
+      }
+    },
+    {
+      "id": "cajetan-of-thiene",
+      "provider": "met",
+      "object_id": 340039,
+      "title": "Saint Cajetan of Thiene Holding the Infant Jesus",
+      "artist": "Gaetano Gherardo Zompini",
+      "credit": "The Metropolitan Museum of Art, Rogers Fund, 1966",
+      "date": "1730–40",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/340039",
+      "downloaded_sha256": "65d21cf4742c4533888c63ccefafb1069c3c77763e7c82ea8274ffedf65fb81e",
+      "artifact": "exact",
+      "artifact_path": "images/cajetan-of-thiene-1.webp",
+      "sha256": "dff199b8275b350d02fb7713968bf87f4981220a33ba4aeb61dc7a36335434cf",
+      "asset_path": "frontend/public/saints-artwork/cajetan-of-thiene.webp",
+      "url": "/saints-artwork/cajetan-of-thiene.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Reviewed exact hash-bound contact sheets from 13fccbf1ee38d317ca58e0a8a073c0f71a9a5615. Saint Cajetan holding the Infant Jesus, historical drawing.",
+      "rights_evidence": "Met object 340039 API confirms isPublicDomain=true and CC0 digitization; historical underlying work outside US and source-country terms. https://www.metmuseum.org/policies/image-resources",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Cajetan holding the Infant Jesus, historical drawing.",
+        "es": "San Cayetano sostiene al Niño Jesús, dibujo histórico."
+      },
+      "credit_bilingual": {
+        "en": "Saint Cajetan of Thiene Holding the Infant Jesus — Gaetano Gherardo Zompini. The Metropolitan Museum of Art, Rogers Fund, 1966. CC0 1.0.",
+        "es": "Saint Cajetan of Thiene Holding the Infant Jesus — Gaetano Gherardo Zompini. The Metropolitan Museum of Art, Rogers Fund, 1966. CC0 1.0."
+      }
     }
   ],
   "shared_artwork": [
@@ -5451,5 +5833,6 @@
     }
   ],
   "institutional_clearance_commit": "0f4eb1ab25a672cdb9a89fc4be0db899aa0736ef",
-  "exact_source_clearance_commit": "65df224d543e41c098c5dc95850e3cfe5e68ff9b"
+  "exact_source_clearance_commit": "65df224d543e41c098c5dc95850e3cfe5e68ff9b",
+  "review_96_clearance_commit": "13fccbf1ee38d317ca58e0a8a073c0f71a9a5615"
 }
