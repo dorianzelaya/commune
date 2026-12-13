@@ -1,0 +1,810 @@
+[
+  {
+    "id": "most-holy-name-of-mary",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "carlo-acutis",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Tumba Carlo Acutis (cropped).jpg",
+        "artist": "Esthappanos Bar Geevarghese",
+        "description": "Tomb of Blessed Carlo Acutis, who is buried in Assisi, Italy.",
+        "credit": "Own work",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tumba_Carlo_Acutis_(cropped).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Tumba_Carlo_Acutis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Tumba_Carlo_Acutis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "4495d0c785ab5731fcd4a8ac5ebc1b3994e82749",
+        "original_width": 695,
+        "original_height": 535,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "true",
+        "categories": [
+          "Category:CC-BY-SA-4.0",
+          "Category:Carlo Acutis",
+          "Category:Extracted images with broken file links (unreviewed)",
+          "Category:IHS (Christian emblem)",
+          "Category:Jesuit symbols",
+          "Category:Self-published work",
+          "Category:Uploaded with Mobile/Android"
+        ],
+        "rights_screen": "source_claim_cc_attribution",
+        "approval": "not_approved",
+        "source_evidence": "Previously reviewed tomb image; modern carved design underlying rights not established; retain hold, not a portrait.",
+        "local_image": "images/carlo-acutis-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Tumba_Carlo_Acutis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "8138feb890c1bc53b941fa085081006d839c2884e5b49311e653d1b3104c90fe",
+        "optimized_sha256": "8bceda944b576798bb35547b6f6ce5ac78fc038d19e5ce794c8ddfe0b4638252",
+        "width": 695,
+        "height": 535,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "basil-and-gregory-nazianzen",
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Icon with Three Church Fathers",
+        "artist": "Unknown",
+        "date": "ca. 1500 or later",
+        "credit": "Gift of J. Pierpont Morgan, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/464011",
+        "object_id": 464011,
+        "original_url": "https://images.metmuseum.org/CRDImages/md/original/sf17-190-130s1.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-130s1.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_evidence": "Exact Met catalog 17.190.130; inscription identifies Basil, Gregory of Nazianzus and John Chrysostom. Public domain page https://www.metmuseum.org/art/collection/search/464011?od=on&offset=720&sortBy=Title",
+        "local_image": "images/basil-and-gregory-nazianzen-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-130s1.jpg",
+        "downloaded_sha256": "9ab8b96922d2ad785d77ca472a785bf6220f2aa9bb084922046f0c34795656ba",
+        "optimized_sha256": "006afdd7fc4ce1a9f9ff4c3965fadb927082ec148f4a1aab393a5c5921c5ea35",
+        "width": 479,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "cornelius-and-cyprian",
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "S. Corneille, pape et martyr (St. Cornelius, Pope and Martyr), September 14th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/420040",
+        "object_id": 420040,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP891116.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891116.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_evidence": "Callot 1636 print of Pope Cornelius, September 14. Contextual only; Cyprian of Carthage not depicted. Do not confuse Cyprian of Antioch with Cyprian of Carthage.",
+        "local_image": "images/cornelius-and-cyprian-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891116.jpg",
+        "downloaded_sha256": "654c5569fd26ff3e1060222addc757aa8ba834bc97712fa3f771470463580559",
+        "optimized_sha256": "77d200a0f63fa41a04914fa6fb25212565ab841e9f2cf299834f67aa91b242cf",
+        "width": 485,
+        "height": 625,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "pontian-and-hippolytus",
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "St. Hippolyte, martyr (St. Hippolytus, Martyr), August 13th, from \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year)",
+        "artist": "Jacques Callot",
+        "date": "1636",
+        "credit": "Purchase, Joseph Pulitzer Bequest, 1917",
+        "source_url": "https://www.metmuseum.org/art/collection/search/419889",
+        "object_id": 419889,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP891069.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891069.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_evidence": "Callot 1636 August 13 print commemorates Hippolytus in historical martyr iconography. Pontian not depicted. Assess tradition of conflation of Roman priest and soldier before clearance.",
+        "local_image": "images/pontian-and-hippolytus-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP891069.jpg",
+        "downloaded_sha256": "3dea71a2e45939d23bafaad703bd75b31a8db38c39e19639c6d82099aa4b942a",
+        "optimized_sha256": "a248a3fbea7028afe2c3ac03b0e9bd9b369dec05f3ed392d52f5865214fc2547",
+        "width": 480,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "first-martyrs-of-rome",
+    "candidates": [
+      {
+        "provider": "met",
+        "title": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul",
+        "artist": "Unknown",
+        "date": "ca. 350",
+        "credit": "Rogers Fund, 1911",
+        "source_url": "https://www.metmuseum.org/art/collection/search/463547",
+        "object_id": 463547,
+        "original_url": "https://images.metmuseum.org/CRDImages/md/original/sf11-91-4s1b.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/md/web-large/sf11-91-4s1b.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_evidence": "Roman or Byzantine gold glass c.350, probably Rome, martyr crowns given to Peter and Paul. Contextual early Roman martyr veneration, not depiction of Neronian group.",
+        "local_image": "images/first-martyrs-of-rome-1.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/md/web-large/sf11-91-4s1b.jpg",
+        "downloaded_sha256": "0f4c4045bef21cbaf1b4735f5d713a65569d642d4e1e3e829550acefa7c68da3",
+        "optimized_sha256": "22d6a0b2b5a25f7531c704db55d4ddf34971327fb3cf12efe761b91ce4cf634d",
+        "width": 556,
+        "height": 624,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "met",
+        "title": "Abdon and Sennen carrying the early Christian martyrs off for burial",
+        "artist": "Guillaume Courtois",
+        "date": "1650–60",
+        "credit": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1979",
+        "source_url": "https://www.metmuseum.org/art/collection/search/819364",
+        "object_id": 819364,
+        "original_url": "https://images.metmuseum.org/CRDImages/dp/original/DP884285.jpg",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884285.jpg",
+        "rights_screen": "source_claim_cc0",
+        "approval": "not_approved",
+        "policy_url": "https://www.metmuseum.org/policies/image-resources",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_evidence": "Historical print of Abdon and Sennen burying early Christian martyrs; contextual, not necessarily Neronian martyrs.",
+        "local_image": "images/first-martyrs-of-rome-2.webp",
+        "downloaded_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884285.jpg",
+        "downloaded_sha256": "811572308193b442e8016f9c5beb9888a3f5039f063176fd96fb1dbc9baad0d8",
+        "optimized_sha256": "1cdd2fe045caa73fdcbb11d4e1696aab8af6e48b31828243a245f91b45b2a033",
+        "width": 600,
+        "height": 593,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "gregory-of-narek",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "angela-merici",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Saint Angela Merici.jpg",
+        "artist": "Pietro Calzavacca (1855-1890)",
+        "description": "Saint Angela Merici (1474-1540) as a teacher, devotional picture (pastel on paper) by Pietro Calzavacca (1855-1890), Merician Museum, Brescia , Italy. [1]",
+        "credit": "Painting, Merician Museum, Brescia , Italy. File from museum website [2]",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Angela_Merici.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Saint_Angela_Merici.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Saint_Angela_Merici.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "8120384907059381ddb26e16eda99af08658abaa",
+        "original_width": 372,
+        "original_height": 485,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:Corrected by Jacek Halicki",
+          "Category:PD-Art (PD-old-70)",
+          "Category:PD-Art (PD-old default)",
+          "Category:PD-Art missing SDC copyright status",
+          "Category:PD-old missing SDC copyright status",
+          "Category:Paintings of Angela Merici"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Pietro Calzavacca (1855–1890) pastel from Merician Museum; existing color correction; review source publication and Italian reuse.",
+        "local_image": "images/angela-merici-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Saint_Angela_Merici.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "a540d9bcecb1011c6853e5cd335264810949b38da7f0fb3c34c02870e1b6d239",
+        "optimized_sha256": "a252deb49ab6af0d1ed95acd71609dd398121226a6126338019d55cb3a84b021",
+        "width": 372,
+        "height": 485,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "paul-of-the-cross",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Saint Paul of the Cross. Engraving. Wellcome V0032821.jpg",
+        "artist": "",
+        "description": "Saint Paul of the Cross. Engraving. Iconographic Collections",
+        "credit": "https://wellcomeimages.org/indexplus/obf_images/89/ba/e80b4d9e24876dcae222fe112d9d.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0032821.html Wellcome Collection gallery (2018-04-02): https://wellcomecollection.org/works/metk5axy CC-BY-4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Engraving._Wellcome_V0032821.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Saint_Paul_of_the_Cross._Engraving._Wellcome_V0032821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Saint_Paul_of_the_Cross._Engraving._Wellcome_V0032821.jpg/1280px-Saint_Paul_of_the_Cross._Engraving._Wellcome_V0032821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "a0b6179abc68e11b8990d57044fd6b9adb00e0ab",
+        "original_width": 2200,
+        "original_height": 3325,
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "true",
+        "categories": [
+          "Category:Artworks without Wikidata item",
+          "Category:CC-BY-4.0",
+          "Category:Documents in Italian",
+          "Category:Files from Wellcome Images",
+          "Category:Files with no machine-readable author",
+          "Category:Images uploaded by Fæ",
+          "Category:Saint Paul of the Cross"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "incomplete creator/subject metadata",
+        "source_evidence": "Wellcome V0032821, https://wellcomecollection.org/works/metk5axy CC BY 4.0, original engraver/date need review."
+      },
+      {
+        "provider": "commons",
+        "title": "Saint Paul of the Cross. Line engraving by G.B. Leonetti aft Wellcome V0032822.jpg",
+        "artist": "",
+        "description": "Saint Paul of the Cross. Line engraving by G.B. Leonetti after A. Tofanelli. Iconographic Collections",
+        "credit": "https://wellcomeimages.org/indexplus/obf_images/ec/61/7d05736bad7ef411ebab6e716fc5.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0032822.html Wellcome Collection gallery (2018-04-02): https://wellcomecollection.org/works/tr9n4k2b CC-BY-4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg/1280px-Saint_Paul_of_the_Cross._Line_engraving_by_G.B._Leonetti_aft_Wellcome_V0032822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "ed0a052aa3cea3c8e5ac05779abf179cbbec7984",
+        "original_width": 2400,
+        "original_height": 3497,
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "true",
+        "categories": [
+          "Category:Artworks without Wikidata item",
+          "Category:CC-BY-4.0",
+          "Category:Files from Wellcome Images",
+          "Category:Files with no machine-readable author",
+          "Category:Images uploaded by Fæ",
+          "Category:Saint Paul of the Cross"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "incomplete creator/subject metadata",
+        "source_evidence": "Wellcome engraving; check underlying creator dates and original publication."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-mary-claret",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "San Antonio María Claret (Museo Nacional del Romanticismo de Madrid).jpg",
+        "artist": "Luis de Madrazo",
+        "description": "Retrato del eclesiástico español Antonio María Claret (1807-1870), que llegó a ser confesor de la reina Isabel II de España, arzobispo de Santiago de Cuba, arzobispo titular de Trajanópolis in Rhodope, y fundador de la congregación religiosa católica de los Misioneros Hijos del Inmaculado Corazón de María (Misioneros Claretianos).",
+        "credit": "[2]",
+        "source_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_Mar%C3%ADa_Claret_(Museo_Nacional_del_Romanticismo_de_Madrid).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/San_Antonio_Mar%C3%ADa_Claret_%28Museo_Nacional_del_Romanticismo_de_Madrid%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/San_Antonio_Mar%C3%ADa_Claret_%28Museo_Nacional_del_Romanticismo_de_Madrid%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "50f836ec0c0af38af22517d367973ba5ead3c3e2",
+        "original_width": 797,
+        "original_height": 1004,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:Clerics with neck sashes",
+          "Category:Male portrait paintings by Luis de Madrazo",
+          "Category:Male portrait paintings in the Museo del Romanticismo de Madrid",
+          "Category:PD-Art (PD-old-auto-expired)",
+          "Category:PD-old-100-expired",
+          "Category:Paintings of Antoni Maria Claret",
+          "Category:Paintings without Wikidata item"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Luis de Madrazo historical painting; check national museum catalogue and PD-Art terms.",
+        "local_image": "images/anthony-mary-claret-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/San_Antonio_Mar%C3%ADa_Claret_%28Museo_Nacional_del_Romanticismo_de_Madrid%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "e922b8d55c78f19e6e138dcc63e40f499ebd75873280998ab98ea6754522d667",
+        "optimized_sha256": "cefd2bcd8cdebae31599cb6cb912252c7f79a75c7391360824d431fc16413570",
+        "width": 797,
+        "height": 1004,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "columban",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-eudes",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "martin-de-porres",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "frances-xavier-cabrini",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "katharine-drexel",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "christopher-magallanes-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "miguel-agustin-pro",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "marianne-cope",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Mother Marianne Cope, Syracuse, 1870.jpg",
+        "artist": "Unknown author Unknown author",
+        "description": "Mother Marianne Cope (23 January 1838 – 9 August 1918), was a Franciscan nun of the Sisters of the Third Order of Saint Francis, a religious order of the Roman Catholic Church. Born in Heppenheim (Germany) and entered religious life in Syracuse, New York, she worked, lived and died for the lepers on the island of Moloka‘i in Hawai‘i. Photograph taken in Syracuse in 1870.",
+        "credit": "http://photos.syracuse.com/4456/gallery/mother_marianne_copes_journey_to_sainthood/index.html Photo Courtesy Blessed Marianne Museum.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mother_Marianne_Cope,_Syracuse,_1870.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mother_Marianne_Cope%2C_Syracuse%2C_1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mother_Marianne_Cope%2C_Syracuse%2C_1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "1fb7d3b9e92c20fd8d4252ac7701ed3ee7c3b1c0",
+        "original_width": 665,
+        "original_height": 1287,
+        "license": "Public domain",
+        "license_url": "",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:1870 portrait photographs of women",
+          "Category:Black and white portrait photographs of Christian nuns",
+          "Category:Marianne Cope",
+          "Category:PD-US missing SDC copyright status",
+          "Category:PD US",
+          "Category:Syracuse, New York in the 1870s",
+          "Category:Template Unknown (author)",
+          "Category:Women of the United States in 1870"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "PD claim without visible supporting category",
+        "source_evidence": "Historic portrait dated 1870; verify archive and publication."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "rose-philippine-duchesne",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "DuchesneRSCJ.jpg",
+        "artist": "Anonymous Unknown author",
+        "description": "Saint Rose-Philippine Duchesne, sister of the Society of the Sacred Heart of Jesus, founderess of the congregation first house in America (1818)",
+        "credit": "www.rscj.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DuchesneRSCJ.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/DuchesneRSCJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/DuchesneRSCJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "9d23ad06956c1304b263823824277bf7cae5490d",
+        "original_width": 525,
+        "original_height": 700,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:Maps in portrait paintings",
+          "Category:PD-Art (PD-old-70)",
+          "Category:PD-Art (PD-old default)",
+          "Category:PD-Art missing SDC copyright status",
+          "Category:PD-old missing SDC copyright status",
+          "Category:Pectoral crosses in portrait paintings",
+          "Category:Portrait paintings of sitting nuns",
+          "Category:Portrait paintings of women with books",
+          "Category:Portrait paintings with neutral background",
+          "Category:Portraits wearing cross necklaces",
+          "Category:Portraits with praying hands",
+          "Category:Rose Philippine Duchesne"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Historic portrait candidate; verify artist, date, source and US publication.",
+        "local_image": "images/rose-philippine-duchesne-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/DuchesneRSCJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "2fc9b9a5f970539844914d5c1039beb73d3efc3904cf6ded96e5343bbde4b3dc",
+        "optimized_sha256": "f9fb496638b569ceb08285d71cce6156acbc31fe017f01203d3ffde3f73bb91d",
+        "width": 525,
+        "height": 700,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "francis-xavier-seelos",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Blessed Francis Xavier Seelos.jpg",
+        "artist": "Unknown author Unknown author",
+        "description": "Francis Xavier Seelos",
+        "credit": "http://www.religiouspioneers.org/images/4printer/selos-large.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blessed_Francis_Xavier_Seelos.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Blessed_Francis_Xavier_Seelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Blessed_Francis_Xavier_Seelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "8015b87883a84313857e9714ca32901b7ee2f0e0",
+        "original_width": 335,
+        "original_height": 400,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:Francis Xavier Seelos",
+          "Category:Images with extracted images",
+          "Category:PD Old",
+          "Category:Template Unknown (author)"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Circa 1855 anonymous portrait, source religiouspioneers.org; US publication evidence required.",
+        "local_image": "images/francis-xavier-seelos-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Blessed_Francis_Xavier_Seelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "39bb55b7e95cfc98bf9dbfc64827b796af08e2e514fea4384ce820a0c31f5281",
+        "optimized_sha256": "563f7f19623d4b167ee28637fec8e977ea5c3578d55140e65b59de3cd2149c49",
+        "width": 335,
+        "height": 400,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "padre-pio",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "faustina-kowalska",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "maximilian-kolbe",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "josephine-bakhita",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Photo - Portrait der Josefine Bakhita.jpg",
+        "artist": "Unknown Unknown",
+        "description": "Photo - Portrait der Josefine Bakhita",
+        "credit": "https://bistum-augsburg.de/var/plain_site/storage/images/_aliases/480_fitwidth/heilige-des-tages/heilige/josefine-bakhita/1387085-8-ger-DE/JOSEFINE-BAKHITA.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Photo_-_Portrait_der_Josefine_Bakhita.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Photo_-_Portrait_der_Josefine_Bakhita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Photo_-_Portrait_der_Josefine_Bakhita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "aaf693d56f9274f2ccb3a4f460ed8a591b85b089",
+        "original_width": 480,
+        "original_height": 665,
+        "license": "Public domain",
+        "license_url": "",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Josephine Bakhita",
+          "Category:PD-anon-expired",
+          "Category:Template Unknown (unspecified)"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "PD claim without visible supporting category",
+        "source_evidence": "Diocese of Augsburg source, anonymous old photograph claim; verify actual publication."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "edith-stein",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "maria-goretti",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "charbel-makhlouf",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "louis-de-montfort",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "rita-of-cascia",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-xxiii",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Young Pope John XXIII.jpg",
+        "artist": "Unknown author Unknown author",
+        "description": "Pope John XXIII as a youth.",
+        "credit": "http://www.donbosco.es/Santoral/imagenes/2306.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Young_Pope_John_XXIII.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Young_Pope_John_XXIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Young_Pope_John_XXIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "213ac5650ddd4d29c4f86878bc56a7d0414f0f3a",
+        "original_width": 457,
+        "original_height": 501,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:PD-old missing SDC copyright status",
+          "Category:PD Old (assumed)",
+          "Category:Portrait photographs of Ioannes XXIII",
+          "Category:Template Unknown (author)"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Historical 1899 portrait claim; verify original publication and provenance, do not use later antipope or Catholic Press Photo files.",
+        "local_image": "images/john-xxiii-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Young_Pope_John_XXIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "e1f43e18f0b2664ec51574071f1082cdc71e73bbb3a64427a5d3183082c78b86",
+        "optimized_sha256": "a828db910a0486a907cef7f56eaf7761899b6d9960bac0cd06aa1a702deffb2f",
+        "width": 457,
+        "height": 501,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      },
+      {
+        "provider": "commons",
+        "title": "Pope John XXIII - 1959.jpg",
+        "artist": "Unknown author Unknown author",
+        "description": "Angelo Giuseppe Roncalli, Pope John XXIII (1959)",
+        "credit": "Files from the Patriarchate of Venezia (Venice)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pope_John_XXIII_-_1959.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Pope_John_XXIII_-_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Pope_John_XXIII_-_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "0034eafae3adea6556f3b416ad05fa7fe36f68c1",
+        "original_width": 1167,
+        "original_height": 1503,
+        "license": "Public domain",
+        "license_url": "",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:1959 portraits",
+          "Category:Files with derivative versions",
+          "Category:Images with extracted images",
+          "Category:PD-anon-60-1996",
+          "Category:PD Italy (20 years after creation)",
+          "Category:Portrait photographs of Ioannes XXIII",
+          "Category:Stole of the Four Evangelists",
+          "Category:Template Unknown (author)"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "PD claim without visible supporting category",
+        "source_evidence": "1959 photograph, Italian simple-photo and US PD-1996 claim; verify original publication and noncreative basis."
+      },
+      {
+        "provider": "commons",
+        "title": "Ioannes XXIII, from Correio da Manhã, AN.jpg",
+        "artist": "Associated Press",
+        "description": "Image form the Fundo Correio da Manhã.",
+        "credit": "Brazilian National Archives",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ioannes_XXIII,_from_Correio_da_Manh%C3%A3,_AN.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ioannes_XXIII%2C_from_Correio_da_Manh%C3%A3%2C_AN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ioannes_XXIII%2C_from_Correio_da_Manh%C3%A3%2C_AN.jpg/1280px-Ioannes_XXIII%2C_from_Correio_da_Manh%C3%A3%2C_AN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "3e0563be6b26ed7f7ee0cee836aecd2252a5c8bf",
+        "original_width": 1571,
+        "original_height": 2477,
+        "license": "Public domain",
+        "license_url": "",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:PD-Arquivo Nacional",
+          "Category:PD-scan (PD-Italy)",
+          "Category:PD Italy (20 years after creation)",
+          "Category:PD US not renewed",
+          "Category:Photographs distributed by Associated Press",
+          "Category:Photographs in Arquivo Nacional (Brazil)",
+          "Category:Portrait photographs of Ioannes XXIII",
+          "Category:Retouched pictures",
+          "Category:Taken on missing SDC inception",
+          "Category:Unknown date",
+          "Category:Wikimedia in Brazil GLAM initiative with Arquivo Nacional"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "PD claim without visible supporting category",
+        "source_evidence": "Arquivo Nacional historical photograph; AP distribution; verify Italian/US nonrenewal basis and source."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "eusebius-of-vercelli",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "apollinaris-of-ravenna",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-zaccaria",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "jerome-emiliani",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-leonardi",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "pancras-of-rome",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "andrew-dung-lac-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "korean-martyrs",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "augustine-zhao-rong-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "charles-lwanga-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "lawrence-ruiz-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "seven-holy-founders-servites",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  }
+]
