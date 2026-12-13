@@ -6027,6 +6027,130 @@
         "en": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG — Benoît Prieur. Wikimedia Commons, historic presbytery at Ars-sur-Formans. CC0 1.0. ",
         "es": "Cuisine du prebytère du curé d'Ars en mars 2022 (2).JPG — Benoît Prieur. Wikimedia Commons, historic presbytery at Ars-sur-Formans. CC0 1.0. "
       }
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "provider": "commons",
+      "title": "Portret van Hildegard Hildegardis (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1906-1896.jpg",
+      "artist": "Romeyn de Hooghe (1645–1708)",
+      "credit": "Rijksmuseum, RP-P-1906-1896; Gottfried Arnold, Historie der kerken en ketteren, Amsterdam, Sebastiaan Petzold, vol. 1, p. 633",
+      "date": "1701",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Hildegard_Hildegardis_(titel_op_object)_Historie_der_Kerken_en_ketteren_(..)_tot_aan_het_jaar_onses_Heeren_1688_(serietitel),_RP-P-1906-1896.jpg",
+      "source_sha1": "3f16f594686f894bcb9cb6bf379fcbe1ec9a1896",
+      "downloaded_sha256": "b4c361bc32f76b045f6742986e334164ce3b6d0e31a6b8b0bce492c06b34f653",
+      "artifact": "archival",
+      "artifact_path": "images/hildegard-of-bingen-12.webp",
+      "sha256": "79c2b8698e81bd7f117d361279dd3651c2e2752a88776155422df5fac143d72f",
+      "asset_path": "frontend/public/saints-artwork/hildegard-of-bingen.webp",
+      "url": "/saints-artwork/hildegard-of-bingen.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Historical engraving of Saint Hildegard of Bingen by Romeyn de Hooghe; not a contemporary likeness.",
+      "rights_evidence": "Exact Rijksmuseum record https://id.rijksmuseum.nl/200204878 identifies Hildegard of Bingen, creator, published 1701, and public domain. Exact institutional Commons file bears CC0. Dutch source-country and US copyright expired; faithful digitization.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical engraving of Saint Hildegard of Bingen by Romeyn de Hooghe; not a contemporary likeness.",
+        "es": "Grabado histórico de santa Hildegarda de Bingen por Romeyn de Hooghe; no es un retrato de su época."
+      },
+      "credit_bilingual": {
+        "en": "Portret van Hildegard Hildegardis (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1906-1896.jpg — Romeyn de Hooghe (1645–1708). Rijksmuseum, RP-P-1906-1896; Gottfried Arnold, Historie der kerken en ketteren, Amsterdam, Sebastiaan Petzold, vol. 1, p. 633. CC0 1.0.",
+        "es": "Portret van Hildegard Hildegardis (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1906-1896.jpg — Romeyn de Hooghe (1645–1708). Rijksmuseum, RP-P-1906-1896; Gottfried Arnold, Historie der kerken en ketteren, Amsterdam, Sebastiaan Petzold, vol. 1, p. 633. CC0 1.0."
+      }
+    },
+    {
+      "id": "john-baptist-de-la-salle",
+      "provider": "commons",
+      "title": "Jean Baptiste de la Salle, PA02094.jpg",
+      "artist": "Unknown engraver",
+      "credit": "KU Leuven Libraries, PA02094, library catalog lbsn9982448360101471",
+      "date": "1719–1850 (catalog publication range)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_de_la_Salle,_PA02094.jpg",
+      "source_sha1": "c5e1f3f693a66bf825ea3b9e8a41f2e66655b696",
+      "downloaded_sha256": "c099b91604b245a3abd6e6d1e4817baccec38ccffaa259a71e4cbd59abc70548",
+      "artifact": "archival",
+      "artifact_path": "images/john-baptist-de-la-salle-3.webp",
+      "sha256": "5b8dfcf58042b27ea0eeeb5945309c33b619fcd5006348240616c7202dfb4ef6",
+      "asset_path": "frontend/public/saints-artwork/john-baptist-de-la-salle.webp",
+      "url": "/saints-artwork/john-baptist-de-la-salle.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Historical posthumous engraving of Saint John Baptist de La Salle.",
+      "rights_evidence": "Exact institutional Commons file identifies the library catalog and transcription of the French inscription naming Jean Baptiste de La Salle, his death and foundation of the Christian Brothers. Historic printed etching and stipplework published in the catalog's 1719–1850 range; anonymous historical work outside source-country and US terms. Library scan marked public domain. https://commons.wikimedia.org/wiki/File:Jean_Baptiste_de_la_Salle,_PA02094.jpg",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical posthumous engraving of Saint John Baptist de La Salle.",
+        "es": "Grabado histórico póstumo de san Juan Bautista de La Salle."
+      },
+      "credit_bilingual": {
+        "en": "Jean Baptiste de la Salle, PA02094.jpg — Unknown engraver. KU Leuven Libraries, PA02094, library catalog lbsn9982448360101471. Public domain.",
+        "es": "Jean Baptiste de la Salle, PA02094.jpg — Unknown engraver. KU Leuven Libraries, PA02094, library catalog lbsn9982448360101471. Dominio público."
+      }
+    },
+    {
+      "id": "sixtus-ii-and-companions",
+      "provider": "commons",
+      "title": "Saint Stephen, Saint Sixtus and Saint Lawrence MET DP816438.jpg",
+      "artist": "Albrecht Dürer (1471–1528)",
+      "credit": "Metropolitan Museum of Art, Gift of Junius Spencer Morgan, 1919; 19.73.234",
+      "date": "Undated, early 16th century",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Stephen,_Saint_Sixtus_and_Saint_Lawrence_MET_DP816438.jpg",
+      "source_sha1": "5627a2bc112cb33d5ad0f933634642d16a8bd5ec",
+      "downloaded_sha256": "b5cb89f1586d92dd69d31ee53ebade7574798c98eea053abc857ad283308d34a",
+      "artifact": "archival",
+      "artifact_path": "images/sixtus-ii-and-companions-2.webp",
+      "sha256": "fde7b8b23110b431b97ca14253080dbe71dba7be31bf16156063c03e8cf6dabd",
+      "asset_path": "frontend/public/saints-artwork/sixtus-ii-and-companions.webp",
+      "url": "/saints-artwork/sixtus-ii-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Historical woodcut of Saints Stephen, Sixtus and Lawrence; contextual image for the memorial of Sixtus II and his companions, not a depiction of all the companions.",
+      "rights_evidence": "Exact Met institutional Commons file donated under Open Access. Met object 387606 names Stephen, Sixtus and Lawrence, identifies artist and marks woodcut public domain. Historical published work outside US and source-country terms. https://www.metmuseum.org/art/collection/search/387606 ; https://www.metmuseum.org/policies/image-resources",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical woodcut of Saints Stephen, Sixtus and Lawrence; contextual image for the memorial of Sixtus II and his companions, not a depiction of all the companions.",
+        "es": "Xilografía histórica de santos Esteban, Sixto y Lorenzo; imagen contextual de la memoria de san Sixto II y sus compañeros, no representa a todos los compañeros."
+      },
+      "credit_bilingual": {
+        "en": "Saint Stephen, Saint Sixtus and Saint Lawrence MET DP816438.jpg — Albrecht Dürer (1471–1528). Metropolitan Museum of Art, Gift of Junius Spencer Morgan, 1919; 19.73.234. CC0 1.0.",
+        "es": "Saint Stephen, Saint Sixtus and Saint Lawrence MET DP816438.jpg — Albrecht Dürer (1471–1528). Metropolitan Museum of Art, Gift of Junius Spencer Morgan, 1919; 19.73.234. CC0 1.0."
+      }
+    },
+    {
+      "id": "isidore-the-farmer",
+      "provider": "commons",
+      "title": "Goya - San Isidro Labrador, bdh0000025279, entre 1775 y 1778.jpg",
+      "artist": "Francisco de Goya (1746–1828)",
+      "credit": "Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; bdh0000025279",
+      "date": "ca. 1775–1782 (dating varies by catalog)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goya_-_San_Isidro_Labrador,_bdh0000025279,_entre_1775_y_1778.jpg",
+      "source_sha1": "c57f23a4b4fe81eca94e1ef148347bbf49dc8a7c",
+      "downloaded_sha256": "4f4422e725fd12d4bea35266f307192030e4a0c36a286fcb60c27f44ffca267f",
+      "artifact": "archival",
+      "artifact_path": "images/isidore-the-farmer-4.webp",
+      "sha256": "b6030ea60bc680bf1491a4b7bc5dd3e0f00ec97ae3d32c0fa8ccb4415ce1a4a0",
+      "asset_path": "frontend/public/saints-artwork/isidore-the-farmer.webp",
+      "url": "/saints-artwork/isidore-the-farmer.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound archival contact sheet reviewed at 6e893332f6d8aa72a77e9b573c172092c854a2ab. Saint Isidore the Farmer in prayer, historical etching by Francisco de Goya.",
+      "rights_evidence": "Exact BNE scan identified in Commons record, faithful reproduction of Goya's historic etching; Fundación Goya catalog corroborates subject, sole surviving proof and BNE holding, dates ca. 1778–1782: https://fundaciongoyaenaragon.es/obra/san-isidro-labrador/674. Artist died 1828; underlying work long out of copyright in Spain and US. BNE public-domain image reuse expressly permits commercial and noncommercial use with attribution under CC BY 4.0 or equivalent; retain prescribed bilingual credit, no endorsement. https://sede.bne.gob.es/en/node/2440 ; https://www.bne.es/sites/default/files/repositorio-archivos/en_normas_reproduccion_y_uso.pdf ; comply with BNE foreign publication copy provision if applicable before production.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Isidore the Farmer in prayer, historical etching by Francisco de Goya.",
+        "es": "San Isidro Labrador en oración, aguafuerte histórico de Francisco de Goya."
+      },
+      "credit_bilingual": {
+        "en": "Goya - San Isidro Labrador, bdh0000025279, entre 1775 y 1778.jpg — Francisco de Goya (1746–1828). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; bdh0000025279. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Goya_-_San_Isidro_Labrador,_bdh0000025279,_entre_1775_y_1778.jpg | https://creativecommons.org/licenses/by/4.0/ | Converted to WebP and proportionally resized.",
+        "es": "Goya - San Isidro Labrador, bdh0000025279, entre 1775 y 1778.jpg — Francisco de Goya (1746–1828). Image taken from the holdings of the Biblioteca Nacional de España / Imagen procedente de los fondos de la Biblioteca Nacional de España; bdh0000025279. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Goya_-_San_Isidro_Labrador,_bdh0000025279,_entre_1775_y_1778.jpg | https://creativecommons.org/licenses/by/4.0/ | Conversión a WebP y reducción proporcional."
+      }
     }
   ],
   "shared_artwork": [
@@ -6589,5 +6713,6 @@
   "review_56_clearance_commit": "80fb87c16188981a288de27bf1f59e265172b2f3",
   "review_31_clearance_commit": "9f51fecbef583191539c49ced798a340acd2e803",
   "review_23_clearance_commit": "494a51b03706befa4ada254ffa7768ea70e69567",
-  "review_274_clearance_commit": "b4b82bb3509c5c0bf353097744a7519f270542dd"
+  "review_274_clearance_commit": "b4b82bb3509c5c0bf353097744a7519f270542dd",
+  "review_61_clearance_commit": "6e893332f6d8aa72a77e9b573c172092c854a2ab"
 }
