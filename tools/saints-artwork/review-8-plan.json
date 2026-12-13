@@ -1,0 +1,571 @@
+{
+  "source_report_commit": "a70d743f00dece2cbb7f4fbcba2250b724eb6a54",
+  "source_run_head": "8f0e91ec7ae39eb45467e7248cc395cdb3e9fb3e",
+  "prior_cleared_count": 227,
+  "new_cleared": [
+    {
+      "id": "marianne-cope",
+      "provider": "commons",
+      "title": "Scale for medicine 1880s.jpg",
+      "artist": "FA2010 (photographer)",
+      "credit": "Wikimedia Commons; Women & Spirit: Catholic Sisters in America exhibition, The Women's Museum, Dallas",
+      "date": "2009-10 (photograph); late 1880s (object)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scale_for_medicine_1880s.jpg",
+      "source_sha1": "483d521d930c642366228c6f2fb967550be2004b",
+      "downloaded_sha256": "23fd386dedd9e9959ea932dee2849650d51c71c82af03976a40277c586c81ac3",
+      "artifact": "final-target",
+      "artifact_path": "images/marianne-cope-1.webp",
+      "sha256": "bb0ac499e9068aaf7d75ba77b848ffd1bdcebf62b38bad5a21abc06011493ea4",
+      "asset_path": "frontend/public/saints-artwork/marianne-cope.webp",
+      "url": "/saints-artwork/marianne-cope.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound final-target contact sheet reviewed at a70d743f00dece2cbb7f4fbcba2250b724eb6a54. Medicine scales identified by the source as used by Saint Marianne Cope and her sisters at Kalaupapa in the late 1880s; photographed at the 2009 Women & Spirit exhibition.",
+      "rights_evidence": "Exact photographer own-work public-domain dedication, PD-self, https://commons.wikimedia.org/wiki/File:Scale_for_medicine_1880s.jpg . Image depicts ordinary historic functional balance scale and weights, not modern art or copyrighted exhibition text. Source caption identifies the object as scales used by Marianne Cope and sisters at Kalaupapa in late 1880s; independent NY Senate historical account verifies her nursing ministry in Hawaii, not this exact object's provenance, https://www.nysenate.gov/newsroom/press-releases/2014/david-j-valesky/new-york-state-senate-inducts-st-marianne-cope . Attribute object identification to the source rather than asserting independently authenticated ownership. No copyright in utilitarian scale design; photograph released worldwide by author.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Medicine scales identified by the source as used by Saint Marianne Cope and her sisters at Kalaupapa in the late 1880s; photographed at the 2009 Women & Spirit exhibition.",
+        "es": "Balanza de medicina identificada por la fuente como utilizada por santa Mariana Cope y sus hermanas en Kalaupapa a finales de la década de 1880; fotografiada en la exposición Women & Spirit de 2009."
+      },
+      "credit_bilingual": {
+        "en": "Scale for medicine 1880s.jpg — FA2010 (photographer). Wikimedia Commons; Women & Spirit: Catholic Sisters in America exhibition, The Women's Museum, Dallas. Public domain.",
+        "es": "Scale for medicine 1880s.jpg — FA2010 (photographer). Wikimedia Commons; Women & Spirit: Catholic Sisters in America exhibition, The Women's Museum, Dallas. Dominio público."
+      }
+    },
+    {
+      "id": "faustina-kowalska",
+      "provider": "commons",
+      "title": "Faustyna Kowalska-Wilno.JPG",
+      "artist": "Bonio",
+      "credit": "Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius",
+      "date": "2009 (photograph)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG",
+      "source_sha1": "d7943ed1e4ed0fc5cb33139d5dd22c733c1ded99",
+      "downloaded_sha256": "d94c506cf82da984bec2215463b7f2fc3430fb09240339f757c7ec6957ac846f",
+      "artifact": "final-target",
+      "artifact_path": "images/faustina-kowalska-1.webp",
+      "sha256": "10f82ca4d7630ac4b588641e61f946fa50053f86d07ded2d4f574770e9367c4b",
+      "asset_path": "frontend/public/saints-artwork/faustina-kowalska.webp",
+      "url": "/saints-artwork/faustina-kowalska.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound final-target contact sheet reviewed at a70d743f00dece2cbb7f4fbcba2250b724eb6a54. The historic wooden convent house in Vilnius where Saint Faustina Kowalska lived and experienced visions; contextual photograph, not a portrait.",
+      "rights_evidence": "Exact own-work photograph released CC BY-SA 3.0. Shrine confirms pre-existing wooden convent house purchased in 1908, Faustina lived there in 1929 and 1933–1936, restored in 2008: https://gailestingumas.lt/en/for-pilgrims/ . Vilnius tourism confirms surviving historic structure https://www.govilnius.lt/visit-vilnius/places/the-house-of-st-faustina . Lithuanian law has no general commercial panorama exception, but original anonymous pre-1908 building publicly visible for over 100 years, anonymous term 70 years (WIPO https://www.wipo.int/wipolex/en/legislation/details/21605 Article 35); ordinary maintenance/restoration as described, no new independent creative design evident in photographed exterior. US 17 USC 120(a) permits publicly visible architecture. Preserve attribution, share-alike; do not claim portrait.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "The historic wooden convent house in Vilnius where Saint Faustina Kowalska lived and experienced visions; contextual photograph, not a portrait.",
+        "es": "Casa histórica de madera del convento de Vilna donde santa Faustina Kowalska vivió y tuvo visiones; fotografía contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Faustyna Kowalska-Wilno.JPG — Bonio. Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Faustyna Kowalska-Wilno.JPG — Bonio. Wikimedia Commons; historic convent house, V. Grybo g. 29A, Vilnius. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "most-holy-name-of-mary",
+      "query": "most holy name of mary",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Church of the Annunciation (Paris, KY) - Ave Maria monogram on portal.jpg"
+        }
+      ],
+      "terms": [
+        "Name of Mary",
+        "Ave Maria monogram",
+        "Maria monogram",
+        "Holy Name of Mary"
+      ]
+    },
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ]
+    },
+    {
+      "id": "anthony-mary-claret",
+      "query": "Saint Anthony Mary Claret",
+      "seeds": [],
+      "terms": [
+        "Antonio María Claret",
+        "Antoni Maria Claret",
+        "Anthony Mary Claret"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ]
+    },
+    {
+      "id": "martin-de-porres",
+      "query": "Saint Martin de Porres",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Martin de Porres.jpg",
+          "review": "hold",
+          "evidence": "Missing US PD tag on file page."
+        }
+      ],
+      "terms": [
+        "Martín de Porres",
+        "Martin de Porres",
+        "Martín de Porras"
+      ]
+    },
+    {
+      "id": "frances-xavier-cabrini",
+      "query": "Saint Frances Xavier Cabrini",
+      "seeds": [],
+      "terms": [
+        "Francesca Cabrini",
+        "Mother Cabrini",
+        "Frances Xavier Cabrini"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ]
+    },
+    {
+      "id": "rose-philippine-duchesne",
+      "query": "Saint Rose Philippine Duchesne",
+      "seeds": [],
+      "terms": [
+        "Philippine Duchesne",
+        "Rose Philippine Duchesne"
+      ]
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "query": "Blessed Francis Xavier Seelos",
+      "seeds": [],
+      "terms": [
+        "Francis Xavier Seelos",
+        "Franz Xaver Seelos"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "query": "Saint Pio of Pietrelcina",
+      "seeds": [
+        {
+          "provider": "local",
+          "path": "frontend/public/prayer-cards/padre-pio.jpg",
+          "title": "Saint Pio of Pietrelcina, photograph; photographer and rights require review",
+          "review": "hold",
+          "evidence": "Existing app caption identifies a candidate; exact original source and reproduction rights not yet established."
+        }
+      ],
+      "terms": [
+        "Padre Pio",
+        "Pio da Pietrelcina",
+        "Pius of Pietrelcina",
+        "San Giovanni Rotondo"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "query": "Saint Maximilian Mary Kolbe",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "Fr.Maximilian Kolbe 1939.jpg",
+          "review": "hold",
+          "evidence": "Polish copyright-notice rule; US basis and inconsistent date unresolved."
+        }
+      ],
+      "terms": [
+        "Maksymilian Kolbe",
+        "Maximilian Kolbe",
+        "Niepokalanów"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ]
+    },
+    {
+      "id": "john-xxiii",
+      "query": "Saint John XXIII",
+      "seeds": [],
+      "terms": [
+        "John XXIII",
+        "Giovanni XXIII",
+        "Angelo Roncalli",
+        "Pope John XXIII"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ]
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "query": "Saint Apollinaris of Ravenna",
+      "seeds": [],
+      "terms": [
+        "Apollinaris of Ravenna",
+        "Sant'Apollinare in Classe",
+        "Apollinaire de Ravenne"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ]
+    },
+    {
+      "id": "pancras-of-rome",
+      "query": "Saint Pancras",
+      "seeds": [],
+      "terms": [
+        "Saint Pancras",
+        "Saint Pancratius",
+        "Pancrace",
+        "San Pancrazio"
+      ]
+    },
+    {
+      "id": "andrew-dung-lac-and-companions",
+      "query": "Saint Andrew Dũng-Lạc and Companions",
+      "seeds": [],
+      "terms": [
+        "Andrew Dung Lac",
+        "Vietnamese martyrs",
+        "Martyrs of Tonkin",
+        "Martyrs du Tonkin"
+      ]
+    },
+    {
+      "id": "augustine-zhao-rong-and-companions",
+      "query": "Saint Augustine Zhao Rong and Companions",
+      "seeds": [],
+      "terms": [
+        "Augustine Zhao Rong",
+        "Chinese martyrs",
+        "Martyrs of China",
+        "Martyrs de Chine"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ]
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "query": "Seven Holy Founders of the Servite Order",
+      "seeds": [],
+      "terms": [
+        "Seven Holy Founders",
+        "Seven Founders Servites",
+        "Servite founders",
+        "Sette santi fondatori"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "padre-pio",
+      "provider": "commons",
+      "file": "Padre Pio.jpg",
+      "stage_sha1": "f63f98a30f1670cc94c67ec895a106c9d00a0056",
+      "stage_hold": "incomplete creator/subject metadata",
+      "stage_license": "CC BY-SA 3.0",
+      "stage_description": "Signed drawing Father Pio de Pietrelcina, Roberto Dughetti, 1966, Commons VRTS permission tickets 2006103010005766, 2006102810006171, 2007012510016109.",
+      "evidence": "Exact file record https://commons.wikimedia.org/wiki/File:Padre_Pio.jpg supplies title, medium, inscription and signed creator, despite blank API description; VRT confirmed. Stage exact file for visual review."
+    },
+    {
+      "id": "apollinaris-of-ravenna",
+      "provider": "commons",
+      "file": "Ein Mosaik in Sant’Apollinare in Classe bei Ravenna, Apollinaris von Ravenna darstellend, aus dem 7. Jahrhundert (SM bib2472i98b).png",
+      "stage_sha1": "69263d921ec348ddd04575678da762202b58931d",
+      "stage_hold": "unsupported or uncertain license",
+      "stage_license": "PDM-owner",
+      "evidence": "Städel exact catalog Bib.2472 I 98B, Johann Anton Ramboux 1818–1843, acquired 1868, https://sammlung.staedelmuseum.de/en/work/ein-mosaik-in-santapollinare-in-classe-bei-ravenna . Exact Commons upload from Städel OAI record and PDM-owner category; reconcile CC BY-SA structured data with institutional download policy before clearance."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "provider": "commons",
+      "file": "Historic American Buildings Survey Richard Koch, Photographer January 1939 EAST (REAR) ELEVATION - TOWER SEEN ABOVE ROOF OF A PAROCHIAL BUILDING - St. Mary's Assumption Church, HABS LA,36-NEWOR,54-1.tif",
+      "stage_sha1": "cdcacfcdbcbe72c7c15e0cdff6cb41ddb440744e",
+      "stage_hold": "PD claim without visible supporting category",
+      "stage_license": "Public domain",
+      "evidence": "Exact HABS government survey source https://www.loc.gov/pictures/item/la0050.photos.072937p ; LOC HABS rights statement https://wwws.loc.gov/rr/print/res/114_habs.html . Parish independently confirms Seelos served there and is buried there, https://stalphonsusno.com/ . Review exact image and confirm government survey source."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "provider": "commons",
+      "file": "Jeutendorf Pfarrkirche11.jpg",
+      "stage_sha1": "7ffe274b4208ad9f42a1e06c213c70ccde46aef0",
+      "stage_hold": "underlying work rights require independent review",
+      "stage_license": "CC BY-SA 3.0",
+      "evidence": "Exact photo by BSonne, Wiki Loves Monuments Austria 2013, description names Joseph Linck 1731 painting of seven founders and historic statues. Underlying art date and Austrian access/rights to verify visually."
+    },
+    {
+      "id": "columban",
+      "provider": "commons",
+      "file": "Copies of the letters of St Columbanus.jpg",
+      "evidence": "Exact 2025 visitor photo of 1611 copies, Cod. Sang.1346 p.1, A.-K. D. Own work; check license and exhibit context, historic underlying manuscript. https://commons.wikimedia.org/wiki/File:Copies_of_the_letters_of_St_Columbanus.jpg"
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Covent Garden, Corpus Christi Catholic Church, Carlo Acutis memorial.jpg",
+      "evidence": "AndyScott CC BY-SA 4.0, UK permanent sculpture relief panorama applies to UK but verify US underlying rights; context only, not authentic portrait."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Carlo Acutis relic 2025.jpg",
+      "evidence": "Rei Momo CC BY-SA 4.0; verify authentic relic and modern reliquary rights; not portrait."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Carfin Grotto, 28 January 2026 - Carlo Acutis 01.jpg",
+      "evidence": "Pretzelles own work CC BY-SA 4.0. Verify depicted subject and underlying modern art rights, no automatic clearance."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Carfin Grotto, 28 January 2026 - Carlo Acutis 02.jpg",
+      "evidence": "Alternate view, same conditions."
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "file": "Pope John XXIII in St. John Lateran.jpg",
+      "evidence": "Historical photograph, Italian simple photo PD claim; US and Italian basis independently verify before clearance."
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "file": "Pope John XXIII in his study.jpg",
+      "evidence": "Historical photo with author death 1972, US claim requires verification; do not clear if source-country term still applies."
+    },
+    {
+      "id": "john-xxiii",
+      "provider": "commons",
+      "file": "Pope John XXIII, 1958–1963.jpg",
+      "evidence": "Italy simple photograph and URAA claim; exact source and publication check."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "marianne-cope",
+      "title": "Scale for medicine 1880s.jpg",
+      "sha256": "bb0ac499e9068aaf7d75ba77b848ffd1bdcebf62b38bad5a21abc06011493ea4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scale_for_medicine_1880s.jpg",
+      "decision": "cleared",
+      "reason": "Exact visual and rights review; see clearance row."
+    },
+    {
+      "id": "francis-xavier-seelos",
+      "title": "Seeloshaus.jpg",
+      "sha256": "366e69188b4d5052b9fa4d92c24667c68ec75ed42e7cc333fb62d1fc9e892e8f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seeloshaus.jpg",
+      "decision": "not_selected",
+      "reason": "Unverified original work or better candidate needed; modern art/display or unrelated namesake concerns."
+    },
+    {
+      "id": "padre-pio",
+      "title": "Pietrelcina (39605716382).jpg",
+      "sha256": "d07e9ec0a8c23c902bac0aa57ec944f9e8285fdff4fd60f8474e8bcafa2b17b8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pietrelcina_(39605716382).jpg",
+      "decision": "not_selected",
+      "reason": "Unverified original work or better candidate needed; modern art/display or unrelated namesake concerns."
+    },
+    {
+      "id": "faustina-kowalska",
+      "title": "Faustyna Kowalska-Wilno.JPG",
+      "sha256": "10f82ca4d7630ac4b588641e61f946fa50053f86d07ded2d4f574770e9367c4b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Faustyna_Kowalska-Wilno.JPG",
+      "decision": "cleared",
+      "reason": "Exact visual and rights review; see clearance row."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Chambre Josephine Bakhita Schio.jpg",
+      "sha256": "1b71e3bf87ac7389fae44332227ab16c40c57ca781149baef13cf08d8114dd6c",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chambre_Josephine_Bakhita_Schio.jpg",
+      "decision": "not_selected",
+      "reason": "Unverified original work or better candidate needed; modern art/display or unrelated namesake concerns."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "LebaneseMaronite0650.jpg",
+      "sha256": "b16195e8f66e0ef1eabcf646afa1797fff1c9657bfa31c808b002c23db3edf00",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LebaneseMaronite0650.jpg",
+      "decision": "not_selected",
+      "reason": "Unverified original work or better candidate needed; modern art/display or unrelated namesake concerns."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "SaintJeanLeonardi02.jpg",
+      "sha256": "b6afea74dc5ef7ca99f3894d3795d992333085b999707766ce5fa3bce9a0077b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SaintJeanLeonardi02.jpg",
+      "decision": "not_selected",
+      "reason": "Unverified original work or better candidate needed; modern art/display or unrelated namesake concerns."
+    },
+    {
+      "id": "seven-holy-founders-servites",
+      "title": "Agostino Masucci, Madonna e i sette santi fondatori dell'Ordine servita (1727).jpg",
+      "sha256": "3860e13bb1a4b5670260e9de612d49dfb7db1e6162231a4d3c96ac83ee95e075",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Agostino_Masucci,_Madonna_e_i_sette_santi_fondatori_dell%27Ordine_servita_(1727).jpg",
+      "decision": "not_selected",
+      "reason": "Unverified original work or better candidate needed; modern art/display or unrelated namesake concerns."
+    }
+  ],
+  "held": [
+    {
+      "id": "john-leonardi",
+      "reason": "Painting visually plausible but exact original artist, collection and publication unknown; source says own work while claiming old painting PD; hold."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Licensed photo monastery, but exact historical structure and modern additions cannot yet be distinguished. Official history https://popeinlebanon.com/en/news/Monastery-of-Saint-Maron-Annaya-Tomb-of-Saint-Charbel verifies location and 1828 foundation, seek unmistakable historic hermitage photograph."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "Room photograph shows large modern portrait/display behind bed; independent underlying rights not established."
+    },
+    {
+      "id": "pancras-of-rome",
+      "reason": "Image categories conflict between Chrysogonus and Pancratius; do not misidentify."
+    },
+    {
+      "id": "marianne-cope",
+      "reason": "Selected contextual medical object attributed to exhibition source; portrait original publication remains unresolved."
+    }
+  ],
+  "strategy": "Hash-bound narrow staging of four verified held institutional or licensed targets; manual final clearance remains mandatory. Additional exact context search."
+}
