@@ -1,0 +1,416 @@
+[
+  {
+    "id": "most-holy-name-of-mary",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "carlo-acutis",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "angela-merici",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-mary-claret",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "columban",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "San Colombano.jpg",
+        "artist": "Unknown author Unknown author",
+        "description": "Vitral con San Columbano, en la abadía de Bobbio",
+        "credit": "http://upload.wikimedia.org/wikipedia/it/f/fe/San_Colombano.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:San_Colombano.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/San_Colombano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/San_Colombano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "d0090c5820aabb66384387dbdf4a2fb39726f011",
+        "original_width": 756,
+        "original_height": 1488,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:CC-PD-Mark",
+          "Category:PD-old missing SDC copyright status",
+          "Category:PD Old",
+          "Category:Saint Columbanus",
+          "Category:Template Unknown (author)"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "19th-century stained glass at Bobbio Abbey; source photographer and Italian heritage restrictions need review.",
+        "local_image": "images/columban-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/San_Colombano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "2bc864e31bc227e47d6ae1cdb78ed9f8a58248720b72e224f3aca2565df7c4c7",
+        "optimized_sha256": "81d4187b0433a247c40779379eb943a4b16b08f3d5900f8a498eb5b28f3ca27c",
+        "width": 610,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-eudes",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "martin-de-porres",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "frances-xavier-cabrini",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Ranke House and Cabrini Hospital, Madison St, Seattle, circa 1925 (MOHAI 9035).jpg",
+        "artist": "Pierson Photo Co.",
+        "description": "This image features the three-story, Queen Anne Style Ranke House at the southeast corner of Madison Street and Terry Avenue on First Hill. First Hill was the residence of choice in the 1890s for elite Seattle residents who wanted to escape the fast pace of downtown. This mansion was built by German immigrants, contractor, and socialites Otto Ranke (1842-1892) and Dora Duval Ranke (1848-1919) in 1891, although the family sold the mansion to Moritz Thomsen in 1901. The last occupants of the mansion were student nurses training at Columbus Hospital, the building seen here directly behind the mansion. The Ranke House was razed in 1957 to make room for a seven-story addition to the Columbus Hospital; this addition was itself closed in 1990 and demolished in 1994. Columbus Sanatorium (later Cabrini Sanatorium, then Cabrini Hospital in 1924) was converted from the Perry Apartment Hotel in 1916 by Mother Maria Francesca Xavier Cabrini (1850-1917). The Cabrini Hospital operated until 1990, when rising costs and the hospital's policy of providing services to patients regardless of their ability to pay, forced the decision to close. Austin Seward (1885-1974) worked as a local photographer in the early 1920s for Pierson's studio, a commercial photography firm. Handwritten on negative: Pierson Photo Co.; Nurse's Home, Columbus Hospital Caption information source: http://pcad.lib.washington.edu/building/12359 Caption information source: http://community.seattletimes.nwsource.com/archive/?date=20040903&slug=pacific-pdorp05 Subjects (LCTGM): Dormitories--Washington (State)--Seattle; Hospitals--Washington (State)--Seattle",
+        "credit": "Museum of History and Industry",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ranke_House_and_Cabrini_Hospital,_Madison_St,_Seattle,_circa_1925_(MOHAI_9035).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ranke_House_and_Cabrini_Hospital%2C_Madison_St%2C_Seattle%2C_circa_1925_%28MOHAI_9035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ranke_House_and_Cabrini_Hospital%2C_Madison_St%2C_Seattle%2C_circa_1925_%28MOHAI_9035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "a118505ec9454d79a508b6230638205e9d69c5b8",
+        "original_width": 700,
+        "original_height": 558,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Black and white photographs of Seattle",
+          "Category:Black and white photographs of buildings",
+          "Category:Images from the Museum of History and Industry",
+          "Category:Moritz Thomsen House",
+          "Category:PD-US missing SDC copyright status",
+          "Category:PD US expired",
+          "Category:Seattle in the 1920s"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "MOHAI historical photo of Cabrini hospital, institutional collection; verify actual original publication and US rights; contextual alternative, not portrait.",
+        "local_image": "images/frances-xavier-cabrini-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ranke_House_and_Cabrini_Hospital%2C_Madison_St%2C_Seattle%2C_circa_1925_%28MOHAI_9035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "5e920bb579205fdcfc30fa8ccb73f07d018610dc7e0f96a1fbcda50b64514ee1",
+        "optimized_sha256": "bae50e51b6d343831f14c321e2909d590f2f0c64beba003e557d3466dc551755",
+        "width": 700,
+        "height": 558,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "katharine-drexel",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico (1904) (14595909629).jpg",
+        "artist": "Internet Archive Book Images",
+        "description": "Identifier : landofsunshineha02newm ( find matches ) Title : The land of sunshine, a handbook of the resources, products, industries and climate of New Mexico Year : 1904 ( 1900s ) Authors : New Mexico. Bureau of Immigration Frost, Max, comp Walter, Paul A. F Subjects : Publisher : (Santa Fe, N.M.) J.S. Duncan: public printer Contributing Library : The Library of Congress Digitizing Sponsor : Sloan Foundation View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: d telegraph communication with all outsidepoints; the headquarters of the federal and territorialofficials, the meeting place of the legislature, the supremecourt, the United States and territorial district courts andthe various territorial boards; the see of the archbishop ofSanta Fe; the location of the headquarters of the New MexicoHistorical society; a city having started a modern seweragesystem; preparing to build a fine modern central school houseup to the highest standard of excellence and possessing apublic school system with a good high school and four wardschools, and endowed by the national government for pubhcschool purposes with the Fort Marcy reservation of almosttwenty acres in the heart of the city, Santa Fe is naturallyforging to the front as a popular residence town. It has besides the Cathedral, three Roman Cathohcchurches, a Protestant Episcopal church, an English and aSpanish Presbyterian and Methodist church. The United States maintains a Weather Bureau here. The Text Appearing After Image: THE LAND OF SUNSHINE. 263 two reservoirs of the Santa Fe Water and Light Companylocated above the city on the Rio Santa Fe cost about $300,000,and consist of a large reservoir or artificial lake secured bymeans of a semi-circular dam across the canon 600 feet long,350 feet wide, securely tied to the bed rock and 120 ",
+        "credit": "https://www.flickr.com/photos/internetarchivebookimages/14595909629/ Source book page: https://archive.org/stream/landofsunshineha02newm/landofsunshineha02newm#page/n267/mode/1up",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_land_of_sunshine,_a_handbook_of_the_resources,_products,_industries_and_climate_of_New_Mexico_(1904)_(14595909629).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/The_land_of_sunshine%2C_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814595909629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_land_of_sunshine%2C_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814595909629%29.jpg/1280px-The_land_of_sunshine%2C_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814595909629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "45d746bbab00945fff60ffe72c3b9e019d0d03b2",
+        "original_width": 2512,
+        "original_height": 1512,
+        "license": "No restrictions",
+        "license_url": "https://www.flickr.com/commons/usage/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "false",
+        "categories": [
+          "Category:1904 in New Mexico",
+          "Category:Files from Flickr's 'The Commons'",
+          "Category:Files from Internet Archive Book Images Flickr stream",
+          "Category:Flickr images reviewed by FlickreviewR",
+          "Category:Photos uploaded from Flickr by Fæ using a script",
+          "Category:St. Catherine's Indian School",
+          "Category:The land of sunshine; a handbook of the resources, products, industries and climate of New Mexico (1904)"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "unsupported or uncertain license",
+        "source_evidence": "1904 published contextual historical photograph of St Catherine's Indian School, founded by Katharine Drexel. Check exact image and caption; acknowledge boarding school history, not a portrait."
+      },
+      {
+        "provider": "commons",
+        "title": "The land of sunshine; a handbook of the resources, products, industries and climate of New Mexico (1904) (14594253737).jpg",
+        "artist": "Internet Archive Book Images",
+        "description": "Identifier : landofsunshineha01newm ( find matches ) Title : The land of sunshine; a handbook of the resources, products, industries and climate of New Mexico Year : 1904 ( 1900s ) Authors : New Mexico. Bureau of Immigration Frost, Max., 1873- , comp Walter, Paul A. F New Mexico. Board of managers for the Louisiana purchase exposition, 1904 Subjects : Louisiana Purchase Exposition (1904 : Saint Louis, Mo.) Publisher : Sante Fe, N.M., New Mexican printing company Contributing Library : The Library of Congress Digitizing Sponsor : Sloan Foundation View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: telegraph communication with all outsidepoints; the headquarters of the federal and territorialofficials, the meeting place of the legislature, the supremecourt, the United States and territorial district courts andthe various territorial boards; the see of the archbishop ofSanta Fe; the location of the headquarters of the New MexicoHistorical society; a city having started a modern seweragesystem; preparing to build a fine modern central school houseup to the highest standard of excellence and possessing apublic school system with a good high school and four wardschools, and endowed by the national government for publicschool purposes with the Fort Marcy reservation of almosttwenty acres in the heart of the city, Santa Fe is naturallyforging to the front as a popular residence town. It has besides the Cathedral, three Roman Catholicchurches, a Protestant Episcopal church, an English and aSpanish Presbyterian and Methodist church. The United States maintains a Weather Bureau here. The Text Appearing After Image: THE LAND OF SUNSHINE. 263 two reservoirs of the Santa Fe Water and Light Companylocated above the city on the Rio Santa Fe cost about $300,000,and consist of a large reservoir or ",
+        "credit": "https://www.flickr.com/photos/internetarchivebookimages/14594253737/ Source book page: https://archive.org/stream/landofsunshineha01newm/landofsunshineha01newm#page/n281/mode/1up",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_land_of_sunshine;_a_handbook_of_the_resources,_products,_industries_and_climate_of_New_Mexico_(1904)_(14594253737).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_land_of_sunshine%3B_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814594253737%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/The_land_of_sunshine%3B_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814594253737%29.jpg/1280px-The_land_of_sunshine%3B_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814594253737%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_sha1": "dbc62e39fc800a20f3c0a6847e6a50e446c2841f",
+        "original_width": 2512,
+        "original_height": 1508,
+        "license": "No restrictions",
+        "license_url": "https://www.flickr.com/commons/usage/",
+        "restrictions": "",
+        "copyrighted": "True",
+        "attribution_required": "false",
+        "categories": [
+          "Category:1904 in Santa Fe, New Mexico",
+          "Category:Files from Flickr's 'The Commons'",
+          "Category:Files from Internet Archive Book Images Flickr stream",
+          "Category:Flickr images reviewed by FlickreviewR",
+          "Category:Photos uploaded from Flickr by Fæ using a script",
+          "Category:St. Catherine's Indian School",
+          "Category:The land of sunshine; a handbook of the resources, products, industries and climate of New Mexico (1904)"
+        ],
+        "rights_screen": "hold",
+        "approval": "not_approved",
+        "hold_reason": "unsupported or uncertain license",
+        "source_evidence": "Alternative 1904 published photo of same school; verify original book and subject."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "christopher-magallanes-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "miguel-agustin-pro",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "marianne-cope",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "rose-philippine-duchesne",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "francis-xavier-seelos",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "padre-pio",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "faustina-kowalska",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "maximilian-kolbe",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "josephine-bakhita",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "edith-stein",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "maria-goretti",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "charbel-makhlouf",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "louis-de-montfort",
+    "candidates": [
+      {
+        "provider": "brugge",
+        "title": "Louis-Marie Grignon de Montfort",
+        "artist": "Van de Vyvere-Petyt lithographic workshop (catalog: Jacques Petyt)",
+        "date": "1890",
+        "credit": "Musea Brugge, 0020.GRO0336.III",
+        "source_url": "https://www.museabrugge.be/en/collection/work/id/0020_gro0336_iii",
+        "original_url": "https://dam.museabrugge.be/iiif/2/public%2F2607.tif/full/1200,/0/default.jpg",
+        "image_url": "https://dam.museabrugge.be/iiif/2/public%2F2607.tif/full/1200,/0/default.jpg",
+        "manifest_url": "https://dam.museabrugge.be/iiif/3/2607/manifest.json",
+        "manifest_rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Musea Brugge inventory 0020.GRO0336.III, catalog marks Publiek Domein, published 1890 by Van de Vyvere-Petyt, IIIF manifest linked by museum. Catalog artist Jacques Petyt but imprint and dates suggest workshop successor; do not claim individual authorship without review.",
+        "local_image": "images/louis-de-montfort-1.webp",
+        "downloaded_url": "https://dam.museabrugge.be/iiif/2/public%2F2607.tif/full/1200,/0/default.jpg",
+        "downloaded_sha256": "36542b22e6c645e5510f2156da365ae834050f7ddc37682b291801a0b71ade5c",
+        "optimized_sha256": "5a7816ccdeb7ecbc1da606f94c2f4828c40d7fafae99a3f44056ea44b93f2f50",
+        "width": 899,
+        "height": 1200,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-xxiii",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "eusebius-of-vercelli",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "apollinaris-of-ravenna",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "anthony-zaccaria",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "jerome-emiliani",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "john-leonardi",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "pancras-of-rome",
+    "candidates": [
+      {
+        "provider": "commons",
+        "title": "Guercino - Madonna con bambino, San Pancrazio e santa monaca.jpg",
+        "artist": "Guercino",
+        "description": "Madonna con bambino, San Pancrazio e santa monaca, olio su tela, cm 254x170, 1615-1616 Renazzo frazione di Cento. Chiesa di San Sebastiano",
+        "credit": "https://www.pinterest.com/pin/674343744188659324/?lp=true",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Guercino_-_Madonna_con_bambino,_San_Pancrazio_e_santa_monaca.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Guercino_-_Madonna_con_bambino%2C_San_Pancrazio_e_santa_monaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Guercino_-_Madonna_con_bambino%2C_San_Pancrazio_e_santa_monaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_sha1": "064f51f4ba99c5418cec34b44963f2cf31fe347b",
+        "original_width": 398,
+        "original_height": 649,
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "restrictions": "",
+        "copyrighted": "False",
+        "attribution_required": "false",
+        "categories": [
+          "Category:Artworks without Wikidata item",
+          "Category:CC-PD-Mark",
+          "Category:Madonna col Bambino in gloria con san Pancrazio e una santa monaca",
+          "Category:PD-Art (PD-old-100-expired)",
+          "Category:PD-Art missing SDC copyright status",
+          "Category:PD-old-100-expired",
+          "Category:PD-old missing SDC copyright status"
+        ],
+        "rights_screen": "source_claim_public_domain",
+        "approval": "not_approved",
+        "source_evidence": "Guercino painting 1615–16, Church of San Sebastiano, Renazzo, Cento. Exact full composition; assess source and Italian heritage restrictions.",
+        "local_image": "images/pancras-of-rome-1.webp",
+        "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Guercino_-_Madonna_con_bambino%2C_San_Pancrazio_e_santa_monaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "downloaded_sha256": "f62f3d1a27a66f0413728b1fb8ee85788c42a4f6efb33cf49db94d9d00f7e541",
+        "optimized_sha256": "eafa1fa0c5d1014092b3be22890799ad2a513023f3289afbb699e71d129af63d",
+        "width": 398,
+        "height": 649,
+        "asset_status": "staged_pending_review",
+        "modification": "Converted to WebP, resized proportionally if necessary; no crop."
+      }
+    ],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "andrew-dung-lac-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "korean-martyrs",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "augustine-zhao-rong-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "charles-lwanga-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "lawrence-ruiz-and-companions",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  },
+  {
+    "id": "seven-holy-founders-servites",
+    "candidates": [],
+    "errors": [],
+    "production_approved": false
+  }
+]
