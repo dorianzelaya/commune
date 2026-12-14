@@ -1,0 +1,10 @@
+{
+  "expected_remaining": 7,
+  "processed": 7,
+  "entries_with_staged_images": 2,
+  "staged_images": 4,
+  "candidates": 4,
+  "entries_with_errors": 0,
+  "download_failures": 0,
+  "production_approved": 0
+}
