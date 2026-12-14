@@ -1,0 +1,586 @@
+{
+  "source_report_commit": "332cc18aed3bd37fd9938e5fc2b0d9cfe181421f",
+  "source_run_head": "92c07fa33fb46c9a905c75399a193ff83ca6189c",
+  "prior_cleared_count": 245,
+  "new_cleared": [
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "title": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg",
+      "artist": "Robin Sones",
+      "credit": "Geograph Britain and Ireland, photograph 1908482",
+      "date": "Modern photograph",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours_Servite_Church,_Fulham_Road_SW10_-_geograph.org.uk_-_1908482.jpg",
+      "source_sha1": "1d6ab381413049971ce21b4fdfd5a0a22f650d3e",
+      "downloaded_sha256": "0aae336c1bfe336062751f7932fa5298a231febf9bbac72aaaa7fe02550a0313",
+      "artifact": "book-retry",
+      "artifact_path": "images/carlo-acutis-1.webp",
+      "sha256": "31ea44b7e82b86bd0918447ca2b96c0a2479435ab483ee350a3c4b52b0ad3304",
+      "asset_path": "frontend/public/saints-artwork/carlo-acutis.webp",
+      "url": "/saints-artwork/carlo-acutis.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Church of Our Lady of Dolours, Fulham Road, London, where Saint Carlo Acutis was baptized; contextual photograph, not a portrait.",
+      "rights_evidence": "Exact Geograph/Commons record, CC BY-SA 2.0; Diocese of Westminster confirms baptism at this church 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/. Historic England listed building 1190777; historic publicly visible architecture, UK CDPA s62 and US 17 USC 120(a). No modern artwork focal. Retain same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Church of Our Lady of Dolours, Fulham Road, London, where Saint Carlo Acutis was baptized; contextual photograph, not a portrait.",
+        "es": "Iglesia de Nuestra Señora de los Dolores, Fulham Road, Londres, donde san Carlo Acutis fue bautizado; fotografía contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg — Robin Sones. Geograph Britain and Ireland, photograph 1908482. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours_Servite_Church,_Fulham_Road_SW10_-_geograph.org.uk_-_1908482.jpg | https://creativecommons.org/licenses/by-sa/2.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg — Robin Sones. Geograph Britain and Ireland, photograph 1908482. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours_Servite_Church,_Fulham_Road_SW10_-_geograph.org.uk_-_1908482.jpg | https://creativecommons.org/licenses/by-sa/2.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "provider": "commons",
+      "title": "HumbertIglesiadeTotatiche.JPG",
+      "artist": "Humberto",
+      "credit": "Wikimedia Commons, parish church tower, Totatiche, Jalisco",
+      "date": "Modern photograph",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HumbertIglesiadeTotatiche.JPG",
+      "source_sha1": "adedec387febba21a07354705f0d09a7a7b8c68c",
+      "downloaded_sha256": "b8e63a5f65a30a682aa05e3d87286243ddac1f956e6bf44a8950351adf497f81",
+      "artifact": "book-retry",
+      "artifact_path": "images/christopher-magallanes-and-companions-1.webp",
+      "sha256": "eb2c44d2c9ae5ad2cc67a5c25c5e628060603d592176edaf84b36f1d54d127fb",
+      "asset_path": "frontend/public/saints-artwork/christopher-magallanes-and-companions.webp",
+      "url": "/saints-artwork/christopher-magallanes-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Tower of the historic parish church in Totatiche, where Saint Christopher Magallanes served; contextual photograph, not a depiction of the martyrs.",
+      "rights_evidence": "Exact Commons own-work photograph, CC BY-SA 3.0. Vatican confirms Magallanes served as pastor of his birth parish: https://test.vaticanstate.va/en/component/content/article/may-21-saint-christopher-magallanes-and-24-companions-martyred.html?Itemid=216&catid=51. Parish historical account dates tower to 1896–97: https://lsgsancristobalmagallanes.wordpress.com/indice/periodico-el-rosario/. Publicly visible architecture, Mexico LFDA Art.148 VII and US 17 USC 120(a); retain same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Tower of the historic parish church in Totatiche, where Saint Christopher Magallanes served; contextual photograph, not a depiction of the martyrs.",
+        "es": "Torre de la iglesia parroquial histórica de Totatiche, donde san Cristóbal Magallanes ejerció su ministerio; fotografía contextual, no representa a los mártires."
+      },
+      "credit_bilingual": {
+        "en": "HumbertIglesiadeTotatiche.JPG — Humberto. Wikimedia Commons, parish church tower, Totatiche, Jalisco. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:HumbertIglesiadeTotatiche.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "HumbertIglesiadeTotatiche.JPG — Humberto. Wikimedia Commons, parish church tower, Totatiche, Jalisco. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:HumbertIglesiadeTotatiche.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "provider": "commons",
+      "title": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg",
+      "artist": "Unidentified ancient scribe; unidentified historical reproduction maker",
+      "credit": "The S.S. Teacher's Edition: The Holy Bible, New York: Henry Frowde, 1896",
+      "date": "Late antiquity; printed reproduction 1896",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Codex_Vercellensis_-_Old_Latin_gospel_(John_ch._16,_v._23-30)_(The_S.S._Teacher%27s_Edition-The_Holy_Bible_-_Plate_XXXII).jpg",
+      "source_sha1": "542f1d6e6da4354a33ebb22f0a0c6e37b80de16c",
+      "downloaded_sha256": "d4b5c7ac40fb918505b343b9efc080ba147a8a7e03d7bc5bd8459f6c4d2f01f2",
+      "artifact": "book-retry",
+      "artifact_path": "images/eusebius-of-vercelli-1.webp",
+      "sha256": "106c9cefa5c5539bea3704b6ae285d83c421a5d93cce497660965e5bf1870af3",
+      "asset_path": "frontend/public/saints-artwork/eusebius-of-vercelli.webp",
+      "url": "/saints-artwork/eusebius-of-vercelli.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Historical printed reproduction of the Codex Vercellensis, traditionally associated with Saint Eusebius; contextual manuscript, not a portrait.",
+      "rights_evidence": "Exact Commons record revision 1017701900 identifies the 1896 New York printed reproduction and John 16:23–30. US publication 1896 and ancient underlying manuscript outside copyright terms. Traditional attribution to Eusebius is not certain authorship. Plate number omitted because source metadata conflicts. Faithful scan of historical printed reproduction.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical printed reproduction of the Codex Vercellensis, traditionally associated with Saint Eusebius; contextual manuscript, not a portrait.",
+        "es": "Reproducción impresa histórica del Códice Vercelense, tradicionalmente asociado a san Eusebio; manuscrito contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg — Unidentified ancient scribe; unidentified historical reproduction maker. The S.S. Teacher's Edition: The Holy Bible, New York: Henry Frowde, 1896. Public domain.",
+        "es": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg — Unidentified ancient scribe; unidentified historical reproduction maker. The S.S. Teacher's Edition: The Holy Bible, New York: Henry Frowde, 1896. Dominio público."
+      }
+    },
+    {
+      "id": "jerome-emiliani",
+      "provider": "commons",
+      "title": "Heilige Hieronymus Aemilianus deelt voedsel uit aan wezen B. Hieronymus Aemilianus (titel op object), RP-P-1950-531.jpg",
+      "artist": "Giovanni Domenico Tiepolo (1727–1804)",
+      "credit": "Rijksmuseum, RP-P-1950-531, F.G. Waller-Fonds",
+      "date": "1748–1752",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heilige_Hieronymus_Aemilianus_deelt_voedsel_uit_aan_wezen_B._Hieronymus_Aemilianus_(titel_op_object),_RP-P-1950-531.jpg",
+      "source_sha1": "0897d8bd388e24981bce9c2abb5833707bd9d6d6",
+      "downloaded_sha256": "566c499b3912e3c529967ed73271fc7f9dc34a41dfa0d384cda1135824c5d63f",
+      "artifact": "book-retry",
+      "artifact_path": "images/jerome-emiliani-1.webp",
+      "sha256": "b3be86e71efdd12656e647af3b0d5895fc21a53c2ca3e7b087a23b6e18c18724",
+      "asset_path": "frontend/public/saints-artwork/jerome-emiliani.webp",
+      "url": "/saints-artwork/jerome-emiliani.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Saint Jerome Emiliani distributing food to orphans, historical etching by Giovanni Domenico Tiepolo.",
+      "rights_evidence": "Exact Rijksmuseum catalog https://id.rijksmuseum.nl/200124205 identifies artist, subject, object number, date and public-domain status. Institutional Commons reproduction CC0; historical print outside Dutch, Italian and US copyright terms.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Jerome Emiliani distributing food to orphans, historical etching by Giovanni Domenico Tiepolo.",
+        "es": "San Jerónimo Emiliani distribuye alimentos a los huérfanos, aguafuerte histórico de Giovanni Domenico Tiepolo."
+      },
+      "credit_bilingual": {
+        "en": "Heilige Hieronymus Aemilianus deelt voedsel uit aan wezen B. Hieronymus Aemilianus (titel op object), RP-P-1950-531.jpg — Giovanni Domenico Tiepolo (1727–1804). Rijksmuseum, RP-P-1950-531, F.G. Waller-Fonds. CC0 1.0.",
+        "es": "Heilige Hieronymus Aemilianus deelt voedsel uit aan wezen B. Hieronymus Aemilianus (titel op object), RP-P-1950-531.jpg — Giovanni Domenico Tiepolo (1727–1804). Rijksmuseum, RP-P-1950-531, F.G. Waller-Fonds. CC0 1.0."
+      }
+    },
+    {
+      "id": "john-leonardi",
+      "provider": "met",
+      "object_id": 340775,
+      "title": "The Volto Santo of Lucca",
+      "artist": "Anonymous Tuscan artist",
+      "credit": "Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211",
+      "date": "16th century",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/340775",
+      "downloaded_sha256": "b8161eb972067bde7e634cd24fbfd69bcd504dcb39c1543d16b94c9c552df599",
+      "artifact": "book-retry",
+      "artifact_path": "images/john-leonardi-2.webp",
+      "sha256": "56ae772b9f7b4a2910da14c9a59f68985ba59c00f623a9a27ca774f76bedf7bf",
+      "asset_path": "frontend/public/saints-artwork/john-leonardi.webp",
+      "url": "/saints-artwork/john-leonardi.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Sixteenth-century drawing of the Holy Face of Lucca, a devotion central to Saint John Leonardi; not a portrait of the saint.",
+      "rights_evidence": "Exact Met object 340775 public domain and CC0 open access. Historical underlying work outside copyright terms. Benedict XVI identifies the Holy Face of Lucca as central to Leonardi's spirituality, https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20091007.html.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Sixteenth-century drawing of the Holy Face of Lucca, a devotion central to Saint John Leonardi; not a portrait of the saint.",
+        "es": "Dibujo del siglo XVI del Santo Rostro de Lucca, devoción central de san Juan Leonardi; no es un retrato del santo."
+      },
+      "credit_bilingual": {
+        "en": "The Volto Santo of Lucca — Anonymous Tuscan artist. Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211. CC0 1.0.",
+        "es": "The Volto Santo of Lucca — Anonymous Tuscan artist. Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211. CC0 1.0."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": []
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": []
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": []
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": []
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": []
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": []
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": []
+    }
+  ],
+  "exact": [
+    {
+      "id": "angela-merici",
+      "provider": "met",
+      "object": 437222,
+      "evidence": "Saint Ursula and Her Maidens; contextual patronal image for founder of the Society of Saint Ursula. Verify exact Met title and public domain status."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "met",
+      "object": 467909,
+      "evidence": "Saint Ursula stained glass; contextual patronal image, not Angela. Verify exact object."
+    },
+    {
+      "id": "josephine-bakhita",
+      "provider": "met",
+      "object": 446060,
+      "evidence": "Historical small crucifix; contextual devotion of Bakhita, not her personal crucifix. Pope Francis audience 11 October 2023."
+    },
+    {
+      "id": "josephine-bakhita",
+      "provider": "met",
+      "object": 187220,
+      "evidence": "Historical crucifix, contextual only; verify exact object and rights."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg",
+      "sha256": "31ea44b7e82b86bd0918447ca2b96c0a2479435ab483ee350a3c4b52b0ad3304",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours_Servite_Church,_Fulham_Road_SW10_-_geograph.org.uk_-_1908482.jpg",
+      "decision": "cleared",
+      "reason": "Exact image and rights reviewed."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Our Lady of Dolours, Chelsea - geograph.org.uk - 5761350.jpg",
+      "sha256": "3821b301deb9a177a4775d81b589feb20ce06451a8ab6e4a0f13a8badbe65943",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours,_Chelsea_-_geograph.org.uk_-_5761350.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or underlying rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Servite Catholic Church, Fulham Road - geograph.org.uk - 3805903.jpg",
+      "sha256": "0c585c5d6dbe799fe4a7e018b5ebe1842b51645dbbb67bc8ac2061fecd4b1f95",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Servite_Catholic_Church,_Fulham_Road_-_geograph.org.uk_-_3805903.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or underlying rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 2",
+      "sha256": "090fa6bfcc949156018f87b2c4457c3ef61aa9f731558b38d274b89f0169f89c",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n2/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 3",
+      "sha256": "8d149e2f144de272bdfa995e5c09619f1fd657615314c1597b2aa12d2a54e145",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n3/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 4",
+      "sha256": "e0d30688a4c266143bb92e3386f38e129db4a3ec4c54d2cd418b3be18e355f3b",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n4/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 5",
+      "sha256": "d9ba976052ccfef28a80bb5075fbbacb27638dbcf55279e121e98e46119cc551",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n5/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 6",
+      "sha256": "e42265f231777e972c3f3e798366a98f92fbc036d75b5bc2d6813d852a70a9dc",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n6/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 7",
+      "sha256": "fb47fa99b1f6059ae601aa472b988ee7933d229cc4ada46b58383c962e088813",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n7/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 8",
+      "sha256": "979f334e11236c001801fc1648429ca0282df378345052f491e78f867391b000",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n8/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici, of Brescia — scan leaf 9",
+      "sha256": "572dcc7105a407a41fd86d2aba2795e12c46a76eaa016d57c69e0abd07202aa7",
+      "source_url": "https://archive.org/details/lifeofsaintangel00pare/page/n9/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 2",
+      "sha256": "b587337eeec23d27412b866fbbf7467801949abe1f4dd197cf001067a4033b03",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n2/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 3",
+      "sha256": "aacd668028b779bedecc8d7cf13055d1f8f66ceb8342bf733a4e77f7499d0c72",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n3/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 4",
+      "sha256": "b958bf391b8d66aabe4853384165518713d2520e9b6eddaed7fd4ecbb7f91da8",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n4/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 5",
+      "sha256": "7161f0cf0c4e1b77d21c23559f8bb2f69b1084bfb58f6163436bab20f6e35f5f",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n5/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 6",
+      "sha256": "2bb433f1aaed14187baeac78948780476cb600502cb1805dfa0b4535bc3e1458",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n6/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 7",
+      "sha256": "9c0b105fd37eb0b107fdac42514e31ef278bf7d62a7a10061cc28a29ebeb85f7",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n7/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 8",
+      "sha256": "5b3aa2085db8faf1e054aa3b3eb788326a79e1fbe518b123c0e7cce7366572e5",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n8/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Life of Saint Angela Merici of Brescia — scan leaf 9",
+      "sha256": "7401752999871ccabde5d3769c8ba0b0c2dba1937aeb85a359e49963f19b16a6",
+      "source_url": "https://archive.org/details/lifeofsaintangel00sheauoft/page/n9/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 2",
+      "sha256": "ecf0334f115dfb131765d9f95dfce4c489708fe699e88d953c0d8f19effda1fc",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n2/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 3",
+      "sha256": "764f1e0b54a58e9b63a6b8b7cfb440b9a240d3eb4f4123103e4fe2ca190afb4a",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n3/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 4",
+      "sha256": "d31701137f29de5ab2a86a136e5d7f715d5542b30aedd24a3ac625c17d0987d5",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n4/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 5",
+      "sha256": "5c197880eb7fcec537f3966a8a652af76fad8c122b7ccd126671d12fb57f67fa",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n5/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 6",
+      "sha256": "2db7e5ddd44354755443df0bded40c5f5fc2fcf700d29d35f24eafffc06d96ae",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n6/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 7",
+      "sha256": "0e020525dc73e08e71d6e77539a5382c4df2cb527785041060eb4047e4b5ea26",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n7/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 8",
+      "sha256": "1e49dc2ba6ba4202239857406b064ac91038659b6f1211e1812f7d660c487332",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n8/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Life of the venerable John Eudes — scan leaf 9",
+      "sha256": "5c8f76653872940b5d86b40825eeefd9039da3b4d89bba04f58290231294ba59",
+      "source_url": "https://archive.org/details/lifeofthevenerab00montuoft/page/n9/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 2",
+      "sha256": "63e8b472c50f5bd14a5ea0a14d88b19d50a4e33675df34291ae4bf293b4eb468",
+      "source_url": "https://archive.org/details/FatherEudes/page/n2/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 3",
+      "sha256": "53b850b84f29c039d7575789a4f67f8cda76510017b8b3a3a70d4a1bb6d88da9",
+      "source_url": "https://archive.org/details/FatherEudes/page/n3/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 4",
+      "sha256": "429d9a5a61759fd6acf930bfe9b4cd81be33653ad6da8f8358831b8921bc7ae5",
+      "source_url": "https://archive.org/details/FatherEudes/page/n4/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 5",
+      "sha256": "b4cc9d6cafe375a6257dbf178861608f498263560f8dcc4080dc09ea00a6a2a8",
+      "source_url": "https://archive.org/details/FatherEudes/page/n5/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 6",
+      "sha256": "5826925f2f63c45bcd95b936960634fc0204598833aa7938e481dce2448d2973",
+      "source_url": "https://archive.org/details/FatherEudes/page/n6/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 7",
+      "sha256": "313aba3780067162aca761e973acb6a61786a2d36806006718f949871c192849",
+      "source_url": "https://archive.org/details/FatherEudes/page/n7/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 8",
+      "sha256": "e78e24072a9bcf5bec1d524dd843a11878df7fccb4d8645d267c228f2137f068",
+      "source_url": "https://archive.org/details/FatherEudes/page/n8/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874 — scan leaf 9",
+      "sha256": "7af9338728ba3c2073a41da17d78ac3a2d2fb894528b63c3795c9510bdab995a",
+      "source_url": "https://archive.org/details/FatherEudes/page/n9/mode/1up",
+      "decision": "not_selected",
+      "reason": "No suitable illustration on page."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "HumbertIglesiadeTotatiche.JPG",
+      "sha256": "eb2c44d2c9ae5ad2cc67a5c25c5e628060603d592176edaf84b36f1d54d127fb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HumbertIglesiadeTotatiche.JPG",
+      "decision": "cleared",
+      "reason": "Exact image and rights reviewed."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "St Charbel Makhlouf Annaya.jpg",
+      "sha256": "939914a91a82777998cf1734b1276b201bf3caf2a9dd16f24c79b349baa06f63",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charbel_Makhlouf_Annaya.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or underlying rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "SaintCharbelAnnaya.jpg",
+      "sha256": "addfeae2a0ac2673a0aba68fc9ad541294d20beed68a5f76c9da7f2f2877b91b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SaintCharbelAnnaya.jpg",
+      "decision": "not_selected",
+      "reason": "Alternative or underlying rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg",
+      "sha256": "106c9cefa5c5539bea3704b6ae285d83c421a5d93cce497660965e5bf1870af3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Codex_Vercellensis_-_Old_Latin_gospel_(John_ch._16,_v._23-30)_(The_S.S._Teacher%27s_Edition-The_Holy_Bible_-_Plate_XXXII).jpg",
+      "decision": "cleared",
+      "reason": "Exact image and rights reviewed."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Heilige Hieronymus Aemilianus deelt voedsel uit aan wezen B. Hieronymus Aemilianus (titel op object), RP-P-1950-531.jpg",
+      "sha256": "b3be86e71efdd12656e647af3b0d5895fc21a53c2ca3e7b087a23b6e18c18724",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heilige_Hieronymus_Aemilianus_deelt_voedsel_uit_aan_wezen_B._Hieronymus_Aemilianus_(titel_op_object),_RP-P-1950-531.jpg",
+      "decision": "cleared",
+      "reason": "Exact image and rights reviewed."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "The Volto Santo of Lucca",
+      "sha256": "56ae772b9f7b4a2910da14c9a59f68985ba59c00f623a9a27ca774f76bedf7bf",
+      "source_url": "https://www.metmuseum.org/art/collection/search/340775",
+      "decision": "cleared",
+      "reason": "Exact image and rights reviewed."
+    }
+  ],
+  "held": [
+    {
+      "id": "angela-merici",
+      "reason": "Direct portrait rights or provenance unresolved; contextual alternative must be explicitly captioned and independently verified."
+    },
+    {
+      "id": "john-eudes",
+      "reason": "Direct portrait rights or provenance unresolved; contextual alternative must be explicitly captioned and independently verified."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "Direct portrait rights or provenance unresolved; contextual alternative must be explicitly captioned and independently verified."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "Direct portrait rights or provenance unresolved; contextual alternative must be explicitly captioned and independently verified."
+    },
+    {
+      "id": "maria-goretti",
+      "reason": "Direct portrait rights or provenance unresolved; contextual alternative must be explicitly captioned and independently verified."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Direct portrait rights or provenance unresolved; contextual alternative must be explicitly captioned and independently verified."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "reason": "Direct portrait rights or provenance unresolved; contextual alternative must be explicitly captioned and independently verified."
+    }
+  ],
+  "strategy": "Install five reviewed distinct images; continue remaining seven with verified contextual sources, preserving portrait gaps and production gate."
+}
