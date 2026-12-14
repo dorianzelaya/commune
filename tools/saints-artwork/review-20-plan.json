@@ -1,0 +1,443 @@
+{
+  "source_report_commit": "97614a2c6c9d133a1b370d0811bdda35a85a248b",
+  "source_artifact_name": "commune-saints-artwork-next-review",
+  "prior_cleared_count": 243,
+  "new_cleared": [
+    {
+      "id": "columban",
+      "provider": "commons",
+      "title": "Annegray.JPG",
+      "artist": "F.bainier",
+      "credit": "Wikimedia Commons, archaeological site of Annegray, Haute-Saône, France",
+      "date": "Modern photograph of historic ruins",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Annegray.JPG",
+      "source_sha1": "d6a3271d46e0990ddde2a939ddd4b8f22c765895",
+      "downloaded_sha256": "77ac76096fce501767398ba681cc385190f04813d92ae3eee266ce1bb0005975",
+      "artifact": "next",
+      "artifact_path": "images/columban-1.webp",
+      "sha256": "1de5ae236523b8bf84b6d651a8dfde7ada43f873fd4971ae06c3373f518ef33b",
+      "asset_path": "frontend/public/saints-artwork/columban.webp",
+      "url": "/saints-artwork/columban.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound next-contact sheet reviewed at 97614a2c6c9d133a1b370d0811bdda35a85a248b. Ruins at Annegray, France, on the site traditionally associated with Saint Columban’s first monastery in Gaul; contextual photograph of later remains, not a portrait.",
+      "rights_evidence": "Exact Commons API record identifies own work, PD-self and ruins of later churches on the site of the monastery founded by Columban. Archaeological research in Gazette AASC 2020 p.10 corroborates the site's early medieval association and later priory, https://www.amisaintcolomban.org/wordpress/wp-content/uploads/Gazette-AASC_2020_BDEF.pdf#page=10. Historical masonry and landscape outside French and US copyright terms; no identifiable modern artwork focal. Exact Commons direct web viewer unavailable; source API record and hash-bound contact sheet inspected. Do not imply visible masonry is from Columban's lifetime.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Ruins at Annegray, France, on the site traditionally associated with Saint Columban’s first monastery in Gaul; contextual photograph of later remains, not a portrait.",
+        "es": "Ruinas de Annegray, Francia, en el lugar tradicionalmente asociado al primer monasterio de san Columbano en la Galia; fotografía contextual de restos posteriores, no un retrato."
+      },
+      "credit_bilingual": {
+        "en": "Annegray.JPG — F.bainier. Wikimedia Commons, archaeological site of Annegray, Haute-Saône, France. Public domain.",
+        "es": "Annegray.JPG — F.bainier. Wikimedia Commons, archaeological site of Annegray, Haute-Saône, France. Dominio público."
+      }
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "provider": "commons",
+      "title": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg",
+      "artist": "Lebu Ayiga (photograph); Justus Dahinden (architect)",
+      "credit": "Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo",
+      "date": "2024-07-19",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Basillica_of_the_Uganda_Martyrs,_Namugongo_06.jpg",
+      "source_sha1": "224e8da92468638581f58af6e843f0b3ddfe670d",
+      "downloaded_sha256": "24d3b276fe4cb571a3f1af39131b0b14d661eb0b0edd629e59d6d6bcdc93a097",
+      "artifact": "next",
+      "artifact_path": "images/charles-lwanga-and-companions-11.webp",
+      "sha256": "4cdef5d2019127a75f4935097ecdc2f036c9ae30d231d7a0dc62afc031e133d9",
+      "asset_path": "frontend/public/saints-artwork/charles-lwanga-and-companions.webp",
+      "url": "/saints-artwork/charles-lwanga-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound next-contact sheet reviewed at 97614a2c6c9d133a1b370d0811bdda35a85a248b. Uganda Martyrs’ Basilica at Namugongo, built at the site of Saint Charles Lwanga’s martyrdom; contextual photograph, not a depiction of the martyrs.",
+      "rights_evidence": "Exact Commons file https://commons.wikimedia.org/wiki/File:The_Basillica_of_the_Uganda_Martyrs,_Namugongo_06.jpg explicitly declares own work and CC0 worldwide dedication, dated 19 July 2024. Shrine confirms basilica is at site of Charles Lwanga's martyrdom https://ugandamartyrsshrine.org.ug/index.php/about/the-alta-at-the-marian-grotto/the-alta-in-the-basilica/the-alta-in-the-basilica . Architect Justus Dahinden credited for 1973 basilica. Uganda Copyright and Neighbouring Rights Act s14(1)(g) permits public-place architecture in photographs, https://ulii.org/en/akn/ug/act/2006/19/eng@2026-05-22 ; US 17 USC 120(a) permits images of buildings visible from public places. No focal independent modern artwork. Site is a gazetted national monument; check any separate heritage-site access/reuse conditions before production approval.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Uganda Martyrs’ Basilica at Namugongo, built at the site of Saint Charles Lwanga’s martyrdom; contextual photograph, not a depiction of the martyrs.",
+        "es": "Basílica de los Mártires de Uganda en Namugongo, construida en el lugar del martirio de san Carlos Lwanga; fotografía contextual, no representa a los mártires."
+      },
+      "credit_bilingual": {
+        "en": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg — Lebu Ayiga (photograph); Justus Dahinden (architect). Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo. CC0 1.0.",
+        "es": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg — Lebu Ayiga (photograph); Justus Dahinden (architect). Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo. CC0 1.0."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": []
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": []
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": []
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": []
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": []
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": []
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": []
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": []
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": []
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": []
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": []
+    }
+  ],
+  "exact": [
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg",
+      "evidence": "Diocese of Westminster confirms Carlo was baptized at this church on 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/ . Historic 1873 church by Joseph Hansom, listed 1190777; UK CDPA s62 and US 17 USC 120(a) for architecture. Verify exact photographer license and visible subjects. Contextual, not portrait."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Our Lady of Dolours, Chelsea - geograph.org.uk - 5761350.jpg",
+      "evidence": "Diocese of Westminster confirms Carlo was baptized at this church on 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/ . Historic 1873 church by Joseph Hansom, listed 1190777; UK CDPA s62 and US 17 USC 120(a) for architecture. Verify exact photographer license and visible subjects. Contextual, not portrait."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Servite Catholic Church, Fulham Road - geograph.org.uk - 3805903.jpg",
+      "evidence": "Diocese of Westminster confirms Carlo was baptized at this church on 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/ . Historic 1873 church by Joseph Hansom, listed 1190777; UK CDPA s62 and US 17 USC 120(a) for architecture. Verify exact photographer license and visible subjects. Contextual, not portrait."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "provider": "commons",
+      "file": "HumbertIglesiadeTotatiche.JPG",
+      "evidence": "Historic parish church at Totatiche; verify exact church identity, dates, photographer license and Mexican rights. Vatican confirms Magallanes served his home parish https://www.vaticanstate.va/en/component/content/article/may-21-saint-christopher-magallanes-and-24-companions-martyred.html?Itemid=216&catid=51 . Contextual, not depiction of martyrs."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "provider": "commons",
+      "file": "St Charbel Makhlouf Annaya.jpg",
+      "evidence": "LLEW 2015 monastery photograph, exact source own work. Check if historic monastery rather than 1974 church or modern sculpture; no automatic underlying clearance."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "provider": "commons",
+      "file": "SaintCharbelAnnaya.jpg",
+      "evidence": "Fayadjimmy CC BY-SA 4.0 2021 monastery photo; exact visible architecture and original rights require review."
+    },
+    {
+      "id": "john-leonardi",
+      "provider": "commons",
+      "file": "S.Giovanni Magione.jpg",
+      "evidence": "Historical photo of Gothic portal of church served by Leonardi, Lucca; source says before 1939. Verify original publication and source-country/US rights; not a portrait."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "ia-book",
+      "identifier": "lifeofsaintangel00pare",
+      "title": "Life of Saint Angela Merici, of Brescia",
+      "date": "1858",
+      "credit": "François Joseph Parenty, translated by John Gilmary Shea, Philadelphia: P. F. Cunningham; Library of Congress copy",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact US published book https://archive.org/details/lifeofsaintangel00pare ; Commons catalog confirms 1858 and LOC provenance. Inspect front matter for labeled historical portrait; title page contextual alternative only if appropriate."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "ia-book",
+      "identifier": "lifeofsaintangel00sheauoft",
+      "title": "Life of Saint Angela Merici of Brescia",
+      "date": "1900",
+      "credit": "François Joseph Parenty, New York: Kenedy; University of Toronto copy",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact catalog https://openlibrary.org/works/OL7898769W/Life_of_Saint_Angela_Merici_of_Brescia_foundress_of_the_Order_of_Saint_Ursula identifies 1900 NY edition. Inspect frontispiece, verify title page and publication."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "ia-book",
+      "identifier": "lifeofthevenerab00montuoft",
+      "title": "Life of the venerable John Eudes",
+      "date": "1883",
+      "credit": "Charles de Montzey, London: T. Baker, second edition; University of Toronto copy",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact catalog https://openlibrary.org/works/OL16760858W/Life_of_the_venerable_John_Eudes ; historic London publication, creator died 1886. Verify actual frontispiece and title page."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "ia-book",
+      "identifier": "FatherEudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874",
+      "date": "1874 (verify title page)",
+      "credit": "Charles de Montzey, London: Thomas Richardson and Son",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact digitized book https://archive.org/details/FatherEudes and Commons catalog; inspect actual edition and frontispiece. Do not assume image exists."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "San Rufino (Assisi) 05 05 2026 18.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Rufino_(Assisi)_05_05_2026_18.jpg",
+      "sha256": "d8934e1dfe15c34f3953edcedbe81dbb1a45c6fcb39eade6ea6ba33d93a5220a",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "San Rufino (Assisi) 05 05 2026 20.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Rufino_(Assisi)_05_05_2026_20.jpg",
+      "sha256": "5b04fb949509497225e259cab1e6ab37dd313d11e98e7dbff736842bcd268cf2",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Nomentano - Sant'Angela Merici.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nomentano_-_Sant%27Angela_Merici.JPG",
+      "sha256": "76ef8cb1fb1563b30e06ed0bc2d4e641da395ef873fd83235bc5f977f3f10d08",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Nomentano - Sant'Angela Merici 3.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nomentano_-_Sant%27Angela_Merici_3.JPG",
+      "sha256": "29a1135af7e821c498537200bdd6d70e604897a4f733c0894acf4db4b8fe61ce",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Nomentano - Sant'Angela Merici 2.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nomentano_-_Sant%27Angela_Merici_2.JPG",
+      "sha256": "ed51d2e61904f36d382d7018a3a8047f9ab4dbec56e5cc1daf7050f30faef4f5",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Sant'angela merici (brescia) facciata.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sant%27angela_merici_(brescia)_facciata.jpg",
+      "sha256": "f02a750ba4339dc4c0af68fe56e90bafbc14787fd15dc3ab3d4014bf418fa068",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "columban",
+      "title": "Annegray.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Annegray.JPG",
+      "sha256": "1de5ae236523b8bf84b6d651a8dfde7ada43f873fd4971ae06c3373f518ef33b",
+      "decision": "cleared",
+      "reason": "Exact image and rights reviewed; see clearance record."
+    },
+    {
+      "id": "columban",
+      "title": "Posizione San Colombano al Lambro.gif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Posizione_San_Colombano_al_Lambro.gif",
+      "sha256": "0be17b355b89e7e41b7dd7dcd92a3d0dba128db96775abdbec03e53238863c5a",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "columban",
+      "title": "Colline a San Colombano al Lambro.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colline_a_San_Colombano_al_Lambro.jpg",
+      "sha256": "f164cf93d287fe47b9c21a852259aeee06abcd307ec125495f24729bd9f69f4e",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "columban",
+      "title": "San Colombano al Lambro - via della Vittoria - arco.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Colombano_al_Lambro_-_via_della_Vittoria_-_arco.jpg",
+      "sha256": "44f4af14cebb1e79f63a53bcfca86f1b1c445ce7b81eab81e4088e45fda73bf4",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Piazza S.Eusebio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Piazza_S.Eusebio.jpg",
+      "sha256": "a0c5470c1f258ca24bfd355491789a7930252f14c11c2f2f7a95cb9db73bbedd",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Saint-Eusèbe-de-Verceil 2024.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Eus%C3%A8be-de-Verceil_2024.webp",
+      "sha256": "17cc253f5057bd0c20835ad487e3e05536f256ee350d40e6f1a9758c0704ee89",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Front of Saint-Eusèbe-de-Verceil 2024.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Front_of_Saint-Eus%C3%A8be-de-Verceil_2024.webp",
+      "sha256": "0ada352466e7d0c1b80d436fe88cd0085e30eed5acc605b8d09fc5c717f08352",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Side of Saint-Eusèbe-de-Verceil 2024.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Side_of_Saint-Eus%C3%A8be-de-Verceil_2024.webp",
+      "sha256": "571bacd7599cfc3e7a37bc819114eb0a24057ed1b47e2c69bb2c4ebcd2a789ee",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Ca'Rezzonico - Cappella di Zianigo - Madonna col Bambino adorata da San Girolamo Miani e da San Giacomo apostolo - Giandomenico Tiepolo.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ca%27Rezzonico_-_Cappella_di_Zianigo_-_Madonna_col_Bambino_adorata_da_San_Girolamo_Miani_e_da_San_Giacomo_apostolo_-_Giandomenico_Tiepolo.jpg",
+      "sha256": "96eb804e5d423bad6a0f008b4d1aeddf1bcfb4bee11012ad2f4c475f817d3816",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "682Ayala Alabang, Muntinlupa City 21.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:682Ayala_Alabang,_Muntinlupa_City_21.jpg",
+      "sha256": "d3a0f17f33b16a4a1a93b5f0a54f99a2fad0ff290b1316b91baf7895280b61b0",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "The Basillica of the Uganda Martyrs, Namugongo 05.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Basillica_of_the_Uganda_Martyrs,_Namugongo_05.jpg",
+      "sha256": "9688a5fd18519815b579a7f0a3bddba2054b2f8cbcfbf0a0ff965a35e2421d84",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "The Basillica of the Uganda Martyrs, Namugongo 04.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Basillica_of_the_Uganda_Martyrs,_Namugongo_04.jpg",
+      "sha256": "fde5c44446e09bad7d3a29cb552e1ff54c54566abc53734a775109b3e9a43f99",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "The Basillica of the Uganda Martyrs, Namugongo 03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Basillica_of_the_Uganda_Martyrs,_Namugongo_03.jpg",
+      "sha256": "6cdf0eb008c15cf5440eb7a3ca2e5269f38f03349e42916dd6bf97dfd2591116",
+      "decision": "not_selected",
+      "reason": "Alternative, unrelated namesake, or unresolved underlying rights."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Basillica_of_the_Uganda_Martyrs,_Namugongo_06.jpg",
+      "sha256": "4cdef5d2019127a75f4935097ecdc2f036c9ae30d231d7a0dc62afc031e133d9",
+      "decision": "cleared",
+      "reason": "Exact image and rights reviewed; see clearance record."
+    }
+  ],
+  "held": [
+    {
+      "id": "carlo-acutis",
+      "reason": "Relic display has unresolved modern design rights. New London baptismal church candidates avoid that issue."
+    },
+    {
+      "id": "jerome-emiliani",
+      "reason": "Tiepolo fresco is visually suitable and historical, but Ca' Rezzonico museum heritage reproduction terms still unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "reason": "Canadian namesake church and square do not have demonstrated biographical association."
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Brescia burial church possible, but Italian heritage terms unresolved; historical biography front matter targeted."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "Notre Dame MSH/LAT 0085-1 and 0086 contain historic photographs; catalog explicitly says copyright unknown. Seek exact publication or permission; https://archivesspace.library.nd.edu/repositories/3/resources/1580."
+    }
+  ],
+  "strategy": "Exact biographical context and verified nineteenth-century book scans; no automatic approval. Retain separate heritage-site publication gates."
+}
