@@ -1,0 +1,27 @@
+{
+  "title": "Christ Weeping Over Jerusalem",
+  "artist": "Ary Scheffer (1795–1858)",
+  "date": 1851,
+  "institution": "The Walters Art Museum",
+  "accession": "37.111",
+  "credit": "Acquired by William T. or Henry Walters, 1882",
+  "source": "https://art.thewalters.org/object/37.111/",
+  "rights_policy": "https://thewalters.org/about/policies/rights-reproductions/",
+  "source_file_record": "https://commons.wikimedia.org/w/index.php?title=File:Ary_Scheffer_-_Christ_Weeping_Over_Jerusalem_-_Walters_37111.jpg&oldid=1053052498",
+  "source_image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ary_Scheffer_-_Christ_Weeping_Over_Jerusalem_-_Walters_37111.jpg",
+  "source_sha1": "5c2ce0e7351133f23b1d20e820c3db1ba49b69b1",
+  "source_sha256": "f6578dcfeee5e965d5d94ac0f5ede86548c4dbae34f409d4d4d4d3076212870e",
+  "asset_sha256": "8c59a478cc74effdad1ba9092bf7e78fab4f0a2da8c671a07d862af54f6876f9",
+  "license": "Public domain (museum-donated reproduction; museum object record CC0)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "rights_evidence": "Original French painting by artist deceased 1858; held by Walters collection since 1882. Source-country and US copyright expired. Museum explicitly dedicates the reproduction to the public domain, Commons VRT ticket 2012021710000834; museum object record marks CC0. Exact Commons image visually reviewed before acquisition; source bytes pinned to published SHA-1.",
+  "modification": "Proportionally resized and converted to WebP; no baked-in crop. Existing Learn arch frame crops at display time.",
+  "asset": "/learn/christ-weeping-jerusalem-scheffer-1851.webp",
+  "width": 718,
+  "height": 1050,
+  "bytes": 80296,
+  "caption": {
+    "en": "Christ Weeping Over Jerusalem (1851) — Ary Scheffer",
+    "es": "Cristo llorando sobre Jerusalén (1851) — Ary Scheffer"
+  }
+}

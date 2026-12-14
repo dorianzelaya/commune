@@ -945,10 +945,10 @@ function Learn() {
               <figure className="learn-plate">
                 <span className="learn-plate-frame">
                   <img
-                    src="/learn/christ.jpg"
+                    src="/learn/christ-weeping-jerusalem-scheffer-1851.webp"
                     alt=""
-                    width="520"
-                    height="650"
+                    width="718"
+                    height="1050"
                     decoding="async"
                   />
                 </span>
