@@ -1,5 +1,5 @@
-// Presentation-only labels. The reviewed catalog retains exact source titles, credits,
-// captions, licenses and modification notices. Do not use these labels as rights metadata.
+// Localized presentation labels for every reviewed artwork. Original source
+// titles, creators, rights and modification notices remain in the catalog.
 const LABELS = {
   "transfiguration": {
     "en": "The Transfiguration",
@@ -258,8 +258,8 @@ const LABELS = {
     "es": "Códice Bodmer 127, detalle de manuscrito"
   },
   "agatha": {
-    "en": "Saint Agatha, detail",
-    "es": "Santa Águeda, detalle"
+    "en": "Saint Agatha (detail)",
+    "es": "Santa Águeda (detalle)"
   },
   "john-henry-newman": {
     "en": "Portrait of John Henry Newman, 1887",
@@ -430,8 +430,8 @@ const LABELS = {
     "es": "Al Sagrado Corazón, poema impreso, edición de 1912"
   },
   "our-lady-of-fatima": {
-    "en": "The three Fátima visionaries, 1917",
-    "es": "Los tres videntes de Fátima, 1917"
+    "en": "The three Fátima visionaries",
+    "es": "Los tres videntes de Fátima"
   },
   "alphonsus-liguori": {
     "en": "Saint Alphonsus Liguori",
@@ -627,7 +627,7 @@ const LABELS = {
   },
   "padre-pio": {
     "en": "Padre Pio, portrait drawing, 1966",
-    "es": "Padre Pío, retrato dibujado, 1966"
+    "es": "Padre Pío, dibujo de 1966"
   },
   "apollinaris-of-ravenna": {
     "en": "Watercolor of the Saint Apollinaris mosaic",
@@ -712,6 +712,286 @@ const LABELS = {
   "josephine-bakhita": {
     "en": "Historical Italian crucifix",
     "es": "Crucifijo italiano histórico"
+  },
+  "annunciation": {
+    "en": "The Annunciation",
+    "es": "La Anunciación"
+  },
+  "christmas": {
+    "en": "The Nativity",
+    "es": "La Natividad"
+  },
+  "epiphany": {
+    "en": "The Adoration of the Magi",
+    "es": "La Adoración de los Magos"
+  },
+  "presentation-of-the-lord": {
+    "en": "The Presentation in the Temple",
+    "es": "La Presentación en el Templo"
+  },
+  "good-friday": {
+    "en": "The Crucifixion",
+    "es": "La Crucifixión"
+  },
+  "easter-sunday": {
+    "en": "The Resurrection",
+    "es": "La Resurrección"
+  },
+  "saint-joseph": {
+    "en": "Saint Joseph with the Christ Child",
+    "es": "San José con el Niño Jesús"
+  },
+  "pentecost-sunday": {
+    "en": "The Descent of the Holy Spirit",
+    "es": "La Venida del Espíritu Santo"
+  },
+  "immaculate-conception": {
+    "en": "The Immaculate Conception",
+    "es": "La Inmaculada Concepción"
+  },
+  "assumption": {
+    "en": "The Assumption of the Virgin",
+    "es": "La Asunción de la Virgen"
+  },
+  "queenship-of-mary": {
+    "en": "Coronation of the Virgin",
+    "es": "La Coronación de la Virgen"
+  },
+  "visitation-of-mary": {
+    "en": "The Visitation",
+    "es": "La Visitación"
+  },
+  "nativity-of-mary": {
+    "en": "The Birth of the Virgin",
+    "es": "La Natividad de la Virgen"
+  },
+  "presentation-of-mary": {
+    "en": "The Presentation of the Virgin",
+    "es": "La Presentación de la Virgen"
+  },
+  "our-lady-of-sorrows": {
+    "en": "Head of the Virgin (Mater Dolorosa)",
+    "es": "Cabeza de la Virgen (Mater Dolorosa)"
+  },
+  "our-lady-of-the-rosary": {
+    "en": "Virgin of the Rosary with Dominican Saints and Donor",
+    "es": "Virgen del Rosario con santos dominicos y donante"
+  },
+  "baptism-of-the-lord": {
+    "en": "The Baptism of Christ",
+    "es": "El Bautismo de Cristo"
+  },
+  "ascension": {
+    "en": "The Ascension of Christ",
+    "es": "La Ascensión de Cristo"
+  },
+  "palm-sunday": {
+    "en": "The Entry into Jerusalem",
+    "es": "La Entrada en Jerusalén"
+  },
+  "thursday-of-the-lord-s-supper": {
+    "en": "The Last Supper",
+    "es": "La Última Cena"
+  },
+  "our-lady-of-loreto": {
+    "en": "The Virgin of Loreto",
+    "es": "La Virgen de Loreto"
+  },
+  "mary-mother-of-god": {
+    "en": "Virgin and Child with Angels",
+    "es": "Virgen con el Niño y ángeles"
+  },
+  "andrew-apostle": {
+    "en": "Saint Andrew",
+    "es": "San Andrés"
+  },
+  "john-apostle": {
+    "en": "Head of Saint John the Evangelist",
+    "es": "Cabeza de san Juan Evangelista"
+  },
+  "mark-evangelist": {
+    "en": "Saint Mark",
+    "es": "San Marcos"
+  },
+  "luke-evangelist": {
+    "en": "Saint Luke",
+    "es": "San Lucas"
+  },
+  "matthew-apostle": {
+    "en": "Saint Matthew and the Angel",
+    "es": "San Mateo y el ángel"
+  },
+  "thomas-apostle": {
+    "en": "Saint Thomas",
+    "es": "Santo Tomás"
+  },
+  "bartholomew": {
+    "en": "Saint Bartholomew",
+    "es": "San Bartolomé"
+  },
+  "peter-and-paul": {
+    "en": "Plaque with Saints Peter and Paul",
+    "es": "Placa de santos Pedro y Pablo"
+  },
+  "conversion-of-saint-paul": {
+    "en": "Conversion of Saint Paul",
+    "es": "La Conversión de san Pablo"
+  },
+  "matthias": {
+    "en": "Saint Matthias",
+    "es": "San Matías"
+  },
+  "mary-magdalene": {
+    "en": "Saint Mary Magdalene",
+    "es": "Santa María Magdalena"
+  },
+  "nativity-john-baptist": {
+    "en": "The Birth of Saint John the Baptist",
+    "es": "El Nacimiento de san Juan Bautista"
+  },
+  "passion-john-baptist": {
+    "en": "The Beheading of Saint John the Baptist",
+    "es": "La Degollación de san Juan Bautista"
+  },
+  "guardian-angels": {
+    "en": "The Guardian Angel",
+    "es": "El Ángel de la Guarda"
+  },
+  "michael-gabriel-and-raphael-archangels": {
+    "en": "The Archangels Gabriel, Michael and Raphael",
+    "es": "Los arcángeles Gabriel, Miguel y Rafael"
+  },
+  "ambrose-of-milan": {
+    "en": "Saint Ambrose",
+    "es": "San Ambrosio"
+  },
+  "jerome": {
+    "en": "Saint Jerome",
+    "es": "San Jerónimo"
+  },
+  "augustine-of-hippo": {
+    "en": "Scenes from the Life of Saint Augustine",
+    "es": "Escenas de la vida de san Agustín"
+  },
+  "gregory-the-great": {
+    "en": "The Mass of Saint Gregory",
+    "es": "La Misa de san Gregorio"
+  },
+  "catherine-of-siena": {
+    "en": "The Mystic Marriage of Saint Catherine of Siena",
+    "es": "El Matrimonio místico de santa Catalina de Siena"
+  },
+  "thomas-aquinas": {
+    "en": "Saint Thomas Aquinas Aided by Saints Peter and Paul",
+    "es": "Santo Tomás de Aquino auxiliado por santos Pedro y Pablo"
+  },
+  "bernard-of-clairvaux": {
+    "en": "Saint Bernard of Clairvaux",
+    "es": "San Bernardo de Claraval"
+  },
+  "teresa-of-avila": {
+    "en": "Saint Teresa of Avila Interceding for Souls in Purgatory",
+    "es": "Santa Teresa de Ávila intercede por las almas del purgatorio"
+  },
+  "john-of-the-cross": {
+    "en": "Saint John of the Cross",
+    "es": "San Juan de la Cruz"
+  },
+  "agnes": {
+    "en": "Saint Agnes",
+    "es": "Santa Inés"
+  },
+  "cecilia": {
+    "en": "Saint Cecilia",
+    "es": "Santa Cecilia"
+  },
+  "lucy": {
+    "en": "Saint Lucy",
+    "es": "Santa Lucía"
+  },
+  "lawrence-of-rome": {
+    "en": "Saint Lawrence Enthroned with Saints and Donors",
+    "es": "San Lorenzo entronizado con santos y donantes"
+  },
+  "sebastian": {
+    "en": "Saint Sebastian",
+    "es": "San Sebastián"
+  },
+  "benedict-of-nursia": {
+    "en": "Saint Benedict",
+    "es": "San Benito"
+  },
+  "dominic": {
+    "en": "Saint Dominic Resuscitating Napoleone Orsini",
+    "es": "Santo Domingo resucita a Napoleone Orsini"
+  },
+  "clare-of-assisi": {
+    "en": "Saint Clare",
+    "es": "Santa Clara"
+  },
+  "nicholas-of-myra": {
+    "en": "Saint Nicholas of Bari",
+    "es": "San Nicolás de Bari"
+  },
+  "martin-of-tours": {
+    "en": "Saint Martin of Tours",
+    "es": "San Martín de Tours"
+  },
+  "ignatius-of-loyola": {
+    "en": "Saint Ignatius of Loyola with an Open Book",
+    "es": "San Ignacio de Loyola con un libro abierto"
+  },
+  "philip-neri": {
+    "en": "Saint Philip Neri",
+    "es": "San Felipe Neri"
+  },
+  "francis-xavier": {
+    "en": "Saint Francis Xavier",
+    "es": "San Francisco Javier"
+  },
+  "charles-borromeo": {
+    "en": "Saint Charles Borromeo Venerating the Crucifix",
+    "es": "San Carlos Borromeo venera el crucifijo"
+  },
+  "elizabeth-of-hungary": {
+    "en": "Saint Elizabeth of Hungary",
+    "es": "Santa Isabel de Hungría"
+  },
+  "thomas-becket": {
+    "en": "Martyrdom of Thomas Becket",
+    "es": "Martirio de Tomás Becket"
+  },
+  "vincent-de-paul": {
+    "en": "Saint Vincent de Paul, Chapel of the Enfants-Trouvés",
+    "es": "San Vicente de Paúl, capilla de los Enfants-Trouvés"
+  },
+  "aloysius-gonzaga": {
+    "en": "Saint Aloysius Gonzaga with a Crucifix",
+    "es": "San Luis Gonzaga con un crucifijo"
+  },
+  "bridget-of-sweden": {
+    "en": "Saint Bridget of Sweden",
+    "es": "Santa Brígida de Suecia"
+  },
+  "francis-de-sales": {
+    "en": "Saint Francis de Sales",
+    "es": "San Francisco de Sales"
+  },
+  "romuald": {
+    "en": "Saint Romuald",
+    "es": "San Romualdo"
+  },
+  "nereus-and-achilleus": {
+    "en": "Saints Nereus and Achilleus, manuscript illumination",
+    "es": "Santos Nereo y Aquileo, iluminación de manuscrito"
+  },
+  "cajetan-of-thiene": {
+    "en": "Saint Cajetan Holding the Infant Jesus",
+    "es": "San Cayetano con el Niño Jesús"
+  },
+  "stephen-i-of-hungary": {
+    "en": "Saint Stephen Presenting Saint Emeric to the Virgin",
+    "es": "San Esteban presenta a san Emerico a la Virgen"
   }
 }
 const CREATORS = {
@@ -744,17 +1024,284 @@ const CREATORS = {
     "es": "Ireneo; Erasmo (ed.); Johannes Froben (impresor)"
   },
   "paul-of-the-cross": {
-    "en": "G. B. Leonetti, after A. Tofanelli",
-    "es": "G. B. Leonetti, según A. Tofanelli"
+    "en": "Giovanni Battista Leonetti, after Agostino Tofanelli",
+    "es": "Giovanni Battista Leonetti, según Agostino Tofanelli"
   },
   "most-holy-name-of-mary": {
     "en": "J. W. Baumgartner; photo by Andreas Praefcke",
     "es": "J. W. Baumgartner; foto de Andreas Praefcke"
+  },
+  "john-xxiii": {
+    "en": "Paco Marí (Francisco María Blanco)",
+    "es": "Paco Marí (Francisco María Blanco)"
+  }
+}
+const ARTIST_LABELS = {
+  "Byzantine Painter": {
+    "en": "Byzantine painter",
+    "es": "Pintor bizantino"
+  },
+  "Anonymous, German, 18th century": {
+    "en": "Anonymous German artist, 18th century",
+    "es": "Artista alemán anónimo, siglo XVIII"
+  },
+  "Master Heinrich of Constance": {
+    "en": "Master Heinrich of Constance",
+    "es": "Maestro Heinrich de Constanza"
+  },
+  "Unknown": {
+    "en": "Unknown artist",
+    "es": "Autor desconocido"
+  },
+  "Anonymous": {
+    "en": "Anonymous artist",
+    "es": "Artista anónimo"
+  },
+  "anonymous": {
+    "en": "Anonymous artist",
+    "es": "Artista anónimo"
+  },
+  "Spanish (Catalan) Painter": {
+    "en": "Spanish (Catalan) painter",
+    "es": "Pintor español (catalán)"
+  },
+  "Master of Saint Augustine": {
+    "en": "Master of Saint Augustine",
+    "es": "Maestro de san Agustín"
+  },
+  "Spanish Painter": {
+    "en": "Spanish painter",
+    "es": "Pintor español"
+  },
+  "Master of Soeterbeeck": {
+    "en": "Master of Soeterbeeck",
+    "es": "Maestro de Soeterbeeck"
+  },
+  "Leopold Kupelwieser; photograph Diana Ringo": {
+    "en": "Leopold Kupelwieser; photo by Diana Ringo",
+    "es": "Leopold Kupelwieser; foto de Diana Ringo"
+  },
+  "Master of San Francesco Bardi": {
+    "en": "Master of San Francesco Bardi",
+    "es": "Maestro de San Francesco Bardi"
+  },
+  "Bibliothèque nationale de France": {
+    "en": "Bibliothèque nationale de France",
+    "es": "Biblioteca Nacional de Francia"
+  },
+  "Anonymous Unknown author": {
+    "en": "Unknown artist",
+    "es": "Autor desconocido"
+  },
+  "Workshop of El Greco": {
+    "en": "Workshop of El Greco",
+    "es": "Taller de El Greco"
+  },
+  "Unknown author Unknown author": {
+    "en": "Unknown artist",
+    "es": "Autor desconocido"
+  },
+  "Anonymous, Italian": {
+    "en": "Anonymous Italian artist",
+    "es": "Artista italiano anónimo"
+  },
+  "Anonyme, graveur": {
+    "en": "Anonymous engraver",
+    "es": "Grabador anónimo"
+  },
+  "Bartolomeo Passarotti and workshop": {
+    "en": "Bartolomeo Passarotti and workshop",
+    "es": "Bartolomeo Passarotti y taller"
+  },
+  "Unidentified (Italian?)": {
+    "en": "Unidentified artist (possibly Italian)",
+    "es": "Artista no identificado (posiblemente italiano)"
+  },
+  "Anonymous Byzantine artist": {
+    "en": "Anonymous Byzantine artist",
+    "es": "Artista bizantino anónimo"
+  },
+  "Siegfried Detlev Bendixen, after Hans Bornemann": {
+    "en": "Siegfried Detlev Bendixen, after Hans Bornemann",
+    "es": "Siegfried Detlev Bendixen, según Hans Bornemann"
+  },
+  "Fra Angelico (attributed)": {
+    "en": "Attributed to Fra Angelico",
+    "es": "Atribuido a Fra Angelico"
+  },
+  "Attributed to Bonifacio Bembo": {
+    "en": "Attributed to Bonifacio Bembo",
+    "es": "Atribuido a Bonifacio Bembo"
+  },
+  "Unknown historical photographer": {
+    "en": "Unknown photographer",
+    "es": "Fotógrafo desconocido"
+  },
+  "Anonymous, 18th century": {
+    "en": "Anonymous artist, 18th century",
+    "es": "Artista anónimo, siglo XVIII"
+  },
+  "Anonymous, French, 18th century": {
+    "en": "Anonymous French artist, 18th century",
+    "es": "Artista francés anónimo, siglo XVIII"
+  },
+  "Reagan White House Photographic Office": {
+    "en": "Reagan White House Photographic Office",
+    "es": "Oficina Fotográfica de la Casa Blanca de Reagan"
+  },
+  "Jacques Callot (French, 1592–1635)": {
+    "en": "Jacques Callot",
+    "es": "Jacques Callot"
+  },
+  "Boucicaut Master (French, Paris, active about 1410–25)": {
+    "en": "Boucicaut Master",
+    "es": "Maestro de Boucicaut"
+  },
+  "Lievin Cruyl (Flemish, c. 1640-c. 1720)": {
+    "en": "Lievin Cruyl",
+    "es": "Lievin Cruyl"
+  },
+  "Franz Johann Heinrich Nadorp (German, 1794–1876)": {
+    "en": "Franz Johann Heinrich Nadorp",
+    "es": "Franz Johann Heinrich Nadorp"
+  },
+  "Asher B. Durand (American, 1796–1886)": {
+    "en": "Asher B. Durand",
+    "es": "Asher B. Durand"
+  },
+  "Winslow Homer (American, 1836–1910)": {
+    "en": "Winslow Homer",
+    "es": "Winslow Homer"
+  },
+  "Attributed to Joshua Benoliel (1873–1932)": {
+    "en": "Attributed to Joshua Benoliel",
+    "es": "Atribuido a Joshua Benoliel"
+  },
+  "Xaver Steifensand, after Emanuel Kratky": {
+    "en": "Xaver Steifensand, after Emanuel Kratky",
+    "es": "Xaver Steifensand, según Emanuel Kratky"
+  },
+  "Unknown medieval scribe; text by Isidore of Seville (d. 636)": {
+    "en": "Unknown scribe; text by Isidore of Seville",
+    "es": "Copista desconocido; texto de san Isidoro de Sevilla"
+  },
+  "Artaud de Montor (1772–1849), publication attribution": {
+    "en": "Artaud de Montor (publication attribution)",
+    "es": "Artaud de Montor (atribución editorial)"
+  },
+  "Oleografia Panigati e Meneghini, Milan": {
+    "en": "Oleografia Panigati e Meneghini, Milan",
+    "es": "Oleografia Panigati e Meneghini, Milán"
+  },
+  "Christian Inger (lithographer); P. S. Duval & Son (printer)": {
+    "en": "Christian Inger; P. S. Duval & Son (printer)",
+    "es": "Christian Inger; P. S. Duval & Son (impresor)"
+  },
+  "Robert LeRoy Knudsen (White House Photo Office)": {
+    "en": "Robert LeRoy Knudsen, White House Photo Office",
+    "es": "Robert LeRoy Knudsen, Oficina Fotográfica de la Casa Blanca"
+  },
+  "Aleksander Tarasowicz (c. 1640–1727)": {
+    "en": "Aleksander Tarasowicz",
+    "es": "Aleksander Tarasowicz"
+  },
+  "Giovanni Battista de' Cavalieri, after Niccolò Circignani": {
+    "en": "Giovanni Battista de' Cavalieri, after Niccolò Circignani",
+    "es": "Giovanni Battista de' Cavalieri, según Niccolò Circignani"
+  },
+  "Anonymous Italian printmaker, after Carlo Maratti (1625–1713)": {
+    "en": "Anonymous engraver, after Carlo Maratti",
+    "es": "Grabador anónimo, según Carlo Maratti"
+  },
+  "Anonymous Bohemian painter": {
+    "en": "Anonymous Bohemian painter",
+    "es": "Pintor bohemio anónimo"
+  },
+  "Unknown historical engraver": {
+    "en": "Unknown engraver",
+    "es": "Grabador desconocido"
+  },
+  "Attributed to Cosmè Tura (c. 1433–1495)": {
+    "en": "Attributed to Cosmè Tura",
+    "es": "Atribuido a Cosmè Tura"
+  },
+  "Unknown engraver": {
+    "en": "Unknown engraver",
+    "es": "Grabador desconocido"
+  },
+  "Unknown illuminator, Silesia": {
+    "en": "Unknown Silesian illuminator",
+    "es": "Iluminador silesiano desconocido"
+  },
+  "Unknown Byzantine illuminator": {
+    "en": "Unknown Byzantine illuminator",
+    "es": "Iluminador bizantino desconocido"
+  },
+  "After Donald Guthrie McNab; unknown photo-engraver": {
+    "en": "After Donald Guthrie McNab; unknown photo-engraver",
+    "es": "Según Donald Guthrie McNab; fotograbador desconocido"
+  },
+  "Greek, unknown maker": {
+    "en": "Unknown Greek artist",
+    "es": "Artista griego desconocido"
+  },
+  "Unknown Roman or Byzantine maker": {
+    "en": "Unknown Roman or Byzantine artist",
+    "es": "Artista romano o bizantino desconocido"
+  },
+  "Unidentified illustrator": {
+    "en": "Unknown illustrator",
+    "es": "Ilustrador desconocido"
+  },
+  "Unidentified photographer": {
+    "en": "Unknown photographer",
+    "es": "Fotógrafo desconocido"
+  },
+  "Federico Ruiz (drawing); Enrique Laporta (engraving)": {
+    "en": "Federico Ruiz (drawing); Enrique Laporta (engraving)",
+    "es": "Federico Ruiz (dibujo); Enrique Laporta (grabado)"
+  },
+  "FA2010 (photographer)": {
+    "en": "FA2010",
+    "es": "FA2010"
+  },
+  "BSonne (photograph); Joseph Linck (altarpiece, 1731)": {
+    "en": "BSonne (photo); Joseph Linck (altarpiece, 1731)",
+    "es": "BSonne (foto); Joseph Linck (retablo, 1731)"
+  },
+  "Unknown photographer": {
+    "en": "Unknown photographer",
+    "es": "Fotógrafo desconocido"
+  },
+  "Laureano Atlas, after Fray José Azcarate": {
+    "en": "Laureano Atlas, after Fray José Azcarate",
+    "es": "Laureano Atlas, según fray José Azcarate"
+  },
+  "Laureano Atlas, after Domingo de la Cruz": {
+    "en": "Laureano Atlas, after Domingo de la Cruz",
+    "es": "Laureano Atlas, según Domingo de la Cruz"
+  },
+  "Unidentified portrait artist": {
+    "en": "Unknown portrait artist",
+    "es": "Retratista desconocido"
+  },
+  "Lucas Cranach I (the Elder, 1472–1553)": {
+    "en": "Lucas Cranach the Elder",
+    "es": "Lucas Cranach el Viejo"
+  },
+  "Anonymous Tuscan artist": {
+    "en": "Anonymous Tuscan artist",
+    "es": "Artista toscano anónimo"
+  },
+  "Unknown Italian maker": {
+    "en": "Unknown Italian artist",
+    "es": "Artista italiano desconocido"
   }
 }
 
 export function compactArtworkCredit(work, key, lang) {
-  const title = LABELS[key]?.[lang] ?? work.title
-  const artist = CREATORS[key]?.[lang] ?? (/^(unknown|anonymous)( author)?( unknown author)?$/i.test(work.artist) ? (lang === 'es' ? 'Autor desconocido' : 'Unknown artist') : work.artist)
+  const title = LABELS[key]?.[lang]
+  if (!title) return null // Never expose a source filename as a display title.
+  const artist = CREATORS[key]?.[lang] ?? ARTIST_LABELS[work.artist]?.[lang] ?? work.artist
   return [title, artist].filter(Boolean).join(' — ')
 }

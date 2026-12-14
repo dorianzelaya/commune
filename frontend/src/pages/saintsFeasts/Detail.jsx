@@ -46,27 +46,15 @@ export function Artwork({ artwork }) {
   const { t } = useLang()
   const url = artwork?.state === 'approved_asset' ? localAsset(artwork.url) : null
   if (!url) return null
-  const license = sourceUrl(artwork.license_url)
-  const source = sourceUrl(artwork.source_url)
+  const attribution = localAsset(artwork.attribution_url)
+  const credit = artwork.display_credit
+  const alt = /^(Artwork associated with this celebration:|Obra asociada a esta celebración:)/i.test(artwork.caption ?? '') ? (credit ?? '') : (artwork.caption || credit || '')
   return (
     <figure className="sf-artwork">
-      <img src={url} alt={artwork.caption} width={artwork.width} height={artwork.height} onError={event => { event.currentTarget.closest('figure').hidden = true }} />
-      <figcaption>
-        <details className="sf-artwork-attribution">
-          <summary className="sf-artwork-credit">
-            <span>{artwork.display_credit || (artwork.show_caption && artwork.caption) || t('saints.artworkDetails')}{artwork.contextual && <span className="sf-artwork-context"> · {t('saints.contextualArtwork')}</span>}</span>
-            <ChevronDown size={12} aria-hidden="true" />
-          </summary>
-          <div className="sf-artwork-attribution-body">
-            {artwork.show_caption && artwork.caption && <p className="sf-artwork-caption">{artwork.caption}</p>}
-            {artwork.credit && <p>{artwork.credit}</p>}
-            <div className="sf-artwork-links">
-              {license && <a href={license} target="_blank" rel="noopener noreferrer">{t('saints.license')}</a>}
-              {source && <a href={source} target="_blank" rel="noopener noreferrer">{t('saints.artworkSource')}</a>}
-            </div>
-          </div>
-        </details>
-      </figcaption>
+      <img src={url} alt={alt} width={artwork.width} height={artwork.height} onError={event => { event.currentTarget.closest('figure').hidden = true }} />
+      {credit && <figcaption className="sf-artwork-credit">
+        {attribution ? <a href={attribution} target="_blank" rel="noopener noreferrer" aria-label={credit + ' — ' + t('saints.license')}>{credit}</a> : credit}
+      </figcaption>}
     </figure>
   )
 }

@@ -799,8 +799,7 @@
   font: 400 13px/1.5 var(--font-ui);
 }
 
-/* Artwork attribution follows the prayer plate: a quiet, centered italic
-   serif caption. Native disclosure keeps full source and license one tap away. */
+/* Match the prayer plate: one centered italic title and creator. */
 .sf-artwork figcaption,
 .sf-feature .sf-artwork figcaption,
 .sf-profile-frontispiece .sf-artwork figcaption {
@@ -809,26 +808,14 @@
   text-align: center;
   color: var(--brown-light);
   font: italic 400 12.5px/1.5 var(--font-serif);
-}
-.sf-artwork-attribution { width: 100%; min-width: 0; }
-.sf-artwork-credit {
-  display: flex;
-  align-items: baseline;
-  justify-content: center;
-  gap: 4px;
-  cursor: pointer;
-  list-style: none;
   overflow-wrap: anywhere;
 }
-.sf-artwork-credit::-webkit-details-marker { display: none; }
-.sf-artwork-credit::marker { content: ''; }
-.sf-artwork-credit svg { flex: 0 0 12px; align-self: center; opacity: .75; }
-.sf-artwork-attribution[open] .sf-artwork-credit svg { transform: rotate(180deg); }
-.sf-artwork-credit:focus-visible { outline: 1px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
-.sf-artwork-attribution-body {
-  margin-top: 8px;
-  font: 400 11px/1.5 var(--font-ui);
-  overflow-wrap: anywhere;
+.sf-artwork-credit a {
+  color: inherit;
+  text-decoration: none;
 }
-.sf-artwork-attribution-body p { margin: 0 0 5px; }
-.sf-artwork-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; }
+.sf-artwork-credit a:focus-visible {
+  outline: 1px solid var(--gold);
+  outline-offset: 4px;
+  border-radius: 2px;
+}

@@ -41,6 +41,12 @@ for (const [id, work] of Object.entries(ARTWORK)) {
     assert.ok(artwork.credit.includes('WebP'))
     assert.equal(artwork.show_caption,true)
     assert.ok(artwork.display_credit.includes(' — '), id+' '+lang+' compact credit')
+    assert.equal(artwork.attribution_url, work.license.startsWith('CC BY') ? `/saints-artwork/attribution-${lang}.html#${id}` : null)
+    if (artwork.attribution_url) {
+      const html = readFileSync(new URL(`attribution-${lang}.html`, dir), 'utf8')
+      assert.ok(html.includes(`id="${id}"`), id+' attribution anchor')
+      assert.ok(html.includes(work.license_url), id+' attribution license')
+    }
     assert.ok(!/https?:|\.(?:jpg|jpeg|png|tiff?|webp)\b|Converted to WebP|Conversión a WebP/i.test(artwork.display_credit), id+' '+lang+' no raw metadata')
   }
 }
@@ -67,6 +73,11 @@ assert.equal(magallanes.display_credit,'Parish church tower, Totatiche — Humbe
 assert.equal(magallanes.contextual,true)
 assert.ok(magallanes.credit.includes('CC BY-SA 3.0'))
 assert.ok(magallanes.caption.includes('not a depiction of the martyrs'))
+assert.equal(approvedCelebrationArtwork({...article,id:'agatha'},'en').display_credit,'Saint Agatha (detail) — Francisco de Zurbarán')
+assert.equal(approvedCelebrationArtwork({...article,id:'agatha',meta:{visibility:'approved',lang:'es'}},'es').display_credit,'Santa Águeda (detalle) — Francisco de Zurbarán')
+assert.equal(approvedCelebrationArtwork({...article,id:'annunciation',meta:{visibility:'approved',lang:'es'}},'es').display_credit,'La Anunciación — Botticelli (Alessandro di Mariano Filipepi)')
+const component = readFileSync(new URL('../src/pages/saintsFeasts/Detail.jsx',import.meta.url),'utf8').split('export function Artwork')[1].split('function biblePreviews')[0]
+assert.ok(!/<details|<summary|artwork\.credit\b/.test(component), 'no artwork dropdown or raw visible credit')
 const sealed={state:'approved_asset',url:'/existing.webp'}
 assert.equal(approvedCelebrationArtwork({...article,artwork:sealed},'en'),sealed)
 assert.equal(Object.keys(ARTWORK_HELD).length,4)
