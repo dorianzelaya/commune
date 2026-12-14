@@ -3428,5 +3428,24 @@
       "en": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Proportionally resized and converted to WebP; no crop.",
       "es": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Redimensionada proporcionalmente y convertida a WebP; sin recorte."
     }
+  },
+  {
+    "asset": "/saints-artwork/anthony-mary-claret.webp",
+    "title": "Padre Claret, de Jean Laurent.jpg",
+    "creator": "Jean Laurent (1816–1886)",
+    "credit": "Jean Laurent, Padre Claret, de Jean Laurent, ca. 1862; source reference: Biblioteca Digital del Patrimonio Iberoamericano bdh0000228992.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Claret,_de_Jean_Laurent.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "6da469c8f6be51c9efd443a39ff535cbf2abb645c54b19abb057401d644dbd2e",
+    "caption": {
+      "en": "Authentic studio photograph of Saint Anthony Mary Claret by Jean Laurent, circa 1862. Archival carte-de-visite portrait; not the later painting by Luis de Madrazo.",
+      "es": "Fotografía de estudio auténtica de san Antonio María Claret, tomada por Jean Laurent hacia 1862. Retrato de archivo en formato carte-de-visite; no es la pintura posterior de Luis de Madrazo."
+    },
+    "credit_bilingual": {
+      "en": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, circa 1862. Archival carte-de-visite portrait; Biblioteca Digital del Patrimonio Iberoamericano record bdh0000228992. Public domain. Converted to WebP and proportionally resized, no crop.",
+      "es": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, hacia 1862. Retrato de archivo en formato carte-de-visite; registro bdh0000228992 de la Biblioteca Digital del Patrimonio Iberoamericano. Dominio público. Convertida a WebP y redimensionada proporcionalmente, sin recorte."
+    }
   }
 ]

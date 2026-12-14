@@ -6989,6 +6989,38 @@
         "en": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Proportionally resized and converted to WebP; no crop.",
         "es": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Redimensionada proporcionalmente y convertida a WebP; sin recorte."
       }
+    },
+    {
+      "id": "anthony-mary-claret",
+      "provider": "Wikimedia Commons / Jean Laurent",
+      "title": "Padre Claret, de Jean Laurent.jpg",
+      "artist": "Jean Laurent (1816–1886)",
+      "credit": "Jean Laurent, Padre Claret, de Jean Laurent, ca. 1862; source reference: Biblioteca Digital del Patrimonio Iberoamericano bdh0000228992.",
+      "date": "Circa 1862 (BDPI catalogs a Laurent carte-de-visite version circa 1861–1875)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Claret,_de_Jean_Laurent.jpg",
+      "source_sha1": "6533b0810cfc6e366084f8e560cb3ec58b29745c",
+      "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Padre_Claret%2C_de_Jean_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "downloaded_sha256": "b5183159fc38b0a0694615f21bba095f7dba78fb84df190214ff702a2417f927",
+      "artifact": "direct",
+      "artifact_path": "images/anthony-mary-claret-1.webp",
+      "sha256": "6da469c8f6be51c9efd443a39ff535cbf2abb645c54b19abb057401d644dbd2e",
+      "asset_path": "frontend/public/saints-artwork/anthony-mary-claret.webp",
+      "url": "/saints-artwork/anthony-mary-claret.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet at 6e78f848c221a39960d045decd7a1968b30b0b7b inspected. Sepia albumen studio bust portrait depicts Claret directly; intact, readable at thumbnail scale and uncropped.",
+      "rights_evidence": "Exact Commons file identifies original photograph of Antonio María Claret, circa 1862, by Jean Laurent (1816–1886). Biblioteca Digital del Patrimonio Iberoamericano independently catalogs a J. Laurent carte-de-visite albumen portrait of Saint Antonio María Claret, circa 1861–1875, matching creator and subject (record bdh0000228992). A Claretian historical account independently describes Laurent's contemporary photographs of Claret around 1860. Under Spain's 1879 law, Article 6 allowed 80 years after death; the transitional rule applies this term to authors who died before 7 Dec 1987. Laurent died in November 1886; the term ended in 1966, public domain from 1 Jan 1967. US Copyright Office records that photographs only became a protected category on 3 March 1865, after the circa-1862 image; source-country rights had also expired by the US restoration cutoff. Commons file metadata marks it PD-Mark/PD-old-100-expired. https://commons.wikimedia.org/wiki/File:Padre_Claret,_de_Jean_Laurent.jpg ; https://www.iberoamericadigital.net/BDPI/Search.do?matter=Antonio+Mar%C3%ADa+Claret%2C+Santo+1807-1870+Retratos ; https://www.itercmf.org/biografias-claretianas/jean-laurent/ ; https://www.boe.es/buscar/doc.php?id=BOE-A-1879-40001 ; https://www.cultura.gob.es/dam/jcr:91bbd4cb-4e3e-48f0-ae2e-4edc70f541c3/proyecto-completo-v3.pdf#page=205 ; https://www.copyright.gov/timeline/timeline_19th_century.html",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Authentic studio photograph of Saint Anthony Mary Claret by Jean Laurent, circa 1862. Archival carte-de-visite portrait; not the later painting by Luis de Madrazo.",
+        "es": "Fotografía de estudio auténtica de san Antonio María Claret, tomada por Jean Laurent hacia 1862. Retrato de archivo en formato carte-de-visite; no es la pintura posterior de Luis de Madrazo."
+      },
+      "credit_bilingual": {
+        "en": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, circa 1862. Archival carte-de-visite portrait; Biblioteca Digital del Patrimonio Iberoamericano record bdh0000228992. Public domain. Converted to WebP and proportionally resized, no crop.",
+        "es": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, hacia 1862. Retrato de archivo en formato carte-de-visite; registro bdh0000228992 de la Biblioteca Digital del Patrimonio Iberoamericano. Dominio público. Convertida a WebP y redimensionada proporcionalmente, sin recorte."
+      }
     }
   ],
   "shared_artwork": [
@@ -7563,5 +7595,6 @@
   "review_157_clearance_commit": "d279c41d91a02980bb5c3bfea300fe85a808873a",
   "review_18_clearance_commit": "0d76a8d449f6cee35afbda859ea8ff298cd90168",
   "review_7_manuscript_clearance_commit": "e76d129cb90a429c7cbc525922974c2538f83524",
-  "review_28_clearance_commit": "2c6cd1e7a5e43944307b175eadecf399dd85c1f7"
+  "review_28_clearance_commit": "2c6cd1e7a5e43944307b175eadecf399dd85c1f7",
+  "review_30_clearance_commit": "6e78f848c221a39960d045decd7a1968b30b0b7b"
 }
