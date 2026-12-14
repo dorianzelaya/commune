@@ -1,44 +1,47 @@
-name: Saints artwork final coverage verification
+name: Saints artwork integration validation
 on:
   push:
     branches: [research/saints-artwork]
     paths:
-      - 'tools/saints-artwork/**'
+      - 'tools/saints-artwork/integration/**'
       - '.github/workflows/saints-artwork-research.yml'
 permissions:
   contents: write
-  actions: read
 concurrency:
-  group: saints-artwork-research
+  group: saints-artwork-integration
   cancel-in-progress: false
 jobs:
-  research:
+  validate:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: research
+      - uses: actions/checkout@v4
+        with:
+          ref: 5566e74540bcea598d27ea11bab769bf4d373b29
+          path: app
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install 'Pillow==11.3.0'
-      - run: python -m py_compile tools/saints-artwork/recover_final_coverage.py tools/saints-artwork/install_final_coverage.py
-      - name: Retrieve reviewed artifact
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python research/tools/saints-artwork/integration/prepare.py research app
+      - name: Run all Saints regression checks and build
+        working-directory: app/frontend
         run: |
-          mkdir -p final-seven-review
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=42dffe2c67da93c36eda03d0d08b623dc7140b97&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else empty end')
-          if [ -n "$run" ]; then
-            gh run download "$run" --name commune-saints-artwork-final-seven-review --dir final-seven-review
-          fi
-      - run: python tools/saints-artwork/recover_final_coverage.py final-seven-review
-      - name: Install final assets and verify 264-profile inventory
-        run: python tools/saints-artwork/install_final_coverage.py final-seven-review
-      - name: Persist final verified research inventory
+          npm ci
+          for test in scripts/check-saints*.mjs; do node "$test"; done
+          npm run build
+      - name: Save tested integration branch
+        working-directory: app
         run: |
+          git diff --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Verify complete 264-profile artwork research coverage'
-          git push origin HEAD:research/saints-artwork
+          git add frontend/public/saints-artwork frontend/src/data/saintsArtwork.js frontend/src/utils/saintsArtwork.js frontend/src/pages/saintsFeasts/Detail.jsx frontend/scripts/check-saints-artwork.mjs docs/saints-artwork-integration-audit.json
+          git commit -m 'Integrate tested Saints artwork catalog and bilingual captions'
+          git push origin HEAD:refs/heads/integration/saints-artwork-20261213
