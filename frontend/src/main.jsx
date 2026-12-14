@@ -3,8 +3,10 @@ import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './styles/index.css'
 import { installStandaloneViewportGuard } from './utils/standaloneViewport'
+import { installThemeChrome } from './utils/themeChrome'
 
 installStandaloneViewportGuard()
+installThemeChrome()
 
 async function loadLaunchFonts() {
   if (!document.fonts) return false

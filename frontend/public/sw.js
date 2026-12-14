@@ -55,7 +55,7 @@ const STATIC_ASSETS = [
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
     const shell = await fetch('/index.html', { cache: 'reload' })
-    await Promise.all([cache.addAll(STATIC_ASSETS), cacheShell(cache, shell)])
+    await Promise.all([cache.addAll(STATIC_ASSETS.map(path => new Request(path, { cache: 'reload' }))), cacheShell(cache, shell)])
   }))
   self.skipWaiting()
 })
@@ -181,6 +181,22 @@ self.addEventListener('fetch', event => {
 
   if (isNavigation) {
     event.respondWith(navigate(event))
+    return
+  }
+
+  // Installed Android apps can cache manifest chrome colors. Prefer the
+  // current manifest online; keep the previous one only for offline use.
+  if (url.pathname === '/manifest.json') {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(request, { cache: 'no-cache' })
+        if (isCacheable(response)) {
+          await putInCache(request, response.clone())
+          return response
+        }
+      } catch { /* offline */ }
+      return await caches.match(request) || new Response('Offline', { status: 503 })
+    })())
     return
   }
 

@@ -123,3 +123,9 @@
   letter-spacing: 0.01em;
 }
 
+
+html[data-android] .navbar {
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  left: calc(16px + env(safe-area-inset-left, 0px));
+  right: calc(16px + env(safe-area-inset-right, 0px));
+}

@@ -4,8 +4,8 @@
   "description": "A daily Catholic companion for Mass readings, prayer, and scripture.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#2a0a12",
-  "theme_color": "#4a1420",
+  "background_color": "#171217",
+  "theme_color": "#171217",
   "orientation": "portrait",
   "icons": [
     {

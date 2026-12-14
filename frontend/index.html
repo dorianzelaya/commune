@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#2a0a12" />
     <!-- Sets the theme before any stylesheet gets to paint. React sets
          data-color from an effect, which only runs after the browser has
          already painted at least one frame of the :root default, so anyone
@@ -8,19 +11,30 @@
          a plain script: type="module" is deferred and would be too late. -->
     <script>
       (function () {
+        var root = document.documentElement
+        var colors = {"crimson":"#2a0a12","green":"#0b2217","violet":"#170c24","white":"#171310","red":"#2c0c0c","rose":"#2d1821","blue":"#0c1826"}
+        var m = 'crimson'
         try {
-          var m = localStorage.getItem('theme_mode') || 'crimson'
+          m = localStorage.getItem('theme_mode') || 'crimson'
           if (m === 'season') {
             var c = JSON.parse(localStorage.getItem('cached_home_data') || 'null')
             m = (c && c.liturgical_color) || 'crimson'
           }
-          document.documentElement.setAttribute('data-color', m)
         } catch (e) {
-          // Private mode or blocked storage. The :root default applies.
+          m = 'crimson'
+        }
+        if (!Object.prototype.hasOwnProperty.call(colors, m)) m = 'crimson'
+        root.setAttribute('data-color', m)
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', colors[m])
+        // Android edge-to-edge: paint the system insets with the app background
+        // where the browser permits it. Leave the existing iOS viewport alone.
+        if (/Android/i.test(navigator.userAgent)) {
+          root.setAttribute('data-android', '')
+          var viewport = document.querySelector('meta[name="viewport"]')
+          viewport.setAttribute('content', viewport.getAttribute('content') + ', viewport-fit=cover')
         }
       })()
     </script>
-    <meta charset="UTF-8" />
     <style>
       html { background-color: var(--page-deep, var(--launch-color, #2a0a12)); }
       html[data-color="green"] { --launch-color: #0b2217; }
@@ -44,8 +58,6 @@
     <link rel="preload" href="/src/assets/fonts/lora-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/png" href="/icon-192-v3.png" />
     <link rel="manifest" href="/manifest.json" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <meta name="theme-color" content="#8b6914" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />

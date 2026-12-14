@@ -278,3 +278,13 @@ textarea:focus-visible,
   outline: 2px solid var(--gold);
   outline-offset: 2px;
 }
+
+/* Android edge-to-edge only. The existing iOS standalone viewport guard
+   is unchanged. If the browser reserves the system bars itself these
+   insets are zero; otherwise keep content clear of cutouts/gestures. */
+html[data-android] .app-shell {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
