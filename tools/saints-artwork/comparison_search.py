@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageOps
 from acquire import IMAGE_HOSTS, MET, api, commons_candidate, met_candidate, mwquery, norm, stage
 
 ROOT = Path(__file__).resolve().parents[2]
-PLAN_PATH = ROOT / "tools/saints-artwork/review-28-plan.json"
+PLAN_PATH = ROOT / "tools/saints-artwork/review-29-plan.json"
 RESEARCH = ROOT / "docs/saints-artwork-research"
 MAX_STAGED_PER_ID = 4
 MAX_CANDIDATES_PER_ID = 16
