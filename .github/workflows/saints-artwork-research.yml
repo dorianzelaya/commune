@@ -30,12 +30,24 @@ jobs:
           node-version: '22'
       - run: python -m pip install Pillow==11.3.0
       - run: python research/tools/saints-artwork/integration/prepare.py research app
-      - name: Run all Saints regression checks and build
+      - name: Install frontend dependencies
+        working-directory: app/frontend
+        run: npm ci
+      - name: Verify artwork hashes, credits and approval boundaries
+        working-directory: app/frontend
+        run: node scripts/check-saints-artwork.mjs
+      - name: Run remaining Saints regression checks
         working-directory: app/frontend
         run: |
-          npm ci
-          for test in scripts/check-saints*.mjs; do node "$test"; done
-          npm run build
+          for test in scripts/check-saints*.mjs; do
+            if [ "$test" != scripts/check-saints-artwork.mjs ]; then
+              echo "Running $test"
+              node "$test"
+            fi
+          done
+      - name: Build production frontend
+        working-directory: app/frontend
+        run: npm run build
       - name: Save tested integration branch
         working-directory: app
         run: |

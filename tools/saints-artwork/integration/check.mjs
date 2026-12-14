@@ -3,6 +3,13 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { ARTWORK, SHARED_ARTWORK, SHARED_ARTWORK_CONTEXT, ARTWORK_HELD } from '../src/data/saintsArtwork.js'
 import { approvedCelebrationArtwork } from '../src/utils/saintsArtwork.js'
+// Localized or shortened creator credits explicitly recorded in the reviewed catalog.
+const creatorLabels = {
+  'therese-of-lisieux': {en:'Thérèse de Lisieux',es:'Teresa de Lisieux'},
+  'louis-de-montfort': {en:'Van de Vyvere-Petyt workshop',es:'Taller Van de Vyvere-Petyt'},
+  'rose-philippine-duchesne': {es:'artista no identificado'},
+  'pancras-of-rome': {en:'Lucas Cranach I',es:'Lucas Cranach I'},
+}
 const keys = Object.keys(ARTWORK)
 assert.equal(keys.length, 248)
 assert.equal(Object.keys(SHARED_ARTWORK).length, 12)
@@ -26,9 +33,11 @@ for (const [id, work] of Object.entries(ARTWORK)) {
     const article = {id,name:'Approved name',meta:{visibility:'approved',lang},artwork:{state:'placeholder'}}
     const artwork=approvedCelebrationArtwork(article,lang)
     assert.equal(artwork.url,work.url)
-    assert.ok(artwork.credit.includes(work.artist))
+    assert.ok(artwork.credit.includes(creatorLabels[id]?.[lang] ?? work.artist), id+' '+lang+' creator attribution')
     assert.equal(artwork.caption,work.caption[lang])
     assert.equal(artwork.credit,work.credit_bilingual[lang])
+    assert.equal(credit.credit_bilingual[lang],work.credit_bilingual[lang])
+    assert.equal(credit.caption[lang],work.caption[lang])
     assert.ok(artwork.credit.includes('WebP'))
     assert.equal(artwork.show_caption,true)
   }
