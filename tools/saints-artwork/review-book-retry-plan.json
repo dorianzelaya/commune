@@ -1,0 +1,242 @@
+{
+  "source_report_commit": "90a546ee96524f15d0c24c9b3dd38683a87ed770",
+  "source_artifact_name": "commune-saints-artwork-next-review",
+  "prior_cleared_count": 245,
+  "new_cleared": [],
+  "remaining": [
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": []
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": []
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": []
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": []
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": []
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": []
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": []
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": []
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": []
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": []
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": []
+    }
+  ],
+  "exact": [
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg",
+      "evidence": "Diocese of Westminster confirms Carlo was baptized at this church on 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/ . Historic 1873 church by Joseph Hansom, listed 1190777; UK CDPA s62 and US 17 USC 120(a) for architecture. Verify exact photographer license and visible subjects. Contextual, not portrait."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Our Lady of Dolours, Chelsea - geograph.org.uk - 5761350.jpg",
+      "evidence": "Diocese of Westminster confirms Carlo was baptized at this church on 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/ . Historic 1873 church by Joseph Hansom, listed 1190777; UK CDPA s62 and US 17 USC 120(a) for architecture. Verify exact photographer license and visible subjects. Contextual, not portrait."
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "file": "Servite Catholic Church, Fulham Road - geograph.org.uk - 3805903.jpg",
+      "evidence": "Diocese of Westminster confirms Carlo was baptized at this church on 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/ . Historic 1873 church by Joseph Hansom, listed 1190777; UK CDPA s62 and US 17 USC 120(a) for architecture. Verify exact photographer license and visible subjects. Contextual, not portrait."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "provider": "commons",
+      "file": "HumbertIglesiadeTotatiche.JPG",
+      "evidence": "Historic parish church at Totatiche; verify exact church identity, dates, photographer license and Mexican rights. Vatican confirms Magallanes served his home parish https://www.vaticanstate.va/en/component/content/article/may-21-saint-christopher-magallanes-and-24-companions-martyred.html?Itemid=216&catid=51 . Contextual, not depiction of martyrs."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "provider": "commons",
+      "file": "St Charbel Makhlouf Annaya.jpg",
+      "evidence": "LLEW 2015 monastery photograph, exact source own work. Check if historic monastery rather than 1974 church or modern sculpture; no automatic underlying clearance."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "provider": "commons",
+      "file": "SaintCharbelAnnaya.jpg",
+      "evidence": "Fayadjimmy CC BY-SA 4.0 2021 monastery photo; exact visible architecture and original rights require review."
+    },
+    {
+      "id": "john-leonardi",
+      "provider": "commons",
+      "file": "S.Giovanni Magione.jpg",
+      "evidence": "Historical photo of Gothic portal of church served by Leonardi, Lucca; source says before 1939. Verify original publication and source-country/US rights; not a portrait."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "ia-book",
+      "identifier": "lifeofsaintangel00pare",
+      "title": "Life of Saint Angela Merici, of Brescia",
+      "date": "1858",
+      "credit": "François Joseph Parenty, translated by John Gilmary Shea, Philadelphia: P. F. Cunningham; Library of Congress copy",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact US published book https://archive.org/details/lifeofsaintangel00pare ; Commons catalog confirms 1858 and LOC provenance. Inspect front matter for labeled historical portrait; title page contextual alternative only if appropriate."
+    },
+    {
+      "id": "angela-merici",
+      "provider": "ia-book",
+      "identifier": "lifeofsaintangel00sheauoft",
+      "title": "Life of Saint Angela Merici of Brescia",
+      "date": "1900",
+      "credit": "François Joseph Parenty, New York: Kenedy; University of Toronto copy",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact catalog https://openlibrary.org/works/OL7898769W/Life_of_Saint_Angela_Merici_of_Brescia_foundress_of_the_Order_of_Saint_Ursula identifies 1900 NY edition. Inspect frontispiece, verify title page and publication."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "ia-book",
+      "identifier": "lifeofthevenerab00montuoft",
+      "title": "Life of the venerable John Eudes",
+      "date": "1883",
+      "credit": "Charles de Montzey, London: T. Baker, second edition; University of Toronto copy",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact catalog https://openlibrary.org/works/OL16760858W/Life_of_the_venerable_John_Eudes ; historic London publication, creator died 1886. Verify actual frontispiece and title page."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "ia-book",
+      "identifier": "FatherEudes",
+      "title": "Father Eudes, apostolic missionary, and his foundations, 1601-1874",
+      "date": "1874 (verify title page)",
+      "credit": "Charles de Montzey, London: Thomas Richardson and Son",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "evidence": "Exact digitized book https://archive.org/details/FatherEudes and Commons catalog; inspect actual edition and frontispiece. Do not assume image exists."
+    },
+    {
+      "id": "john-leonardi",
+      "provider": "met",
+      "object": 340775,
+      "evidence": "Met 61.211, The Volto Santo of Lucca, 16th century, public domain. Contextual devotional image, not a portrait. https://www.metmuseum.org/art/collection/search/340775 ; verify direct biographical association before clearance."
+    },
+    {
+      "id": "jerome-emiliani",
+      "provider": "rijks-commons",
+      "object": "RP-P-1950-531",
+      "evidence": "Rijksmuseum exact print by Giovanni Domenico Tiepolo, 1748–1752, Saint Hieronymus Aemilianus distributing food to orphans. Public domain catalog https://id.rijksmuseum.nl/200124205 . Resolve exact institutional Commons file by accession, not generic saint search."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "provider": "commons",
+      "file": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg",
+      "expected_sha1": "542f1d6e6da4354a33ebb22f0a0c6e37b80de16c",
+      "evidence": "Exact historical New York 1896 publication, Plate XXXII, source record identifies manuscript and passage. https://commons.wikimedia.org/w/index.php?oldid=1017701900 . Traditional attribution to Eusebius, not certain authorship. Stage only; verify actual page and edition before clearance."
+    }
+  ],
+  "decisions": [],
+  "held": [
+    {
+      "id": "carlo-acutis",
+      "reason": "Relic display has unresolved modern design rights. New London baptismal church candidates avoid that issue."
+    },
+    {
+      "id": "jerome-emiliani",
+      "reason": "Tiepolo fresco is visually suitable and historical, but Ca' Rezzonico museum heritage reproduction terms still unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "reason": "Canadian namesake church and square do not have demonstrated biographical association."
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Brescia burial church possible, but Italian heritage terms unresolved; historical biography front matter targeted."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "Notre Dame MSH/LAT 0085-1 and 0086 contain historic photographs; catalog explicitly says copyright unknown. Seek exact publication or permission; https://archivesspace.library.nd.edu/repositories/3/resources/1580."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "reason": "Pfeffel engraving of three Barnabite founders identified at https://www.lombardiabeniculturali.it/stampe/schede/H0540-18842/ ; Italian institutional image reuse not established."
+    }
+  ],
+  "strategy": "Fix canonical Creative Commons URL syntax and retry public historical books via BookReader page endpoint; exact Met and Rijksmuseum records; no automatic approvals."
+}
