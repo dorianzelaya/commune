@@ -3409,5 +3409,24 @@
       "en": "Mother Philippine Duchesne — Unidentified portrait artist. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Public domain.",
       "es": "Madre Filipina Duchesne — artista no identificado. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Dominio público."
     }
+  },
+  {
+    "asset": "/saints-artwork/pancras-of-rome.webp",
+    "title": "Beeld van heilige Pancratius, RP-P-OB-4480(R).jpg",
+    "creator": "Lucas Cranach I (the Elder, 1472–1553)",
+    "credit": "Rijksmuseum, RP-P-OB-4480(R), http://hdl.handle.net/10934/RM0001.COLLECT.31947",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beeld_van_heilige_Pancratius,_RP-P-OB-4480(R).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "43afaad23c86628cc119c004957c72659e8727378af8880da83e5b333e315029",
+    "caption": {
+      "en": "Woodcut of Saint Pancras of Rome by Lucas Cranach the Elder, from a block first used in Wittenberg in 1509. Rijksmuseum object RP-P-OB-4480(R).",
+      "es": "Xilografía de san Pancracio de Roma, obra de Lucas Cranach el Viejo, realizada con una matriz utilizada por primera vez en Wittenberg en 1509. Objeto RP-P-OB-4480(R) del Rijksmuseum."
+    },
+    "credit_bilingual": {
+      "en": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Proportionally resized and converted to WebP; no crop.",
+      "es": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Redimensionada proporcionalmente y convertida a WebP; sin recorte."
+    }
   }
 ]

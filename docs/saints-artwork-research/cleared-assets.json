@@ -6958,6 +6958,37 @@
         "en": "Mother Philippine Duchesne — Unidentified portrait artist. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Public domain.",
         "es": "Madre Filipina Duchesne — artista no identificado. G. E. M., Venerable Philippine Duchesne, New York: The America Press, 1914, frontispiece; Project Gutenberg eBook 32165. Dominio público."
       }
+    },
+    {
+      "id": "pancras-of-rome",
+      "provider": "Wikimedia Commons / Rijksmuseum",
+      "title": "Beeld van heilige Pancratius, RP-P-OB-4480(R).jpg",
+      "artist": "Lucas Cranach I (the Elder, 1472–1553)",
+      "credit": "Rijksmuseum, RP-P-OB-4480(R), http://hdl.handle.net/10934/RM0001.COLLECT.31947",
+      "date": "1509–1549; woodblock first used in 1509",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beeld_van_heilige_Pancratius,_RP-P-OB-4480(R).jpg",
+      "source_sha1": "b0c79031a43133b49c25f77b79711bc7c750e7dc",
+      "downloaded_sha256": "1b6be4e9a17a11134450139ea79957dc17a00ec07b9cbdf1b46b0506a12de205",
+      "artifact": "comparison",
+      "artifact_path": "images/pancras-of-rome-1.webp",
+      "sha256": "43afaad23c86628cc119c004957c72659e8727378af8880da83e5b333e315029",
+      "asset_path": "frontend/public/saints-artwork/pancras-of-rome.webp",
+      "url": "/saints-artwork/pancras-of-rome.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet reviewed at 2c6cd1e7a5e43944307b175eadecf399dd85c1f7. The woodcut distinctly depicts Pancras in armor with spear and shield; the Rijksmuseum catalog identifies the martyr Pancras of Rome.",
+      "rights_evidence": "Rijksmuseum object RP-P-OB-4480(R) identifies Lucas Cranach I as printmaker, Wittenberg as place of production, date 1509–1549, and subject as the martyr Pancras of Rome. The catalog says the woodblocks were first used in a Wittenberg publication in 1509 and marks the work public domain. Cranach lived 1472–1553; the underlying woodcut is public domain in Germany/EU and US. The exact Commons file carries CC0 1.0 for its digital reproduction. https://id.rijksmuseum.nl/200121075 ; http://hdl.handle.net/10934/RM0001.COLLECT.31947 ; https://commons.wikimedia.org/wiki/File:Beeld_van_heilige_Pancratius,_RP-P-OB-4480(R).jpg",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Woodcut of Saint Pancras of Rome by Lucas Cranach the Elder, from a block first used in Wittenberg in 1509. Rijksmuseum object RP-P-OB-4480(R).",
+        "es": "Xilografía de san Pancracio de Roma, obra de Lucas Cranach el Viejo, realizada con una matriz utilizada por primera vez en Wittenberg en 1509. Objeto RP-P-OB-4480(R) del Rijksmuseum."
+      },
+      "credit_bilingual": {
+        "en": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Proportionally resized and converted to WebP; no crop.",
+        "es": "Lucas Cranach I — Beeld van heilige Pancratius, Rijksmuseum RP-P-OB-4480(R). CC0 1.0. Redimensionada proporcionalmente y convertida a WebP; sin recorte."
+      }
     }
   ],
   "shared_artwork": [
@@ -7531,5 +7562,6 @@
   "review_9_clearance_commit": "33489f8c8d6b16271a7f51c9e7af8d6dc469e584",
   "review_157_clearance_commit": "d279c41d91a02980bb5c3bfea300fe85a808873a",
   "review_18_clearance_commit": "0d76a8d449f6cee35afbda859ea8ff298cd90168",
-  "review_7_manuscript_clearance_commit": "e76d129cb90a429c7cbc525922974c2538f83524"
+  "review_7_manuscript_clearance_commit": "e76d129cb90a429c7cbc525922974c2538f83524",
+  "review_28_clearance_commit": "2c6cd1e7a5e43944307b175eadecf399dd85c1f7"
 }
