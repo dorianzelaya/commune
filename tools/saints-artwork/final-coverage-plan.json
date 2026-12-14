@@ -1,0 +1,243 @@
+{
+  "source_report_commit": "9c3d8aa2d2ecb0232ca2384b4c2dcccc9dc17558",
+  "source_run_head": "42dffe2c67da93c36eda03d0d08b623dc7140b97",
+  "prior_cleared_count": 250,
+  "new_cleared": [
+    {
+      "id": "angela-merici",
+      "provider": "met",
+      "object_id": 437222,
+      "title": "Saint Ursula and Her Maidens",
+      "artist": "Niccolò di Pietro",
+      "credit": "Metropolitan Museum of Art, Rogers Fund, 1923, 23.64",
+      "date": "ca. 1410",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437222",
+      "downloaded_sha256": "d20a3137b8895ea84cf85b860782394de9b84d20be66302bd37cb16940f01dbf",
+      "artifact": "final-seven",
+      "artifact_path": "images/angela-merici-1.webp",
+      "sha256": "fb5e4a934f7f4d7515b7508fc3dbaea46695e044cc32056791f27d8bd5df2c86",
+      "asset_path": "frontend/public/saints-artwork/angela-merici.webp",
+      "url": "/saints-artwork/angela-merici.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "contextual": true,
+      "portrait_rights_gap": true,
+      "visual_review": "Exact hash-bound final-seven contact sheet inspected at 9c3d8aa2d2ecb0232ca2384b4c2dcccc9dc17558. Saint Ursula and Her Maidens, a historical painting of the patron of the Company of Saint Ursula founded by Saint Angela Merici; Angela is not depicted.",
+      "rights_evidence": "Met catalog identifies Saint Ursula and her maidens, not Angela, and marks image public domain. CC0 Open Access; medieval underlying Italian work outside copyright terms in Italy and US. The Company of St Ursula confirms Angela founded the Company in 1535: https://companyofstursula.org/who-we-are/our-foundress-saint-angela-merici/ . https://www.metmuseum.org/art/collection/search/437222",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Ursula and Her Maidens, a historical painting of the patron of the Company of Saint Ursula founded by Saint Angela Merici; Angela is not depicted.",
+        "es": "Santa Úrsula y sus compañeras, pintura histórica de la patrona de la Compañía de Santa Úrsula fundada por santa Ángela de Mérici; Ángela no aparece."
+      },
+      "credit_bilingual": {
+        "en": "Saint Ursula and Her Maidens — Niccolò di Pietro. Metropolitan Museum of Art, Rogers Fund, 1923, 23.64. CC0 1.0.",
+        "es": "Saint Ursula and Her Maidens — Niccolò di Pietro. Metropolitan Museum of Art, Rogers Fund, 1923, 23.64. CC0 1.0."
+      }
+    },
+    {
+      "id": "josephine-bakhita",
+      "provider": "met",
+      "object_id": 187220,
+      "title": "Crucifix",
+      "artist": "Unknown Italian maker",
+      "credit": "Metropolitan Museum of Art, Gift of Mrs. Estelle Jourdan, 1889, 89.26a–c",
+      "date": "18th century",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/187220",
+      "downloaded_sha256": "8620f15bf88d2e3aa0dd33852764f10f8c3d661781b5949a18c66cf9ed33ba40",
+      "artifact": "final-seven",
+      "artifact_path": "images/josephine-bakhita-2.webp",
+      "sha256": "74dbae7bfbfe740087a91aca59768441a4917bbc06250d6534e2945a49153cb5",
+      "asset_path": "frontend/public/saints-artwork/josephine-bakhita.webp",
+      "url": "/saints-artwork/josephine-bakhita.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "contextual": true,
+      "portrait_rights_gap": true,
+      "visual_review": "Exact hash-bound final-seven contact sheet inspected at 9c3d8aa2d2ecb0232ca2384b4c2dcccc9dc17558. Historical Italian crucifix, contextual artwork recalling the gift of a crucifix that helped Saint Josephine Bakhita encounter Christ; not her own crucifix or a portrait.",
+      "rights_evidence": "Met catalog identifies this eighteenth-century Italian crucifix and public domain image; CC0 Open Access; historical underlying work outside Italian and US terms. The Canossian Sisters document the gift of a crucifix to Bakhita in her own account: https://www.canossian.org/en/2026/10/30/bakhita-online-formation-session-24-10-2026/ . This object is not the crucifix she received. https://www.metmuseum.org/art/collection/search/187220",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical Italian crucifix, contextual artwork recalling the gift of a crucifix that helped Saint Josephine Bakhita encounter Christ; not her own crucifix or a portrait.",
+        "es": "Crucifijo italiano histórico, imagen contextual que recuerda el regalo de un crucifijo que ayudó a santa Josefina Bakhita a conocer a Cristo; no es su propio crucifijo ni un retrato."
+      },
+      "credit_bilingual": {
+        "en": "Crucifix — Unknown Italian maker. Metropolitan Museum of Art, Gift of Mrs. Estelle Jourdan, 1889, 89.26a–c. CC0 1.0.",
+        "es": "Crucifix — Unknown Italian maker. Metropolitan Museum of Art, Gift of Mrs. Estelle Jourdan, 1889, 89.26a–c. CC0 1.0."
+      }
+    }
+  ],
+  "new_shared": [
+    {
+      "id": "john-eudes",
+      "source_id": "most-sacred-heart-of-jesus",
+      "reason": "Benedict XVI identifies Eudes as a promoter of devotion to the Sacred Hearts of Jesus and Mary. https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090819.html",
+      "source_sha256": "f544dff67f292ae66d1133b79e2151e2a994d0c07d0c84e91e9d87102153d96e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sacred_Heaert_of_Jesus_19th_Century_Illustrated_Chromolithograph_Holy_Card_-_by_Jean-Baptiste_Bethune_-_High_Resolution_1200_DPI.png",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "research_status": "cleared",
+      "production_approved": false,
+      "contextual": true,
+      "portrait_rights_gap": true,
+      "caption": {
+        "en": "Historical Sacred Heart of Jesus holy card, contextual illustration of Saint John Eudes's devotion; not a portrait.",
+        "es": "Estampa histórica del Sagrado Corazón de Jesús, imagen contextual de la devoción de san Juan Eudes; no es un retrato."
+      },
+      "credit_bilingual": {
+        "en": "Sacred Heaert of Jesus 19th Century Illustrated Chromolithograph Holy Card - by Jean-Baptiste Bethune - High Resolution 1200 DPI.png — Jean-Baptiste Bethune. This image is from a scan that I made of this holy card, which I own. Public domain. https://commons.wikimedia.org/wiki/File:Sacred_Heaert_of_Jesus_19th_Century_Illustrated_Chromolithograph_Holy_Card_-_by_Jean-Baptiste_Bethune_-_High_Resolution_1200_DPI.png",
+        "es": "Sacred Heaert of Jesus 19th Century Illustrated Chromolithograph Holy Card - by Jean-Baptiste Bethune - High Resolution 1200 DPI.png — Jean-Baptiste Bethune. This image is from a scan that I made of this holy card, which I own. Dominio público. https://commons.wikimedia.org/wiki/File:Sacred_Heaert_of_Jesus_19th_Century_Illustrated_Chromolithograph_Holy_Card_-_by_Jean-Baptiste_Bethune_-_High_Resolution_1200_DPI.png"
+      },
+      "visual_review": "Exact installed source image inspected in prior closeout review at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f; source hash retained and verified during installation. Explicit contextual use."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "source_id": "conversion-of-saint-paul",
+      "reason": "John Paul II identifies Paul as Zaccaria's spiritual model. https://www.vatican.va/content/john-paul-ii/en/speeches/2002/july/documents/hf_jp-ii_spe_20020706_s-antonio-maria-zaccaria.html",
+      "source_sha256": "d34087d519315632c2930d899902d9dcb5f2012c3e5205d2f5fe07f27c159ced",
+      "source_url": "https://www.metmuseum.org/art/collection/search/340806",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "research_status": "cleared",
+      "production_approved": false,
+      "contextual": true,
+      "portrait_rights_gap": true,
+      "caption": {
+        "en": "Historical drawing of the Conversion of Saint Paul, spiritual model of Saint Anthony Mary Zaccaria; Zaccaria is not depicted.",
+        "es": "Dibujo histórico de la conversión de san Pablo, modelo espiritual de san Antonio María Zaccaria; no aparece Zaccaria."
+      },
+      "credit_bilingual": {
+        "en": "Conversion of Saint Paul — Pier Francesco Mola.  CC0 1.0. https://www.metmuseum.org/art/collection/search/340806",
+        "es": "Conversion of Saint Paul — Pier Francesco Mola.  CC0 1.0. https://www.metmuseum.org/art/collection/search/340806"
+      },
+      "visual_review": "Exact installed source image inspected in prior closeout review at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f; source hash retained and verified during installation. Explicit contextual use."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "source_id": "christ-the-king-sunday",
+      "reason": "The Society of Jesus documents Pro's final profession of faith in Christ the King. https://www.jesuits.org/stories/the-challenge-of-blessed-miguel-pro-sj/",
+      "source_sha256": "716b41d830b5606defbbb4b1d5b1955f0e03a61bc3d2bb9af39ffb4ba30d8956",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436068",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "research_status": "cleared",
+      "production_approved": false,
+      "contextual": true,
+      "portrait_rights_gap": true,
+      "caption": {
+        "en": "Christ enthroned with saints; contextual artwork for Blessed Miguel Pro's profession of faith in Christ the King. Pro is not depicted.",
+        "es": "Cristo entronizado con santos; imagen contextual de la profesión de fe del beato Miguel Pro en Cristo Rey. No aparece el beato."
+      },
+      "credit_bilingual": {
+        "en": "Christ Enthroned with Saints — Bernardo Daddi. CC0 1.0. Bequest of Harriet H. Jonas, 1974",
+        "es": "Christ Enthroned with Saints — Bernardo Daddi. CC0 1.0. Bequest of Harriet H. Jonas, 1974"
+      },
+      "visual_review": "Exact installed source image inspected in prior closeout review at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f; source hash retained and verified during installation. Explicit contextual use."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "source_id": "peter-and-paul",
+      "reason": "Annaya monastery confirms Charbel lived in the hermitage of Saints Peter and Paul from 1875 to 1898. https://saintcharbel.com/saint-charbel-biography/",
+      "source_sha256": "87fb8213e7d04d58a6c3c8a5a4e453eb40ce99311af657526ccac5a2c2f370d2",
+      "source_url": "https://www.metmuseum.org/art/collection/search/330100",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "research_status": "cleared",
+      "production_approved": false,
+      "contextual": true,
+      "portrait_rights_gap": true,
+      "caption": {
+        "en": "Historical plaque of Saints Peter and Paul, patrons of the hermitage where Saint Charbel lived; not a portrait or an object from that hermitage.",
+        "es": "Placa histórica de santos Pedro y Pablo, patronos de la ermita donde vivió san Chárbel; no es un retrato ni un objeto de aquella ermita."
+      },
+      "credit_bilingual": {
+        "en": "Plaque with Saints Peter and Paul — Unknown.  CC0 1.0. https://www.metmuseum.org/art/collection/search/330100",
+        "es": "Plaque with Saints Peter and Paul — Unknown.  CC0 1.0. https://www.metmuseum.org/art/collection/search/330100"
+      },
+      "visual_review": "Exact installed source image inspected in prior closeout review at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f; source hash retained and verified during installation. Explicit contextual use."
+    },
+    {
+      "id": "maria-goretti",
+      "source_id": "corpus-christi",
+      "reason": "Holy See centenary address documents Maria's desire for First Communion. https://press.vatican.va/roman_curia/secretariat_state/2003/documents/rc_seg-st_20030425_sodano-nettuno_en.html",
+      "source_sha256": "0ac47b5b2dd740381e0b32e1e91a266fd48e3b3ded7289d09a9b0f78c647d3ef",
+      "source_url": "https://www.metmuseum.org/art/collection/search/420678",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "research_status": "cleared",
+      "production_approved": false,
+      "contextual": true,
+      "portrait_rights_gap": true,
+      "caption": {
+        "en": "Historical engraving of Eucharistic devotion, recalling Saint Maria Goretti's desire for First Communion; not a depiction of her or her First Communion.",
+        "es": "Grabado histórico de devoción eucarística que recuerda el deseo de santa María Goretti de recibir la primera comunión; no representa a la santa ni su primera comunión."
+      },
+      "credit_bilingual": {
+        "en": "Le Saint-Sacrement de l'autel (The Holy Sacrament of the Altar), Feast of Corpus Christi, scene 8 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Bequest of Edwin De T. Bechtel, 1957",
+        "es": "Le Saint-Sacrement de l'autel (The Holy Sacrament of the Altar), Feast of Corpus Christi, scene 8 from Images des Fêtes Mobiles (Images of Moveable Feasts from the Christian Calendar), part of \"Les Images De Tous Les Saincts et Saintes de L'Année\" (Images of All of the Saints and Religious Events of the Year) — Jacques Callot. CC0 1.0. Bequest of Edwin De T. Bechtel, 1957"
+      },
+      "visual_review": "Exact installed source image inspected in prior closeout review at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f; source hash retained and verified during installation. Explicit contextual use."
+    }
+  ],
+  "remaining": [],
+  "decisions": [
+    {
+      "id": "angela-merici",
+      "sha256": "fb5e4a934f7f4d7515b7508fc3dbaea46695e044cc32056791f27d8bd5df2c86",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437222",
+      "decision": "cleared_contextual"
+    },
+    {
+      "id": "angela-merici",
+      "sha256": "9b213b373630d45495b932146886e14b8e31fbeb5c4bfbdc180f9db0dc639652",
+      "source_url": "https://www.metmuseum.org/art/collection/search/467909",
+      "decision": "alternative_not_selected"
+    },
+    {
+      "id": "josephine-bakhita",
+      "sha256": "e10ebb9f28cb543ad8e09abe2597cfc06b0253fc77557c2ecdb0e7fff984e340",
+      "source_url": "https://www.metmuseum.org/art/collection/search/446060",
+      "decision": "alternative_not_selected"
+    },
+    {
+      "id": "josephine-bakhita",
+      "sha256": "74dbae7bfbfe740087a91aca59768441a4917bbc06250d6534e2945a49153cb5",
+      "source_url": "https://www.metmuseum.org/art/collection/search/187220",
+      "decision": "cleared_contextual"
+    }
+  ],
+  "portrait_gaps": [
+    {
+      "id": "angela-merici",
+      "reason": "Direct portrait rights or provenance remain unresolved after prior acquisition and review rounds; documented devotional or patronal contextual art selected. No likeness claim."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "Direct portrait rights or provenance remain unresolved after prior acquisition and review rounds; documented devotional or patronal contextual art selected. No likeness claim."
+    },
+    {
+      "id": "john-eudes",
+      "reason": "Direct portrait rights or provenance remain unresolved after prior acquisition and review rounds; documented devotional or patronal contextual art selected. No likeness claim."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "reason": "Direct portrait rights or provenance remain unresolved after prior acquisition and review rounds; documented devotional or patronal contextual art selected. No likeness claim."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "Direct portrait rights or provenance remain unresolved after prior acquisition and review rounds; documented devotional or patronal contextual art selected. No likeness claim."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Direct portrait rights or provenance remain unresolved after prior acquisition and review rounds; documented devotional or patronal contextual art selected. No likeness claim."
+    },
+    {
+      "id": "maria-goretti",
+      "reason": "Direct portrait rights or provenance remain unresolved after prior acquisition and review rounds; documented devotional or patronal contextual art selected. No likeness claim."
+    }
+  ],
+  "production_approved": false
+}

@@ -1,4 +1,4 @@
-name: Saints artwork install reviewed artwork and final seven research
+name: Saints artwork final coverage verification
 on:
   push:
     branches: [research/saints-artwork]
@@ -14,48 +14,31 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install 'Pillow==11.3.0'
+      - run: python -m py_compile tools/saints-artwork/recover_final_coverage.py tools/saints-artwork/install_final_coverage.py
       - name: Retrieve reviewed artifact
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p prior-review
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=92c07fa33fb46c9a905c75399a193ff83ca6189c&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else empty end')
+          mkdir -p final-seven-review
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=42dffe2c67da93c36eda03d0d08b623dc7140b97&status=success" --jq '[.workflow_runs[] | select(.path==".github/workflows/saints-artwork-research.yml")] | if length==1 then .[0].id else empty end')
           if [ -n "$run" ]; then
-            gh run download "$run" --name commune-saints-artwork-book-retry-review --dir prior-review
+            gh run download "$run" --name commune-saints-artwork-final-seven-review --dir final-seven-review
           fi
-      - run: python -m py_compile tools/saints-artwork/recover_41.py tools/saints-artwork/review_41_install.py tools/saints-artwork/final_seven_search.py
-      - run: python tools/saints-artwork/recover_41.py prior-review
-      - run: python tools/saints-artwork/review_41_install.py prior-review
-      - name: Persist reviewed installation
+      - run: python tools/saints-artwork/recover_final_coverage.py final-seven-review
+      - name: Install final assets and verify 264-profile inventory
+        run: python tools/saints-artwork/install_final_coverage.py final-seven-review
+      - name: Persist final verified research inventory
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add frontend/public/saints-artwork docs/saints-artwork-research
-          git commit -m 'Install five reviewed artworks'
-          git push origin HEAD:research/saints-artwork
-      - run: python tools/saints-artwork/final_seven_search.py final-seven-review
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: commune-saints-artwork-final-seven-review
-          path: final-seven-review/
-          retention-days: 14
-      - name: Persist acquisition evidence
-        run: |
-          mkdir -p docs/saints-artwork-research/final-seven-contact
-          cp final-seven-review/contact/* docs/saints-artwork-research/final-seven-contact/ || true
-          cp final-seven-review/report.json docs/saints-artwork-research/final-seven-report.json
-          cp final-seven-review/summary.json docs/saints-artwork-research/final-seven-summary.json
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/saints-artwork-research
-          git commit -m 'Record retried historical and institutional acquisition evidence'
+          git commit -m 'Verify complete 264-profile artwork research coverage'
           git push origin HEAD:research/saints-artwork
