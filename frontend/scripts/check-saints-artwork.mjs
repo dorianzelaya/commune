@@ -40,6 +40,8 @@ for (const [id, work] of Object.entries(ARTWORK)) {
     assert.equal(credit.caption[lang],work.caption[lang])
     assert.ok(artwork.credit.includes('WebP'))
     assert.equal(artwork.show_caption,true)
+    assert.ok(artwork.display_credit.includes(' — '), id+' '+lang+' compact credit')
+    assert.ok(!/https?:|\.(?:jpg|jpeg|png|tiff?|webp)\b|Converted to WebP|Conversión a WebP/i.test(artwork.display_credit), id+' '+lang+' no raw metadata')
   }
 }
 for (const [id,target] of Object.entries(SHARED_ARTWORK)) {
@@ -49,6 +51,8 @@ for (const [id,target] of Object.entries(SHARED_ARTWORK)) {
     const result=approvedCelebrationArtwork({...article,meta:{visibility:'approved',lang}},lang)
     assert.equal(result.url,ARTWORK[target].url)
     assert.equal(result.caption,SHARED_ARTWORK_CONTEXT[id].caption[lang])
+    assert.equal(result.contextual,true)
+    assert.ok(result.display_credit.includes(' — '))
     assert.ok(result.credit.includes(ARTWORK[target].artist))
   }
 }
@@ -58,6 +62,11 @@ assert.equal(approvedCelebrationArtwork({...article,meta:{visibility:'candidate'
 assert.equal(approvedCelebrationArtwork(article,'es'),null)
 assert.equal(approvedCelebrationArtwork({...article,id:'constructor'},'en').state,'placeholder')
 assert.equal(approvedCelebrationArtwork({...article,id:'not-cleared'},'en').state,'placeholder')
+const magallanes = approvedCelebrationArtwork({...article,id:'christopher-magallanes-and-companions'},'en')
+assert.equal(magallanes.display_credit,'Parish church tower, Totatiche — Humberto')
+assert.equal(magallanes.contextual,true)
+assert.ok(magallanes.credit.includes('CC BY-SA 3.0'))
+assert.ok(magallanes.caption.includes('not a depiction of the martyrs'))
 const sealed={state:'approved_asset',url:'/existing.webp'}
 assert.equal(approvedCelebrationArtwork({...article,artwork:sealed},'en'),sealed)
 assert.equal(Object.keys(ARTWORK_HELD).length,4)

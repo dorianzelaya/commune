@@ -52,10 +52,20 @@ export function Artwork({ artwork }) {
     <figure className="sf-artwork">
       <img src={url} alt={artwork.caption} width={artwork.width} height={artwork.height} onError={event => { event.currentTarget.closest('figure').hidden = true }} />
       <figcaption>
-        {artwork.show_caption && artwork.caption && <span className="sf-artwork-caption">{artwork.caption}</span>}
-        <span>{artwork.credit}</span>
-        {license && <a href={license} target="_blank" rel="noopener noreferrer">{t('saints.license')}</a>}
-        {source && <a href={source} target="_blank" rel="noopener noreferrer">{t('saints.artworkSource')}</a>}
+        <details className="sf-artwork-attribution">
+          <summary className="sf-artwork-credit">
+            <span>{artwork.display_credit || (artwork.show_caption && artwork.caption) || t('saints.artworkDetails')}{artwork.contextual && <span className="sf-artwork-context"> · {t('saints.contextualArtwork')}</span>}</span>
+            <ChevronDown size={12} aria-hidden="true" />
+          </summary>
+          <div className="sf-artwork-attribution-body">
+            {artwork.show_caption && artwork.caption && <p className="sf-artwork-caption">{artwork.caption}</p>}
+            {artwork.credit && <p>{artwork.credit}</p>}
+            <div className="sf-artwork-links">
+              {license && <a href={license} target="_blank" rel="noopener noreferrer">{t('saints.license')}</a>}
+              {source && <a href={source} target="_blank" rel="noopener noreferrer">{t('saints.artworkSource')}</a>}
+            </div>
+          </div>
+        </details>
       </figcaption>
     </figure>
   )

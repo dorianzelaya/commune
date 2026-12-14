@@ -1,4 +1,5 @@
 import { ARTWORK, SHARED_ARTWORK, SHARED_ARTWORK_CONTEXT } from '../data/saintsArtwork.js'
+import { compactArtworkCredit } from './saintsArtworkCredit.js'
 
 // Sealed publication artwork takes precedence; only decorate approved profiles.
 export function approvedCelebrationArtwork(article, lang) {
@@ -16,6 +17,8 @@ export function approvedCelebrationArtwork(article, lang) {
     caption: (context?.caption ?? work.caption)[lang],
     credit: (context?.credit_bilingual ?? work.credit_bilingual)[lang],
     show_caption: true,
+    display_credit: compactArtworkCredit(work, key, lang),
+    contextual: Boolean(context) || /contextual|not (?:a portrait|depicted|shown|identified)|not a depiction|no aparece|no representa|no es un retrato|no se identifica/i.test((context?.caption ?? work.caption)[lang]),
     license_url: work.license_url, source_url: work.source_url,
   }
 }
