@@ -3580,5 +3580,43 @@
       "en": "The Volto Santo of Lucca — Anonymous Tuscan artist. Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211. CC0 1.0.",
       "es": "The Volto Santo of Lucca — Anonymous Tuscan artist. Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211. CC0 1.0."
     }
+  },
+  {
+    "asset": "/saints-artwork/angela-merici.webp",
+    "title": "Saint Ursula and Her Maidens",
+    "creator": "Niccolò di Pietro",
+    "credit": "Metropolitan Museum of Art, Rogers Fund, 1923, 23.64",
+    "source_url": "https://www.metmuseum.org/art/collection/search/437222",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "fb5e4a934f7f4d7515b7508fc3dbaea46695e044cc32056791f27d8bd5df2c86",
+    "caption": {
+      "en": "Saint Ursula and Her Maidens, a historical painting of the patron of the Company of Saint Ursula founded by Saint Angela Merici; Angela is not depicted.",
+      "es": "Santa Úrsula y sus compañeras, pintura histórica de la patrona de la Compañía de Santa Úrsula fundada por santa Ángela de Mérici; Ángela no aparece."
+    },
+    "credit_bilingual": {
+      "en": "Saint Ursula and Her Maidens — Niccolò di Pietro. Metropolitan Museum of Art, Rogers Fund, 1923, 23.64. CC0 1.0.",
+      "es": "Saint Ursula and Her Maidens — Niccolò di Pietro. Metropolitan Museum of Art, Rogers Fund, 1923, 23.64. CC0 1.0."
+    }
+  },
+  {
+    "asset": "/saints-artwork/josephine-bakhita.webp",
+    "title": "Crucifix",
+    "creator": "Unknown Italian maker",
+    "credit": "Metropolitan Museum of Art, Gift of Mrs. Estelle Jourdan, 1889, 89.26a–c",
+    "source_url": "https://www.metmuseum.org/art/collection/search/187220",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "74dbae7bfbfe740087a91aca59768441a4917bbc06250d6534e2945a49153cb5",
+    "caption": {
+      "en": "Historical Italian crucifix, contextual artwork recalling the gift of a crucifix that helped Saint Josephine Bakhita encounter Christ; not her own crucifix or a portrait.",
+      "es": "Crucifijo italiano histórico, imagen contextual que recuerda el regalo de un crucifijo que ayudó a santa Josefina Bakhita a conocer a Cristo; no es su propio crucifijo ni un retrato."
+    },
+    "credit_bilingual": {
+      "en": "Crucifix — Unknown Italian maker. Metropolitan Museum of Art, Gift of Mrs. Estelle Jourdan, 1889, 89.26a–c. CC0 1.0.",
+      "es": "Crucifix — Unknown Italian maker. Metropolitan Museum of Art, Gift of Mrs. Estelle Jourdan, 1889, 89.26a–c. CC0 1.0."
+    }
   }
 ]
