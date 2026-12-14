@@ -52,6 +52,7 @@ export function Artwork({ artwork }) {
     <figure className="sf-artwork">
       <img src={url} alt={artwork.caption} width={artwork.width} height={artwork.height} onError={event => { event.currentTarget.closest('figure').hidden = true }} />
       <figcaption>
+        {artwork.show_caption && artwork.caption && <span className="sf-artwork-caption">{artwork.caption}</span>}
         <span>{artwork.credit}</span>
         {license && <a href={license} target="_blank" rel="noopener noreferrer">{t('saints.license')}</a>}
         {source && <a href={source} target="_blank" rel="noopener noreferrer">{t('saints.artworkSource')}</a>}

@@ -1,4 +1,4 @@
-import { ARTWORK, SHARED_ARTWORK } from '../data/saintsArtwork.js'
+import { ARTWORK, SHARED_ARTWORK, SHARED_ARTWORK_CONTEXT } from '../data/saintsArtwork.js'
 
 // Sealed publication artwork takes precedence; only decorate approved profiles.
 export function approvedCelebrationArtwork(article, lang) {
@@ -10,14 +10,12 @@ export function approvedCelebrationArtwork(article, lang) {
   const key = Object.hasOwn(SHARED_ARTWORK, article.id) ? SHARED_ARTWORK[article.id] : article.id
   if (!Object.hasOwn(ARTWORK, key)) return article.artwork ?? null
   const work = ARTWORK[key]
-  const es = lang === 'es'
-  const title = work.title
-  const license = work.license === 'Public domain' ? (es ? 'Dominio público' : 'Public domain') : work.license
-  const change = es ? 'Redimensionada y convertida a WebP; sin recorte adicional.' : 'Resized and converted to WebP; no additional crop.'
+  const context = Object.hasOwn(SHARED_ARTWORK_CONTEXT, article.id) ? SHARED_ARTWORK_CONTEXT[article.id] : null
   return {
     state: 'approved_asset', url: work.url,
-    caption: es ? `Imagen para ${article.name}: ${title}` : `Artwork for ${article.name}: ${title}`,
-    credit: `${title} — ${work.artist}. ${license}. ${change}`,
+    caption: (context?.caption ?? work.caption)[lang],
+    credit: (context?.credit_bilingual ?? work.credit_bilingual)[lang],
+    show_caption: true,
     license_url: work.license_url, source_url: work.source_url,
   }
 }

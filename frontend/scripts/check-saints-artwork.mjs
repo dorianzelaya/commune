@@ -1,11 +1,18 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
-import { ARTWORK, SHARED_ARTWORK } from '../src/data/saintsArtwork.js'
+import { ARTWORK, SHARED_ARTWORK, SHARED_ARTWORK_CONTEXT, ARTWORK_HELD } from '../src/data/saintsArtwork.js'
 import { approvedCelebrationArtwork } from '../src/utils/saintsArtwork.js'
+// Localized or shortened creator credits explicitly recorded in the reviewed catalog.
+const creatorLabels = {
+  'therese-of-lisieux': {en:'Thérèse de Lisieux',es:'Teresa de Lisieux'},
+  'louis-de-montfort': {en:'Van de Vyvere-Petyt workshop',es:'Taller Van de Vyvere-Petyt'},
+  'rose-philippine-duchesne': {es:'artista no identificado'},
+  'pancras-of-rome': {en:'Lucas Cranach I',es:'Lucas Cranach I'},
+}
 const keys = Object.keys(ARTWORK)
-assert.equal(keys.length, 146)
-assert.equal(Object.keys(SHARED_ARTWORK).length, 7)
+assert.equal(keys.length, 248)
+assert.equal(Object.keys(SHARED_ARTWORK).length, 12)
 const dir = new URL('../public/saints-artwork/', import.meta.url)
 assert.equal(readdirSync(dir).filter(s=>s.endsWith('.webp')).length, keys.length)
 const credits = JSON.parse(readFileSync(new URL('credits.json', dir)))
@@ -26,14 +33,24 @@ for (const [id, work] of Object.entries(ARTWORK)) {
     const article = {id,name:'Approved name',meta:{visibility:'approved',lang},artwork:{state:'placeholder'}}
     const artwork=approvedCelebrationArtwork(article,lang)
     assert.equal(artwork.url,work.url)
-    assert.ok(artwork.credit.includes(work.artist))
-    assert.ok(artwork.credit.includes(lang==='es'?'WebP; sin recorte':'WebP; no additional crop'))
+    assert.ok(artwork.credit.includes(creatorLabels[id]?.[lang] ?? work.artist), id+' '+lang+' creator attribution')
+    assert.equal(artwork.caption,work.caption[lang])
+    assert.equal(artwork.credit,work.credit_bilingual[lang])
+    assert.equal(credit.credit_bilingual[lang],work.credit_bilingual[lang])
+    assert.equal(credit.caption[lang],work.caption[lang])
+    assert.ok(artwork.credit.includes('WebP'))
+    assert.equal(artwork.show_caption,true)
   }
 }
 for (const [id,target] of Object.entries(SHARED_ARTWORK)) {
   assert.ok(!Object.hasOwn(ARTWORK,id) && Object.hasOwn(ARTWORK,target))
   const article={id,name:'Approved name',meta:{visibility:'approved',lang:'en'},artwork:{state:'placeholder'}}
-  assert.equal(approvedCelebrationArtwork(article,'en').url,ARTWORK[target].url)
+  for (const lang of ['en','es']) {
+    const result=approvedCelebrationArtwork({...article,meta:{visibility:'approved',lang}},lang)
+    assert.equal(result.url,ARTWORK[target].url)
+    assert.equal(result.caption,SHARED_ARTWORK_CONTEXT[id].caption[lang])
+    assert.ok(result.credit.includes(ARTWORK[target].artist))
+  }
 }
 const article={id:'our-lady-of-guadalupe',name:'Our Lady of Guadalupe',meta:{visibility:'approved',lang:'en'},artwork:{state:'placeholder'}}
 assert.equal(approvedCelebrationArtwork(article,'en').url,'/saints-artwork/our-lady-of-guadalupe.webp')
@@ -43,4 +60,10 @@ assert.equal(approvedCelebrationArtwork({...article,id:'constructor'},'en').stat
 assert.equal(approvedCelebrationArtwork({...article,id:'not-cleared'},'en').state,'placeholder')
 const sealed={state:'approved_asset',url:'/existing.webp'}
 assert.equal(approvedCelebrationArtwork({...article,artwork:sealed},'en'),sealed)
-console.log('Validated all 146 file hashes, 7 reuse mappings, bilingual credits, and approval boundaries')
+assert.equal(Object.keys(ARTWORK_HELD).length,4)
+for (const id of Object.keys(ARTWORK_HELD)) {
+  assert.ok(!Object.hasOwn(ARTWORK,id) && !Object.hasOwn(SHARED_ARTWORK,id))
+  assert.equal(approvedCelebrationArtwork({...article,id},'en').state,'placeholder')
+}
+assert.equal(keys.length+Object.keys(SHARED_ARTWORK).length+Object.keys(ARTWORK_HELD).length,264)
+console.log('Validated 248 file hashes, 12 reuse mappings, four holds, bilingual captions and approval boundaries')
