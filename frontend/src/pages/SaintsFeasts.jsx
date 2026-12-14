@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, Navigate, matchPath, useLocation, useNavigate, useNavigationType } from 'react-router-dom'
 import { ArrowRight, CalendarDays, Cross, Library } from 'lucide-react'
 import { landingObservances, landingIntroduction } from '../utils/saintsLanding'
+import { seasonalLandingFeature, seasonalLandingAdditional } from '../utils/saintsSeasonalFeature'
+import { calendarObligationKey } from '../utils/saintsCalendar'
 import BackButton from '../components/BackButton'
 import { useLang } from '../i18n/LanguageContext'
 import { getLocalDateKey } from '../utils/dateKey'
@@ -124,7 +126,10 @@ function ScreenFeedback({ response, calendar }) {
 
 function Landing({ today, data, href, response }) {
   const { t, lang } = useLang()
-  const { featured, additional } = landingObservances(data)
+  const { featured, additional: observances } = landingObservances(data)
+  const seasonal = seasonalLandingFeature(data, lang)
+  const additional = seasonal ? seasonalLandingAdditional(data, seasonal) : observances
+  const obligation = seasonal ? calendarObligationKey(data) : null
   const publishedArticle = data?.featured_article ?? null
   const introduction = landingIntroduction(publishedArticle, lang)
   const dateLabel = formatCivilDate(today, lang, { weekday: 'long', month: 'long', day: 'numeric' })
@@ -161,10 +166,20 @@ function Landing({ today, data, href, response }) {
           </Link>
         </section>
       )}
+      {seasonal && (
+        <section className="sf-feature sf-feature-seasonal" key={today + ':' + seasonal.artworkKey}>
+          <Cross className="sf-feature-cross" size={25} strokeWidth={1.35} aria-hidden="true" />
+          <p className="readings-eyebrow">{t('saints.todaysCelebration')}</p>
+          <h2>{seasonal.title}</h2>
+          {seasonal.subtitle && <p className="sf-feature-subtitle">{seasonal.subtitle}</p>}
+          <Artwork artwork={data.seasonal_artwork} />
+          <p className="sf-prose sf-seasonal-description">{seasonal.description}</p>
+          {obligation && <p className="sf-seasonal-obligation">{t(obligation)}</p>}
+        </section>
+      )}
       {additional && (
         <section className="sf-landing-liturgy">
-          <h2 className="sf-section-label">{t('saints.todayLiturgy')}</h2>
-          <DayObservances day={additional} href={href} showSeason={false} />
+          <DayObservances day={additional} href={href} showSeason={false} landing />
         </section>
       )}
       <nav className="sf-destinations sf-landing-explore" aria-label={t('saints.explore')}>

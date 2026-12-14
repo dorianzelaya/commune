@@ -95,9 +95,11 @@ export function prepareLandingArtwork(artwork, {
   })
 }
 
-export async function prepareLandingSnapshot(data, getArtwork, preload = prepareLandingArtwork) {
-  const artwork = getArtwork(data.featured_article)
+export async function prepareLandingSnapshot(data, getArtwork, preload = prepareLandingArtwork, getSeasonalArtwork = () => null) {
+  const artwork = data.featured_article ? getArtwork(data.featured_article) : getSeasonalArtwork(data)
   const prepared = await preload(artwork)
-  return { ...data, featured_artwork: prepared,
+  return { ...data,
+    featured_artwork: data.featured_article ? prepared : null,
+    seasonal_artwork: data.featured_article ? null : prepared,
     artwork_unavailable: artwork?.state === 'approved_asset' && !prepared }
 }

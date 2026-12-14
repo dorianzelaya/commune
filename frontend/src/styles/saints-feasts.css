@@ -819,3 +819,11 @@
   outline-offset: 4px;
   border-radius: 2px;
 }
+
+/* A day without a published saint profile still has a devotional feature.
+   Use the same caption, typography and theme tokens as the existing feature. */
+.sf-feature-seasonal { padding-top: 26px; padding-bottom: 22px; }
+.sf-feature-seasonal .sf-artwork { max-width: 320px; margin: 20px auto 17px; }
+.sf-feature-seasonal .sf-artwork img { max-width: min(100%, 280px); max-height: 260px; }
+.sf-feature-seasonal .sf-seasonal-description { margin-top: 16px; }
+.sf-seasonal-obligation { margin: 13px 0 0; color: var(--brown-mid); font: 400 12.5px/1.5 var(--font-ui); }

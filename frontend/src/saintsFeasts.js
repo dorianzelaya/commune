@@ -3,6 +3,7 @@ import API_URL from './config'
 import { loadDirectoryPages } from './utils/saintsDirectory'
 import { loadLandingSnapshot } from './utils/saintsLanding'
 import { approvedCelebrationArtwork } from './utils/saintsArtwork'
+import { seasonalLandingArtwork } from './utils/saintsSeasonalFeature'
 import { createLandingCache, prepareLandingSnapshot, prepareLandingArtwork } from './utils/saintsLandingCache'
 import { saintsQuery, celebrationEndpoint, calendarMonthEndpoint, prefetchTarget, createPrefetchQueue } from './utils/saintsNavigation'
 export { saintsQuery, celebrationEndpoint, directoryEndpoint, calendarMonthEndpoint } from './utils/saintsNavigation'
@@ -59,7 +60,8 @@ function saintsLandingFetch(path, lang) {
       () => saintsFetch(path, lang),
       id => saintsFetch(celebrationEndpoint(id, lang, profile), lang),
     )
-    const prepared = await prepareLandingSnapshot(data, article => approvedCelebrationArtwork(article, lang))
+    const prepared = await prepareLandingSnapshot(data, article => approvedCelebrationArtwork(article, lang),
+      prepareLandingArtwork, day => seasonalLandingArtwork(day, lang))
     if (data.featured_article) {
       const key = celebrationEndpoint(data.featured_article.id, lang, profile)
       // The already validated featured article and decoded painting are also
