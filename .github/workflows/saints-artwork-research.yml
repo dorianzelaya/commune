@@ -25,13 +25,8 @@ jobs:
         run: |
           python -m py_compile tools/saints-artwork/acquire.py tools/saints-artwork/comparison_search.py
           python tools/saints-artwork/acquire.py --self-test
-      - name: Download reviewed candidate artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: commune-saints-artwork-comparison-review
-          run-id: 49174879848
-          github-token: \${{ github.token }}
-          path: comparison-source
+      - name: Fetch exact reviewed Rijksmuseum source and verify hashes
+        run: python tools/saints-artwork/fetch_pancras.py comparison-source
       - name: Install cleared Rijksmuseum woodcut
         run: python tools/saints-artwork/review_28_install.py comparison-source
       - name: Persist validated asset and rights record
