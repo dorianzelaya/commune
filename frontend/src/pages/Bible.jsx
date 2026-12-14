@@ -210,6 +210,7 @@ function Bible() {
       setTestament(null)
       setBook(null)
       setChapter(null)
+      setDirection(0)
       setShelf(null)
       setVerses([])
     }
@@ -428,8 +429,7 @@ function Bible() {
     }
     setTestament(testamentFor)
     setBook(b)
-    setChapter(loc.chapter)
-    loadChapter(b.slug, loc.chapter)
+    openChapter(b, loc.chapter)
   }
 
   async function loadChapter(bookSlug, chapterNum) {
@@ -464,6 +464,14 @@ function Bible() {
     } finally {
       setLoading(false)
     }
+  }
+
+  // Opening a chapter is not a page turn. Clear any direction left over
+  // from a previous reading session, regardless of the entry point.
+  function openChapter(targetBook, num) {
+    setDirection(0)
+    setChapter(num)
+    loadChapter(targetBook.slug, num)
   }
 
   function goToChapter(num, dir) {
@@ -531,9 +539,13 @@ function Bible() {
   }, [book, chapter])
 
   const slideVariants = {
-    enter: (dir) => ({ x: dir > 0 ? 200 : -200, opacity: 0 }),
+    enter: (dir) => dir === 0
+      ? { x: 0, opacity: 1, transition: { duration: 0 } }
+      : { x: dir > 0 ? 200 : -200, opacity: 0 },
     center: { x: 0, opacity: 1 },
-    exit: (dir) => ({ x: dir > 0 ? -200 : 200, opacity: 0 }),
+    exit: (dir) => dir === 0
+      ? { x: 0, opacity: 1, transition: { duration: 0 } }
+      : { x: dir > 0 ? -200 : 200, opacity: 0 },
   }
 
   // Chapter reading view
@@ -599,6 +611,7 @@ function Bible() {
           <BackButton
             onClick={() => {
               if (returnTo) { navigate(returnTo); return }
+              setDirection(0)
               if (fromHome.current) {
                 fromHome.current = false
                 setChapter(null)
@@ -632,12 +645,12 @@ function Bible() {
           </div>
         </div>
         <div className={`page-content ${selectedVerses.length ? 'has-action-bar' : ''}`}>
-          <AnimatePresence mode="wait" custom={direction}>
+          <AnimatePresence initial={false} mode="wait" custom={direction}>
             <motion.div
-              key={chapter}
+              key={`${book.slug}:${chapter}`}
               custom={direction}
               variants={slideVariants}
-              initial="enter"
+              initial={direction === 0 ? false : "enter"}
               animate="center"
               exit="exit"
               transition={{ duration: 0.18, ease: 'easeOut' }}
@@ -916,9 +929,7 @@ function Bible() {
                               key={num}
                               className={`bible-chapter-btn ${bookRead.includes(num) ? 'read' : ''}`}
                               onClick={() => {
-                                setDirection(1)
-                                setChapter(num)
-                                loadChapter(b.slug, num)
+                                openChapter(b, num)
                               }}
                             >
                               {num}
@@ -1011,10 +1022,8 @@ function Bible() {
                       // reader then lands back here instead of on a book list.
                       const el = document.querySelector('.page-content')
                       progScroll.current = el ? el.scrollTop : 0
-                      setDirection(1)
                       setBook(b)
-                      setChapter(num)
-                      loadChapter(b.slug, num)
+                      openChapter(b, num)
                     }}
                   >
                     {num}
@@ -1054,8 +1063,7 @@ function Bible() {
                       if (!b) return
                       setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
                       setBook(b)
-                      setChapter(v.chapter)
-                      loadChapter(b.slug, v.chapter)
+                      openChapter(b, v.chapter)
                     }}
                   >
                     <span className="bible-search-ref">{bookLabel(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</span>
@@ -1172,8 +1180,7 @@ function Bible() {
     if (!chapter) return
     const ch = Math.min(Math.max(1, chapter), b.chapters)
     fromHome.current = true
-    setChapter(ch)
-    loadChapter(b.slug, ch)
+    openChapter(b, ch)
     if (verse) {
       setLandedVerse(verse)
       setLandedEnd(verse)
@@ -1249,8 +1256,7 @@ function Bible() {
                   setTestament(BIBLE_BOOKS.OT.some(x => x.slug === lastBook.slug) ? 'OT' : 'NT')
                   setBook(lastBook)
                   fromHome.current = true
-                  setChapter(lastRead.chapter)
-                  loadChapter(lastBook.slug, lastRead.chapter)
+                  openChapter(lastBook, lastRead.chapter)
                 }}
               >
                 <div className="bible-continue-text">
