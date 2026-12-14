@@ -7083,6 +7083,161 @@
         "en": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg — Lebu Ayiga (photograph); Justus Dahinden (architect). Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo. CC0 1.0.",
         "es": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg — Lebu Ayiga (photograph); Justus Dahinden (architect). Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo. CC0 1.0."
       }
+    },
+    {
+      "id": "carlo-acutis",
+      "provider": "commons",
+      "title": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg",
+      "artist": "Robin Sones",
+      "credit": "Geograph Britain and Ireland, photograph 1908482",
+      "date": "Modern photograph",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours_Servite_Church,_Fulham_Road_SW10_-_geograph.org.uk_-_1908482.jpg",
+      "source_sha1": "1d6ab381413049971ce21b4fdfd5a0a22f650d3e",
+      "downloaded_sha256": "0aae336c1bfe336062751f7932fa5298a231febf9bbac72aaaa7fe02550a0313",
+      "artifact": "book-retry",
+      "artifact_path": "images/carlo-acutis-1.webp",
+      "sha256": "31ea44b7e82b86bd0918447ca2b96c0a2479435ab483ee350a3c4b52b0ad3304",
+      "asset_path": "frontend/public/saints-artwork/carlo-acutis.webp",
+      "url": "/saints-artwork/carlo-acutis.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Church of Our Lady of Dolours, Fulham Road, London, where Saint Carlo Acutis was baptized; contextual photograph, not a portrait.",
+      "rights_evidence": "Exact Geograph/Commons record, CC BY-SA 2.0; Diocese of Westminster confirms baptism at this church 18 May 1991, https://rcdow.org.uk/news/carlo-acutis-baptised-at-fulham-road/. Historic England listed building 1190777; historic publicly visible architecture, UK CDPA s62 and US 17 USC 120(a). No modern artwork focal. Retain same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Church of Our Lady of Dolours, Fulham Road, London, where Saint Carlo Acutis was baptized; contextual photograph, not a portrait.",
+        "es": "Iglesia de Nuestra Señora de los Dolores, Fulham Road, Londres, donde san Carlo Acutis fue bautizado; fotografía contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg — Robin Sones. Geograph Britain and Ireland, photograph 1908482. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours_Servite_Church,_Fulham_Road_SW10_-_geograph.org.uk_-_1908482.jpg | https://creativecommons.org/licenses/by-sa/2.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "Our Lady of Dolours Servite Church, Fulham Road SW10 - geograph.org.uk - 1908482.jpg — Robin Sones. Geograph Britain and Ireland, photograph 1908482. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Our_Lady_of_Dolours_Servite_Church,_Fulham_Road_SW10_-_geograph.org.uk_-_1908482.jpg | https://creativecommons.org/licenses/by-sa/2.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "provider": "commons",
+      "title": "HumbertIglesiadeTotatiche.JPG",
+      "artist": "Humberto",
+      "credit": "Wikimedia Commons, parish church tower, Totatiche, Jalisco",
+      "date": "Modern photograph",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HumbertIglesiadeTotatiche.JPG",
+      "source_sha1": "adedec387febba21a07354705f0d09a7a7b8c68c",
+      "downloaded_sha256": "b8e63a5f65a30a682aa05e3d87286243ddac1f956e6bf44a8950351adf497f81",
+      "artifact": "book-retry",
+      "artifact_path": "images/christopher-magallanes-and-companions-1.webp",
+      "sha256": "eb2c44d2c9ae5ad2cc67a5c25c5e628060603d592176edaf84b36f1d54d127fb",
+      "asset_path": "frontend/public/saints-artwork/christopher-magallanes-and-companions.webp",
+      "url": "/saints-artwork/christopher-magallanes-and-companions.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Tower of the historic parish church in Totatiche, where Saint Christopher Magallanes served; contextual photograph, not a depiction of the martyrs.",
+      "rights_evidence": "Exact Commons own-work photograph, CC BY-SA 3.0. Vatican confirms Magallanes served as pastor of his birth parish: https://test.vaticanstate.va/en/component/content/article/may-21-saint-christopher-magallanes-and-24-companions-martyred.html?Itemid=216&catid=51. Parish historical account dates tower to 1896–97: https://lsgsancristobalmagallanes.wordpress.com/indice/periodico-el-rosario/. Publicly visible architecture, Mexico LFDA Art.148 VII and US 17 USC 120(a); retain same license.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop. Same license retained.",
+      "caption": {
+        "en": "Tower of the historic parish church in Totatiche, where Saint Christopher Magallanes served; contextual photograph, not a depiction of the martyrs.",
+        "es": "Torre de la iglesia parroquial histórica de Totatiche, donde san Cristóbal Magallanes ejerció su ministerio; fotografía contextual, no representa a los mártires."
+      },
+      "credit_bilingual": {
+        "en": "HumbertIglesiadeTotatiche.JPG — Humberto. Wikimedia Commons, parish church tower, Totatiche, Jalisco. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:HumbertIglesiadeTotatiche.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Converted to WebP and proportionally resized; same license.",
+        "es": "HumbertIglesiadeTotatiche.JPG — Humberto. Wikimedia Commons, parish church tower, Totatiche, Jalisco. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:HumbertIglesiadeTotatiche.JPG | https://creativecommons.org/licenses/by-sa/3.0/ | Conversión a WebP y reducción proporcional; misma licencia."
+      }
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "provider": "commons",
+      "title": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg",
+      "artist": "Unidentified ancient scribe; unidentified historical reproduction maker",
+      "credit": "The S.S. Teacher's Edition: The Holy Bible, New York: Henry Frowde, 1896",
+      "date": "Late antiquity; printed reproduction 1896",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Codex_Vercellensis_-_Old_Latin_gospel_(John_ch._16,_v._23-30)_(The_S.S._Teacher%27s_Edition-The_Holy_Bible_-_Plate_XXXII).jpg",
+      "source_sha1": "542f1d6e6da4354a33ebb22f0a0c6e37b80de16c",
+      "downloaded_sha256": "d4b5c7ac40fb918505b343b9efc080ba147a8a7e03d7bc5bd8459f6c4d2f01f2",
+      "artifact": "book-retry",
+      "artifact_path": "images/eusebius-of-vercelli-1.webp",
+      "sha256": "106c9cefa5c5539bea3704b6ae285d83c421a5d93cce497660965e5bf1870af3",
+      "asset_path": "frontend/public/saints-artwork/eusebius-of-vercelli.webp",
+      "url": "/saints-artwork/eusebius-of-vercelli.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Historical printed reproduction of the Codex Vercellensis, traditionally associated with Saint Eusebius; contextual manuscript, not a portrait.",
+      "rights_evidence": "Exact Commons record revision 1017701900 identifies the 1896 New York printed reproduction and John 16:23–30. US publication 1896 and ancient underlying manuscript outside copyright terms. Traditional attribution to Eusebius is not certain authorship. Plate number omitted because source metadata conflicts. Faithful scan of historical printed reproduction.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Historical printed reproduction of the Codex Vercellensis, traditionally associated with Saint Eusebius; contextual manuscript, not a portrait.",
+        "es": "Reproducción impresa histórica del Códice Vercelense, tradicionalmente asociado a san Eusebio; manuscrito contextual, no retrato."
+      },
+      "credit_bilingual": {
+        "en": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg — Unidentified ancient scribe; unidentified historical reproduction maker. The S.S. Teacher's Edition: The Holy Bible, New York: Henry Frowde, 1896. Public domain.",
+        "es": "Codex Vercellensis - Old Latin gospel (John ch. 16, v. 23-30) (The S.S. Teacher's Edition-The Holy Bible - Plate XXXII).jpg — Unidentified ancient scribe; unidentified historical reproduction maker. The S.S. Teacher's Edition: The Holy Bible, New York: Henry Frowde, 1896. Dominio público."
+      }
+    },
+    {
+      "id": "jerome-emiliani",
+      "provider": "commons",
+      "title": "Heilige Hieronymus Aemilianus deelt voedsel uit aan wezen B. Hieronymus Aemilianus (titel op object), RP-P-1950-531.jpg",
+      "artist": "Giovanni Domenico Tiepolo (1727–1804)",
+      "credit": "Rijksmuseum, RP-P-1950-531, F.G. Waller-Fonds",
+      "date": "1748–1752",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heilige_Hieronymus_Aemilianus_deelt_voedsel_uit_aan_wezen_B._Hieronymus_Aemilianus_(titel_op_object),_RP-P-1950-531.jpg",
+      "source_sha1": "0897d8bd388e24981bce9c2abb5833707bd9d6d6",
+      "downloaded_sha256": "566c499b3912e3c529967ed73271fc7f9dc34a41dfa0d384cda1135824c5d63f",
+      "artifact": "book-retry",
+      "artifact_path": "images/jerome-emiliani-1.webp",
+      "sha256": "b3be86e71efdd12656e647af3b0d5895fc21a53c2ca3e7b087a23b6e18c18724",
+      "asset_path": "frontend/public/saints-artwork/jerome-emiliani.webp",
+      "url": "/saints-artwork/jerome-emiliani.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Saint Jerome Emiliani distributing food to orphans, historical etching by Giovanni Domenico Tiepolo.",
+      "rights_evidence": "Exact Rijksmuseum catalog https://id.rijksmuseum.nl/200124205 identifies artist, subject, object number, date and public-domain status. Institutional Commons reproduction CC0; historical print outside Dutch, Italian and US copyright terms.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Saint Jerome Emiliani distributing food to orphans, historical etching by Giovanni Domenico Tiepolo.",
+        "es": "San Jerónimo Emiliani distribuye alimentos a los huérfanos, aguafuerte histórico de Giovanni Domenico Tiepolo."
+      },
+      "credit_bilingual": {
+        "en": "Heilige Hieronymus Aemilianus deelt voedsel uit aan wezen B. Hieronymus Aemilianus (titel op object), RP-P-1950-531.jpg — Giovanni Domenico Tiepolo (1727–1804). Rijksmuseum, RP-P-1950-531, F.G. Waller-Fonds. CC0 1.0.",
+        "es": "Heilige Hieronymus Aemilianus deelt voedsel uit aan wezen B. Hieronymus Aemilianus (titel op object), RP-P-1950-531.jpg — Giovanni Domenico Tiepolo (1727–1804). Rijksmuseum, RP-P-1950-531, F.G. Waller-Fonds. CC0 1.0."
+      }
+    },
+    {
+      "id": "john-leonardi",
+      "provider": "met",
+      "object_id": 340775,
+      "title": "The Volto Santo of Lucca",
+      "artist": "Anonymous Tuscan artist",
+      "credit": "Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211",
+      "date": "16th century",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.metmuseum.org/art/collection/search/340775",
+      "downloaded_sha256": "b8161eb972067bde7e634cd24fbfd69bcd504dcb39c1543d16b94c9c552df599",
+      "artifact": "book-retry",
+      "artifact_path": "images/john-leonardi-2.webp",
+      "sha256": "56ae772b9f7b4a2910da14c9a59f68985ba59c00f623a9a27ca774f76bedf7bf",
+      "asset_path": "frontend/public/saints-artwork/john-leonardi.webp",
+      "url": "/saints-artwork/john-leonardi.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound book-retry contact sheet reviewed at 332cc18aed3bd37fd9938e5fc2b0d9cfe181421f. Sixteenth-century drawing of the Holy Face of Lucca, a devotion central to Saint John Leonardi; not a portrait of the saint.",
+      "rights_evidence": "Exact Met object 340775 public domain and CC0 open access. Historical underlying work outside copyright terms. Benedict XVI identifies the Holy Face of Lucca as central to Leonardi's spirituality, https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20091007.html.",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Sixteenth-century drawing of the Holy Face of Lucca, a devotion central to Saint John Leonardi; not a portrait of the saint.",
+        "es": "Dibujo del siglo XVI del Santo Rostro de Lucca, devoción central de san Juan Leonardi; no es un retrato del santo."
+      },
+      "credit_bilingual": {
+        "en": "The Volto Santo of Lucca — Anonymous Tuscan artist. Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211. CC0 1.0.",
+        "es": "The Volto Santo of Lucca — Anonymous Tuscan artist. Metropolitan Museum of Art, Gift of Stefan Ehrenzweig, 1961, 61.211. CC0 1.0."
+      }
     }
   ],
   "shared_artwork": [
@@ -7659,5 +7814,6 @@
   "review_7_manuscript_clearance_commit": "e76d129cb90a429c7cbc525922974c2538f83524",
   "review_28_clearance_commit": "2c6cd1e7a5e43944307b175eadecf399dd85c1f7",
   "review_30_clearance_commit": "6e78f848c221a39960d045decd7a1968b30b0b7b",
-  "review_20_clearance_commit": "97614a2c6c9d133a1b370d0811bdda35a85a248b"
+  "review_20_clearance_commit": "97614a2c6c9d133a1b370d0811bdda35a85a248b",
+  "review_41_clearance_commit": "332cc18aed3bd37fd9938e5fc2b0d9cfe181421f"
 }
