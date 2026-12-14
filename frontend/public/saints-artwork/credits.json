@@ -3447,5 +3447,43 @@
       "en": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, circa 1862. Archival carte-de-visite portrait; Biblioteca Digital del Patrimonio Iberoamericano record bdh0000228992. Public domain. Converted to WebP and proportionally resized, no crop.",
       "es": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, hacia 1862. Retrato de archivo en formato carte-de-visite; registro bdh0000228992 de la Biblioteca Digital del Patrimonio Iberoamericano. Dominio público. Convertida a WebP y redimensionada proporcionalmente, sin recorte."
     }
+  },
+  {
+    "asset": "/saints-artwork/columban.webp",
+    "title": "Annegray.JPG",
+    "creator": "F.bainier",
+    "credit": "Wikimedia Commons, archaeological site of Annegray, Haute-Saône, France",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Annegray.JPG",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "1de5ae236523b8bf84b6d651a8dfde7ada43f873fd4971ae06c3373f518ef33b",
+    "caption": {
+      "en": "Ruins at Annegray, France, on the site traditionally associated with Saint Columban’s first monastery in Gaul; contextual photograph of later remains, not a portrait.",
+      "es": "Ruinas de Annegray, Francia, en el lugar tradicionalmente asociado al primer monasterio de san Columbano en la Galia; fotografía contextual de restos posteriores, no un retrato."
+    },
+    "credit_bilingual": {
+      "en": "Annegray.JPG — F.bainier. Wikimedia Commons, archaeological site of Annegray, Haute-Saône, France. Public domain.",
+      "es": "Annegray.JPG — F.bainier. Wikimedia Commons, archaeological site of Annegray, Haute-Saône, France. Dominio público."
+    }
+  },
+  {
+    "asset": "/saints-artwork/charles-lwanga-and-companions.webp",
+    "title": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg",
+    "creator": "Lebu Ayiga (photograph); Justus Dahinden (architect)",
+    "credit": "Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Basillica_of_the_Uganda_Martyrs,_Namugongo_06.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+    "sha256": "4cdef5d2019127a75f4935097ecdc2f036c9ae30d231d7a0dc62afc031e133d9",
+    "caption": {
+      "en": "Uganda Martyrs’ Basilica at Namugongo, built at the site of Saint Charles Lwanga’s martyrdom; contextual photograph, not a depiction of the martyrs.",
+      "es": "Basílica de los Mártires de Uganda en Namugongo, construida en el lugar del martirio de san Carlos Lwanga; fotografía contextual, no representa a los mártires."
+    },
+    "credit_bilingual": {
+      "en": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg — Lebu Ayiga (photograph); Justus Dahinden (architect). Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo. CC0 1.0.",
+      "es": "The Basillica of the Uganda Martyrs, Namugongo 06.jpg — Lebu Ayiga (photograph); Justus Dahinden (architect). Wikimedia Commons, Uganda Martyrs Catholic Shrine Basilica, Namugongo. CC0 1.0."
+    }
   }
 ]
