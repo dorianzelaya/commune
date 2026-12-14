@@ -1,0 +1,9 @@
+{
+  "failed_commit": "61a8ac729e2f8cd9e67c2e39315b48674d635a38",
+  "observed": "User supplied screenshot of workflow #31 failed after 29 seconds. Exact failed step and logs unavailable via connected GitHub tools.",
+  "change": "Make artifact retrieval optional and verify both exact source download SHA-256 and optimized WebP SHA-256 on recovery. Do not install on mismatch. Preserve existing install manifest and production gate.",
+  "pending": [
+    "columban",
+    "charles-lwanga-and-companions"
+  ]
+}

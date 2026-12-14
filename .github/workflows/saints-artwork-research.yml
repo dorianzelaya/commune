@@ -1,4 +1,4 @@
-name: Saints artwork contextual clearance and historical book research
+name: Saints artwork recover reviewed assets and historical book research
 on:
   push:
     branches: [research/saints-artwork]
@@ -8,6 +8,9 @@ on:
 permissions:
   contents: write
   actions: read
+concurrency:
+  group: saints-artwork-research
+  cancel-in-progress: false
 jobs:
   research:
     runs-on: ubuntu-latest
@@ -19,21 +22,21 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install 'Pillow==11.3.0'
       - name: Validate scripts
-        run: python -m py_compile tools/saints-artwork/review_20_install.py tools/saints-artwork/book_search.py
-      - name: Resolve reviewed prior artifact
-        id: prior
+        run: python -m py_compile tools/saints-artwork/review_20_install.py tools/saints-artwork/book_search.py tools/saints-artwork/recover_review_20.py
+      - name: Try to recover reviewed prior artifact
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=commune-saints-artwork-next-review&per_page=100" --jq '[.artifacts[] | select(.name=="commune-saints-artwork-next-review" and .expired==false and .workflow_run.head_branch=="research/saints-artwork")] | if length==1 then .[0].workflow_run.id else error("prior artifact not unique") end')
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" --jq 'select(.conclusion=="success" and .path==".github/workflows/saints-artwork-research.yml") | .id' | grep -x "$run"
-          echo "run=$run" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
-        with:
-          name: commune-saints-artwork-next-review
-          run-id: ${{ steps.prior.outputs.run }}
-          github-token: ${{ github.token }}
-          path: next-review
+          mkdir -p next-review
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=commune-saints-artwork-next-review&per_page=100" --jq '[.artifacts[] | select(.name=="commune-saints-artwork-next-review" and .expired==false and .workflow_run.head_branch=="research/saints-artwork")] | if length==1 then .[0].workflow_run.id else empty end')
+          if [ -n "$run" ]; then
+            gh run download "$run" --name commune-saints-artwork-next-review --dir next-review
+          else
+            echo "Prior artifact unavailable or ambiguous; use exact-source recovery."
+          fi
+      - name: Recover and verify exact reviewed image bytes
+        run: python tools/saints-artwork/recover_review_20.py next-review
       - name: Install exact reviewed assets and verify all hashes
         run: python tools/saints-artwork/review_20_install.py next-review
       - name: Persist validated installation
