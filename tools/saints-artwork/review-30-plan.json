@@ -1,0 +1,2140 @@
+{
+  "source_report_commit": "6e78f848c221a39960d045decd7a1968b30b0b7b",
+  "source_run_id": 49187937476,
+  "prior_cleared_count": 242,
+  "new_cleared": [
+    {
+      "id": "anthony-mary-claret",
+      "provider": "Wikimedia Commons / Jean Laurent",
+      "title": "Padre Claret, de Jean Laurent.jpg",
+      "artist": "Jean Laurent (1816–1886)",
+      "credit": "Jean Laurent, Padre Claret, de Jean Laurent, ca. 1862; source reference: Biblioteca Digital del Patrimonio Iberoamericano bdh0000228992.",
+      "date": "Circa 1862 (BDPI catalogs a Laurent carte-de-visite version circa 1861–1875)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Claret,_de_Jean_Laurent.jpg",
+      "source_sha1": "6533b0810cfc6e366084f8e560cb3ec58b29745c",
+      "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Padre_Claret%2C_de_Jean_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "downloaded_sha256": "b5183159fc38b0a0694615f21bba095f7dba78fb84df190214ff702a2417f927",
+      "artifact": "direct",
+      "artifact_path": "images/anthony-mary-claret-1.webp",
+      "sha256": "6da469c8f6be51c9efd443a39ff535cbf2abb645c54b19abb057401d644dbd2e",
+      "asset_path": "frontend/public/saints-artwork/anthony-mary-claret.webp",
+      "url": "/saints-artwork/anthony-mary-claret.webp",
+      "research_status": "cleared",
+      "production_approved": false,
+      "visual_review": "Exact hash-bound contact sheet at 6e78f848c221a39960d045decd7a1968b30b0b7b inspected. Sepia albumen studio bust portrait depicts Claret directly; intact, readable at thumbnail scale and uncropped.",
+      "rights_evidence": "Exact Commons file identifies original photograph of Antonio María Claret, circa 1862, by Jean Laurent (1816–1886). Biblioteca Digital del Patrimonio Iberoamericano independently catalogs a J. Laurent carte-de-visite albumen portrait of Saint Antonio María Claret, circa 1861–1875, matching creator and subject (record bdh0000228992). A Claretian historical account independently describes Laurent's contemporary photographs of Claret around 1860. Under Spain's 1879 law, Article 6 allowed 80 years after death; the transitional rule applies this term to authors who died before 7 Dec 1987. Laurent died in November 1886; the term ended in 1966, public domain from 1 Jan 1967. US Copyright Office records that photographs only became a protected category on 3 March 1865, after the circa-1862 image; source-country rights had also expired by the US restoration cutoff. Commons file metadata marks it PD-Mark/PD-old-100-expired. https://commons.wikimedia.org/wiki/File:Padre_Claret,_de_Jean_Laurent.jpg ; https://www.iberoamericadigital.net/BDPI/Search.do?matter=Antonio+Mar%C3%ADa+Claret%2C+Santo+1807-1870+Retratos ; https://www.itercmf.org/biografias-claretianas/jean-laurent/ ; https://www.boe.es/buscar/doc.php?id=BOE-A-1879-40001 ; https://www.cultura.gob.es/dam/jcr:91bbd4cb-4e3e-48f0-ae2e-4edc70f541c3/proyecto-completo-v3.pdf#page=205 ; https://www.copyright.gov/timeline/timeline_19th_century.html",
+      "modification": "Converted to WebP, resized proportionally if necessary; no crop.",
+      "caption": {
+        "en": "Authentic studio photograph of Saint Anthony Mary Claret by Jean Laurent, circa 1862. Archival carte-de-visite portrait; not the later painting by Luis de Madrazo.",
+        "es": "Fotografía de estudio auténtica de san Antonio María Claret, tomada por Jean Laurent hacia 1862. Retrato de archivo en formato carte-de-visite; no es la pintura posterior de Luis de Madrazo."
+      },
+      "credit_bilingual": {
+        "en": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, circa 1862. Archival carte-de-visite portrait; Biblioteca Digital del Patrimonio Iberoamericano record bdh0000228992. Public domain. Converted to WebP and proportionally resized, no crop.",
+        "es": "Jean Laurent (1816–1886), Padre Claret, de Jean Laurent, hacia 1862. Retrato de archivo en formato carte-de-visite; registro bdh0000228992 de la Biblioteca Digital del Patrimonio Iberoamericano. Dominio público. Convertida a WebP y redimensionada proporcionalmente, sin recorte."
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "id": "carlo-acutis",
+      "query": "Saint Carlo Acutis",
+      "seeds": [
+        {
+          "provider": "commons",
+          "file": "St. Carlo Acutis.jpg",
+          "review": "hold",
+          "evidence": "CC BY-SA photo of modern statue, underlying sculptural rights unresolved."
+        }
+      ],
+      "terms": [
+        "Carlo Acutis",
+        "Santa Maria Maggiore Assisi",
+        "Santuario della Spogliazione"
+      ],
+      "categories": [
+        "Carlo Acutis"
+      ]
+    },
+    {
+      "id": "angela-merici",
+      "query": "Saint Angela Merici",
+      "seeds": [],
+      "terms": [
+        "Angela Merici",
+        "Angèle Mérici",
+        "Angela da Brescia",
+        "Angela de Merici"
+      ],
+      "categories": [
+        "Angela Merici"
+      ]
+    },
+    {
+      "id": "columban",
+      "query": "Saint Columban",
+      "seeds": [],
+      "terms": [
+        "Columbanus",
+        "Colomban",
+        "Columban",
+        "Bobbio Abbey"
+      ],
+      "categories": [
+        "Columbanus"
+      ]
+    },
+    {
+      "id": "john-eudes",
+      "query": "Saint John Eudes",
+      "seeds": [],
+      "terms": [
+        "Jean Eudes",
+        "John Eudes",
+        "Giovanni Eudes"
+      ],
+      "categories": [
+        "Jean Eudes"
+      ]
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "query": "Saint Christopher Magallanes and Companions",
+      "seeds": [],
+      "terms": [
+        "Cristóbal Magallanes",
+        "Christopher Magallanes",
+        "Mexican martyrs",
+        "Cristero martyrs"
+      ],
+      "categories": [
+        "Cristóbal Magallanes Jara",
+        "Mexican martyrs"
+      ]
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "query": "Blessed Miguel Agustín Pro",
+      "seeds": [],
+      "terms": [
+        "Miguel Agustín Pro",
+        "Miguel Pro",
+        "Père Pro"
+      ],
+      "categories": [
+        "Miguel Pro"
+      ]
+    },
+    {
+      "id": "josephine-bakhita",
+      "query": "Saint Josephine Bakhita",
+      "seeds": [],
+      "terms": [
+        "Giuseppina Bakhita",
+        "Josephine Bakhita",
+        "Bakhita"
+      ],
+      "categories": [
+        "Josephine Bakhita"
+      ]
+    },
+    {
+      "id": "maria-goretti",
+      "query": "Saint Maria Goretti",
+      "seeds": [],
+      "terms": [
+        "Maria Goretti",
+        "Marietta Goretti",
+        "Cascina Antica"
+      ],
+      "categories": [
+        "Maria Goretti"
+      ]
+    },
+    {
+      "id": "charbel-makhlouf",
+      "query": "Saint Charbel Makhlouf",
+      "seeds": [],
+      "terms": [
+        "Charbel Makhlouf",
+        "Sharbel Makhluf",
+        "Charbel",
+        "Annaya monastery"
+      ],
+      "categories": [
+        "Charbel Makhlouf"
+      ]
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "query": "Saint Eusebius of Vercelli",
+      "seeds": [],
+      "terms": [
+        "Eusebius of Vercelli",
+        "Eusèbe de Verceil",
+        "Eusebio di Vercelli"
+      ],
+      "categories": [
+        "Eusebius of Vercelli"
+      ]
+    },
+    {
+      "id": "anthony-zaccaria",
+      "query": "Saint Anthony Mary Zaccaria",
+      "seeds": [],
+      "terms": [
+        "Antonio Maria Zaccaria",
+        "Anthony Mary Zaccaria",
+        "Antoine Marie Zaccaria"
+      ],
+      "categories": [
+        "Anthony Mary Zaccaria"
+      ]
+    },
+    {
+      "id": "jerome-emiliani",
+      "query": "Saint Jerome Emiliani",
+      "seeds": [],
+      "terms": [
+        "Girolamo Emiliani",
+        "Jerome Emiliani",
+        "Jérôme Émilien",
+        "Girolamo Miani"
+      ],
+      "categories": [
+        "Jerome Emiliani"
+      ]
+    },
+    {
+      "id": "john-leonardi",
+      "query": "Saint John Leonardi",
+      "seeds": [],
+      "terms": [
+        "Giovanni Leonardi",
+        "John Leonardi",
+        "Jean Leonardi"
+      ],
+      "categories": [
+        "Saint Giovanni Leonardi"
+      ]
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "query": "Saint Charles Lwanga and Companions",
+      "seeds": [],
+      "terms": [
+        "Charles Lwanga",
+        "Uganda martyrs",
+        "Martyrs of Uganda"
+      ],
+      "categories": [
+        "Charles Lwanga",
+        "Martyrs of Uganda"
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "id": "angela-merici",
+      "provider": "commons",
+      "file": "St Angela Merici frontispiece 1880.jpg",
+      "evidence": "Target exact original 1880 New York edition St. Angela Merici, and the Ursulines by Rev. Bernard O’Reilly; verify precise plate and scan."
+    },
+    {
+      "id": "columban",
+      "provider": "commons",
+      "file": "Annegray.JPG",
+      "evidence": "Contextual ruins at Annegray, site of Columban’s early monastery; verify exact source metadata and photographer rights."
+    },
+    {
+      "id": "jerome-emiliani",
+      "provider": "commons",
+      "file": "Ca'Rezzonico - Cappella di Zianigo - Madonna col Bambino adorata da San Girolamo Miani e da San Giacomo apostolo - Giandomenico Tiepolo.jpg",
+      "evidence": "Exact 1759 Giandomenico Tiepolo fresco; verify Venice/Museum reproduction terms."
+    },
+    {
+      "id": "john-eudes",
+      "provider": "commons",
+      "file": "Jean Eudes engraving 19th century.jpg",
+      "evidence": "Seek an exact published nineteenth-century book illustration with original publication, artist and scan provenance."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "carlo-acutis",
+      "title": "Reliquia \"ex capillis\" de Carlo Acutis.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reliquia_%22ex_capillis%22_de_Carlo_Acutis.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Relics and exhibition in the Church of the Nativity of the Virgin Mary in Pata.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Relics_and_exhibition_in_the_Church_of_the_Nativity_of_the_Virgin_Mary_in_Pata.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Kenotaf Carla Acutis.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kenotaf_Carla_Acutis.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Relic of Beato Carlo Acutis - Sacristy of Santo Domingo de Guzmán (Mixcoac) - Mixcoac - Mexico 2024.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Relic_of_Beato_Carlo_Acutis_-_Sacristy_of_Santo_Domingo_de_Guzm%C3%A1n_(Mixcoac)_-_Mixcoac_-_Mexico_2024.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Tomba Carlo Acutis.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tomba_Carlo_Acutis.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Reliquary with the heart of Carlo Acutis.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reliquary_with_the_heart_of_Carlo_Acutis.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Relic in Aquinas House, Dartmouth College.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Relic_in_Aquinas_House,_Dartmouth_College.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Assisi, santa maria maggiore.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Assisi,_santa_maria_maggiore.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "San Carlo Acutis in Cuenca Church, Batangas, Jul 2026.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Carlo_Acutis_in_Cuenca_Church,_Batangas,_Jul_2026.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "StChadsRuncorn.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:StChadsRuncorn.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "St Carlo Acutis Pericardium Relic 2025-12-07.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Carlo_Acutis_Pericardium_Relic_2025-12-07.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 03.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 11.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_11.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 01.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 12.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_12.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "carlo-acutis",
+      "title": "Carlo Acutis Baliwag Fiestas 10.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Acutis_Baliwag_Fiestas_10.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Family photo of the 2019 G20 Osaka summit.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Family_photo_of_the_2019_G20_Osaka_summit.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Venray H.Angela (1938) Charles Vos.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venray_H.Angela_(1938)_Charles_Vos.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Mar21 Woman of the Day.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mar21_Woman_of_the_Day.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Boekomslag voor 'Sainte Angèle Mérici. Fondatrice des Ursulines. Sa vie, ses vertus, son Institut', 1875, Musea Brugge, 0020.GRO0292.III.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boekomslag_voor_%27Sainte_Ang%C3%A8le_M%C3%A9rici._Fondatrice_des_Ursulines._Sa_vie,_ses_vertus,_son_Institut%27,_1875,_Musea_Brugge,_0020.GRO0292.III.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "St. Angela Merici Church, Windsor, Ontario, 2025-08-09 05.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Angela_Merici_Church,_Windsor,_Ontario,_2025-08-09_05.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "St. Angela Merici Church, Windsor, Ontario, 2025-07-01 01.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Angela_Merici_Church,_Windsor,_Ontario,_2025-07-01_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "St. Angela Merici Church, Windsor, Ontario, 2025-07-01 02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Angela_Merici_Church,_Windsor,_Ontario,_2025-07-01_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "St. Angela Merici Church, Windsor, Ontario, 2025-07-01 07.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Angela_Merici_Church,_Windsor,_Ontario,_2025-07-01_07.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "St. Angela Merici Church, Windsor, Ontario, 2025-07-01 05.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Angela_Merici_Church,_Windsor,_Ontario,_2025-07-01_05.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "St. Angela Merici Church, Windsor, Ontario, 2025-08-09 04.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Angela_Merici_Church,_Windsor,_Ontario,_2025-08-09_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "St. Angela Merici Church, Windsor, Ontario, 2025-07-01 06.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Angela_Merici_Church,_Windsor,_Ontario,_2025-07-01_06.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Saint Angela Merici Church, Windsor, Ontario, 2025-06-23.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Angela_Merici_Church,_Windsor,_Ontario,_2025-06-23.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Desenzano statua Angela Merici.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Desenzano_statua_Angela_Merici.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Ahrweiler Klosterkirche Kalvarienberg726.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ahrweiler_Klosterkirche_Kalvarienberg726.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Angèle Mérici.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ang%C3%A8le_M%C3%A9rici.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "angela-merici",
+      "title": "Maastricht - Capucijnenstraat 118 - Kweekschool van Ursulinenklooster - Charles Vos 20100710.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maastricht_-_Capucijnenstraat_118_-_Kweekschool_van_Ursulinenklooster_-_Charles_Vos_20100710.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Padre Claret, de Jean Laurent.jpg",
+      "sha256": "6da469c8f6be51c9efd443a39ff535cbf2abb645c54b19abb057401d644dbd2e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Padre_Claret,_de_Jean_Laurent.jpg",
+      "decision": "cleared",
+      "reason": "Exact archival photograph independently matched to BDPI catalogue and rights term verified."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Antonio María Claret, c.1860.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Mar%C3%ADa_Claret,_c.1860.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Despulles del Pare Claret 2.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Despulles_del_Pare_Claret_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Fotos Claret607.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fotos_Claret607.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "San Antonio Maria Claret.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_Maria_Claret.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Antonio Marie Claret.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Marie_Claret.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Antonio María Claret.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Mar%C3%ADa_Claret.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Retrato al óleo Madrid.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_al_%C3%B3leo_Madrid.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Bust of Antonip Maria Claret in Soria description 01.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Antonip_Maria_Claret_in_Soria_description_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Fotos Claret599.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fotos_Claret599.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "title": "Església de Sant Antoni Maria Claret (1) (Vic).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Antoni_Maria_Claret_(1)_(Vic).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Annegray.JPG",
+      "sha256": "1de5ae236523b8bf84b6d651a8dfde7ada43f873fd4971ae06c3373f518ef33b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Annegray.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Eglise-Saint-Colomban-de-Saint-Coulomb-35-byRundvald.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise-Saint-Colomban-de-Saint-Coulomb-35-byRundvald.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Locminé statue de saint Colomban Henry Guillon.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Locmin%C3%A9_statue_de_saint_Colomban_Henry_Guillon.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Alta Val Tidone-Stemma.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alta_Val_Tidone-Stemma.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Salbertrand Chiesa S Giovanni Rocco Colombano Cosma Damiano.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salbertrand_Chiesa_S_Giovanni_Rocco_Colombano_Cosma_Damiano.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Colomban de Luxeuil 0005.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colomban_de_Luxeuil_0005.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "563 Règle de saint Colomban.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:563_R%C3%A8gle_de_saint_Colomban.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "2016-08 - Église Saint-Martin de Lure - 06.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-08_-_%C3%89glise_Saint-Martin_de_Lure_-_06.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Tympanon Westfassade St Gallus Ladenburg 1863.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tympanon_Westfassade_St_Gallus_Ladenburg_1863.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Saints Columbanus the Younger, Magnus, Eusebius of Rankweil, Gall of Switzerland, Tutilo, Otmar of St. Gallen and Notker the Stammler - Orthodox Icon.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saints_Columbanus_the_Younger,_Magnus,_Eusebius_of_Rankweil,_Gall_of_Switzerland,_Tutilo,_Otmar_of_St._Gallen_and_Notker_the_Stammler_-_Orthodox_Icon.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Sligo Cathedral of the Immaculate Conception Ambulatory Window 02 Columbanus 2013 09 14.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sligo_Cathedral_of_the_Immaculate_Conception_Ambulatory_Window_02_Columbanus_2013_09_14.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Colomban fare faron cagnoaldus.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colomban_fare_faron_cagnoaldus.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "The Columban Church before 700.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Columban_Church_before_700.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "Sancolombanoallambro2.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sancolombanoallambro2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "San Colombano 0354.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Colombano_0354.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "columban",
+      "title": "9653 - Milano - Museo d. Scienza - Bernardino Campi - Teste di vecchi - Foto Giovanni Dall'Orto, 13-Sept-2009.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:9653_-_Milano_-_Museo_d._Scienza_-_Bernardino_Campi_-_Teste_di_vecchi_-_Foto_Giovanni_Dall%27Orto,_13-Sept-2009.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "JeanEudes.gif",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:JeanEudes.gif",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Domrémy-la-Pucelle (88) Basilique du Bois Chenu - Intérieur - Vitrail - 33.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Domr%C3%A9my-la-Pucelle_(88)_Basilique_du_Bois_Chenu_-_Int%C3%A9rieur_-_Vitrail_-_33.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Villers-sur-Mer (14) Église Saint-Martin Vitrail baie 003 855.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Villers-sur-Mer_(14)_%C3%89glise_Saint-Martin_Vitrail_baie_003_855.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Étrelles (35) Église Vitrail 36.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89trelles_(35)_%C3%89glise_Vitrail_36.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Noyal-sur-Vilaine (35) Église Vitrail 24.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Noyal-sur-Vilaine_(35)_%C3%89glise_Vitrail_24.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Combourg (35) Église Notre-Dame Vitrail 67.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Combourg_(35)_%C3%89glise_Notre-Dame_Vitrail_67.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Vitraux - église Saint-Martin, La Bazouge-du-Désert 08.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vitraux_-_%C3%A9glise_Saint-Martin,_La_Bazouge-du-D%C3%A9sert_08.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Amanlis-FR-35-église-11.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amanlis-FR-35-%C3%A9glise-11.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Pléneuf-Val-André - Chapelle Notre-Dame (intérieur - statue) 02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pl%C3%A9neuf-Val-Andr%C3%A9_-_Chapelle_Notre-Dame_(int%C3%A9rieur_-_statue)_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Jean-Eudes Demaret - Tour de l'Ain 2009.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Eudes_Demaret_-_Tour_de_l%27Ain_2009.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Tour de l'Ain 2009 - étape 3b - Jean-Eudes Demaret.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tour_de_l%27Ain_2009_-_%C3%A9tape_3b_-_Jean-Eudes_Demaret.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Tour de l'Ain 2009 - étape 3b - Jean-Eudes Demaret (cropped).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tour_de_l%27Ain_2009_-_%C3%A9tape_3b_-_Jean-Eudes_Demaret_(cropped).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Cathédrale de Baie-Comeau.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_Baie-Comeau.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-eudes",
+      "title": "Intérieur cathédrale de Baie-Comeau.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_cath%C3%A9drale_de_Baie-Comeau.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Cristobal.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cristobal.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Catedral de la Asunción de María Santísima (Guadalajara, Jalisco) - St. Cristóbal Magallanes Jara statue.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_la_Asunci%C3%B3n_de_Mar%C3%ADa_Sant%C3%ADsima_(Guadalajara,_Jalisco)_-_St._Crist%C3%B3bal_Magallanes_Jara_statue.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "VisperasConfirm2009.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:VisperasConfirm2009.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "NSCarmen.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:NSCarmen.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Belina Lópezy sus hijos María, Rosario, Guadalipe y José.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Belina_L%C3%B3pezy_sus_hijos_Mar%C3%ADa,_Rosario,_Guadalipe_y_Jos%C3%A9.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Cuerv templo1.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuerv_templo1.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Tumba de San Pedro de Jesus.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tumba_de_San_Pedro_de_Jesus.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Niño Soldado.jpg",
+      "sha256": "6f46f712de4f1457a03b492815ff0940e11f6e5c9d29d19a12503e1715c051fb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ni%C3%B1o_Soldado.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Saint Manuel Moralez.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Manuel_Moralez.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "title": "Cristeroscolgados.jpg",
+      "sha256": "38090789ec928abb9e642b13b4c6040bb6a7cc4e304fb428243359306b72dfdc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cristeroscolgados.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Agustín Pro (Belgium, December 1925).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Agust%C3%ADn_Pro_(Belgium,_December_1925).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Zapatistas en mural Centro Prodh.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zapatistas_en_mural_Centro_Prodh.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Ildefonso Zamora consigue su libertad, la criminalización familiar continúa (fotograma) 05.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_Zamora_consigue_su_libertad,_la_criminalizaci%C3%B3n_familiar_contin%C3%BAa_(fotograma)_05.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Ildefonso Zamora consigue su libertad, la criminalización familiar continúa (fotograma) 11.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_Zamora_consigue_su_libertad,_la_criminalizaci%C3%B3n_familiar_contin%C3%BAa_(fotograma)_11.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Ildefonso Zamora consigue su libertad, la criminalización familiar continúa (fotograma) 03.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_Zamora_consigue_su_libertad,_la_criminalizaci%C3%B3n_familiar_contin%C3%BAa_(fotograma)_03.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Doña María Herrera 2018 (cropped).png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Do%C3%B1a_Mar%C3%ADa_Herrera_2018_(cropped).png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Doña María Herrera 2018.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Do%C3%B1a_Mar%C3%ADa_Herrera_2018.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Ildefonso Zamora consigue su libertad, la criminalización familiar continúa (fotograma) 11 (cropped).png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_Zamora_consigue_su_libertad,_la_criminalizaci%C3%B3n_familiar_contin%C3%BAa_(fotograma)_11_(cropped).png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Ildefonso Zamora consigue su libertad, la criminalización familiar continúa (fotograma) 01.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_Zamora_consigue_su_libertad,_la_criminalizaci%C3%B3n_familiar_contin%C3%BAa_(fotograma)_01.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Ildefonso Zamora consigue su libertad, la criminalización familiar continúa (fotograma) 02.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_Zamora_consigue_su_libertad,_la_criminalizaci%C3%B3n_familiar_contin%C3%BAa_(fotograma)_02.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Ildefonso Zamora consigue su libertad, la criminalización familiar continúa (fotograma) 04.png",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_Zamora_consigue_su_libertad,_la_criminalizaci%C3%B3n_familiar_contin%C3%BAa_(fotograma)_04.png",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Saint Bernadette Church (Port St. Lucie, Florida) - statues of saints.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Bernadette_Church_(Port_St._Lucie,_Florida)_-_statues_of_saints.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Au Mexique, exécution du prêtre Miguel Augustin Pro Juarez (le 23 novembre 1927) (Pacific) - btv1b53196053r.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Au_Mexique,_ex%C3%A9cution_du_pr%C3%AAtre_Miguel_Augustin_Pro_Juarez_(le_23_novembre_1927)_(Pacific)_-_btv1b53196053r.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel ProPointBlank.gif",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_ProPointBlank.gif",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Miguel Pro.gif",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Pro.gif",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "title": "Pro kneeling.gif",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pro_kneeling.gif",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Bakhita Szent Jozefina.jpeg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bakhita_Szent_Jozefina.jpeg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Janet Mckenzie, St. Josephine Bakhita.webp",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Janet_Mckenzie,_St._Josephine_Bakhita.webp",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Photo - Portrait der Josefine Bakhita.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Photo_-_Portrait_der_Josefine_Bakhita.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "2024 Saint Thomas More - Arlington interior 28.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Saint_Thomas_More_-_Arlington_interior_28.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "St. Michael Church Interior - London, ON.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Michael_Church_Interior_-_London,_ON.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "Bakhita.gif",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bakhita.gif",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "701Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 15.jpg",
+      "sha256": "ea741d04a7127d4cc2ed1d839ea315cb2e67c5c48faeb564f5061b45ced7e153",
+      "source_url": "https://commons.wikimedia.org/wiki/File:701Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_15.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "St. Josephine Bakhita Church, New Orleans August 2025 - 11.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Josephine_Bakhita_Church,_New_Orleans_August_2025_-_11.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "701Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 37.jpg",
+      "sha256": "83cfe3922deb76ddde1bdc87dddb59e21109eaffa9cd7107cef37c5ed8743901",
+      "source_url": "https://commons.wikimedia.org/wiki/File:701Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_37.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "652Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 49.jpg",
+      "sha256": "ec35f38473cb87d48c950a81c70a79d69363b3f2900859c4484c91c0e3f19387",
+      "source_url": "https://commons.wikimedia.org/wiki/File:652Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_49.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "701Saint Josephine Bakhita Parish Church Tala, Orani, Bataan 43.jpg",
+      "sha256": "0b0568c57220d4567294127db7c88f0c58364f6958e43c0e68b12bbe04030b52",
+      "source_url": "https://commons.wikimedia.org/wiki/File:701Saint_Josephine_Bakhita_Parish_Church_Tala,_Orani,_Bataan_43.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "josephine-bakhita",
+      "title": "St. Bakhita Convent and new school - St Adalbert Catholic Church.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Bakhita_Convent_and_new_school_-_St_Adalbert_Catholic_Church.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "MariaGorettiVJ.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MariaGorettiVJ.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Relics and exhibition in the Church of the Nativity of the Virgin Mary in Pata.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Relics_and_exhibition_in_the_Church_of_the_Nativity_of_the_Virgin_Mary_in_Pata.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Santuario di Santa Maria Goretti 7.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santuario_di_Santa_Maria_Goretti_7.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Santuario di Santa Maria Goretti 8.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santuario_di_Santa_Maria_Goretti_8.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti graces the screening of Sonata.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Goretti_graces_the_screening_of_Sonata.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "MariaGoretti03.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MariaGoretti03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "MariaGoretti06.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MariaGoretti06.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "MariaGoretti04.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MariaGoretti04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti grace DVF-Vogue dinner 04.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Goretti_grace_DVF-Vogue_dinner_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "MariaGoretti02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MariaGoretti02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria-Goretti-Arshad-Warsi-Family.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria-Goretti-Arshad-Warsi-Family.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "MariaGoretti-ArshadWarsi.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MariaGoretti-ArshadWarsi.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Maria Goretti - Rosto.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Goretti_-_Rosto.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Sancta Maria Goretti.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sancta_Maria_Goretti.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "Visé Maria Goretti.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vis%C3%A9_Maria_Goretti.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "maria-goretti",
+      "title": "VirgemMariaGoretti.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:VirgemMariaGoretti.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "TyreSourLebanon MaroniteSanctuaireDesSaintsMartyrsDeTyr RomanDeckert01112019.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:TyreSourLebanon_MaroniteSanctuaireDesSaintsMartyrsDeTyr_RomanDeckert01112019.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Altar de San Chárbel - Templo Votivo de Maipú.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altar_de_San_Ch%C3%A1rbel_-_Templo_Votivo_de_Maip%C3%BA.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Chapelle Saint Charbel Makhlouf - église Saint-Martin d'Aniche.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chapelle_Saint_Charbel_Makhlouf_-_%C3%A9glise_Saint-Martin_d%27Aniche.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Mar Charbel and Bachir Gemayel at Sassine Square, Beirut.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mar_Charbel_and_Bachir_Gemayel_at_Sassine_Square,_Beirut.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Sv. Šarbel Križevci 19.9.2026. najava.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sv._%C5%A0arbel_Kri%C5%BEevci_19.9.2026._najava.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "St Charbel.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charbel.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Eglise Saint Charbel.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eglise_Saint_Charbel.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Mexico City Metropolitan prayers Saint Charbel.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mexico_City_Metropolitan_prayers_Saint_Charbel.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Jesus and St. Charbel - panoramio.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jesus_and_St._Charbel_-_panoramio.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "S M d Sanità, s Charbel sulla porta LU02285.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:S_M_d_Sanit%C3%A0,_s_Charbel_sulla_porta_LU02285.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Shrine of Our Lady of Perpetual Help, San Luis Potosi city, San Luis Potosi state, Mexico03.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shrine_of_Our_Lady_of_Perpetual_Help,_San_Luis_Potosi_city,_San_Luis_Potosi_state,_Mexico03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Kaplica świętego Charbela.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaplica_%C5%9Bwi%C4%99tego_Charbela.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Prezbiterium w Sanktuarium Matki Bożej we Florencji.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Prezbiterium_w_Sanktuarium_Matki_Bo%C5%BCej_we_Florencji.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Statue of Saint Charbel Makhlouf - Santa Ines Church - Mexico 2024.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Saint_Charbel_Makhlouf_-_Santa_Ines_Church_-_Mexico_2024.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Kaplica dojazdowa w Lesznowoli2.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaplica_dojazdowa_w_Lesznowoli2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "title": "Catedral San Marón 01.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_San_Mar%C3%B3n_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Nuremberg chronicles f 128r 4..jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_f_128r_4..jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Sebastiano Ricci 049.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_049.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Gandolfi, Gaetano (Martirio de San Eusebio).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gandolfi,_Gaetano_(Martirio_de_San_Eusebio).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Sebastiano Ricci 049b.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_049b.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Legendari di sancti istoriado uulgar, 1497 - (santo Eusebio) - BEIC IE4411197.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Legendari_di_sancti_istoriado_uulgar,_1497_-_(santo_Eusebio)_-_BEIC_IE4411197.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "A Glory of the Virgin with the Archangel Gabriel and Saints Eusebius, Roch, and Sebastian LACMA M.90.155.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Glory_of_the_Virgin_with_the_Archangel_Gabriel_and_Saints_Eusebius,_Roch,_and_Sebastian_LACMA_M.90.155.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Gaetano Gandolfi - The Martyrdom of St Eusebius.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gaetano_Gandolfi_-_The_Martyrdom_of_St_Eusebius.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio 05.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_05.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio 03.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio - Affreschi dell'abside.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_-_Affreschi_dell%27abside.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio - Campanile 02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_-_Campanile_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio - Copia dell'iscrizione di Tealisinia.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_-_Copia_dell%27iscrizione_di_Tealisinia.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio - Affreschi - Santo vescovo.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_-_Affreschi_-_Santo_vescovo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio - Campanile 01.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_-_Campanile_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio 02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "title": "Cinisello Balsamo, chiesa di Sant'Eusebio 01.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinisello_Balsamo,_chiesa_di_Sant%27Eusebio_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "ANTONIO-MARIA-ZACCARIA.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:ANTONIO-MARIA-ZACCARIA.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "SobeisDSC 1949.JPG",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:SobeisDSC_1949.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "6hkmcp default ItunesSAMZ (3).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:6hkmcp_default_ItunesSAMZ_(3).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "St. Anthony Mary Zaccaria Church in Warsaw, Poland - Exterior 8.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Anthony_Mary_Zaccaria_Church_in_Warsaw,_Poland_-_Exterior_8.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "St. Anthony Mary Zaccaria Church in Warsaw, Poland - Exterior 10.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Anthony_Mary_Zaccaria_Church_in_Warsaw,_Poland_-_Exterior_10.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "St. Anthony Mary Zaccaria Church in Warsaw, Poland - Exterior 6.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Anthony_Mary_Zaccaria_Church_in_Warsaw,_Poland_-_Exterior_6.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-11.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-11.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-2.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-4.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-4.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-15.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-15.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-14.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-14.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-6.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-6.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-7.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-7.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-12.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-12.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "title": "Hospital Santo Antônio Maria Zaccaria Bragança Pará 2023-2-8.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_Santo_Ant%C3%B4nio_Maria_Zaccaria_Bragan%C3%A7a_Par%C3%A1_2023-2-8.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Ca'Rezzonico - Cappella di Zianigo - Madonna col Bambino adorata da San Girolamo Miani e da San Giacomo apostolo - Giandomenico Tiepolo.jpg",
+      "sha256": "96eb804e5d423bad6a0f008b4d1aeddf1bcfb4bee11012ad2f4c475f817d3816",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ca%27Rezzonico_-_Cappella_di_Zianigo_-_Madonna_col_Bambino_adorata_da_San_Girolamo_Miani_e_da_San_Giacomo_apostolo_-_Giandomenico_Tiepolo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Ca' Rezzonico - Cappella di Zianigo - San Girolamo Miani - Giandomenico Tiepolo.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_-_Cappella_di_Zianigo_-_San_Girolamo_Miani_-_Giandomenico_Tiepolo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Il Piave e il Castello di San Gerolamo Emiliani presso Quero (BL).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Il_Piave_e_il_Castello_di_San_Gerolamo_Emiliani_presso_Quero_(BL).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Giuseppe Angeli, Cristo in croce e San Girolamo Miani, Santa Maria dei Derelitti (Venezia), vulgo dell’Ospedaletto 02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Angeli,_Cristo_in_croce_e_San_Girolamo_Miani,_Santa_Maria_dei_Derelitti_(Venezia),_vulgo_dell%E2%80%99Ospedaletto_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Chiesa di Santa Maria della Visitazione (degli Artigianelli) Girolamo Emiliani (o Miani) che affida alla Beata Vergine i suoi orfanelli di Alessandro Revera.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_della_Visitazione_(degli_Artigianelli)_Girolamo_Emiliani_(o_Miani)_che_affida_alla_Beata_Vergine_i_suoi_orfanelli_di_Alessandro_Revera.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "SanGirolamo.gif",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:SanGirolamo.gif",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "632Ayala Alabang, Muntinlupa City 07.jpg",
+      "sha256": "006dd69f78ea4d8d2f20d1c03243922969bc0fdfef3b8c7a9f1f851308695e08",
+      "source_url": "https://commons.wikimedia.org/wiki/File:632Ayala_Alabang,_Muntinlupa_City_07.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "0733jfHighway Churches Olongapo Hermosa Dinalupihan Bataan Landmarksfvf 08.JPG",
+      "sha256": "c7a7818e49bc69f24becc87a45c406e1ee33b254fd4acf9f7b71b6a63bce89c1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:0733jfHighway_Churches_Olongapo_Hermosa_Dinalupihan_Bataan_Landmarksfvf_08.JPG",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Hieronymus Aemiliani.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hieronymus_Aemiliani.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Ernani Costantini 1966 girolamo emiliani.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ernani_Costantini_1966_girolamo_emiliani.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Catene San Girolamo.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catene_San_Girolamo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Magugnano, chiesa di San Giovanni Battista - Madonna con Bambino, san Girolamo Emiliani e san Pietro liberato dal carcere.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Magugnano,_chiesa_di_San_Giovanni_Battista_-_Madonna_con_Bambino,_san_Girolamo_Emiliani_e_san_Pietro_liberato_dal_carcere.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Fra Bartolomeo - Madonna con Bambino, Santa Caterina d'Alessandria, San Giovanni Battista, San Pietro martire, San Girolamo, San Nicola di Bari, Santa Maria Maddalena, 1107079.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fra_Bartolomeo_-_Madonna_con_Bambino,_Santa_Caterina_d%27Alessandria,_San_Giovanni_Battista,_San_Pietro_martire,_San_Girolamo,_San_Nicola_di_Bari,_Santa_Maria_Maddalena,_1107079.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "Girolamo Emiliani quadro 2.jpg",
+      "sha256": "0902598d6e101830bad82a69c161e261571827e4b8ae6357aa5cead8abacf860",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Girolamo_Emiliani_quadro_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "632Ayala Alabang, Muntinlupa City 48.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:632Ayala_Alabang,_Muntinlupa_City_48.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "jerome-emiliani",
+      "title": "632Ayala Alabang, Muntinlupa City 09.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:632Ayala_Alabang,_Muntinlupa_City_09.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "SaintJeanLeonardi.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:SaintJeanLeonardi.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Oratorio S.Maria Campitelli.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oratorio_S.Maria_Campitelli.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "SaintJeanLeonardi03.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:SaintJeanLeonardi03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "தியேச்சிமோ.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AF%87%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AE%E0%AF%8B.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "The life of Pope Pius IX.. (1877) (14578819947).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_life_of_Pope_Pius_IX.._(1877)_(14578819947).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "81 - Portrait de Giovanni Leonardi, v.1943 - Luce Boyals - Musée du Pays rabastinois.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:81_-_Portrait_de_Giovanni_Leonardi,_v.1943_-_Luce_Boyals_-_Mus%C3%A9e_du_Pays_rabastinois.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "(Rabastens) 'Le retour de Christophe Colomb' par Giovanni Leonardi - Musée du Pays rabastinois.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Rabastens)_%27Le_retour_de_Christophe_Colomb%27_par_Giovanni_Leonardi_-_Mus%C3%A9e_du_Pays_rabastinois.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Tabernacolo Leonardi.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tabernacolo_Leonardi.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "S.Giovanni Magione.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:S.Giovanni_Magione.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "(Rabastens) 'La descente de la croix' par Giovanni Leonardi - Musée du Pays rabastinois.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Rabastens)_%27La_descente_de_la_croix%27_par_Giovanni_Leonardi_-_Mus%C3%A9e_du_Pays_rabastinois.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Père-Lachaise - Division 86 - Breissac 04.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%A8re-Lachaise_-_Division_86_-_Breissac_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Incontro Human brain project - 13 marzo 2018 (40895477242).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Incontro_Human_brain_project_-_13_marzo_2018_(40895477242).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Père-Lachaise - Division 86 - Breissac 05.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%A8re-Lachaise_-_Division_86_-_Breissac_05.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "(Rabastens) 'Centaure à la massue' par Giovanni Leonardi.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Rabastens)_%27Centaure_%C3%A0_la_massue%27_par_Giovanni_Leonardi.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "(Rabastens) 'Jupiter métamorphosé en taureau enlève Europe par Giovanni Leonardi.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Rabastens)_%27Jupiter_m%C3%A9tamorphos%C3%A9_en_taureau_enl%C3%A8ve_Europe_par_Giovanni_Leonardi.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "john-leonardi",
+      "title": "Mayors in Italy meet with servicemembers to improve community relations with Naval Air Station, Sigonella 140620-M-DG801-070.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mayors_in_Italy_meet_with_servicemembers_to_improve_community_relations_with_Naval_Air_Station,_Sigonella_140620-M-DG801-070.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Karoli Lwanga and his followers.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karoli_Lwanga_and_his_followers.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Matthew Malumba, Charles Lwanga, and Ugandan Martyrs Relics Museum of Catholic Art and History.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matthew_Malumba,_Charles_Lwanga,_and_Ugandan_Martyrs_Relics_Museum_of_Catholic_Art_and_History.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St. Charles Lwanga High School Kashekuro 05.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Charles_Lwanga_High_School_Kashekuro_05.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St. Charles Lwanga High School Kashekuro 04.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Charles_Lwanga_High_School_Kashekuro_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St. Charles Lwanga High School Kashekuro 03.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Charles_Lwanga_High_School_Kashekuro_03.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St. Charles Lwanga High School Kashekuro 02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Charles_Lwanga_High_School_Kashekuro_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St. Charles Lwanga High School Kashekuro 01.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Charles_Lwanga_High_School_Kashekuro_01.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Centre Pastoral Mgr. Pierre Barthélémy Hanrion.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Pastoral_Mgr._Pierre_Barth%C3%A9l%C3%A9my_Hanrion.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Centre Pastoral Mgr. Pierre Barthélémy Hanrion 2.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Pastoral_Mgr._Pierre_Barth%C3%A9l%C3%A9my_Hanrion_2.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Centre Pastoral Mgr. Pierre Barthélémy Hanrion 3.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Pastoral_Mgr._Pierre_Barth%C3%A9l%C3%A9my_Hanrion_3.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St. Kizito being baptised by St. Charles Lwanga at Munyonyo.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Kizito_being_baptised_by_St._Charles_Lwanga_at_Munyonyo.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Charles Lwanga.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Lwanga.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "Marian Grotto at St Charles Lwanga Catholic Parish, Ntinda.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marian_Grotto_at_St_Charles_Lwanga_Catholic_Parish,_Ntinda.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St Charles Lwanga Catholic Parish, Ntinda 04.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charles_Lwanga_Catholic_Parish,_Ntinda_04.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St Charles Lwanga Nyamirambo (Left Side).jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charles_Lwanga_Nyamirambo_(Left_Side).jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "title": "St Charles Lwanga Catholic Parish, Ntinda 02.jpg",
+      "sha256": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Charles_Lwanga_Catholic_Parish,_Ntinda_02.jpg",
+      "decision": "not_selected",
+      "reason": "Not selected: unrelated, weak provenance, visual mismatch or rights unresolved."
+    }
+  ],
+  "held": [
+    {
+      "id": "carlo-acutis",
+      "reason": "Modern portraits, reliquary and sculptures have unresolved original copyright. Seek explicit permission from family or official cause; no generated likeness."
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Calzavacca pastel source is Italian museum website; original reproduction/heritage reuse conditions unresolved. Seek early published portrait."
+    },
+    {
+      "id": "columban",
+      "reason": "Bobbio Missal scan is historical PD underlying work but BnF Gallica commercial reuse requires license (https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica). Seek alternative unrestricted institutional manuscript."
+    },
+    {
+      "id": "john-eudes",
+      "reason": "1925 engraving exact edition unidentified; 1909 Francisi painting display documented but not US publication or creator term. Seek original published book."
+    },
+    {
+      "id": "christopher-magallanes-and-companions",
+      "reason": "Historic portrait source and publication unverified, low resolution. Seek contemporary publication or licensed contextual site."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "1925 portrait archive and photographer identified, but Commons license conflicts with named creator. Seek archive publication/rights record."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "Known photographs often 1931 or later, original photographer/publication terms unresolved. Seek authorized Canossian archive or historic contextual image."
+    },
+    {
+      "id": "maria-goretti",
+      "reason": "Widely circulated photo identity disputed; Italian residence photograph rights/heritage conditions unresolved."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Annaya panorama includes 1974 church, Lebanese Art.31 media-only exception not sufficient for unrestricted app reuse. Seek verified old hermitage exterior."
+    },
+    {
+      "id": "eusebius-of-vercelli",
+      "reason": "BnF medieval manuscript reproduction terms unresolved; seek open-access historical print."
+    },
+    {
+      "id": "anthony-zaccaria",
+      "reason": "Historical paintings lack documented creator, date and reproduction provenance."
+    },
+    {
+      "id": "jerome-emiliani",
+      "reason": "Auction painting and tomb/display underlying rights unresolved; seek institutional historical print."
+    },
+    {
+      "id": "john-leonardi",
+      "reason": "Devotional portraits lack reliable original artist/date and reproduction rights."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "reason": "Modern Wider artwork permission chain unverified; new licensed exterior shrine targets pending exact review."
+    },
+    {
+      "id": "pancras-of-rome",
+      "reason": "Rijksmuseum woodcut selected and cleared; alternatives remain unselected."
+    },
+    {
+      "id": "angela-merici",
+      "reason": "Giuseppe Fali eighteenth-century painting is subject-specific, but museum-origin photograph/reuse terms under Italian cultural heritage law need verification."
+    },
+    {
+      "id": "columban",
+      "reason": "Annegray site photo is promising contextual imagery but exact source metadata and local reuse rights require further review; Bobbio Missal reproduction restrictions remain."
+    },
+    {
+      "id": "jerome-emiliani",
+      "reason": "1759 Giandomenico Tiepolo fresco is an exact depiction and photographer uses CC BY-SA 4.0, but Italian cultural heritage reproduction terms need checking."
+    },
+    {
+      "id": "josephine-bakhita",
+      "reason": "A staged c.1910 photograph has implausible creator metadata; modern devotional illustration and sculpture are not authentic portraits."
+    },
+    {
+      "id": "charbel-makhlouf",
+      "reason": "Old portrait file lists unknown author and uncertain source-country copyright term; monastery panorama includes later church."
+    },
+    {
+      "id": "carlo-acutis",
+      "reason": "Relics/poster display photo has modern printed portraits and reliquary whose underlying rights are unresolved."
+    },
+    {
+      "id": "miguel-agustin-pro",
+      "reason": "1925 portrait archive and photographer identified, but Commons anonymous PD claim conflicts with named creator."
+    },
+    {
+      "id": "charles-lwanga-and-companions",
+      "reason": "Shrine images are modern buildings and the 1962 Albert Wider painting's permission chain is not independently verified."
+    },
+    {
+      "id": "anthony-mary-claret",
+      "reason": "Jean Laurent circa-1862 photograph now cleared using independent BDPI subject/creator record and verified Spanish 80-year term/US pre-1865 date; later Madrazo painting still held."
+    }
+  ],
+  "strategy": "Install the exact Laurent Claret photograph. Continue targeted historical acquisition for the remaining fourteen entries; maintain explicit rights gaps."
+}

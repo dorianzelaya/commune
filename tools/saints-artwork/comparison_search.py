@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageOps
 from acquire import IMAGE_HOSTS, MET, api, commons_candidate, met_candidate, mwquery, norm, stage
 
 ROOT = Path(__file__).resolve().parents[2]
-PLAN_PATH = ROOT / "tools/saints-artwork/review-29-plan.json"
+PLAN_PATH = ROOT / "tools/saints-artwork/review-30-plan.json"
 RESEARCH = ROOT / "docs/saints-artwork-research"
 MAX_STAGED_PER_ID = 4
 MAX_CANDIDATES_PER_ID = 16
@@ -39,7 +39,7 @@ ALIASES = {
 }
 
 PRIOR_REPORTS = (
-    "comparison-report.json", "manuscript-report.json", "followup-report.json",
+    "direct-report.json", "comparison-report.json", "manuscript-report.json", "followup-report.json",
     "remaining-report.json", "held-source-report.json", "final-target-report.json",
     "context-report.json", "publication-report.json", "museum-report.json",
     "historical-report.json", "catalog-report.json", "archival-report.json",
