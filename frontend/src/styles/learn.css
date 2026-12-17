@@ -824,9 +824,7 @@
   flex: none;
 }
 
-/* Flat gold, not the landing page's fade. A rule that dies away
-   halfway reads as decoration; in an index it is a ruled line on a
-   page of references and has to hold the same weight end to end. */
+/* Gospel rules share the landing page fade in section-headings.css. */
 .parable-index .parable-group-rule {
   flex: 1 1 0;
   min-width: 0;

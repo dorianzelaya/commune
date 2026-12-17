@@ -20,3 +20,6 @@
    in the override needs to reach it. */
 @import './learn.css';
 @import './saints-feasts.css';
+
+/* Shared section rules and typography — final visual authority. */
+@import './section-headings.css';

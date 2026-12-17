@@ -1,0 +1,113 @@
+/* Shared section typography and horizontal rules.
+   The Learn landing page is the reference: a 1px gold line fading to
+   transparent at the trailing edge, at 45% opacity. This file is loaded
+   after the page styles so every section uses the same treatment.
+   Neutral row separators, vertical rails, progress bars, artwork frames
+   and small metadata labels deliberately retain their own styles. */
+:root {
+  --section-rule-paint: linear-gradient(to right, var(--gold), transparent);
+  --section-rule-opacity: 0.45;
+}
+
+/* Small uppercase section headings, not page titles or field labels. */
+.home-section-label,
+.prayers-section-label,
+.learn-head-name,
+.bible-today-label,
+.bible-rule-head,
+.bible-book-divider-name,
+.reading-label,
+.struggle-section-label,
+.profile-section-label,
+.journal-date,
+.prayer-history-label,
+.pope-during-heading,
+.parable-group-heading,
+.sf-section-label:not(span) {
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Allow translated labels to wrap instead of pushing the rule offscreen. */
+.home-section-label,
+.prayers-section-label,
+.learn-head-name,
+.bible-today-label,
+.learn-section-title,
+.parable-group-name,
+.parable-index .parable-group-name,
+.bible-book-divider-name {
+  min-width: 0;
+  flex-shrink: 1;
+  overflow-wrap: anywhere;
+}
+
+/* Existing explicit rule elements, including the reference itself. */
+.home-section-rule,
+.prayers-section-rule,
+.learn-section-rule,
+.learn-head-rule,
+.bible-today-rule,
+.bible-rule,
+.reading-rule,
+.struggle-section-rule,
+.timeline-life .timeline-chapter-rule,
+.parable-group-rule,
+.parable-index .parable-group-rule,
+.glossary-letter-rule,
+.glossary-page .glossary-letter-rule,
+.section-heading-rule {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 1px;
+  align-self: center;
+  background: var(--section-rule-paint);
+  opacity: var(--section-rule-opacity);
+}
+
+/* Plain text section headings that previously had no rule.
+   A pseudo-element is decorative and doesn't add text for screen readers. */
+.profile-section-label,
+.journal-date,
+.prayer-history-label,
+.pope-during-heading,
+.learn-block-heading,
+.sf-section-label:not(span),
+.parable-group-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.profile-section-label::after,
+.journal-date::after,
+.prayer-history-label::after,
+.pope-during-heading::after,
+.learn-block-heading::after,
+.sf-section-label:not(span)::after {
+  content: '';
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 1px;
+  background: var(--section-rule-paint);
+  opacity: var(--section-rule-opacity);
+}
+
+/* Canon group headings keep their book count on the right. The new
+   horizontal rule takes the place of the old neutral underline. */
+.bible-book-divider {
+  align-items: center;
+  border-bottom: 0;
+}
+.bible-book-divider-count { flex-shrink: 0; }
+
+/* Keep the two Daily Walk section headings at the existing card spacing. */
+.daily-walk-main > .profile-section-label:first-child { margin-top: 0; }

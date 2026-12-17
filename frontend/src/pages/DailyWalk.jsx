@@ -467,7 +467,7 @@ function DailyWalk() {
 
         {activeView === 'main' && (
           <div className="daily-walk-main">
-            <p className="profile-section-label">{t('profile.streak')}</p>
+            <h2 className="profile-section-label">{t('profile.streak')}</h2>
             <div className="profile-section">
               <div className="profile-streak-card">
                 <AsciiFlame />
@@ -478,7 +478,7 @@ function DailyWalk() {
               </div>
               <button className="profile-streak-reset" onClick={handleResetStreak}>{t('profile.resetStreak')}</button>
             </div>
-            <p className="profile-section-label">{t('walk.personalSpace')}</p>
+            <h2 className="profile-section-label">{t('walk.personalSpace')}</h2>
             <div className="home-panel">
               {[
                 { view: 'journal', icon: 'journal', title: 'profile.journal', subtitle: 'walk.journalDescription' },

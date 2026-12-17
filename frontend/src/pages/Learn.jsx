@@ -1578,12 +1578,8 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
         <div className="parable-group" key={sg.gospel}>
           {sg.gospel && unit.name !== sg.gospel
               ? <h4 className="parable-group-heading">
-                  {variant === 'index' ? (
-                    <>
-                      <span className="parable-group-name">{sg.gospel}</span>
-                      <span className="parable-group-rule" aria-hidden="true" />
-                    </>
-                  ) : sg.gospel}
+                  <span className="parable-group-name">{sg.gospel}</span>
+                  <span className="parable-group-rule" aria-hidden="true" />
                 </h4>
               : null}
           {(directory

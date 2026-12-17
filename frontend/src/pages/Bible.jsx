@@ -893,6 +893,7 @@ function Bible() {
                   <p className="bible-book-divider-name">
                     {BOOK_SECTIONS[g.key] ? BOOK_SECTIONS[g.key][lang] || BOOK_SECTIONS[g.key].en : g.key}
                   </p>
+                  <span className="section-heading-rule" aria-hidden="true" />
                   <p className="bible-book-divider-count">{t('bible.booksCount', { n: g.books.length })}</p>
                 </div>
                 {g.books.map(b => {
