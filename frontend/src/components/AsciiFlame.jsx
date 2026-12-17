@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
-import { flameFrame, flameRuns, FLAME_FRAME_COUNT, FLAME_FRAME_MS } from '../utils/asciiFlame.js'
+import { compactFlameFrame, flameRuns, FLAME_FRAME_COUNT, FLAME_FRAME_MS } from '../utils/asciiFlame.js'
 
 // Calculate once per module load, never on each animation tick.
-const FRAMES = Array.from({ length: FLAME_FRAME_COUNT }, (_, i) => flameRuns(flameFrame(i)))
+const FRAMES = Array.from({ length: FLAME_FRAME_COUNT }, (_, i) => flameRuns(compactFlameFrame(i)))
 
 export default function AsciiFlame() {
   const [frame, setFrame] = useState(0)

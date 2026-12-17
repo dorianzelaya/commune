@@ -391,9 +391,9 @@
 .daily-walk-flame {
   position: relative;
   flex: 0 0 auto;
-  font: 600 clamp(6.2px, 2vw, 8.5px)/1.02 'Courier New', monospace;
-  width: 28ch;
-  height: 24.48em;
+  font: 600 5px/4.5px 'Courier New', monospace;
+  width: 44px;
+  height: 54px;
   display: grid;
   place-items: center;
   isolation: isolate;
@@ -414,7 +414,7 @@
   user-select: none;
   pointer-events: none;
 }
-.daily-walk-main .profile-streak-card { gap: 12px; }
+.daily-walk-main .profile-streak-card { gap: 16px; }
 .daily-walk-main .profile-streak-info { min-width: 0; }
 .daily-walk-count { flex-shrink: 0; color: var(--gold); font: 500 12px/1.4 var(--font-ui); font-variant-numeric: tabular-nums; }
 .daily-walk-main .home-row:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }

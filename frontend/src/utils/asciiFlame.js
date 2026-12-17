@@ -58,6 +58,28 @@ export function flameFrame(frame) {
   return rows.join('\n')
 }
 
+// Icon-size version of the same animation. Pool each 2x2 cell rather than
+// shrinking 672 tiny glyphs until they are unreadable. Preserve sparse
+// embers and the bright inner flame.
+export const COMPACT_FLAME_WIDTH = FLAME_WIDTH / 2
+export const COMPACT_FLAME_HEIGHT = FLAME_HEIGHT / 2
+export function compactFlameFrame(frame) {
+  const source = flameFrame(frame).split('\n')
+  const rows = []
+  for (let y = 0; y < FLAME_HEIGHT; y += 2) {
+    let row = ''
+    for (let x = 0; x < FLAME_WIDTH; x += 2) {
+      const cells = [source[y][x], source[y][x + 1], source[y + 1][x], source[y + 1][x + 1]]
+      const levels = cells.map(glyph => GLYPHS.indexOf(glyph)).filter(n => n >= 0)
+      if (!levels.length) row += ' '
+      else if (levels.length === 1) row += GLYPHS[Math.min(levels[0], 1)]
+      else row += GLYPHS[Math.max(...levels)]
+    }
+    rows.push(row)
+  }
+  return rows.join('\n')
+}
+
 // Group adjacent equal glyphs so React updates runs, not individual cells.
 export function flameRuns(frame) {
   return (frame.match(/([.:+*#@])\1*|[ \n]+/g) || []).map(text => ({
