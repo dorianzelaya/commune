@@ -23,8 +23,8 @@ const ROWS = [
   { key: 'dailyWalk', path: '/daily-walk', Icon: DailyWalkIcon },
   { key: 'saints', path: SAINTS_PATH, Icon: SaintIcon },
   { key: 'rosary', path: '/rosary', Icon: RosaryIcon },
-  { key: 'examination', path: '/examination', Icon: ExaminationIcon },
   { key: 'prayers', path: '/prayers', Icon: PrayingHandsIcon },
+  { key: 'examination', path: '/examination', Icon: ExaminationIcon },
   { key: 'learn', path: '/learn', Icon: LearnIcon },
 ]
 
