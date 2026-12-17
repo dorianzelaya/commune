@@ -23,6 +23,7 @@ import Prayers from './pages/Prayers'
 import Bible from './pages/Bible'
 import Learn from './pages/Learn'
 import Profile from './pages/Profile'
+import DailyWalk from './pages/DailyWalk'
 
 const AUTH_ROUTES = ['/login', '/register', '/forgot-password', '/reset-password']
 const isSaintsRoute = path => path === SAINTS_PATH || path.startsWith(SAINTS_PATH + '/')
@@ -78,6 +79,9 @@ function AnimatedRoutes() {
               <Bible />
             </PageTransition>
           </ProtectedRoute>
+        } />
+        <Route path="/daily-walk" element={
+          <ProtectedRoute><PageTransition><DailyWalk /></PageTransition></ProtectedRoute>
         } />
         <Route path="/profile" element={
           <ProtectedRoute><PageTransition><Profile /></PageTransition></ProtectedRoute>

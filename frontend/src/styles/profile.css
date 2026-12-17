@@ -384,3 +384,9 @@
   padding: 0 2px;
   flex-shrink: 0;
 }
+/* Daily Walk uses the established Home rows and theme tokens. */
+.daily-walk-main > .profile-section-label:first-child { margin-top: 0; }
+.daily-walk-flame { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; color: var(--gold); }
+.daily-walk-flame svg { width: 38px; height: 38px; }
+.daily-walk-count { flex-shrink: 0; color: var(--gold); font: 500 12px/1.4 var(--font-ui); font-variant-numeric: tabular-nums; }
+.daily-walk-main .home-row:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }

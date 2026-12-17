@@ -9,7 +9,7 @@ import { setLabelKey } from '../data/rosaryIndex'
 import { SAINTS_PATH, prefetchSaintsToday } from '../saintsFeasts'
 import {
   SaintIcon,
-  BibleIcon,
+  DailyWalkIcon,
   ExaminationIcon,
   RosaryIcon,
   PrayingHandsIcon,
@@ -20,7 +20,7 @@ import {
 // kept, the mysteries this weekday calls for. The rest keep their standing
 // description.
 const ROWS = [
-  { key: 'bible', path: '/bible', Icon: BibleIcon },
+  { key: 'dailyWalk', path: '/daily-walk', Icon: DailyWalkIcon },
   { key: 'saints', path: SAINTS_PATH, Icon: SaintIcon },
   { key: 'rosary', path: '/rosary', Icon: RosaryIcon },
   { key: 'examination', path: '/examination', Icon: ExaminationIcon },
