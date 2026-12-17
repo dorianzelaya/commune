@@ -386,7 +386,35 @@
 }
 /* Daily Walk uses the established Home rows and theme tokens. */
 .daily-walk-main > .profile-section-label:first-child { margin-top: 0; }
-.daily-walk-flame { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; color: var(--gold); }
-.daily-walk-flame svg { width: 38px; height: 38px; }
+/* A compact version of the approved gold/ivory ASCII flame. The same
+   palette is used on all seven dark liturgical themes. */
+.daily-walk-flame {
+  position: relative;
+  flex: 0 0 auto;
+  font: 600 clamp(6.2px, 2vw, 8.5px)/1.02 'Courier New', monospace;
+  width: 28ch;
+  height: 24.48em;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.daily-walk-flame::before {
+  content: '';
+  position: absolute;
+  inset: 28% 4% 0;
+  z-index: -1;
+  background: radial-gradient(ellipse, #c68e2820, transparent 70%);
+  pointer-events: none;
+}
+.daily-walk-flame-ascii {
+  margin: 0;
+  font: inherit;
+  white-space: pre;
+  letter-spacing: 0;
+  user-select: none;
+  pointer-events: none;
+}
+.daily-walk-main .profile-streak-card { gap: 12px; }
+.daily-walk-main .profile-streak-info { min-width: 0; }
 .daily-walk-count { flex-shrink: 0; color: var(--gold); font: 500 12px/1.4 var(--font-ui); font-variant-numeric: tabular-nums; }
 .daily-walk-main .home-row:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }

@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { flameFrame, flameRuns, FLAME_WIDTH, FLAME_HEIGHT, FLAME_FRAME_COUNT, FLAME_FRAME_MS, FLAME_PALETTE } from '../src/utils/asciiFlame.js'
+const frames = Array.from({ length: FLAME_FRAME_COUNT }, (_, i) => flameFrame(i))
+assert.equal(FLAME_FRAME_COUNT, 24)
+assert.equal(FLAME_FRAME_MS, 85)
+assert.equal(new Set(frames).size, FLAME_FRAME_COUNT)
+assert.equal(flameFrame(24), frames[0])
+assert.equal(flameFrame(-1), frames[23])
+for (const frame of frames) {
+  const rows = frame.split('\n')
+  assert.equal(rows.length, FLAME_HEIGHT)
+  assert.ok(rows.every(row => row.length === FLAME_WIDTH))
+  assert.match(frame, /^[ .:+*#@\n]+$/)
+  assert.ok(frame.includes('@'), 'ivory core')
+  const runs = flameRuns(frame)
+  assert.equal(runs.map(run => run.text).join(''), frame)
+  assert.ok(runs.every(run => run.color === null || FLAME_PALETTE.includes(run.color)))
+}
+const read = path => readFileSync(new URL('../src/' + path, import.meta.url), 'utf8')
+const component = read('components/AsciiFlame.jsx')
+const walk = read('pages/DailyWalk.jsx')
+assert.match(component, /prefers-reduced-motion: reduce/)
+assert.match(component, /!document.hidden/)
+assert.match(component, /clearInterval/)
+assert.match(component, /removeEventListener/)
+assert.match(component, /aria-hidden="true"/)
+assert.match(walk, /<AsciiFlame \/>/)
+assert.doesNotMatch(walk, /<WalkIcon name="flame"/)
+console.log('All 24 ASCII flame frames, looping, color runs, and integration checks passed.')

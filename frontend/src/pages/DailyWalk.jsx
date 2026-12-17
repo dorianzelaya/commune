@@ -3,6 +3,7 @@ import { savedVerseNumbers } from '../utils/savedVerses'
 import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
 import { useState, useEffect } from 'react'
+import AsciiFlame from '../components/AsciiFlame'
 import BIBLE_BOOKS from '../data/bible'
 import { authFetch } from '../api'
 import { findPrayer, normalizeSavedList } from '../data/prayerIndex'
@@ -146,7 +147,6 @@ const VIEW_META = {
 
 function WalkIcon({ name }) {
   const paths = {
-    flame: 'M12 22c-4.4 0-7.5-3-7.5-7.2 0-3.3 2.1-6.1 4.8-8.3-.3 2.9.8 4.1 1.8 4.7C14 8.6 14.6 5.1 13.8 2c3.5 3 5.7 7.5 5.7 12.4C19.5 18.9 16.3 22 12 22ZM12 22c-2 0-3.5-1.4-3.5-3.3 0-1.7 1.1-3.3 3.5-5.3 2.4 2 3.5 3.6 3.5 5.3 0 1.9-1.5 3.3-3.5 3.3Z',
     journal: 'M4 3h15v18H4zM8 3v18M11 8h5M11 12h5M11 16h3',
     book: 'M12 5C9 3 5 3 2 4v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-3-1-7-1-10 1ZM12 5v15',
     heart: 'M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 0 0-7.4 7.4L12 21l8.8-8a5.2 5.2 0 0 0 0-7.4Z',
@@ -470,7 +470,7 @@ function DailyWalk() {
             <p className="profile-section-label">{t('profile.streak')}</p>
             <div className="profile-section">
               <div className="profile-streak-card">
-                <span className="daily-walk-flame"><WalkIcon name="flame" /></span>
+                <AsciiFlame />
                 <div className="profile-streak-info">
                   <p className="profile-streak-count">{streak.count} {streak.count === 1 ? t('profile.dayOne') : t('profile.dayMany')}</p>
                   <p className="profile-streak-sub">{t('walk.streakDescription')}</p>
