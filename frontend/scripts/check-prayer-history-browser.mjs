@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict'
-import { chromium } from 'playwright'
+import { createRequire } from 'node:module'
+const require = createRequire(import.meta.url)
+const { chromium } = require(process.env.COMMUNE_PLAYWRIGHT || 'playwright')
 import { mkdir } from 'node:fs/promises'
 
 const base = 'http://127.0.0.1:4173'
-const browser = await chromium.launch()
+const browser = await chromium.launch(process.env.COMMUNE_CHROME ? { executablePath: process.env.COMMUNE_CHROME } : {})
 const day = offset => {
   const d = new Date()
   d.setUTCDate(d.getUTCDate() + offset)
@@ -45,6 +47,7 @@ async function fixture(id, lang, seed) {
     return route.fulfill({status:404,json:{detail:'Mock route not needed'}})
   })
   const page = await ctx.newPage()
+  page.setDefaultTimeout(15000)
   page.on('pageerror',error=>errors.push(error.message))
   return {ctx,page,dates,posts:()=>posts}
 }
@@ -68,7 +71,7 @@ try {
   assert.match(await f.page.locator('.walk-streak-actions').innerText(),/Waiting to sync/)
   assert.equal(await f.page.locator('.walk-streak-mark').isDisabled(),true)
   await f.ctx.setOffline(false)
-  await f.page.waitForFunction(()=>!document.querySelector('.walk-streak-actions')?.textContent.includes('Waiting to sync'))
+  await f.page.waitForFunction(()=>document.querySelector('.walk-streak-actions') && !document.querySelector('.walk-streak-actions').textContent.includes('Waiting to sync'))
   assert.equal(f.posts(),1)
   assert.ok(f.dates.has(today))
   await f.page.reload()
@@ -99,6 +102,7 @@ try {
   await g.page.locator('.rosary-exit-btn').click()
   assert.equal(g.posts(),0,'interrupted Rosary must not count')
   await g.page.locator('.rosary-continue-btn').click()
+  console.log('Resumed guided Rosary')
   for(let i=0;i<150;i++){
     if(await g.page.locator('.rosary-finished-heading').count()) break
     await g.page.locator('.rosary-next-btn').click()

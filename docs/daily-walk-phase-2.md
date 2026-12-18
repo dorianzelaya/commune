@@ -11,3 +11,5 @@
 Branch-only CI runs the Vite build, five focused regression scripts, and authenticated endpoint tests against disposable SQLite and PostgreSQL. No production credentials or database URLs are used. Pending offline records remain in account-scoped browser storage after logout until the same account syncs; browser storage is not encrypted, and clearing it loses unsent dates. Live mobile and browser integration review remain release gates.
 
 Browser CI uses a localhost mock API and blocks every external request. It exercises actual UI clicks, offline retry, reload, all seven themes at 320px, interrupted/resumed guided Rosary completion, and Spanish localization. Screenshots are retained for seven days. It does not replace physical-device testing.
+
+Browser setup retry: run 50223954815 passed the build, regression scripts and both database tests, but failed at browser installation before executing UI tests. The connector does not expose job logs, so the exact installation error is unknown. The retry uses hosted Chrome with an isolated playwright-core driver, avoiding app dependency changes and browser/apt downloads.
