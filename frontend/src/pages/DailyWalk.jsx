@@ -4,6 +4,7 @@ import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
 import { useState, useEffect } from 'react'
 import PrayerStreak from '../components/PrayerStreak'
+import DailyRoutine from '../components/DailyRoutine'
 import BIBLE_BOOKS from '../data/bible'
 import { authFetch } from '../api'
 import { findPrayer, normalizeSavedList } from '../data/prayerIndex'
@@ -414,6 +415,7 @@ function DailyWalk() {
         {activeView === 'main' && (
           <div className="daily-walk-main">
             <PrayerStreak />
+            <DailyRoutine />
             <h2 className="profile-section-label">{t('walk.personalSpace')}</h2>
             <div className="home-panel">
               {[
