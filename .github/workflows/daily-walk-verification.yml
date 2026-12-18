@@ -29,7 +29,30 @@ jobs:
           node scripts/check-daily-walk.mjs
           node scripts/check-ascii-flame.mjs
           node scripts/check-section-headings.mjs
-      - run: npm run build
+      - name: Build frontend against isolated mock API
+        run: npm run build
+        env:
+          VITE_API_URL: http://127.0.0.1:4173/test-api
+      - name: Install browser test runner
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Browser smoke test
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort > /tmp/commune-preview.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4173/daily-walk >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/check-prayer-history-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: daily-walk-browser-screenshots
+          path: frontend/test-artifacts/daily-walk
+          if-no-files-found: ignore
+          retention-days: 7
   backend:
     runs-on: ubuntu-latest
     timeout-minutes: 12
