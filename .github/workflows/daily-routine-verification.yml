@@ -1,0 +1,85 @@
+name: Daily Walk routine verification
+on:
+  push:
+    branches: ['feature/daily-walk-routine']
+  workflow_dispatch:
+permissions:
+  contents: read
+  statuses: write
+concurrency:
+  group: daily-routine-verification-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Prayer and UI regression tests
+        run: |
+          node scripts/check-daily-routine.mjs
+          node scripts/check-prayer-history.mjs
+          node scripts/check-prayer-history-store.mjs
+          node scripts/check-daily-walk.mjs
+          node scripts/check-ascii-flame.mjs
+          node scripts/check-section-headings.mjs
+      - name: Build frontend against isolated mock API
+        run: npm run build
+        env:
+          VITE_API_URL: http://127.0.0.1:4173/test-api
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: prayer_test
+          POSTGRES_PASSWORD: prayer_test
+          POSTGRES_DB: prayer_test
+        ports:
+          - 55432:5432
+        options: >-
+          --health-cmd "pg_isready -U prayer_test -d prayer_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: SQLite integration
+        run: |
+          PYTHONPATH=. python tests/test_prayer_days.py
+          PYTHONPATH=. python tests/test_daily_routine.py
+      - name: PostgreSQL integration
+        run: |
+          PRAYER_TEST_POSTGRES=1 PYTHONPATH=. python tests/test_prayer_days.py
+          PRAYER_TEST_POSTGRES=1 PYTHONPATH=. python tests/test_daily_routine.py
+  result:
+    if: always()
+    needs: [frontend, backend]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish combined status
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FRONTEND: ${{ needs.frontend.result }}
+          BACKEND: ${{ needs.backend.result }}
+        run: |
+          state=failure
+          if [ "$FRONTEND" = success ] && [ "$BACKEND" = success ]; then state=success; fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f state="$state" -f context="daily-routine/verification" -f description="Frontend: $FRONTEND; backend: $BACKEND" -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          test "$state" = success
