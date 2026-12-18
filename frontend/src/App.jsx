@@ -4,6 +4,7 @@ import { AuthProvider, useAuth } from './context/AuthContext'
 import { LanguageProvider, useLang } from './i18n/LanguageContext'
 import { useEffect } from 'react'
 import { getLocalDateKey } from './utils/dateKey'
+import { startPrayerHistorySync } from './utils/prayerHistoryStore'
 import ProtectedRoute from './components/ProtectedRoute'
 import NavBar from './components/NavBar'
 import LiturgicalTheme from './components/LiturgicalTheme'
@@ -95,6 +96,7 @@ function AppShell() {
   const location = useLocation()
   const { token, loading } = useAuth()
   const { lang } = useLang()
+  useEffect(() => { if (token) return startPrayerHistorySync() }, [token])
   useEffect(() => {
     if (!token) return
     function prepare() {

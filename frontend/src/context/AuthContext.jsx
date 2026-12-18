@@ -1,6 +1,7 @@
 import { createContext, useContext, useState, useEffect } from 'react'
 import API_URL from '../config'
 import * as syncedState from '../utils/syncedState'
+import { clearPrayerHistoryCache } from '../utils/prayerHistoryStore'
 
 const AuthContext = createContext(null)
 
@@ -49,6 +50,7 @@ export function AuthProvider({ children }) {
           if (!cancelled) syncedState.start()
         } else if (res.status === 401) {
           // Token expired or invalid — clear it so the user is sent to login
+          clearPrayerHistoryCache(saved)
           localStorage.removeItem('token')
           setToken(null)
           setUser(null)
@@ -77,6 +79,7 @@ export function AuthProvider({ children }) {
   }
 
   function logout() {
+    clearPrayerHistoryCache(localStorage.getItem('token'))
     localStorage.removeItem('token')
     setToken(null)
     setUser(null)

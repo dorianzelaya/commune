@@ -11,7 +11,10 @@ assert.ok(home.includes("key: 'dailyWalk', path: '/daily-walk'"))
 assert.ok(!home.includes("key: 'bible', path:"))
 assert.ok(nav.includes("path: '/bible'"))
 assert.ok(app.includes('path="/daily-walk"'))
-for (const key of ['prayer_streak','saved_prayers','saved_verses','bible_read_chapters']) {
+const streak = read('components/PrayerStreak.jsx')
+assert.ok(streak.includes('prayer_streak') && walk.includes('<PrayerStreak />'))
+assert.ok(!walk.includes('updateStreak'))
+for (const key of ['saved_prayers','saved_verses','bible_read_chapters']) {
   assert.ok(walk.includes(key), key)
   assert.ok(!profile.includes(key), key)
 }

@@ -3,7 +3,7 @@ import { savedVerseNumbers } from '../utils/savedVerses'
 import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
 import { useState, useEffect } from 'react'
-import AsciiFlame from '../components/AsciiFlame'
+import PrayerStreak from '../components/PrayerStreak'
 import BIBLE_BOOKS from '../data/bible'
 import { authFetch } from '../api'
 import { findPrayer, normalizeSavedList } from '../data/prayerIndex'
@@ -14,54 +14,6 @@ function getTodayStr() {
   const m = String(d.getMonth() + 1).padStart(2, '0')
   const day = String(d.getDate()).padStart(2, '0')
   return `${y}-${m}-${day}`
-}
-
-function daysBetween(fromStr, toStr) {
-  const [y1, m1, d1] = fromStr.split('-').map(Number)
-  const [y2, m2, d2] = toStr.split('-').map(Number)
-  const a = new Date(y1, m1 - 1, d1)
-  const b = new Date(y2, m2 - 1, d2)
-  return Math.round((b - a) / (1000 * 60 * 60 * 24))
-}
-
-const STREAK_VERSION = 2
-
-function updateStreak() {
-  const today = getTodayStr()
-  const fresh = { v: STREAK_VERSION, count: 1, lastDate: today }
-  try {
-    const raw = localStorage.getItem('prayer_streak')
-    if (!raw) {
-      localStorage.setItem('prayer_streak', JSON.stringify(fresh))
-      return fresh
-    }
-    const stored = JSON.parse(raw)
-    if (stored.v !== STREAK_VERSION) {
-      localStorage.setItem('prayer_streak', JSON.stringify(fresh))
-      return fresh
-    }
-    const { count, lastDate } = stored
-    if (lastDate === today) return stored
-    const diff = daysBetween(lastDate, today)
-    if (diff <= 0) {
-      const resynced = { v: STREAK_VERSION, count, lastDate: today }
-      localStorage.setItem('prayer_streak', JSON.stringify(resynced))
-      return resynced
-    }
-    const newCount = diff === 1 ? count + 1 : 1
-    const updated = { v: STREAK_VERSION, count: newCount, lastDate: today }
-    localStorage.setItem('prayer_streak', JSON.stringify(updated))
-    return updated
-  } catch {
-    localStorage.setItem('prayer_streak', JSON.stringify(fresh))
-    return fresh
-  }
-}
-
-function resetStreak() {
-  const fresh = { v: STREAK_VERSION, count: 1, lastDate: getTodayStr() }
-  localStorage.setItem('prayer_streak', JSON.stringify(fresh))
-  return fresh
 }
 
 // Returns ids. Old installs hold full snapshots keyed on the English
@@ -159,7 +111,6 @@ function WalkIcon({ name }) {
 function DailyWalk() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
-  const [streak, setStreak] = useState({ count: 0, lastDate: null })
   const [savedIds, setSavedIds] = useState([])
   const [savedVerses, setSavedVerses] = useState([])
   const [readChapters, setReadChapters] = useState({})
@@ -175,7 +126,6 @@ function DailyWalk() {
   const [saving, setSaving] = useState(false)
 
   useEffect(() => {
-    setStreak(updateStreak())
     setSavedIds(getSavedIds())
     setSavedVerses(getSavedVerses())
     setReadChapters(getReadChapters())
@@ -238,10 +188,6 @@ function DailyWalk() {
     const el = document.querySelector('.page-content')
     if (el) el.scrollTop = 0
   }, [view, selectedPrayerId])
-
-  function handleResetStreak() {
-    setStreak(resetStreak())
-  }
 
   function handleUnsave(id) {
     setSavedIds(removeSavedPrayer(id))
@@ -467,17 +413,7 @@ function DailyWalk() {
 
         {activeView === 'main' && (
           <div className="daily-walk-main">
-            <h2 className="profile-section-label">{t('profile.streak')}</h2>
-            <div className="profile-section">
-              <div className="profile-streak-card">
-                <AsciiFlame />
-                <div className="profile-streak-info">
-                  <p className="profile-streak-count">{streak.count} {streak.count === 1 ? t('profile.dayOne') : t('profile.dayMany')}</p>
-                  <p className="profile-streak-sub">{t('walk.streakDescription')}</p>
-                </div>
-              </div>
-              <button className="profile-streak-reset" onClick={handleResetStreak}>{t('profile.resetStreak')}</button>
-            </div>
+            <PrayerStreak />
             <h2 className="profile-section-label">{t('walk.personalSpace')}</h2>
             <div className="home-panel">
               {[

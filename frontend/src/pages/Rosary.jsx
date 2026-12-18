@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
 import RosaryDiagram from '../components/RosaryDiagram'
+import { recordPrayerToday } from '../utils/prayerHistoryStore'
 import { getTodaysMysteries, buildRosarySteps } from '../data/rosary'
 import { getMysteries, getRosaryPrayers, setLabelKey } from '../data/rosaryIndex'
 
@@ -87,6 +88,7 @@ function Rosary() {
   const [steps, setSteps] = useState([])
   const [currentStep, setCurrentStep] = useState(0)
   const [finished, setFinished] = useState(false)
+  const [prayerSaveFailed, setPrayerSaveFailed] = useState(false)
   const [showGuide, setShowGuide] = useState(false)
   const [showDiagram, setShowDiagram] = useState(false)
 
@@ -99,6 +101,7 @@ function Rosary() {
     setSteps(rosarySteps)
     setCurrentStep(Math.min(Math.max(atStep, 0), rosarySteps.length - 1))
     setFinished(false)
+    setPrayerSaveFailed(false)
 
     mysterySet.mysteries.forEach(mystery => {
       if (mystery.image) {
@@ -114,6 +117,7 @@ function Rosary() {
     } else {
       // Completed, so there is nothing left to resume.
       clearSaved()
+      setPrayerSaveFailed(!recordPrayerToday())
       setFinished(true)
     }
   }
@@ -451,6 +455,7 @@ function Rosary() {
               {t('rosary.completed', { set: t(setLabelKey(selectedMystery.name)) })}
             </p>
             <p className="rosary-finished-sub">{t('rosary.closing')}</p>
+            {prayerSaveFailed && <p role="alert" className="walk-streak-note">{t('walk.rosarySaveError')}</p>}
             <button className="rosary-restart-btn" onClick={startOver}>{t('rosary.back')}</button>
           </div>
         </div>
