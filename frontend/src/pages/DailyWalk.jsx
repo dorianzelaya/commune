@@ -5,6 +5,7 @@ import { bookName } from '../data/bibleIndex'
 import { useState, useEffect } from 'react'
 import PrayerStreak from '../components/PrayerStreak'
 import DailyRoutine from '../components/DailyRoutine'
+import PrayerIntentions from '../components/PrayerIntentions'
 import BIBLE_BOOKS from '../data/bible'
 import { authFetch } from '../api'
 import { findPrayer, normalizeSavedList } from '../data/prayerIndex'
@@ -91,6 +92,7 @@ function BackButton({ onClick, t }) {
 // titles change the moment the language does.
 const VIEW_META = {
   main:          { eyebrow: 'walk.eyebrow', title: 'home.tile.dailyWalk' },
+  intentions:    { eyebrow: 'home.tile.dailyWalk', title: 'intentions.title' },
   journal:       { eyebrow: 'home.tile.dailyWalk',       title: 'profile.journal' },
   'reading-plan':{ eyebrow: 'home.tile.dailyWalk',       title: 'profile.readingPlan' },
   saved:         { eyebrow: 'home.tile.dailyWalk',       title: 'profile.myPrayers' },
@@ -247,6 +249,8 @@ function DailyWalk() {
       </div>
 
       <div className="page-content">
+
+        {activeView === 'intentions' && <PrayerIntentions />}
 
         {/* ---------- Prayer detail ---------- */}
         {activeView === 'prayer-detail' && (
@@ -413,6 +417,7 @@ function DailyWalk() {
             <h2 className="profile-section-label">{t('walk.personalSpace')}</h2>
             <div className="home-panel">
               {[
+                { view: 'intentions', icon: 'heart', title: 'intentions.title', subtitle: 'intentions.subtitle' },
                 { view: 'journal', icon: 'journal', title: 'profile.journal', subtitle: 'walk.journalDescription' },
                 { view: 'reading-plan', icon: 'book', title: 'profile.readingPlan', subtitle: 'walk.readingDescription' },
                 { view: 'saved', icon: 'heart', title: 'profile.myPrayers', subtitle: 'walk.prayersDescription', count: savedPrayers.length },
