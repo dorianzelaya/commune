@@ -2,6 +2,7 @@ import { createContext, useContext, useState, useEffect } from 'react'
 import API_URL from '../config'
 import * as syncedState from '../utils/syncedState'
 import { clearPrayerHistoryCache } from '../utils/prayerHistoryStore'
+import { clearRoutineCache } from '../utils/dailyRoutineApi'
 
 const AuthContext = createContext(null)
 
@@ -51,6 +52,7 @@ export function AuthProvider({ children }) {
         } else if (res.status === 401) {
           // Token expired or invalid — clear it so the user is sent to login
           clearPrayerHistoryCache(saved)
+          clearRoutineCache()
           localStorage.removeItem('token')
           setToken(null)
           setUser(null)
@@ -73,12 +75,14 @@ export function AuthProvider({ children }) {
   }, [token])
 
   function login(newToken) {
+    clearRoutineCache()
     localStorage.setItem('token', newToken)
     setToken(newToken)   // triggers the effect above, which fetches the user
     setLoading(true)
   }
 
   function logout() {
+    clearRoutineCache()
     clearPrayerHistoryCache(localStorage.getItem('token'))
     localStorage.removeItem('token')
     setToken(null)

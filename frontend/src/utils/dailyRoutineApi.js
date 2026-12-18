@@ -1,10 +1,20 @@
 import API_URL from '../config'
 import { prayerAccount } from './prayerHistoryCore.js'
 import { validSnapshot } from './dailyRoutine.js'
+import { createRoutineCache } from './dailyRoutineCache.js'
+
+const cache=createRoutineCache()
+export const clearRoutineCache=()=>cache.clear()
+export const peekRoutine=(account,day)=>cache.peek(account,day)
+export function prefetchRoutine(account,day) {
+  if(!account || navigator.onLine===false) return Promise.resolve(null)
+  return cache.prepare(account,day,()=>routineRequest(account,day)).catch(()=>null)
+}
 
 export async function routineRequest(account,day,{payload,completion=false,signal}={}) {
   const credential=localStorage.getItem('token')
   if (!account || prayerAccount(credential)!==account) throw Error('session')
+  const ticket=cache.ticket()
   const controller=new AbortController()
   const abort=()=>controller.abort()
   if(signal?.aborted) abort()
@@ -21,7 +31,9 @@ export async function routineRequest(account,day,{payload,completion=false,signa
     if(res.status===409) throw Error('conflict')
     if(!res.ok) throw Error('request')
     const data=await res.json()
+    if(controller.signal.aborted || !cache.current(ticket) || prayerAccount(localStorage.getItem('token'))!==account) throw Error('session')
     if(!validSnapshot(data,account,day)) throw Error('response')
+    cache.remember(ticket,data)
     return data
   } finally {
     clearTimeout(timeout)

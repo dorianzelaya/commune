@@ -24,7 +24,9 @@ import Prayers from './pages/Prayers'
 import Bible from './pages/Bible'
 import Learn from './pages/Learn'
 import Profile from './pages/Profile'
-import DailyWalk from './pages/DailyWalk'
+import DailyWalkEntry from './components/DailyWalkEntry'
+import { prefetchRoutine } from './utils/dailyRoutineApi'
+import { prayerAccount } from './utils/prayerHistoryCore.js'
 
 const AUTH_ROUTES = ['/login', '/register', '/forgot-password', '/reset-password']
 const isSaintsRoute = path => path === SAINTS_PATH || path.startsWith(SAINTS_PATH + '/')
@@ -82,7 +84,7 @@ function AnimatedRoutes() {
           </ProtectedRoute>
         } />
         <Route path="/daily-walk" element={
-          <ProtectedRoute><PageTransition><DailyWalk /></PageTransition></ProtectedRoute>
+          <ProtectedRoute><DailyWalkEntry /></ProtectedRoute>
         } />
         <Route path="/profile" element={
           <ProtectedRoute><PageTransition><Profile /></PageTransition></ProtectedRoute>
@@ -117,6 +119,17 @@ function AppShell() {
     }
   }, [token, lang])
   const isHome = location.pathname === '/' || location.pathname === '/home'
+  useEffect(() => {
+    if (!token || !isHome) return
+    const prepare = () => { if (!document.hidden) void prefetchRoutine(prayerAccount(token), getLocalDateKey()) }
+    prepare()
+    window.addEventListener('online', prepare)
+    document.addEventListener('visibilitychange', prepare)
+    return () => {
+      window.removeEventListener('online', prepare)
+      document.removeEventListener('visibilitychange', prepare)
+    }
+  }, [token, isHome])
   const hideNav = !token || AUTH_ROUTES.includes(location.pathname) ||
     (loading && !isHome && !isSaintsRoute(location.pathname))
 

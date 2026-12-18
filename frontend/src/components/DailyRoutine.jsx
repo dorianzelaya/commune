@@ -3,7 +3,7 @@ import { useLang } from '../i18n/LanguageContext'
 import { useAuth } from '../context/AuthContext'
 import { getLocalDateKey } from '../utils/dateKey.js'
 import { prayerAccount } from '../utils/prayerHistoryCore.js'
-import { routineRequest } from '../utils/dailyRoutineApi'
+import { routineRequest,peekRoutine } from '../utils/dailyRoutineApi'
 import { PRESETS,MAX_PRACTICES,MAX_LABEL,practiceLabel,movePractice,progress } from '../utils/dailyRoutine.js'
 
 function Check({checked}) {
@@ -14,10 +14,10 @@ function Check({checked}) {
 function RoutineCard({account}) {
   const {t}=useLang()
   const [day,setDay]=useState(getLocalDateKey)
-  const [snapshot,setSnapshot]=useState(null)
+  const [snapshot,setSnapshot]=useState(()=>peekRoutine(account,getLocalDateKey())?.data ?? null)
   const [online,setOnline]=useState(()=>navigator.onLine!==false)
   const [busy,setBusy]=useState(false)
-  const [error,setError]=useState(null)
+  const [error,setError]=useState(()=>!snapshot && navigator.onLine!==false ? 'routine.loadError' : null)
   const [draft,setDraft]=useState(null)
   const [revision,setRevision]=useState(0)
   const [custom,setCustom]=useState('')
@@ -57,7 +57,10 @@ function RoutineCard({account}) {
       setOnline(navigator.onLine!==false)
       if(!document.hidden) void load({quiet:true})
     }
-    void load()
+    // Entry has already loaded the first snapshot (or settled a failure).
+    // Revalidate older snapshots silently; never replace the card with Loading.
+    const cached=peekRoutine(account,getLocalDateKey())
+    if(cached && Date.now()-cached.loadedAt>=30000) void load({quiet:true})
     const timer=window.setInterval(refresh,30000)
     const clock=window.setInterval(()=>setDay(getLocalDateKey()),1000)
     for(const event of ['online','offline','focus']) window.addEventListener(event,refresh)
@@ -159,7 +162,7 @@ function RoutineCard({account}) {
           <button type="button" className="routine-small" disabled={busy} onClick={cancelEdit}>{t('routine.cancel')}</button>
           <button type="button" className="routine-primary" disabled={disabled||error==='routine.conflict'||!!custom.trim()} onClick={()=>void mutate({revision,practices:draft},false)}>{t(busy?'routine.saving':'routine.save')}</button>
         </div>
-      </div> : !current ? <p className="routine-note">{t(busy?'common.loading':'routine.unavailable')}</p> : total===0 ?
+      </div> : !current ? (!error && <p className="routine-note">{t(busy?'common.loading':'routine.unavailable')}</p>) : total===0 ?
         <div className="routine-empty">
           <h3>{t('routine.emptyTitle')}</h3><p className="routine-muted">{t('routine.emptyDescription')}</p>
           <button type="button" className="routine-primary" disabled={disabled} onClick={beginEdit}>{t('routine.create')}</button>

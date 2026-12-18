@@ -112,9 +112,9 @@ function WalkIcon({ name }) {
 function DailyWalk() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
-  const [savedIds, setSavedIds] = useState([])
-  const [savedVerses, setSavedVerses] = useState([])
-  const [readChapters, setReadChapters] = useState({})
+  const [savedIds, setSavedIds] = useState(getSavedIds)
+  const [savedVerses, setSavedVerses] = useState(getSavedVerses)
+  const [readChapters, setReadChapters] = useState(getReadChapters)
   const [view, setView] = useState('main')
   // The id, not the object: holding the object would pin it to the
   // language it was opened in.
@@ -125,12 +125,6 @@ function DailyWalk() {
   const [journalLoading, setJournalLoading] = useState(false)
   const [journalError, setJournalError] = useState('')
   const [saving, setSaving] = useState(false)
-
-  useEffect(() => {
-    setSavedIds(getSavedIds())
-    setSavedVerses(getSavedVerses())
-    setReadChapters(getReadChapters())
-  }, [])
 
   async function loadJournal() {
     setJournalLoading(true)
