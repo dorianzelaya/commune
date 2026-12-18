@@ -4,6 +4,7 @@ import { getLocalDateKey } from '../utils/dateKey.js'
 import { prayerStats } from '../utils/prayerHistory.js'
 import { PRAYER_HISTORY_EVENT, readPrayerHistory, recordPrayerToday, syncPrayerHistory } from '../utils/prayerHistoryStore'
 import AsciiFlame from './AsciiFlame'
+import { SYNC_EVENT } from '../utils/syncedState'
 
 function legacyCount() {
   try {
@@ -28,11 +29,13 @@ export default function PrayerStreak() {
     const timer = window.setInterval(refresh, 15000)
     window.addEventListener(PRAYER_HISTORY_EVENT, refresh)
     window.addEventListener('storage', refresh)
+    window.addEventListener(SYNC_EVENT, refresh)
     document.addEventListener('visibilitychange', refresh)
     return () => {
       window.clearInterval(timer)
       window.removeEventListener(PRAYER_HISTORY_EVENT, refresh)
       window.removeEventListener('storage', refresh)
+      window.removeEventListener(SYNC_EVENT, refresh)
       document.removeEventListener('visibilitychange', refresh)
     }
   }, [])
@@ -59,7 +62,7 @@ export default function PrayerStreak() {
         <div className="walk-streak-week" role="group" aria-label={t('walk.lastSevenDays')}>
           {stats.week.map(day => (
             <div key={day.date} className={'walk-streak-day' + (day.today ? ' is-today' : '')}
-              aria-label={format(day.date, { weekday: 'long', month: 'long', day: 'numeric' }) + ': ' + t(day.prayed ? 'walk.prayed' : 'walk.notRecorded')}>
+              aria-label={format(day.date, { weekday: 'long', month: 'long', day: 'numeric' }) + ': ' + t(day.prayed ? 'walk.prayed' : history.hasCache ? 'walk.notRecorded' : 'walk.unknownPrayerDay')}>
               <span>{format(day.date, { weekday: 'short' })}</span>
               <span className={'walk-streak-dot' + (day.prayed ? ' is-prayed' : '')} aria-hidden="true">
                 {day.prayed && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12 4 4L19 6"/></svg>}

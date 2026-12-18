@@ -5,3 +5,7 @@
 - New additive prayer_days table with composite key. Existing /auth/state untouched. Existing startup create_all creates the table on backend deployment. No production data changes on feature branch.
 - Offline queue must be scoped to account and date, retained until acknowledged; no overwrite of other device's history.
 - Release: verify isolated backend and frontend tests, deploy backend first, then frontend, review live mobile layout and both languages. No routines, intentions, reminders or general sync rewrite.
+
+## Verification
+
+Branch-only CI runs the Vite build, five focused regression scripts, and authenticated endpoint tests against disposable SQLite and PostgreSQL. No production credentials or database URLs are used. Pending offline records remain in account-scoped browser storage after logout until the same account syncs; browser storage is not encrypted, and clearing it loses unsent dates. Live mobile and browser integration review remain release gates.

@@ -6,7 +6,12 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
 temp = tempfile.TemporaryDirectory()
-os.environ["DATABASE_URL"] = os.environ.get("PRAYER_TEST_DATABASE_URL") or "sqlite:///" + temp.name + "/test.db"
+# Only a disposable local CI database or fresh temporary SQLite file.
+os.environ["DATABASE_URL"] = (
+    "postgresql://prayer_test:prayer_test@127.0.0.1:55432/prayer_test"
+    if os.environ.get("PRAYER_TEST_POSTGRES") == "1"
+    else "sqlite:///" + temp.name + "/test.db"
+)
 os.environ["JWT_SECRET"] = "test-only-prayer-days-secret"
 from fastapi import FastAPI
 from fastapi.testclient import TestClient

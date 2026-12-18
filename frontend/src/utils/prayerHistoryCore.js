@@ -15,6 +15,7 @@ const empty = () => ({ dates: [], pending: [], hasCache: false })
 
 export function createPrayerHistoryStore({ storage, token, today, request, notify, online }) {
   const inFlight = new Map()
+  const generations = new Map()
   function read(id = prayerAccount(token())) {
     if (!id) return empty()
     try {
@@ -47,12 +48,14 @@ export function createPrayerHistoryStore({ storage, token, today, request, notif
     const id = prayerAccount(credential)
     if (!id || !online()) return Promise.resolve(false)
     if (inFlight.has(id)) return inFlight.get(id)
+    const generation = generations.get(id) ?? 0
+    const active = () => prayerAccount(token()) === id && (generations.get(id) ?? 0) === generation
     const task = (async () => {
       try {
-        while (prayerAccount(token()) === id) {
+        while (active()) {
           const pending = read(id).pending.slice(0, 366)
           const result = await request(credential, id, pending)
-          if (prayerAccount(token()) !== id || String(result?.account_id) !== id ||
+          if (!active() || String(result?.account_id) !== id ||
               !Array.isArray(result.dates) || !result.dates.every(validPrayerDate)) return false
           const acknowledged = new Set(result.dates)
           const latest = read(id)
@@ -76,7 +79,11 @@ export function createPrayerHistoryStore({ storage, token, today, request, notif
   }
   function clearCache(credential) {
     const id = prayerAccount(credential)
-    if (id) try { storage.removeItem(cacheKey(id)) } catch { /* blocked */ }
+    if (id) {
+      generations.set(id, (generations.get(id) ?? 0) + 1)
+      inFlight.delete(id)
+      try { storage.removeItem(cacheKey(id)) } catch { /* blocked */ }
+    }
     // Keep unacknowledged dates scoped to the original account.
   }
   return { read, record, sync, clearCache }

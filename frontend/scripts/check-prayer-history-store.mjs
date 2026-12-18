@@ -59,6 +59,19 @@ assert.deepEqual(store.read().pending,['2026-12-20'])
 assert.equal(await store.sync(),true)
 assert.equal(store.read().dates.length,6)
 assert.equal(store.read().pending.length,0)
+// A rapid login to the same account must not resurrect cleared history.
+day='2026-12-21'; store.record()
+pause=new Promise(resolve=>{release=resolve})
+const stale=store.sync()
+store.clearCache(credential)
+credential=null
+credential=makeToken(1)
+release(); pause=null
+assert.equal(await stale,false)
+assert.equal(store.read().hasCache,false)
+assert.deepEqual(store.read().pending,['2026-12-21'])
+assert.equal(await store.sync(),true)
+assert.equal(store.read().dates.length,7)
 credential=null
 assert.equal(store.record(),false)
 assert.deepEqual(store.read().dates,[])
