@@ -143,3 +143,19 @@ class PrayerDay(Base):
     user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
     date = Column(String(10), primary_key=True)
     created_at = Column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+
+class DailyRoutine(Base):
+    __tablename__ = "daily_routines"
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    revision = Column(Integer, nullable=False, default=0)
+    practices = Column(JSON, nullable=False, default=list)
+
+
+class RoutineCompletion(Base):
+    __tablename__ = "routine_completions"
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    date = Column(String(10), primary_key=True)
+    practice_id = Column(String(48), primary_key=True)
+    # Snapshot the custom label at completion; removing a practice does not erase history.
+    custom_label = Column(String(120), nullable=True)
