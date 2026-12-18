@@ -61,7 +61,7 @@ try {
   assert.equal(f.posts(),0,'opening Daily Walk must not count')
   assert.equal(await f.page.locator('.walk-streak-day').count(),7)
   assert.equal(await f.page.locator('.walk-streak-dot.is-prayed').count(),1)
-  assert.match(await f.page.locator('.walk-streak-actions').innerText(),/Previous visit streak: 12 days/)
+  assert.doesNotMatch(await f.page.locator('.walk-streak-actions').innerText(),/Previous visit streak/)
   await f.page.screenshot({path:'test-artifacts/daily-walk/en-before.png'})
   await f.ctx.setOffline(true)
   await f.page.waitForFunction(()=>!navigator.onLine)
