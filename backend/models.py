@@ -159,3 +159,13 @@ class RoutineCompletion(Base):
     practice_id = Column(String(48), primary_key=True)
     # Snapshot the custom label at completion; removing a practice does not erase history.
     custom_label = Column(String(120), nullable=True)
+
+
+class PrayerIntention(Base):
+    __tablename__ = "prayer_intentions"
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    id = Column(String(36), primary_key=True)
+    text = Column(String(1000), nullable=False)
+    answered = Column(Boolean, nullable=False, default=False)
+    revision = Column(Integer, nullable=False, default=0)
+    created_at = Column(DateTime(timezone=True), server_default=func.now(), nullable=False)
