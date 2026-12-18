@@ -1,0 +1,7 @@
+# Daily Walk phase 2 — prayer streak
+
+- One recorded local date per day; explicit manual check-in or guided Rosary completion. App visits do not count.
+- Rolling seven days, current and longest streak. Yesterday's streak remains active until today ends. No backdating or deletion UI initially; old visit count remains separately labeled.
+- New additive prayer_days table with composite key. Existing /auth/state untouched. Existing startup create_all creates the table on backend deployment. No production data changes on feature branch.
+- Offline queue must be scoped to account and date, retained until acknowledged; no overwrite of other device's history.
+- Release: verify isolated backend and frontend tests, deploy backend first, then frontend, review live mobile layout and both languages. No routines, intentions, reminders or general sync rewrite.

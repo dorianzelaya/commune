@@ -135,3 +135,11 @@ class PasswordResetToken(Base):
 
 # Fast lookup of one user's entries, newest first
 Index("ix_journal_user_date", JournalEntry.user_id, JournalEntry.date)
+
+
+class PrayerDay(Base):
+    """One recorded prayer day per account and local calendar date."""
+    __tablename__ = "prayer_days"
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    date = Column(String(10), primary_key=True)
+    created_at = Column(DateTime(timezone=True), server_default=func.now(), nullable=False)

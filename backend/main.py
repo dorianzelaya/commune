@@ -9,6 +9,7 @@ import models
 from routers.journal_routes import router as journal_router
 from routers.user_routes import router as user_router
 from routers.saints_feasts_routes import router as saints_feasts_router
+from routers.prayer_days_routes import router as prayer_days_router
 
 
 Base.metadata.create_all(bind=engine)
@@ -44,6 +45,7 @@ app.include_router(struggle_routes.router)
 app.include_router(bible_router)
 app.include_router(journal_router)
 app.include_router(user_router)
+app.include_router(prayer_days_router)
 app.include_router(saints_feasts_router)
 
 

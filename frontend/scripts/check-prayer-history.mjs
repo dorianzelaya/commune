@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict'
+import { prayerStats, shiftPrayerDate, mergePrayerDates, validPrayerDate } from '../src/utils/prayerHistory.js'
+assert.equal(validPrayerDate('2026-02-29'), false)
+assert.equal(validPrayerDate('2024-02-29'), true)
+assert.equal(shiftPrayerDate('2026-12-31',1), '2027-01-01')
+assert.equal(shiftPrayerDate('2026-03-08',1), '2026-03-09')
+assert.deepEqual(mergePrayerDates(['2026-12-14','2026-12-14'],['2026-12-15','bad']), ['2026-12-14','2026-12-15'])
+const days = ['2026-12-12','2026-12-13','2026-12-14']
+assert.equal(prayerStats(days,'2026-12-14').current,3)
+assert.equal(prayerStats(days,'2026-12-15').current,3)
+assert.equal(prayerStats(days,'2026-12-16').current,0)
+assert.equal(prayerStats(days,'2026-12-16').longest,3)
+assert.equal(prayerStats([...days,'2026-12-16'],'2026-12-16').current,1)
+assert.equal(prayerStats([...days,'2026-12-16'],'2026-12-16').longest,3)
+assert.equal(prayerStats(days,'2026-12-14').week[0].date,'2026-12-08')
+assert.equal(prayerStats(days,'2026-12-14').week[6].date,'2026-12-14')
+assert.equal(prayerStats(days,'2026-12-14').week.filter(d=>d.prayed).length,3)
+assert.equal(prayerStats(['2026-12-18'],'2026-12-17').current,0)
+assert.equal(prayerStats([],'2026-12-17').longest,0)
+console.log('Prayer streak date checks passed')
