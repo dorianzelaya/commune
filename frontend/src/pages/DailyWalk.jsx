@@ -2,12 +2,15 @@ import { useNavigate, useLocation } from 'react-router-dom'
 import { savedVerseNumbers } from '../utils/savedVerses'
 import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import PrayerStreak from '../components/PrayerStreak'
 import DailyRoutine from '../components/DailyRoutine'
 import PrayerIntentions from '../components/PrayerIntentions'
 import PrayerActivity from '../components/PrayerActivity'
 import MySaints from '../components/MySaints'
+import { useAuth } from '../context/AuthContext'
+import { prayerAccount } from '../utils/prayerHistoryCore.js'
+import { peekMySaints,prefetchMySaints } from '../utils/mySaintsApi'
 import BIBLE_BOOKS from '../data/bible'
 import { authFetch } from '../api'
 import { findPrayer, normalizeSavedList } from '../data/prayerIndex'
@@ -120,11 +123,40 @@ function DailyWalk() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
   const location = useLocation()
+  const {token}=useAuth()
+  const account=prayerAccount(token)
+  const openingSaints=useRef(null)
+  const [saintsPending,setSaintsPending]=useState(false)
   const [savedIds, setSavedIds] = useState(getSavedIds)
   const [savedVerses, setSavedVerses] = useState(getSavedVerses)
   const [readChapters, setReadChapters] = useState(getReadChapters)
   const [view, setView] = useState('main')
   const saintsView = new URLSearchParams(location.search).get('view') === 'saints'
+  useEffect(()=>{
+    if(!saintsView) void prefetchMySaints(account,lang)
+    return ()=>{openingSaints.current=null}
+  },[account,lang,saintsView])
+  async function openPersonalView(next) {
+    if(next!=='saints') {
+      openingSaints.current=null
+      setSaintsPending(false)
+      setView(next)
+      return
+    }
+    if(openingSaints.current) return
+    if(peekMySaints(account,lang)!==null || navigator.onLine===false) {
+      navigate('/daily-walk?view=saints')
+      return
+    }
+    const attempt={}
+    openingSaints.current=attempt
+    setSaintsPending(true)
+    await prefetchMySaints(account,lang)
+    if(openingSaints.current!==attempt) return
+    openingSaints.current=null
+    setSaintsPending(false)
+    navigate('/daily-walk?view=saints')
+  }
   // The id, not the object: holding the object would pin it to the
   // language it was opened in.
   const [selectedPrayerId, setSelectedPrayerId] = useState(null)
@@ -435,7 +467,7 @@ function DailyWalk() {
                 { view: 'verses', icon: 'bookmark', title: 'profile.myVerses', subtitle: 'walk.versesDescription', count: savedVerses.length },
                 { view: 'saints', icon: 'saints', title: 'mySaints.title', subtitle: 'mySaints.subtitle' },
               ].map(item => (
-                <button key={item.view} className="home-row" onClick={() => item.view === 'saints' ? navigate('/daily-walk?view=saints') : setView(item.view)}>
+                <button key={item.view} className="home-row" aria-busy={item.view==='saints'&&saintsPending} onClick={() => void openPersonalView(item.view)}>
                   <span className="home-row-icon"><WalkIcon name={item.icon} /></span>
                   <span className="home-row-text">
                     <span className="home-row-name">{t(item.title)}</span>

@@ -81,6 +81,10 @@ function storedCalendarProfile() {
   return profile
 }
 
+export function peekSaintsToday(date, lang) {
+  return landingCache.peek(saintsDayPath(date, lang, storedCalendarProfile()))
+}
+
 export function prefetchSaintsToday(date, lang) {
   const profile = storedCalendarProfile()
   // Home and the route share one in-flight request, including image decoding.
@@ -212,16 +216,17 @@ export function useSaintsResource(path, lang, allPages = false, landing = false)
   }, [path, lang, attempt, allPages, landing])
 
   useEffect(() => {
+    function refresh() { setAttempt(value => value + 1) }
     function onVisible() {
-      if (document.visibilityState === 'visible') retry()
+      if (document.visibilityState === 'visible') refresh()
     }
-    window.addEventListener('online', retry)
+    window.addEventListener('online', refresh)
     document.addEventListener('visibilitychange', onVisible)
     return () => {
-      window.removeEventListener('online', retry)
+      window.removeEventListener('online', refresh)
       document.removeEventListener('visibilitychange', onVisible)
     }
-  }, [retry])
+  }, [])
 
   const cached = cacheFor(path, allPages, landing)?.peek(path)
   const warm = cached ? { phase: 'ready', data: cached } : PENDING

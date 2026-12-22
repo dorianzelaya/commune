@@ -1,10 +1,14 @@
 import { useEffect,useRef,useState } from 'react'
-import { mySaintsRequest } from './mySaintsApi'
+import { mySaintsRequest,peekMySaints,prefetchMySaints } from './mySaintsApi'
 
 // Account and record changes remount the caller. Never store private
 // preferences in the public artwork cache or the legacy whole-state blob.
 export function useMySaints(account,query) {
-  const [value,setValue]=useState(null)
+  const [value,setValue]=useState(()=>{
+    const cached=peekMySaints(account,query.lang)
+    if(!cached) return null
+    return query.id===undefined?cached:cached.find(row=>row.id===query.id&&row.type===query.type)?.preference??'none'
+  })
   const [busy,setBusy]=useState(false)
   const [error,setError]=useState(null)
   const [online,setOnline]=useState(()=>navigator.onLine!==false)
@@ -15,7 +19,11 @@ export function useMySaints(account,query) {
     task.current=controller
     setBusy(true);setError(null)
     try {
-      const result=await mySaintsRequest(account,{...query,...options,signal:controller.signal})
+      const isListRead=query.id===undefined && options.id===undefined && options.preference===undefined
+      const result=isListRead
+        ? await prefetchMySaints(account,query.lang)
+        : await mySaintsRequest(account,{...query,...options,signal:controller.signal})
+      if(result===null) throw Error('request')
       if(task.current===controller) {
         if(after) after(result)
         else setValue(result)

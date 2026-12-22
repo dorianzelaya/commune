@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { validRecordId,validPreference,canSaveSaint,validSavedList,saintPath,splitSaints } from '../src/utils/mySaints.js'
+import { validRecordId,validPreference,canSaveSaint,validSavedList,saintPath,splitSaints,toggleSaintPreference } from '../src/utils/mySaints.js'
 const meta={visibility:'approved',lang:'en',release_id:'release'}
 const saint={id:'joseph',kind:'individual_saint',meta,primary_biographies:[]}
 assert.ok(canSaveSaint(saint,'celebration'))
@@ -22,3 +22,11 @@ assert.ok(!validSavedList({account_id:'1',items:[a,a]},'1','en'))
 assert.ok(!validSavedList({account_id:'1',items:[a]},'1','es'))
 assert.deepEqual(splitSaints([b,a],'en'),{patrons:[a],favorites:[b]})
 console.log('My Saints eligibility, approved records, account scope, links and patron grouping passed.')
+
+assert.equal(toggleSaintPreference('none','patron'),'patron')
+assert.equal(toggleSaintPreference('patron','patron'),'none')
+assert.equal(toggleSaintPreference('none','favorite'),'favorite')
+assert.equal(toggleSaintPreference('favorite','favorite'),'none')
+assert.equal(toggleSaintPreference('patron','favorite'),'favorite')
+assert.equal(toggleSaintPreference('favorite','patron'),'patron')
+assert.deepEqual(splitSaints([a],'en'),{patrons:[a],favorites:[]})

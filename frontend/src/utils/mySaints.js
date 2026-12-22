@@ -28,3 +28,10 @@ export function splitSaints(items,lang) {
   return {patrons:items.filter(x=>x.preference==='patron').sort(sort),
     favorites:items.filter(x=>x.preference==='favorite').sort(sort)}
 }
+
+// A saint belongs to one collection at a time. Removing a designation
+// never silently adds the saint to the other collection.
+export function toggleSaintPreference(current, selected) {
+  if (!validPreference(current) || !['favorite','patron'].includes(selected)) return current
+  return current===selected?'none':selected
+}

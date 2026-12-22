@@ -36,7 +36,7 @@ function SavedList({account,lang}) {
               {artwork.contextual && <p className="routine-muted">{artwork.caption}</p>}
             </div>}
             <div className="my-saint-controls">
-              {row.available && <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,row.preference==='patron'?'favorite':'patron')}>{t(row.preference==='patron'?'mySaints.removePatron':'mySaints.makePatron')}</button>}
+              {row.available && <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,row.preference==='patron'?'none':'patron')}>{t(row.preference==='patron'?'mySaints.removePatron':'mySaints.makePatron')}</button>}
               <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,'none')}>{t('mySaints.remove')}</button>
             </div>
           </article>

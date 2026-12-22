@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useLang } from '../i18n/LanguageContext'
 import { useNavigate } from 'react-router-dom'
 import HomeHeader from '../components/HomeHeader'
@@ -6,7 +6,7 @@ import { authFetch } from '../api'
 import { getLocalDateKey } from '../utils/dateKey'
 import { getTodaysMysteries } from '../data/rosary'
 import { setLabelKey } from '../data/rosaryIndex'
-import { SAINTS_PATH, prefetchSaintsToday } from '../saintsFeasts'
+import { SAINTS_PATH, prefetchSaintsToday, peekSaintsToday } from '../saintsFeasts'
 import {
   SaintIcon,
   DailyWalkIcon,
@@ -50,7 +50,32 @@ function Home() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
   const today = getLocalDateKey()
-  useEffect(() => { prefetchSaintsToday(today, lang) }, [today, lang])
+  const openingSaints=useRef(null)
+  const [saintsPending,setSaintsPending]=useState(false)
+  useEffect(() => {
+    void prefetchSaintsToday(today, lang)
+    return ()=>{openingSaints.current=null}
+  }, [today, lang])
+
+  async function openRow(path) {
+    if(path!==SAINTS_PATH) {
+      openingSaints.current=null
+      navigate(path)
+      return
+    }
+    if(openingSaints.current) return
+    if(peekSaintsToday(today,lang)) {navigate(path);return}
+    const attempt={}
+    openingSaints.current=attempt
+    setSaintsPending(true)
+    // Stay on the complete Home screen while the approved article and
+    // decoded artwork are prepared. No partially painted Saints page.
+    await prefetchSaintsToday(today,lang)
+    if(openingSaints.current!==attempt) return
+    openingSaints.current=null
+    setSaintsPending(false)
+    navigate(path)
+  }
 
   // Only trust this cache if it is for TODAY. cached_home_data is shared
   // with the home screen and the theme, so a leftover entry from another
@@ -106,7 +131,8 @@ function Home() {
             <button
               key={key}
               className="home-row"
-              onClick={() => navigate(path)}
+              aria-busy={key==='saints'&&saintsPending}
+              onClick={() => void openRow(path)}
             >
               <span className="home-row-icon">
                 <Icon />

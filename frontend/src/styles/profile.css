@@ -567,3 +567,6 @@
 .my-saint-controls { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
 .my-saint-controls .routine-link { font-size:12px; flex:1 1 auto; }
 .my-saints-page :is(button,a):focus-visible,.sf-my-saints-actions button:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+
+/* Saved artwork reserves its space before the image finishes loading. */
+.my-saint-art .sf-artwork img { height:125px; width:100%; object-fit:contain; }

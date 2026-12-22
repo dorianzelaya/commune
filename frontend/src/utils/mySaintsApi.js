@@ -1,6 +1,20 @@
 import API_URL from '../config'
 import { prayerAccount } from './prayerHistoryCore.js'
 import { validRecordId,validPreference,validSavedList } from './mySaints.js'
+import { createMySaintsCache } from './mySaintsCache.js'
+
+const listCache=createMySaintsCache()
+const profileKey=()=>localStorage.getItem('saints_calendar_profile')==='us_ascension_thursday'?'us_ascension_thursday':'us_ascension_sunday'
+const cacheKey=(account,lang)=>JSON.stringify([localStorage.getItem('token'),account,lang,profileKey()])
+export function clearMySaintsCache(){listCache.clear()}
+export function peekMySaints(account,lang='en') {
+  if(!account || prayerAccount(localStorage.getItem('token'))!==account) return null
+  return listCache.peek(cacheKey(account,lang))
+}
+export function prefetchMySaints(account,lang='en') {
+  if(!account || prayerAccount(localStorage.getItem('token'))!==account || navigator.onLine===false) return Promise.resolve(null)
+  return listCache.load(cacheKey(account,lang),()=>mySaintsRequest(account,{lang})).catch(()=>null)
+}
 
 export async function mySaintsRequest(account,{type,id,preference,lang='en',signal}={}) {
   const token=localStorage.getItem('token')
@@ -13,11 +27,12 @@ export async function mySaintsRequest(account,{type,id,preference,lang='en',sign
   if(signal?.aborted) abort()
   signal?.addEventListener('abort',abort,{once:true})
   const timeout=setTimeout(abort,8000)
-  const check=()=>{if(controller.signal.aborted || prayerAccount(localStorage.getItem('token'))!==account) throw Error('session')}
+  const check=()=>{if(controller.signal.aborted || localStorage.getItem('token')!==token) throw Error('session')}
   try {
-    const profile=localStorage.getItem('saints_calendar_profile')==='us_ascension_thursday'?'us_ascension_thursday':'us_ascension_sunday'
+    const profile=profileKey()
     const path='/auth/my-saints'+(single?'/'+type+'/'+encodeURIComponent(id):'?'+new URLSearchParams({lang,profile}))
     const writing=preference!==undefined
+    if(writing) clearMySaintsCache()
     const res=await fetch(API_URL+path,{method:writing?'PUT':'GET',
       headers:{Authorization:'Bearer '+token,...(writing?{'Content-Type':'application/json'}:{})},
       ...(writing?{body:JSON.stringify({account_id:account,preference})}:{}),
@@ -27,6 +42,7 @@ export async function mySaintsRequest(account,{type,id,preference,lang='en',sign
     const data=await res.json()
     check()
     if(single) {
+      if(writing) clearMySaintsCache()
       if(data.account_id!==account || !validPreference(data.preference)) throw Error('response')
       return data.preference
     }
