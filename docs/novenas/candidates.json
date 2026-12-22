@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "publication": "research-only",
+  "review_date": "2026-12-21",
+  "entries": [
+    {
+      "id": "holy-spirit",
+      "title": {
+        "en": "Novena to the Holy Spirit",
+        "es": "Novena al Espíritu Santo"
+      },
+      "status": "draft",
+      "days": 9,
+      "form": "repeated-daily",
+      "source": {
+        "title": "The Raccolta, 1910 edition",
+        "edition": "London: Burns & Oates; New York, Chicago, Cincinnati: Benziger Bros., 1910",
+        "locator": "pp. 30–31, nos. 36, 41",
+        "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
+        "archive": "https://archive.org/details/theraccoltaorcol00unknuoft"
+      },
+      "rights": {
+        "us": "Historical edition published 1910; public domain in the US.",
+        "source_country": "Underlying traditional invocation predates the edition; exact 1910 English revision authorship not established. Draft uses new renderings of the historical Latin invocation.",
+        "translation": "New editorial English and Spanish renderings; not official liturgical translations.",
+        "status": "pending-review"
+      },
+      "daily": {
+        "en": "Come, Holy Spirit, fill the hearts of your faithful, and kindle within them the fire of your love.",
+        "es": "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor."
+      },
+      "instructions": {
+        "en": "Each day, bring your intention before God, pray the invocation, and spend a little time in silent prayer.",
+        "es": "Cada día, presenta tu intención ante Dios, reza la invocación y dedica un momento a la oración en silencio."
+      },
+      "review": [
+        "Check exact scan against the Latin source and review both renderings.",
+        "Label as a simple daily devotional form using a traditional invocation, not the nine distinct prayers of the Seven Gifts novena."
+      ]
+    },
+    {
+      "id": "sacred-heart",
+      "title": {
+        "en": "Novena to the Sacred Heart of Jesus",
+        "es": "Novena al Sagrado Corazón de Jesús"
+      },
+      "status": "draft",
+      "days": 9,
+      "form": "repeated-daily",
+      "source": {
+        "title": "The Raccolta, 1910 edition",
+        "edition": "London: Burns & Oates; New York, Chicago, Cincinnati: Benziger Bros., 1910",
+        "locator": "p. 133, no. 152; no. 160, short invocation",
+        "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=153",
+        "archive": "https://archive.org/details/theraccoltaorcol00unknuoft",
+        "additional_candidate": "https://manualistpress.com/novenas/novena-for-the-feast-of-the-sacred-heart-dominican-manual-1913/"
+      },
+      "rights": {
+        "us": "Historical edition published 1910; public domain in the US.",
+        "source_country": "Traditional invocation documented in the 1910 collection with earlier 1868 reference; verify exact historical edition and wording.",
+        "translation": "New editorial English and Spanish renderings of the historical invocation, not a verbatim modern publication.",
+        "status": "pending-review"
+      },
+      "daily": {
+        "en": "Jesus, gentle and humble in heart, shape my heart to resemble yours.",
+        "es": "Jesús, manso y humilde de corazón, haz que mi corazón sea como el tuyo."
+      },
+      "instructions": {
+        "en": "Each day, bring your intention before Jesus, pray the invocation, and reflect quietly on his love and humility.",
+        "es": "Cada día, presenta tu intención ante Jesús, reza la invocación y medita en silencio sobre su amor y humildad."
+      },
+      "review": [
+        "Verify the printed invocation and review both renderings.",
+        "Consider the fuller 1913 Dominican Manual form before selecting the launch edition; do not present this simple form as that full text."
+      ]
+    },
+    {
+      "id": "st-joseph",
+      "title": {
+        "en": "Novena to Saint Joseph",
+        "es": "Novena a san José"
+      },
+      "status": "source-located",
+      "days": 9,
+      "form": "distinct-daily",
+      "source": {
+        "title": "The Catholic Prayer Book and Manual of Meditations",
+        "edition": "Patrick Francis Moran, Dublin: Browne and Nolan, 1883",
+        "locator": "pp. 603–607 (section begins at p. 603; verify ending)",
+        "url": "https://archive.org/details/TheCatholicPrayerBookAndManual",
+        "catalog": "https://openlibrary.org/books/OL25895951M/The_Catholic_Prayer_Book_And_Manual_Of_Meditations",
+        "transcription": "https://en.wikisource.org/wiki/The_Catholic_Prayer_Book_and_Manual_of_Meditations/Novena_of_St._Joseph"
+      },
+      "rights": {
+        "us": "1883 edition public domain in US.",
+        "source_country": "Historical Irish publication; confirm authorship of specific prayers and any translation before release.",
+        "translation": "No Spanish edition selected; locate historical translation or prepare and review a new one.",
+        "status": "pending-review"
+      },
+      "review": [
+        "Compare all nine days and recurring prayer instructions against scans.",
+        "Verify the exact edition and rights; no modern adaptation assumed cleared."
+      ]
+    },
+    {
+      "id": "st-jude",
+      "title": {
+        "en": "Novena to Saint Jude",
+        "es": "Novena a san Judas Tadeo"
+      },
+      "status": "source-located",
+      "days": 9,
+      "form": "repeated-daily",
+      "source": {
+        "title": "Life of St. Jude Thaddeus: Helper in Despaired of Cases",
+        "edition": "William A. Marchant, O.P.; Chicago: Shrine of St. Jude Thaddeus, Dominican Fathers, 1929",
+        "locator": "pp. 19–21, First Form",
+        "url": "https://archive.org/details/lifeofstjudethad00marc",
+        "catalog": "https://ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/lifeofstjudethad00marc",
+        "transcription": "https://manualistpress.com/novenas/novena-to-st-jude-thaddeus-chicago-1929/"
+      },
+      "rights": {
+        "us": "1929 US publication is public domain in US as of 2025.",
+        "source_country": "US publication; worldwide term and any later edition or translation rights not verified.",
+        "translation": "No Spanish edition selected; review original translation or historic source.",
+        "status": "pending-review"
+      },
+      "review": [
+        "Inspect original title, copyright and prayer pages; distinguish this Chicago edition from other 1929 editions.",
+        "Review devotional language, recurring prayers and translation; do not claim guaranteed outcomes."
+      ]
+    },
+    {
+      "id": "divine-mercy",
+      "title": {
+        "en": "Divine Mercy Novena",
+        "es": "Novena a la Divina Misericordia"
+      },
+      "status": "rights-held",
+      "days": 9,
+      "form": "distinct-daily",
+      "source": {
+        "title": "The Divine Mercy Novena of Chaplets",
+        "edition": "Marian Fathers official devotional site",
+        "locator": "Nine daily intentions and prayers",
+        "url": "https://thedivinemercy.org/message/devotions/novena",
+        "permissions": "https://thedivinemercy.org/house/copyright"
+      },
+      "rights": {
+        "us": "Publisher asserts rights in English and Spanish Diary versions and requires written permission for digital application use.",
+        "source_country": "Original Polish text and translation rights require separate investigation.",
+        "translation": "No official English or Spanish text reproduced.",
+        "status": "permission-required"
+      },
+      "review": [
+        "Obtain written app distribution permission for exact texts or establish a separately lawful edition.",
+        "Do not use copyrighted Divine Mercy images without separate clearance."
+      ]
+    }
+  ]
+}
