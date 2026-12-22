@@ -1,25 +1,35 @@
+import { useState } from 'react'
 import { Heart,Shield } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useLang } from '../i18n/LanguageContext'
 import { prayerAccount } from '../utils/prayerHistoryCore.js'
-import { canSaveSaint,toggleSaintPreference } from '../utils/mySaints.js'
+import { canSaveSaint,hasSaintMembership } from '../utils/mySaints.js'
 import { useMySaints } from '../utils/useMySaints.js'
 
 function Actions({account,type,id}) {
   const {t}=useLang()
   const {value,busy,error,online,run}=useMySaints(account,{type,id})
-  const disabled=busy||!online||value===null
-  return <section className="sf-my-saints-actions" aria-busy={busy} aria-label={t('mySaints.title')}>
-    <button type="button" className="routine-small" aria-pressed={value==='favorite'} disabled={disabled}
-      onClick={()=>void run({preference:toggleSaintPreference(value,'favorite')})}>
-      <Heart size={17} fill={value==='favorite'?'currentColor':'none'} aria-hidden="true"/>
-      {t(value==='favorite'?'mySaints.saved':'mySaints.add')}
+  const [pending,setPending]=useState(null)
+  const unavailable=!online||value===null
+  async function change(membership) {
+    if(unavailable||busy||pending) return
+    setPending(membership)
+    try { await run({membership,selected:!hasSaintMembership(value,membership)}) }
+    finally { setPending(null) }
+  }
+  function action(membership,Icon,addKey,removeKey) {
+    const selected=hasSaintMembership(value,membership)
+    return <button type="button" className="routine-small sf-saint-action"
+      aria-pressed={selected} aria-disabled={unavailable||busy||!!pending}
+      aria-busy={pending===membership} disabled={unavailable}
+      onClick={()=>void change(membership)}>
+      <Icon size={17} fill={selected?'currentColor':'none'} aria-hidden="true"/>
+      {t(selected?removeKey:addKey)}
     </button>
-    <button type="button" className="routine-small" aria-pressed={value==='patron'} disabled={disabled}
-      onClick={()=>void run({preference:toggleSaintPreference(value,'patron')})}>
-      <Shield size={17} fill={value==='patron'?'currentColor':'none'} aria-hidden="true"/>
-      {t(value==='patron'?'mySaints.isPatron':'mySaints.makePatron')}
-    </button>
+  }
+  return <section className="sf-my-saints-actions" aria-label={t('mySaints.title')}>
+    {action('favorite',Heart,'mySaints.addFavorite','mySaints.removeFavorite')}
+    {action('patron',Shield,'mySaints.makePatron','mySaints.removePatron')}
     {!online && <p className="routine-muted" role="status">{t('mySaints.offline')}</p>}
     {error && <div className="routine-error" role="alert"><p>{t(error)}</p><button type="button" className="routine-link" disabled={busy||!online} onClick={()=>void run()}>{t('routine.retry')}</button></div>}
   </section>

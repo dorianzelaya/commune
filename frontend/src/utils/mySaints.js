@@ -1,5 +1,5 @@
 export const validRecordId = id => typeof id==='string' && id.length<=120 && /^[a-z][a-z0-9_-]*(?::[a-z][a-z0-9_-]*)?$/.test(id)
-export const validPreference = p => ['none','favorite','patron'].includes(p)
+export const validPreference = p => ['none','favorite','patron','both'].includes(p)
 export function canSaveSaint(data,type) {
   if(data?.meta?.visibility!=='approved' || !validRecordId(data.id)) return false
   if(type==='celebration') return ['individual_saint','blessed'].includes(data.kind) && !data.primary_biographies?.length
@@ -11,7 +11,7 @@ export function validSavedList(data,account,lang) {
   const seen=new Set()
   return data.items.every(row=>{
     if(!row || !validRecordId(row.id) || !['identity','celebration'].includes(row.type) ||
-       !['favorite','patron'].includes(row.preference) || typeof row.available!=='boolean') return false
+       !['favorite','patron','both'].includes(row.preference) || typeof row.available!=='boolean') return false
     const key=row.type+':'+row.id
     if(seen.has(key)) return false
     seen.add(key)
@@ -25,13 +25,17 @@ export function saintPath(type,id) {
 }
 export function splitSaints(items,lang) {
   const sort=(a,b)=>(a.name||a.id).localeCompare(b.name||b.id,lang)
-  return {patrons:items.filter(x=>x.preference==='patron').sort(sort),
-    favorites:items.filter(x=>x.preference==='favorite').sort(sort)}
+  return {patrons:items.filter(x=>hasSaintMembership(x.preference,'patron')).sort(sort),
+    favorites:items.filter(x=>hasSaintMembership(x.preference,'favorite')).sort(sort)}
 }
 
-// A saint belongs to one collection at a time. Removing a designation
-// never silently adds the saint to the other collection.
-export function toggleSaintPreference(current, selected) {
-  if (!validPreference(current) || !['favorite','patron'].includes(selected)) return current
-  return current===selected?'none':selected
+// The two memberships are independent. 'both' belongs in both lists.
+export function hasSaintMembership(current, membership) {
+  return ['favorite','patron'].includes(membership) && (current===membership || current==='both')
+}
+export function toggleSaintPreference(current, membership) {
+  if(!validPreference(current) || !['favorite','patron'].includes(membership)) return current
+  const favorite=hasSaintMembership(current,'favorite') !== (membership==='favorite')
+  const patron=hasSaintMembership(current,'patron') !== (membership==='patron')
+  return favorite && patron?'both':favorite?'favorite':patron?'patron':'none'
 }

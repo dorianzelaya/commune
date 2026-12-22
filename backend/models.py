@@ -178,3 +178,5 @@ class SavedSaint(Base):
     record_type = Column(String(12), primary_key=True)
     record_id = Column(String(120), primary_key=True)
     patron = Column(Boolean, nullable=False, default=False)
+    # NULL is a legacy row: the original patron flag selected one category.
+    favorite = Column(Boolean, nullable=True)

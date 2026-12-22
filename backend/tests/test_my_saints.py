@@ -30,8 +30,8 @@ class SavedSaintTest(unittest.TestCase):
         record = SimpleNamespace(kind="individual_saint", subjects=[], artwork=None,
                                  text=SimpleNamespace(at=lambda lang: SimpleNamespace(name="Joseph" if lang=="en" else "José")))
         directory = SimpleNamespace(celebrations={"joseph":record,"group":SimpleNamespace(kind="saint_group")}, identities={})
-        def put(id, value, i=0, account=None):
-            return client.put(url+"/celebration/"+id, headers=headers[i], json={"account_id":account or ids[i],"preference":value})
+        def put(id, membership, selected=True, i=0, account=None):
+            return client.put(url+"/celebration/"+id, headers=headers[i], json={"account_id":account or ids[i],"membership":membership,"selected":selected})
         def get(i=0):
             return client.get(url+"/celebration/joseph", headers=headers[i])
         with patch("routers.my_saints_routes.approved_directory",return_value=("release",directory)), patch("routers.my_saints_routes.feast_dates",return_value={"joseph":"2026-03-19"}):
@@ -40,17 +40,37 @@ class SavedSaintTest(unittest.TestCase):
             self.assertEqual(put("joseph","patron").status_code,200)
             self.assertEqual(put("joseph","patron").status_code,200)
             self.assertEqual(get(1).json()["preference"],"none")
-            self.assertEqual(put("joseph","favorite",1,ids[0]).status_code,403)
+            self.assertEqual(put("joseph","favorite",i=1,account=ids[0]).status_code,403)
             self.assertEqual(put("group","patron").status_code,422)
             self.assertEqual(put("missing","favorite").status_code,422)
-            self.assertEqual(put("joseph","favorite").json()["preference"],"favorite")
+            self.assertEqual(get().json()["preference"],"patron")
+            self.assertEqual(put("joseph","favorite").json()["preference"],"both")
+            self.assertEqual(put("joseph","favorite",False).json()["preference"],"patron")
+            self.assertEqual(put("joseph","favorite").json()["preference"],"both")
+            self.assertEqual(put("joseph","patron",False).json()["preference"],"favorite")
+            self.assertEqual(put("joseph","patron").json()["preference"],"both")
             rows=client.get(url,headers=headers[0],params={"lang":"es"}).json()["items"]
             self.assertEqual(len(rows),1)
             self.assertEqual(rows[0]["name"],"José")
             self.assertEqual(rows[0]["feast_date"],"2026-03-19")
-            self.assertEqual(put("joseph","none").status_code,200)
+            self.assertEqual(rows[0]["preference"],"both")
+            self.assertEqual(put("joseph","patron",False).json()["preference"],"favorite")
+            self.assertEqual(put("joseph","favorite",False).status_code,200)
             self.assertEqual(get().json()["preference"],"none")
             self.assertEqual(client.get(url,headers=headers[0]).json()["items"],[])
+            # Legacy rows retain only the category explicitly stored before migration.
+            with SessionLocal() as db:
+                db.add(models.SavedSaint(user_id=int(ids[0]),record_type="celebration",record_id="joseph",patron=False,favorite=None))
+                db.commit()
+            self.assertEqual(get().json()["preference"],"favorite")
+            self.assertEqual(put("joseph","patron").json()["preference"],"both")
+            self.assertEqual(put("joseph","favorite",False).json()["preference"],"patron")
+            self.assertEqual(put("joseph","patron",False).json()["preference"],"none")
+            with SessionLocal() as db:
+                db.add(models.SavedSaint(user_id=int(ids[0]),record_type="celebration",record_id="joseph",patron=True,favorite=None))
+                db.commit()
+            self.assertEqual(get().json()["preference"],"patron")
+            self.assertEqual(put("joseph","patron",False).json()["preference"],"none")
 
 if __name__ == "__main__":
     unittest.main()

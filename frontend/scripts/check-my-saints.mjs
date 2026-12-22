@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { validRecordId,validPreference,canSaveSaint,validSavedList,saintPath,splitSaints,toggleSaintPreference } from '../src/utils/mySaints.js'
+import { validRecordId,validPreference,canSaveSaint,validSavedList,saintPath,splitSaints,toggleSaintPreference,hasSaintMembership } from '../src/utils/mySaints.js'
 const meta={visibility:'approved',lang:'en',release_id:'release'}
 const saint={id:'joseph',kind:'individual_saint',meta,primary_biographies:[]}
 assert.ok(canSaveSaint(saint,'celebration'))
@@ -27,6 +27,22 @@ assert.equal(toggleSaintPreference('none','patron'),'patron')
 assert.equal(toggleSaintPreference('patron','patron'),'none')
 assert.equal(toggleSaintPreference('none','favorite'),'favorite')
 assert.equal(toggleSaintPreference('favorite','favorite'),'none')
-assert.equal(toggleSaintPreference('patron','favorite'),'favorite')
-assert.equal(toggleSaintPreference('favorite','patron'),'patron')
+assert.equal(toggleSaintPreference('patron','favorite'),'both')
+assert.equal(toggleSaintPreference('favorite','patron'),'both')
 assert.deepEqual(splitSaints([a],'en'),{patrons:[a],favorites:[]})
+
+assert.equal(toggleSaintPreference('both','favorite'),'patron')
+assert.equal(toggleSaintPreference('both','patron'),'favorite')
+for(const current of ['none','favorite','patron','both']) {
+  for(const membership of ['favorite','patron']) {
+    const other=membership==='favorite'?'patron':'favorite'
+    const next=toggleSaintPreference(current,membership)
+    assert.equal(hasSaintMembership(next,membership),!hasSaintMembership(current,membership))
+    assert.equal(hasSaintMembership(next,other),hasSaintMembership(current,other))
+    assert.equal(toggleSaintPreference(next,membership),current)
+  }
+}
+const both={...a,preference:'both'}
+assert.ok(validSavedList({account_id:'1',items:[both]},'1','en'))
+assert.deepEqual(splitSaints([both],'en'),{patrons:[both],favorites:[both]})
+console.log('All independent membership transitions and dual-list membership passed.')

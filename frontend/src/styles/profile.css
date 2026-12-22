@@ -550,8 +550,23 @@
 /* Private saint collection, using the existing gold section headings and surfaces. */
 .sf-my-saints-actions { display:grid; gap:8px; margin:16px 0 22px; }
 .sf-my-saints-actions > button { display:flex; align-items:center; justify-content:center; gap:8px; width:100%; }
-.sf-my-saints-actions button[aria-pressed=true] { background:var(--glass-card); }
-.sf-my-saints-actions button:disabled,.my-saints-page button:disabled { opacity:.5; cursor:default; }
+.sf-my-saints-actions > .sf-saint-action {
+  background:transparent;
+  color:var(--gold);
+  opacity:1;
+  -webkit-tap-highlight-color:transparent;
+}
+.sf-my-saints-actions > .sf-saint-action[aria-pressed=true] {
+  background:transparent;
+  border-color:var(--gold);
+  font-weight:600;
+}
+.sf-my-saints-actions > .sf-saint-action:active:not([aria-disabled=true]) {
+  background:var(--glass-card);
+}
+.sf-my-saints-actions > .sf-saint-action[aria-busy=true] { cursor:progress; }
+.sf-my-saints-actions > .sf-saint-action:disabled { opacity:.5; cursor:default; }
+.my-saints-page button:disabled { opacity:.5; cursor:default; }
 .my-saints-browse { display:flex; align-items:center; justify-content:space-between; text-decoration:none; }
 .my-saints-group { margin-top:20px; }
 .my-saint-row { padding:14px; }

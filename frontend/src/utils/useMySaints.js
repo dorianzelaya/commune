@@ -19,7 +19,7 @@ export function useMySaints(account,query) {
     task.current=controller
     setBusy(true);setError(null)
     try {
-      const isListRead=query.id===undefined && options.id===undefined && options.preference===undefined
+      const isListRead=query.id===undefined && options.id===undefined && options.membership===undefined
       const result=isListRead
         ? await prefetchMySaints(account,query.lang)
         : await mySaintsRequest(account,{...query,...options,signal:controller.signal})
@@ -29,7 +29,7 @@ export function useMySaints(account,query) {
         else setValue(result)
       }
     } catch {
-      if(task.current===controller) setError(options.preference===undefined?'mySaints.loadError':'mySaints.saveError')
+      if(task.current===controller) setError(options.membership===undefined?'mySaints.loadError':'mySaints.saveError')
     } finally {
       if(task.current===controller) {task.current=null;setBusy(false)}
     }

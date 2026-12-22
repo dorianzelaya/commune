@@ -2,8 +2,8 @@
 from datetime import date
 from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException, Response
-from pydantic import BaseModel, ValidationError
-from sqlalchemy import delete, text, bindparam
+from pydantic import BaseModel, StrictBool, ValidationError
+from sqlalchemy import delete, text, bindparam, func
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 from sqlalchemy.exc import DBAPIError
@@ -17,11 +17,12 @@ import models
 
 router = APIRouter(prefix="/auth/my-saints", tags=["my-saints"])
 RecordType = Literal["celebration", "identity"]
-Preference = Literal["favorite", "patron", "none"]
+Membership = Literal["favorite", "patron"]
 
 class Change(BaseModel):
     account_id: str
-    preference: Preference
+    membership: Membership
+    selected: StrictBool
 
 def guard(response, user, account_id=None):
     response.headers["Cache-Control"] = "private, no-store"
@@ -54,7 +55,12 @@ def eligible(directory, kind, record_id):
     return None
 
 def preference(row):
-    return "none" if row is None else "patron" if row.patron else "favorite"
+    if row is None:
+        return "none"
+    favorite = not row.patron if row.favorite is None else row.favorite
+    if favorite and row.patron:
+        return "both"
+    return "favorite" if favorite else "patron" if row.patron else "none"
 
 def scoped(db, user, kind, record_id):
     return db.query(models.SavedSaint).filter_by(user_id=user.id, record_type=kind, record_id=record_id)
@@ -95,7 +101,10 @@ def list_saved(response: Response, lang: published.Lang = "en", profile: Profile
         raise HTTPException(503, "Approved calendar unavailable") from None
     items = []
     for row, record in records:
-        item = {"id": row.record_id, "type": row.record_type, "preference": preference(row),
+        state = preference(row)
+        if state == "none":
+            continue
+        item = {"id": row.record_id, "type": row.record_type, "preference": state,
                 "available": record is not None}
         if record is not None:
             item["meta"] = published.Meta(release_id=release, lang=lang).model_dump()
@@ -119,20 +128,28 @@ def change_saved(kind: RecordType, record_id: published.RecordId, payload: Chang
                  user: models.User = Depends(get_current_user), db: Session = Depends(get_db)):
     guard(response, user, payload.account_id)
     model = models.SavedSaint
-    if payload.preference == "none":
-        # Removal is allowed even if a later release withdraws the record.
-        db.execute(delete(model).where(model.user_id == user.id,
-                   model.record_type == kind, model.record_id == record_id))
-    else:
+    if payload.selected:
         _, directory = approved_directory(db)
         if eligible(directory, kind, record_id) is None:
             raise HTTPException(422, "Not an eligible individual saint profile")
-        insert = {"postgresql": pg_insert, "sqlite": sqlite_insert}.get(db.get_bind().dialect.name)
-        if insert is None:
-            raise HTTPException(503, "Unsupported database")
-        db.execute(insert(model).values(user_id=user.id, record_type=kind, record_id=record_id,
-                   patron=payload.preference == "patron").on_conflict_do_update(
-                   index_elements=["user_id", "record_type", "record_id"],
-                   set_={"patron": payload.preference == "patron"}))
+    # Atomic per-membership upsert: concurrent changes to different flags
+    # do not overwrite one another. Materialize the legacy favorite value
+    # before changing a legacy patron flag. Removal does not require the
+    # record to remain in the approved catalog.
+    insert = {"postgresql": pg_insert, "sqlite": sqlite_insert}.get(db.get_bind().dialect.name)
+    if insert is None:
+        raise HTTPException(503, "Unsupported database")
+    changes = {payload.membership: payload.selected}
+    if payload.membership == "patron":
+        changes["favorite"] = func.coalesce(model.favorite, ~model.patron)
+    db.execute(insert(model).values(
+        user_id=user.id, record_type=kind, record_id=record_id,
+        favorite=payload.selected if payload.membership == "favorite" else False,
+        patron=payload.selected if payload.membership == "patron" else False
+    ).on_conflict_do_update(
+        index_elements=["user_id", "record_type", "record_id"], set_=changes))
+    db.execute(delete(model).where(
+        model.user_id == user.id, model.record_type == kind, model.record_id == record_id,
+        model.favorite.is_(False), model.patron.is_(False)))
     db.commit()
-    return {"account_id": str(user.id), "preference": payload.preference}
+    return {"account_id": str(user.id), "preference": preference(scoped(db, user, kind, record_id).first())}

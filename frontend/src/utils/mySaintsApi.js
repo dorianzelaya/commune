@@ -16,12 +16,13 @@ export function prefetchMySaints(account,lang='en') {
   return listCache.load(cacheKey(account,lang),()=>mySaintsRequest(account,{lang})).catch(()=>null)
 }
 
-export async function mySaintsRequest(account,{type,id,preference,lang='en',signal}={}) {
+export async function mySaintsRequest(account,{type,id,membership,selected,lang='en',signal}={}) {
   const token=localStorage.getItem('token')
   if(!account || prayerAccount(token)!==account) throw Error('session')
   const single=id!==undefined
   if(single && (!validRecordId(id)||!['identity','celebration'].includes(type))) throw Error('record')
-  if(preference!==undefined && (!single||!validPreference(preference))) throw Error('preference')
+  const writing=membership!==undefined || selected!==undefined
+  if(writing && (!single||!['favorite','patron'].includes(membership)||typeof selected!=='boolean')) throw Error('preference')
   const controller=new AbortController()
   const abort=()=>controller.abort()
   if(signal?.aborted) abort()
@@ -31,11 +32,10 @@ export async function mySaintsRequest(account,{type,id,preference,lang='en',sign
   try {
     const profile=profileKey()
     const path='/auth/my-saints'+(single?'/'+type+'/'+encodeURIComponent(id):'?'+new URLSearchParams({lang,profile}))
-    const writing=preference!==undefined
     if(writing) clearMySaintsCache()
     const res=await fetch(API_URL+path,{method:writing?'PUT':'GET',
       headers:{Authorization:'Bearer '+token,...(writing?{'Content-Type':'application/json'}:{})},
-      ...(writing?{body:JSON.stringify({account_id:account,preference})}:{}),
+      ...(writing?{body:JSON.stringify({account_id:account,membership,selected})}:{}),
       signal:controller.signal,cache:'no-store'})
     check()
     if(!res.ok) throw Error('request')

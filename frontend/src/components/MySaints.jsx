@@ -3,7 +3,7 @@ import { ChevronRight } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useLang } from '../i18n/LanguageContext'
 import { prayerAccount } from '../utils/prayerHistoryCore.js'
-import { saintPath,splitSaints } from '../utils/mySaints.js'
+import { saintPath,splitSaints,hasSaintMembership } from '../utils/mySaints.js'
 import { useMySaints } from '../utils/useMySaints.js'
 import { approvedCelebrationArtwork } from '../utils/saintsArtwork.js'
 import { formatCivilDate,validCivilDate } from '../saintsFeasts'
@@ -13,13 +13,14 @@ function SavedList({account,lang}) {
   const {t}=useLang()
   const {value,busy,error,online,run,setValue}=useMySaints(account,{lang})
   const {patrons,favorites}=splitSaints(value||[],lang)
-  function change(row,preference) {
-    void run({type:row.type,id:row.id,preference},result=>{
+  function change(row,membership,selected) {
+    void run({type:row.type,id:row.id,membership,selected},result=>{
       setValue(old=>old?.flatMap(item=>item.id===row.id&&item.type===row.type?
         result==='none'?[]:[{...item,preference:result}]:[item]))
     })
   }
-  function section(items,key) {
+  function section(items,key,membership) {
+    const other=membership==='patron'?'favorite':'patron'
     return <section className="my-saints-group">
       <h2 className="profile-section-label">{t(key)}</h2>
       {items.length===0?<p className="routine-muted">{t('mySaints.emptyGroup')}</p>:<div className="profile-section">
@@ -36,8 +37,8 @@ function SavedList({account,lang}) {
               {artwork.contextual && <p className="routine-muted">{artwork.caption}</p>}
             </div>}
             <div className="my-saint-controls">
-              {row.available && <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,row.preference==='patron'?'none':'patron')}>{t(row.preference==='patron'?'mySaints.removePatron':'mySaints.makePatron')}</button>}
-              <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,'none')}>{t('mySaints.remove')}</button>
+              {row.available && !hasSaintMembership(row.preference,other) && <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,other,true)}>{t(other==='patron'?'mySaints.makePatron':'mySaints.addFavorite')}</button>}
+              <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,membership,false)}>{t(membership==='patron'?'mySaints.removePatron':'mySaints.removeFavorite')}</button>
             </div>
           </article>
         })}
@@ -50,8 +51,8 @@ function SavedList({account,lang}) {
     {!online && <p className="routine-note" role="status">{t('mySaints.offline')}</p>}
     {error && <div className="routine-error" role="alert"><p>{t(error)}</p><button type="button" className="routine-link" disabled={busy||!online} onClick={()=>void run()}>{t('routine.retry')}</button></div>}
     {value===null?(!error&&online&&<p className="routine-note" role="status">{t('common.loading')}</p>):<>
-      {section(patrons,'mySaints.patrons')}
-      {section(favorites,'mySaints.favorites')}
+      {section(patrons,'mySaints.patrons','patron')}
+      {section(favorites,'mySaints.favorites','favorite')}
     </>}
   </div>
 }

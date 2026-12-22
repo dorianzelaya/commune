@@ -6,6 +6,7 @@ from routers import readings_routes
 from routers import struggle_routes
 from routers.bible_routes import router as bible_router
 import models
+from saved_saints_migration import ensure_saved_saint_favorite
 from routers.journal_routes import router as journal_router
 from routers.user_routes import router as user_router
 from routers.saints_feasts_routes import router as saints_feasts_router
@@ -16,6 +17,7 @@ from routers.my_saints_routes import router as my_saints_router
 
 
 Base.metadata.create_all(bind=engine)
+ensure_saved_saint_favorite(engine)
 
 app = FastAPI()
 
