@@ -534,3 +534,15 @@
 .routine-optional { padding:0 16px 8px; }
 .routine-optional h4.profile-section-label { margin:12px 0 5px; }
 .routine-optional .routine-muted { margin-bottom:10px; }
+
+/* Only the grip captures touch; normal scrolling elsewhere is unchanged. */
+.routine-reorder-hint { margin:8px 0; }
+.routine-order-list { position:relative; }
+.routine-order-item { position:relative; }
+.routine-order-item.is-reordering { transition:transform 120ms ease-out; }
+.routine-order-item.is-dragged { z-index:2; background:var(--page-deep); border-radius:8px; box-shadow:0 4px 14px #0004,0 0 0 1px var(--gold); user-select:none; }
+.routine-order-controls .routine-drag-grip { display:grid; place-items:center; touch-action:none; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; cursor:grab; }
+.routine-drag-grip svg { width:21px; height:21px; pointer-events:none; }
+.is-dragged .routine-drag-grip { cursor:grabbing; }
+.routine-position-picker { padding:4px 0 12px; }
+@media(prefers-reduced-motion:reduce) { .routine-order-item.is-reordering { transition:none; } }

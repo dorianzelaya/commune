@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict'
+import { reorderPractice,dragLayout,rowDragOffset,edgeScrollSpeed } from '../src/utils/routineReorder.js'
+const a={id:'a',schedule:{frequency:'weekly',days:[0]}},b={id:'b'},c={id:'c'},d={id:'d'}
+const items=[a,b,c,d]
+assert.deepEqual(reorderPractice(items,'a',3),[b,c,d,a])
+assert.deepEqual(reorderPractice(items,'d',0),[d,a,b,c])
+assert.deepEqual(reorderPractice(items,'b',2),[a,c,b,d])
+assert.equal(reorderPractice(items,'b',1),items)
+assert.equal(reorderPractice(items,'missing',1),items)
+assert.equal(reorderPractice(items,'a',-1),items)
+assert.equal(reorderPractice(items,'a',1.5),items)
+assert.equal(reorderPractice(items,'a',4),items)
+assert.equal(reorderPractice(items,'a',2)[2],a)
+assert.deepEqual(items,[a,b,c,d])
+const rows=[{top:0,height:50},{top:50,height:100},{top:150,height:40},{top:190,height:60}]
+let p=dragLayout(rows,0,240,25)
+assert.equal(p.to,3)
+assert.equal(p.offset,200)
+assert.deepEqual(rows.map((_,i)=>rowDragOffset(i,p)),[200,-50,-50,-50])
+p=dragLayout(rows,3,-10,20)
+assert.equal(p.to,0)
+assert.equal(p.offset,-190)
+assert.deepEqual(rows.map((_,i)=>rowDragOffset(i,p)),[60,60,60,-190])
+assert.equal(dragLayout(rows,1,75,25).to,1)
+assert.equal(dragLayout(rows,1,-100,25).to,0)
+assert.equal(dragLayout(rows,1,1000,25).to,3)
+assert.equal(dragLayout(rows,9,75,25),null)
+assert.equal(rowDragOffset(0,null),0)
+assert.equal(edgeScrollSpeed(200,0,400),0)
+assert.equal(edgeScrollSpeed(-20,0,400),-18)
+assert.equal(edgeScrollSpeed(420,0,400),18)
+assert.ok(edgeScrollSpeed(380,0,400)>0)
+console.log('Routine drag insertion, variable row sizes, and edge scrolling passed.')
