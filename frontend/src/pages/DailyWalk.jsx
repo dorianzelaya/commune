@@ -2,7 +2,7 @@ import { useNavigate, useLocation } from 'react-router-dom'
 import { savedVerseNumbers } from '../utils/savedVerses'
 import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useLayoutEffect } from 'react'
 import PrayerStreak from '../components/PrayerStreak'
 import DailyRoutine from '../components/DailyRoutine'
 import PrayerIntentions from '../components/PrayerIntentions'
@@ -126,6 +126,7 @@ function DailyWalk() {
   const {token}=useAuth()
   const account=prayerAccount(token)
   const openingSaints=useRef(null)
+  const scrollRef=useRef(null)
   const [saintsPending,setSaintsPending]=useState(false)
   const [savedIds, setSavedIds] = useState(getSavedIds)
   const [savedVerses, setSavedVerses] = useState(getSavedVerses)
@@ -220,11 +221,6 @@ function DailyWalk() {
     if (view === 'journal') loadJournal()
   }, [view])
 
-  useEffect(() => {
-    const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = 0
-  }, [view, selectedPrayerId])
-
   function handleUnsave(id) {
     setSavedIds(removeSavedPrayer(id))
     if (selectedPrayerId === id) setSelectedPrayerId(null)
@@ -248,6 +244,10 @@ function DailyWalk() {
     .filter(Boolean)
 
   const activeView = saintsView ? 'saints' : selectedPrayer ? 'prayer-detail' : view
+  const screenKey = activeView === 'prayer-detail' ? 'prayer:' + selectedPrayerId : activeView
+  useLayoutEffect(() => {
+    if (scrollRef.current) scrollRef.current.scrollTop = 0
+  }, [screenKey])
   const meta = VIEW_META[activeView] || VIEW_META.main
   const headerTitle = activeView === 'prayer-detail'
     ? selectedPrayer?.name
@@ -289,7 +289,7 @@ function DailyWalk() {
         )}
       </div>
 
-      <div className="page-content">
+      <div key={screenKey} ref={scrollRef} className="page-content">
 
         {activeView === 'intentions' && <PrayerIntentions />}
         {activeView === 'activity' && <PrayerActivity />}

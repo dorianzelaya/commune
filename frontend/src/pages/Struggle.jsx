@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback } from 'react'
+import { useState, useEffect, useRef, useCallback, useLayoutEffect } from 'react'
 import { useLang } from '../i18n/LanguageContext'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useNavigate, useSearchParams } from 'react-router-dom'
@@ -223,6 +223,8 @@ function readSeekState() {
 }
 
 function Struggle() {
+  const scrollRef = useRef(null)
+  const returnScroll = useRef(null)
   const { t, lang } = useLang()
   const navigate = useNavigate()
   // Two levels: the directory, where a category opens in place to show its
@@ -272,7 +274,7 @@ function Struggle() {
   // the directory and the passage view, so the listener is rebound when
   // the view changes.
   useEffect(() => {
-    const el = document.querySelector('.page-content')
+    const el = scrollRef.current
     if (!el) return
     const onScroll = () => { lastScroll.current = el.scrollTop }
     el.addEventListener('scroll', onScroll, { passive: true })
@@ -281,18 +283,19 @@ function Struggle() {
 
   // Put back where you were. Retried once because the list below the fold
   // may not have laid out on the first frame.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!saved) return
     if (!query && saved.q) setQuery(saved.q)
+    const scroller = scrollRef.current
     const top = saved.scroll || 0
     const put = () => {
-      const el = document.querySelector('.page-content')
-      if (el) el.scrollTop = top
+      if (restoring.current && scroller?.isConnected && scrollRef.current === scroller) scroller.scrollTop = top
     }
-    requestAnimationFrame(put)
+    put()
+    const frame = requestAnimationFrame(put)
     const t = setTimeout(put, 140)
     const done = setTimeout(() => { restoring.current = false }, 220)
-    return () => { clearTimeout(t); clearTimeout(done) }
+    return () => { cancelAnimationFrame(frame); clearTimeout(t); clearTimeout(done) }
   }, [])
 
   useEffect(() => {
@@ -356,15 +359,17 @@ function Struggle() {
   // expanded anything below the fold. Returning to the directory is left
   // alone here too, because handleBackFromResult restores the saved
   // position and an effect firing first would undo it.
-  useEffect(() => {
+  const screenKey = loading ? 'loading' : result ? 'result:' + selected : 'directory'
+  useLayoutEffect(() => {
     if (restoring.current) return
-    if (!result && !loading) return
-    const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = 0
-  }, [result, loading])
+    const el = scrollRef.current
+    if (!el) return
+    el.scrollTop = screenKey === 'directory' && returnScroll.current !== null ? returnScroll.current : 0
+    returnScroll.current = null
+  }, [screenKey])
 
   async function handleSelect(category) {
-    const el = document.querySelector('.page-content')
+    const el = scrollRef.current
     directoryScroll.current = el ? el.scrollTop : 0
     setSelected(category)
     setLoading(true)
@@ -545,6 +550,8 @@ function Struggle() {
     function reset() {
       try { localStorage.removeItem(SEEK_STATE) } catch {}
       restoring.current = false
+      returnScroll.current = null
+      if (scrollRef.current) scrollRef.current.scrollTop = 0
       lastScroll.current = 0
       setResult(null)
       setSelected('')
@@ -567,14 +574,10 @@ function Struggle() {
     setSelected('')
     setError('')
     setVerseIndex(0)
-    // The directory is behind this view, with the same group still open.
-    // Restoring the scroll after the state settles means reading one topic
-    // out of a long category does not cost you your place. Done here rather
-    // than in an effect so it cannot fire while a search is being typed.
-    requestAnimationFrame(() => {
-      const el = document.querySelector('.page-content')
-      if (el) el.scrollTop = directoryScroll.current
-    })
+    // Explicit return to the directory, not a fresh screen inheriting
+    // the passage's scroll. The layout effect consumes this once.
+    restoring.current = false
+    returnScroll.current = directoryScroll.current
   }
 
   // Same reasoning as openVerse: jumping to a figure's story is a lookup,
@@ -633,7 +636,7 @@ function Struggle() {
           <p className="readings-eyebrow">{t('seek.title')}</p>
           <h1 className="struggle-category-title">{seekLabel(selected, lang)}</h1>
         </div>
-        <div className="page-content">
+        <div key={screenKey} ref={scrollRef} className="page-content">
           <p className="readings-loading">{t('seek.finding')}</p>
         </div>
       </div>
@@ -654,7 +657,7 @@ function Struggle() {
           <h1 className="struggle-category-title">{seekLabel(selected, lang)}</h1>
         </div>
 
-        <div className="page-content">
+        <div key={screenKey} ref={scrollRef} className="page-content">
           <div className="struggle-result-body">
             {result.crisis_note && (
               <div className="struggle-crisis">
@@ -835,7 +838,7 @@ function Struggle() {
         </p>
       </div>
 
-      <div className="page-content">
+      <div key={screenKey} ref={scrollRef} className="page-content">
         {error && <p className="auth-error">{error}</p>}
 
         <div className="bible-find bible-search-field">

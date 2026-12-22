@@ -95,6 +95,7 @@ function formatVerseList(nums) {
 }
 
 function Bible() {
+  const scrollRef = useRef(null)
   const { t, lang } = useLang()
   const location = useLocation()
   const navigate = useNavigate()
@@ -239,14 +240,15 @@ function Bible() {
     const cameFromReader = prevChapter.current !== null
     prevChapter.current = chapter
     if (!book || chapter !== null) return
-    const el = document.querySelector(`[data-book="${book.slug}"]`)
+    const scroller = scrollRef.current
+    const el = scroller?.querySelector(`[data-book="${book.slug}"]`)
     if (!el) return
-    if (cameFromReader) {
-      el.scrollIntoView({ block: 'start' })
-      requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }))
-    } else {
-      requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'smooth' }))
-    }
+    if (cameFromReader) el.scrollIntoView({ block: 'start' })
+    const frame = requestAnimationFrame(() => {
+      if (scrollRef.current === scroller && el.isConnected)
+        el.scrollIntoView({ block: 'start', behavior: cameFromReader ? 'auto' : 'smooth' })
+    })
+    return () => cancelAnimationFrame(frame)
   }, [book, chapter])
 
   // The component stays mounted when a shelf closes, so its temporary
@@ -264,7 +266,7 @@ function Bible() {
   // reader lands where it was, both before paint.
   useLayoutEffect(() => {
     if (shelf !== 'progress' || chapter !== null) return
-    const el = document.querySelector('.page-content')
+    const el = scrollRef.current
     if (el) el.scrollTop = progScroll.current || 0
   }, [shelf, chapter])
 
@@ -301,20 +303,12 @@ function Bible() {
     else localStorage.removeItem('bible_chapter')
   }, [chapter])
 
-  // The views share a DOM node, so the scroll position survives a switch
-  // between them and has to be reset deliberately. Only two switches earn
-  // it: arriving at a book list, and opening a chapter to read. A book
-  // opening or closing is a disclosure inside the list, and coming back
-  // from the reader scrolls to the book you were in, so resetting on
-  // either one threw you to the top.
-  const prevTestament = useRef(testament)
-  useEffect(() => {
-    const testamentChanged = prevTestament.current !== testament
-    prevTestament.current = testament
-    if (chapter === null && !testamentChanged) return
-    const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = 0
-  }, [testament, book, chapter])
+  // Screen boundaries own distinct scrollports. Keep the reader's node
+  // stable across chapters so its existing page-turn animation survives.
+  // Each new chapter starts at the top before paint.
+  useLayoutEffect(() => {
+    if (chapter !== null && scrollRef.current) scrollRef.current.scrollTop = 0
+  }, [book, chapter])
 
   // Deselect any highlighted verse whenever the chapter changes. This also
   // fires once on mount, which would wipe a verse arriving from search
@@ -337,13 +331,13 @@ function Bible() {
     if (scrolledToPreview.current) return
     if (!preview?.verse || verses.length === 0) return
     scrolledToPreview.current = true
-    requestAnimationFrame(() => {
-      // ~= matches one space-separated token, so a merged block carrying
-      // "11 12" is found by either address. That is what makes a citation
-      // at our 4:12 land on the verse the edition prints it inside.
-      const el = document.querySelector(`[data-verses~="${preview.verse}"]`)
-      if (el) el.scrollIntoView({ block: 'start' })
+    const scroller = scrollRef.current
+    const frame = requestAnimationFrame(() => {
+      if (scrollRef.current !== scroller || !scroller?.isConnected) return
+      // ~= matches one space-separated token in a merged verse block.
+      scroller.querySelector(`[data-verses~="${preview.verse}"]`)?.scrollIntoView({ block: 'start' })
     })
+    return () => cancelAnimationFrame(frame)
   }, [verses])
 
   // Land on the verse a reading starts at, once the chapter has rendered.
@@ -352,10 +346,12 @@ function Bible() {
     if (pendingVerse.current == null || verses.length === 0) return
     const target = pendingVerse.current
     pendingVerse.current = null
-    requestAnimationFrame(() => {
-      const el = document.querySelector(`[data-verses~="${target}"]`)
-      if (el) el.scrollIntoView({ block: 'start' })
+    const scroller = scrollRef.current
+    const frame = requestAnimationFrame(() => {
+      if (scrollRef.current !== scroller || !scroller?.isConnected) return
+      scroller.querySelector(`[data-verses~="${target}"]`)?.scrollIntoView({ block: 'start' })
     })
+    return () => cancelAnimationFrame(frame)
   }, [verses])
 
   useEffect(() => {
@@ -644,7 +640,7 @@ function Bible() {
             </button>
           </div>
         </div>
-        <div className={`page-content ${selectedVerses.length ? 'has-action-bar' : ''}`}>
+        <div key="reader" ref={scrollRef} className={`page-content ${selectedVerses.length ? 'has-action-bar' : ''}`}>
           <AnimatePresence initial={false} mode="wait" custom={direction}>
             <motion.div
               key={`${book.slug}:${chapter}`}
@@ -878,7 +874,7 @@ function Bible() {
             {testament === 'OT' ? t('bible.old') : t('bible.new')}
           </h1>
         </div>
-        <div className="page-content">
+        <div key={'books:' + testament} ref={scrollRef} className="page-content">
           <div className="bible-book-list">
             {books.reduce((groups, b) => {
               // The canon is already in order, so a new divider starts wherever
@@ -1021,7 +1017,7 @@ function Bible() {
                     onClick={() => {
                       // Left deliberately without a testament: closing the
                       // reader then lands back here instead of on a book list.
-                      const el = document.querySelector('.page-content')
+                      const el = scrollRef.current
                       progScroll.current = el ? el.scrollTop : 0
                       setBook(b)
                       openChapter(b, num)
@@ -1049,7 +1045,7 @@ function Bible() {
             {shelf === 'saved' ? L('Saved verses', 'Versículos guardados') : L('Reading progress', 'Progreso de lectura')}
           </h1>
         </div>
-        <div className="page-content">
+        <div key={'shelf:' + shelf} ref={scrollRef} className="page-content">
           {shelf === 'saved' ? (
             savedVerses.length === 0 ? (
               <p className="bible-search-empty">{L('Nothing saved yet. Tap a verse while reading to keep it.', 'Nada guardado todavía. Toca un versículo mientras lees para guardarlo.')}</p>
@@ -1207,7 +1203,7 @@ function Bible() {
           </div>
         )}
       </div>
-      <div className="page-content">
+      <div key="bible-home" ref={scrollRef} className="page-content">
         <div className="bible-find">
           <svg className="bible-find-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
             <circle cx="11" cy="11" r="7" />

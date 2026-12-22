@@ -67,6 +67,7 @@ function alphabetFor(lang) {
  * so the whole section is one entry in the navigation.
  */
 function Learn() {
+  const scrollRef = useRef(null)
   const { t, lang } = useLang()
   const navigate = useNavigate()
   const location = useLocation()
@@ -120,17 +121,6 @@ function Learn() {
     return initialView && y ? { [initialView]: [Number(y), 0] } : {}
   })())
 
-  // Returning from the reader restores the exact offset the page was at,
-  // carried in the url as ?y=. Before paint, otherwise the page draws at
-  // the top and then jumps. An entry index was not enough: you tap Read
-  // the passage from the bottom of an entry, and landing with that entry
-  // centred is not where you were.
-  useLayoutEffect(() => {
-    const y = new URLSearchParams(location.search).get('y')
-    if (!y) return
-    const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = Number(y)
-  }, [])
   // Fetch the timeline artwork once on arrival so opening the topic does
   // not stutter while each picture is requested.
   const warmImages = useRef(false)
@@ -176,25 +166,25 @@ function Learn() {
     }
   }
   function goFrom(current, next) {
-    const el = document.querySelector('.page-content')
-    scrollMem.current[current] = [el ? el.scrollTop : 0, window.scrollY || 0]
+    const el = scrollRef.current
+    scrollMem.current[current] = [el ? el.scrollTop : 0, 0]
     setView(next)
   }
   useLayoutEffect(() => {
     const saved = scrollMem.current[view]
-    if (!saved) return
+    const scroller = scrollRef.current
+    if (!scroller) return
+    if (!saved) { scroller.scrollTop = 0; return }
     let cancelled = false
     const put = () => {
-      if (cancelled) return
+      if (cancelled || scrollRef.current !== scroller || !scroller.isConnected) return
       if (saved.anchor != null) {
-        const el = document.querySelector('[data-entry="' + saved.anchor + '"]')
+        const el = scroller.querySelector('[data-entry="' + saved.anchor + '"]')
         if (el) el.scrollIntoView({ block: 'center' })
         return
       }
-      const [top, win] = saved
-      const el = document.querySelector('.page-content')
-      if (el && top) el.scrollTop = top
-      if (win) window.scrollTo(0, win)
+      const [top] = saved
+      scroller.scrollTop = Number.isFinite(top) ? Math.max(0, top) : 0
     }
     // Retries are only there to beat images loading underneath. The moment
     // the reader touches the screen they stop, or they yank the page back
@@ -223,16 +213,6 @@ function Learn() {
   const topic = view && view.startsWith('topic:')
     ? topics.find(x => x.id === view.slice(6))
     : null
-
-  // A new view starts at the top, unless something already knows where
-  // this one belongs: an in-page return, or ?at= coming back from the
-  // reader. Resetting those to zero first is what made the page flash at
-  // the top and then slide down to the saved position.
-  useEffect(() => {
-    if (scrollMem.current[view]) return
-    const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = 0
-  }, [view])
 
   // ---------- Glossary ----------
   // ---------- One teaching ----------
@@ -264,7 +244,7 @@ function Learn() {
           // The offset too, so coming back lands on the line you
           // were reading rather than at the top of the dogma.
           returnTo: '/learn?topic=doctrine&doc=' + d.id
-            + '&y=' + Math.round(document.querySelector('.page-content')?.scrollTop || 0),
+            + '&y=' + Math.round(scrollRef.current?.scrollTop || 0),
         },
       })
     }
@@ -275,7 +255,7 @@ function Learn() {
           <p className="readings-eyebrow">{d.article}</p>
           <h1 className="struggle-category-title">{d.title}</h1>
         </div>
-        <div className="page-content doctrine-page">
+        <div key={view ?? 'index'} ref={scrollRef} className="page-content doctrine-page">
           {/* What the Church holds comes first, before the picture of
               it. The painting illustrates the dogma; it is not the
               thing being taught, and leading with it pushed the one
@@ -413,7 +393,7 @@ function Learn() {
           <p className="readings-eyebrow">{pope.era}</p>
           <h1 className="struggle-category-title">{pope.title}</h1>
         </div>
-        <div className="page-content pope-page">
+        <div key={view ?? 'index'} ref={scrollRef} className="page-content pope-page">
           {/* Framed to the portrait rather than cropped to a disc: most
               of these are paintings in their own proportions, and a
               circle took a bite out of every one of them. */}
@@ -565,7 +545,7 @@ function Learn() {
           <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
           <h1 className="struggle-category-title">{t('profile.glossary')}</h1>
         </div>
-        <div className="page-content glossary-page">
+        <div key={view ?? 'index'} ref={scrollRef} className="page-content glossary-page">
           <ReferenceSearch value={query} onChange={setQuery} label={t('learn.searchTerms')} />
           {results.length === 0 ? (
             <p className="profile-empty-text">{t('profile.noTerms', { query })}</p>
@@ -628,20 +608,20 @@ function Learn() {
       // at the moment the chapter is tapped. Measuring then gave the
       // open height and the scroll overshot by the length of the list.
       requestAnimationFrame(() => {
-        const box = document.querySelector('.page-content')
+        const box = scrollRef.current
         const head = document.getElementById('chapter-' + at)
-        if (!box || !head) return
+        if (!box || !head || !box.contains(head)) return
         // Both sheets of chrome, not just one. The header is absolute
         // and the bar sticks underneath it, so a heading has to clear
         // the two of them or it lands behind the title. The header
         // publishes its own measured height; the bar's is the toggle
         // plus its hairline, measured rather than assumed because a
         // translated label can wrap it onto a second line.
-        const page = document.querySelector('.page')
+        const page = box.closest('.page')
         const headerH = parseFloat(
           page ? getComputedStyle(page).getPropertyValue('--header-h') : ''
         ) || 96
-        const tog = document.querySelector('.timeline-contents-toggle')
+        const tog = box.querySelector('.timeline-contents-toggle')
         const clear = headerH
           + (tog ? tog.getBoundingClientRect().height : 44) + 1 + 14
         const top = head.getBoundingClientRect().top
@@ -662,9 +642,10 @@ function Learn() {
           <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
           <h1 className="struggle-category-title">{topic.title}</h1>
         </div>
-        <div className="page-content">
+        <div key={view ?? 'index'} ref={scrollRef} className="page-content">
           {topic.kind === 'parables' ? (
             <ParableList
+              scrollRef={scrollRef}
               key={topic.id}
               groups={topic.parables}
               topicId={topic.id}
@@ -831,7 +812,7 @@ function Learn() {
                               testament: testamentFor(event.scripture.slug),
                             },
                             returnTo: '/learn?topic=' + topic.id + '&y=' +
-                              Math.round(document.querySelector('.page-content')?.scrollTop || 0),
+                              Math.round(scrollRef.current?.scrollTop || 0),
                           },
                         })
                       }}
@@ -935,7 +916,7 @@ function Learn() {
         <p className="readings-eyebrow">{t('learn.eyebrow')}</p>
         <h1 className="struggle-category-title">{t('learn.title')}</h1>
       </div>
-      <div className="page-content">
+      <div key={view ?? 'index'} ref={scrollRef} className="page-content">
         <div className="learn-measure">
 
           {/* One plate, and the four ways into the gospels beside it. */}
@@ -1161,7 +1142,7 @@ function testamentFor(slug) {
   return BIBLE_BOOKS.OT.some(b => b.slug === slug) ? 'OT' : 'NT'
 }
 
-function ParableList({ groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel, searchLabel, initialQuery, onQueryChange, sortLabels, initialNewestFirst, onSortChange }) {
+function ParableList({ scrollRef, groups, topicId, searchable, onPick, allLabel, initialActive, onActiveChange, accordion, initialOpen, onOpenChange, variant, browseLabel, searchLabel, initialQuery, onQueryChange, sortLabels, initialNewestFirst, onSortChange }) {
   const navigate = useNavigate()
 
   // A unit is a kind for the miracles and a gospel for the parables. They
@@ -1279,7 +1260,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
     // lists that share this component return exactly as they did.
     let back = '/learn?topic=' + topicId
     if (variant === 'index') {
-      const box = document.querySelector('.page-content')
+      const box = scrollRef.current
       back += '&y=' + Math.round(box ? box.scrollTop : 0) + '&c=' + active
     }
     navigate('/bible', {
@@ -1305,7 +1286,7 @@ function ParableList({ groups, topicId, searchable, onPick, allLabel, initialAct
     themePickerRef.current?.querySelector('.parable-themes-toggle')?.focus({ preventScroll: true })
     setActive(i)
     if (onActiveChange) onActiveChange(i)
-    const box = document.querySelector('.page-content')
+    const box = scrollRef.current
     if (box) box.scrollTop = 0
   }
 

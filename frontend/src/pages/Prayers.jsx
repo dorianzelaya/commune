@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useLayoutEffect } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
@@ -36,6 +36,7 @@ function isShortPrayer(text, categoryKey) {
 }
 
 function Prayers() {
+  const scrollRef = useRef(null)
   const { t, lang } = useLang()
   const navigate = useNavigate()
   const location = useLocation()
@@ -68,8 +69,8 @@ function Prayers() {
     ? PRAYERS[expanded]?.find(p => p.id === selectedId)
     : null
 
-  useEffect(() => {
-    const el = document.querySelector('.page-content')
+  useLayoutEffect(() => {
+    const el = scrollRef.current
     if (!el) return
     if (selectedId) {
       el.scrollTop = 0
@@ -94,7 +95,7 @@ function Prayers() {
   }
 
   function openPrayer(id) {
-    const el = document.querySelector('.page-content')
+    const el = scrollRef.current
     directoryScroll.current = el ? el.scrollTop : 0
     setSelectedId(id)
   }
@@ -134,7 +135,7 @@ function Prayers() {
             </button>
           </div>
         </div>
-        <div className="page-content prayer-page">
+        <div key={selectedId} ref={scrollRef} className="page-content prayer-page">
           {selected.image && (
             <figure className="prayer-plate">
               {/* The frame wraps the painting rather than the column:
@@ -254,7 +255,7 @@ function Prayers() {
         <p className="readings-eyebrow">{t('prayers.traditional')}</p>
         <h1 className="struggle-category-title">{t('prayers.title')}</h1>
       </div>
-      <div className="page-content prayers-page">
+      <div key="directory" ref={scrollRef} className="page-content prayers-page">
         {/* The day's prayers get a section of their own rather than a bare
             panel. Every other panel is introduced by a heading, so one
             without it broke the rhythm of the page. The heading names when

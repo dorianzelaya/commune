@@ -1,4 +1,4 @@
-import { useState, useLayoutEffect } from 'react'
+import { useState, useLayoutEffect, useRef } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
@@ -27,6 +27,7 @@ function splitNumeral(text, id) {
 }
 
 function ExaminationOfConscience() {
+  const scrollRef = useRef(null)
   const { t, lang } = useLang()
   const navigate = useNavigate()
   const location = useLocation()
@@ -43,9 +44,9 @@ function ExaminationOfConscience() {
 
   useLayoutEffect(() => {
     const y = new URLSearchParams(location.search).get('y')
-    if (!y) return
-    const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = Number(y)
+    const el = scrollRef.current
+    const top = Number(y)
+    if (el) el.scrollTop = Number.isFinite(top) ? Math.max(0, top) : 0
   }, [])
 
   function toggleExpanded(index) {
@@ -55,7 +56,7 @@ function ExaminationOfConscience() {
   // Out to the prayer, carrying the way back: which commandment was
   // open and how far down the page the reader had got.
   function openHolySpiritPrayer() {
-    const el = document.querySelector('.page-content')
+    const el = scrollRef.current
     const back = '/examination?open=' + (expanded == null ? '' : expanded)
       + '&y=' + Math.round(el ? el.scrollTop : 0)
     navigate('/prayers', { state: { openPrayerId: HOLY_SPIRIT_PRAYER, returnTo: back } })
@@ -71,7 +72,7 @@ function ExaminationOfConscience() {
         <p className="readings-eyebrow">{t('exam.eyebrow')}</p>
         <h1 className="examination-title">{t('exam.title')}</h1>
       </div>
-      <div className="page-content examination-page">
+      <div ref={scrollRef} className="page-content examination-page">
         {/* Three stages of one sitting, not three screens: the page
             runs straight through from the prayer before to the prayer
             after, and nothing here has to be completed to reach the

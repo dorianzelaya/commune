@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useLayoutEffect } from 'react'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
 import RosaryDiagram from '../components/RosaryDiagram'
@@ -96,6 +96,8 @@ function Rosary() {
   const [showDiagram, setShowDiagram] = useState(false)
 
   const praying = Boolean(selectedMystery) && !finished
+  const scrollRef = useRef(null)
+  const screenKey = showGuide ? 'guide' : !selectedMystery ? 'menu' : finished ? 'finished' : 'step:' + selectedMystery.name + ':' + currentStep
 
   function startRosary(mysteryName, atStep = 0) {
     const mysterySet = { name: mysteryName, ...MYSTERIES[mysteryName] }
@@ -178,10 +180,9 @@ function Rosary() {
   // container, so without this, scrolling down to see the whole of one
   // mystery's image leaves the next step already scrolled past its own
   // opening line.
-  useEffect(() => {
-    const el = document.querySelector('.page-content')
-    if (el) el.scrollTop = 0
-  }, [currentStep, finished])
+  useLayoutEffect(() => {
+    if (scrollRef.current) scrollRef.current.scrollTop = 0
+  }, [screenKey])
 
   // Fired by NavBar when the Rosary tab is tapped while already on /rosary.
   useEffect(() => {
@@ -288,7 +289,7 @@ function Rosary() {
           <p className="readings-eyebrow">{t('rosary.title')}</p>
           <h1 className="rosary-title">{t('rosary.howToTitle')}</h1>
         </div>
-        <div className="page-content">
+        <div key={screenKey} ref={scrollRef} className="page-content">
           {/* The diagram is for anyone holding a rosary for the first
               time. It stays shut so that everyone else meets the
               instructions straight away. */}
@@ -357,7 +358,7 @@ function Rosary() {
           <h1 className="rosary-title">{t('rosary.choose')}</h1>
         </div>
 
-        <div className="page-content">
+        <div key={screenKey} ref={scrollRef} className="page-content">
           {resume && (
             <button
               className="rosary-continue-btn"
@@ -453,7 +454,7 @@ function Rosary() {
           <h1 className="rosary-title">{t(setLabelKey(selectedMystery.name))}</h1>
         </div>
 
-        <div className="page-content rosary-finished-content">
+        <div key={screenKey} ref={scrollRef} className="page-content rosary-finished-content">
           <div className="rosary-finished">
             {/* An SVG rather than U+271D. macOS renders that character as a
                 text glyph, iOS substitutes Apple Color Emoji and you get a
@@ -495,7 +496,7 @@ function Rosary() {
         <p className="rosary-stage-label">{stageLabel(stage)}</p>
       </div>
 
-      <div className="page-content">
+      <div key={screenKey} ref={scrollRef} className="page-content">
         {renderStep(step)}
       </div>
 

@@ -67,7 +67,12 @@ function useScrollRestore(location, view, pending) {
       return
     }
 
-    if (pending) return
+    if (pending) {
+      // A different destination must never display the previous offset,
+      // even while its approved content is still being fetched.
+      if (!previous || previous.path !== location.pathname || previous.view !== view) element.scrollTop = 0
+      return
+    }
     restored.current = { key, path: location.pathname, view }
     if (location.hash) {
       const anchor = document.getElementById(location.hash.slice(1))
@@ -86,7 +91,7 @@ function useScrollRestore(location, view, pending) {
       const results = element.querySelector('[data-sf-results]')
       results?.scrollIntoView({ block: 'center' })
       results?.focus({ preventScroll: true })
-    } else if (previous && (previous.path !== location.pathname || previous.view !== view)) {
+    } else if (!previous || previous.path !== location.pathname || previous.view !== view) {
       element.scrollTop = 0
       element.focus({ preventScroll: true })
     }
@@ -323,7 +328,7 @@ function SaintsScreen() {
         <p className="readings-eyebrow">{t(screen === 'landing' ? 'saints.liturgicalYear' : 'saints.title')}</p>
         {!celebrationProfile && <h1 className="struggle-category-title">{detailTitle ?? t(titleKey)}</h1>}
       </header>
-      <div className={'page-content sf-content' + (screen === 'directory' && category && !search.trim() ? ' glossary-page sf-directory-index' : '')}
+      <div key={location.pathname} className={'page-content sf-content' + (screen === 'directory' && category && !search.trim() ? ' glossary-page sf-directory-index' : '')}
            aria-busy={busy} {...scroll}>
         {screen === 'landing' && <Landing today={today} data={data} href={href} response={response} />}
         {screen === 'calendar' && (
