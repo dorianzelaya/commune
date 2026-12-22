@@ -1,6 +1,7 @@
 import { useNavigate, useLocation } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { gestureIntent, indicatorAt, tabCenter } from '../utils/navIndicatorDrag.js'
 
 const ICONS = {
   Home: (
@@ -45,6 +46,10 @@ function NavBar() {
   const [indicatorStyle, setIndicatorStyle] = useState({ opacity: 0 })
   const [ready, setReady] = useState(false)
   const tabRefs = useRef([])
+  const navRef = useRef(null)
+  const gesture = useRef(null)
+  const suppressedClick = useRef(null)
+  const [dragPreview, setDragPreview] = useState(null)
 
   const tabs = [
     { label: 'Home',     path: '/home'     },
@@ -56,21 +61,102 @@ function NavBar() {
 
   const activeIndex = tabs.findIndex(tab => tab.path === pathname)
 
-  useLayoutEffect(() => {
-    const activeTab = tabRefs.current[activeIndex]
-    if (activeTab) {
-      const { offsetLeft, offsetWidth } = activeTab
-      setIndicatorStyle({
-        transform: `translateX(${offsetLeft}px)`,
-        width: `${offsetWidth}px`,
-        opacity: 1,
-      })
-      const frame = requestAnimationFrame(() => setReady(true))
-      return () => cancelAnimationFrame(frame)
-    } else {
-      setIndicatorStyle(prev => ({ ...prev, opacity: 0 }))
+  function measureTabs() {
+    return tabRefs.current.slice(0,tabs.length).map(el=>el && ({left:el.offsetLeft,width:el.offsetWidth}))
+  }
+  function styleFor(tab) {
+    return {transform:'translateX('+tab.left+'px)',width:tab.width+'px',opacity:1}
+  }
+  function releaseGesture(cancelled=false) {
+    const g=gesture.current
+    if(!g) return
+    gesture.current=null
+    if(cancelled || g.mode!=='tap') suppressedClick.current={index:g.index,until:Date.now()+800}
+    if(g.handle.hasPointerCapture?.(g.pointerId)) {
+      try {g.handle.releasePointerCapture(g.pointerId)} catch { /* already released */ }
     }
-  }, [activeIndex])
+    setDragPreview(null)
+  }
+  useLayoutEffect(()=>{
+    releaseGesture(true)
+    function align() {
+      const tab=measureTabs()[activeIndex]
+      if(tab) setIndicatorStyle(styleFor(tab))
+      else setIndicatorStyle(prev=>({...prev,opacity:0}))
+    }
+    align()
+    const frame=requestAnimationFrame(()=>setReady(true))
+    const resize=()=>{releaseGesture(true);align()}
+    window.addEventListener('resize',resize)
+    const observer=typeof ResizeObserver==='function'?new ResizeObserver(()=>{
+      const g=gesture.current, measured=measureTabs()
+      if(g && measured.every(Boolean) && measured.some((tab,i)=>tab.left!==g.tabs[i]?.left || tab.width!==g.tabs[i]?.width)) releaseGesture(true)
+      align()
+    }):null
+    if(navRef.current) observer?.observe(navRef.current)
+    return ()=>{
+      cancelAnimationFrame(frame)
+      window.removeEventListener('resize',resize)
+      observer?.disconnect()
+    }
+  },[activeIndex,location.pathname,lang])
+
+  useEffect(()=>{
+    const cancel=()=>releaseGesture(true)
+    const hidden=()=>{if(document.hidden) cancel()}
+    window.addEventListener('blur',cancel)
+    document.addEventListener('visibilitychange',hidden)
+    return ()=>{
+      window.removeEventListener('blur',cancel)
+      document.removeEventListener('visibilitychange',hidden)
+      const g=gesture.current
+      gesture.current=null
+      if(g?.handle.hasPointerCapture?.(g.pointerId)) {
+        try {g.handle.releasePointerCapture(g.pointerId)} catch { /* unmounted */ }
+      }
+    }
+  },[])
+
+  function beginDrag(event,index) {
+    if(!event.isPrimary || event.button!==0 || gesture.current) return
+    suppressedClick.current=null
+    const measured=measureTabs()
+    if(measured.length!==tabs.length || measured.some(tab=>!tab || !tab.width)) return
+    const handle=event.currentTarget
+    try {handle.setPointerCapture(event.pointerId)} catch {return}
+    gesture.current={pointerId:event.pointerId,handle,index,tabs:measured,startX:event.clientX,startY:event.clientY,mode:'tap',center:tabCenter(measured[index])}
+  }
+  function moveDrag(event) {
+    const g=gesture.current
+    if(!g || g.pointerId!==event.pointerId || g.mode==='cancel') return
+    const dx=event.clientX-g.startX,dy=event.clientY-g.startY
+    if(g.mode==='tap') g.mode=gestureIntent(dx,dy)
+    if(g.mode!=='drag') return
+    // The same glass pill follows the finger, retaining the grab offset.
+    setDragPreview(indicatorAt(g.tabs,g.center+dx))
+  }
+  function endDrag(event) {
+    const g=gesture.current
+    if(!g || g.pointerId!==event.pointerId) return
+    if(g.mode==='tap') g.mode=gestureIntent(event.clientX-g.startX,event.clientY-g.startY)
+    const target=g.mode==='drag'?indicatorAt(g.tabs,g.center+event.clientX-g.startX):null
+    releaseGesture()
+    if(!target) return
+    setIndicatorStyle(styleFor(g.tabs[target.index]))
+    const tab=tabs[target.index]
+    // Returning to the original category must not reset its reader.
+    if(tab.path!==pathname) navigate(tab.path)
+  }
+  function cancelDrag(event) {
+    if(gesture.current?.pointerId===event.pointerId) releaseGesture(true)
+  }
+  function clickTab(event,tab,index) {
+    const suppressed=suppressedClick.current
+    suppressedClick.current=null
+    if(suppressed?.index===index && Date.now()<=suppressed.until &&
+       (event.detail!==0 || event.nativeEvent?.pointerType)) return
+    handleTabClick(tab)
+  }
 
   function handleTabClick(tab) {
     if (tab.path === '/bible' && location.pathname === '/bible') {
@@ -104,20 +190,30 @@ function NavBar() {
   }
 
   return (
-    <nav className="navbar">
+    <nav ref={navRef} className={'navbar'+(dragPreview?' is-dragging':'')}>
       <div
         className={`nav-indicator ${ready ? 'animate' : ''}`}
-        style={indicatorStyle}
+        style={dragPreview ? styleFor(dragPreview) : indicatorStyle}
+        aria-hidden="true"
       />
-      <div className="nav-sheen" />
+      <div className="nav-sheen" aria-hidden="true" />
       {tabs.map((tab, i) => {
         const isActive = pathname === tab.path
+        const isHighlighted = dragPreview ? dragPreview.index === i : isActive
         return (
           <button
             key={tab.path}
-            ref={el => tabRefs.current[i] = el}
-            className={`nav-item ${isActive ? 'active' : ''}`}
-            onClick={() => handleTabClick(tab)}
+            ref={el => { tabRefs.current[i] = el }}
+            type="button"
+            className={'nav-item '+(isHighlighted?'active':'')}
+            aria-current={isActive?'page':undefined}
+            onPointerDown={event=>beginDrag(event,i)}
+            onPointerMove={moveDrag}
+            onPointerUp={endDrag}
+            onPointerCancel={cancelDrag}
+            onLostPointerCapture={cancelDrag}
+            onKeyDown={()=>{suppressedClick.current=null}}
+            onClick={event=>clickTab(event,tab,i)}
           >
             <span className="nav-icon">{ICONS[tab.label]}</span>
             {/* label stays English as the identifier for ICONS and the
