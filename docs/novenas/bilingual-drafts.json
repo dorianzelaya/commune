@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "publication": "research-only",
+  "entries": [
+    {
+      "id": "holy-spirit",
+      "revision": "draft-2",
+      "status": "editorial-review",
+      "form": "repeated-daily",
+      "duration": 9,
+      "title": {
+        "en": "Novena to the Holy Spirit",
+        "es": "Novena al Espíritu Santo"
+      },
+      "description": {
+        "en": "A simple nine-day devotion asking the Holy Spirit for charity, unity in faith and the renewal of the Church.",
+        "es": "Una devoción sencilla de nueve días para pedir al Espíritu Santo la caridad, la unidad en la fe y la renovación de la Iglesia."
+      },
+      "instruction": {
+        "en": "Present your intention to God. Pray these prayers each day for nine days, and conclude with a moment of silence.",
+        "es": "Presenta tu intención ante Dios. Reza estas oraciones cada día durante nueve días y concluye con un momento de silencio."
+      },
+      "source": {
+        "edition": "The Raccolta (1910)",
+        "locators": [
+          "p. 30, no. 36 (novena)",
+          "p. 31, nos. 41, 40, 39 (prayers)"
+        ],
+        "urls": [
+          "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
+          "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=51"
+        ],
+        "evidence": "Indexed page text includes the Latin and historical English for all three prayers. Direct PDF retrieval failed; page images not inspected."
+      },
+      "textKind": "New bilingual renderings from historical Latin; editorial arrangement, not an official liturgical translation or a transcription of the Seven Gifts novena.",
+      "prayers": [
+        {
+          "source": "no. 41",
+          "text": {
+            "en": "Come, Holy Spirit, fill the hearts of your faithful, and kindle in them the fire of your love.",
+            "es": "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor."
+          }
+        },
+        {
+          "source": "no. 40",
+          "text": {
+            "en": "Holy Spirit, Spirit of truth, come into our hearts. Give the peoples the brightness of your light, so that in the unity of faith they may be pleasing to you.",
+            "es": "Espíritu Santo, Espíritu de verdad, ven a nuestros corazones. Concede a los pueblos el resplandor de tu luz, para que, unidos en la fe, sean agradables a ti."
+          }
+        },
+        {
+          "source": "no. 39",
+          "text": {
+            "en": "Holy Spirit, Creator, graciously assist the Catholic Church. Strengthen and sustain her by your supreme power against the assaults of her enemies. Renew with your charity and grace the spirit of your servants whom you have anointed, so that in you they may glorify the Father and his only-begotten Son, Jesus Christ our Lord. Amen.",
+            "es": "Espíritu Santo, Creador, asiste bondadosamente a la Iglesia católica. Fortalécela y sostenla con tu poder supremo frente a los ataques de sus enemigos. Renueva con tu caridad y tu gracia el espíritu de tus siervos, a quienes has ungido, para que en ti glorifiquen al Padre y a su Hijo unigénito, Jesucristo nuestro Señor. Amén."
+          }
+        }
+      ],
+      "gates": {
+        "historicalText": "indexed Latin and English checked; scan pending",
+        "rights": "underlying prayers documented by 1910; new translations; final rights review pending",
+        "bilingual": "complete draft",
+        "pastoral": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "sacred-heart",
+      "revision": "draft-2",
+      "status": "editorial-review",
+      "form": "repeated-daily",
+      "duration": 9,
+      "title": {
+        "en": "Novena to the Sacred Heart of Jesus",
+        "es": "Novena al Sagrado Corazón de Jesús"
+      },
+      "description": {
+        "en": "A nine-day devotion to the love and mercy of Jesus Christ, asking for conversion and humility.",
+        "es": "Una devoción de nueve días al amor y la misericordia de Jesucristo, para pedir la conversión y la humildad."
+      },
+      "instruction": {
+        "en": "Bring your intention before Jesus. Pray the following prayer and invocation each day for nine days.",
+        "es": "Presenta tu intención ante Jesús. Reza la siguiente oración e invocación cada día durante nueve días."
+      },
+      "source": {
+        "edition": "The Dominican Manual, Dublin: Browne and Nolan, 1913; The Raccolta, 1910",
+        "locators": [
+          "Dominican Manual pp. 375–376 (scan leaves 398–399)",
+          "Raccolta p. 133, no. 152; p. 139, no. 160"
+        ],
+        "urls": [
+          "https://archive.org/details/dominicanmanuals00dubl",
+          "https://manualistpress.com/novenas/novena-for-the-feast-of-the-sacred-heart-dominican-manual-1913/",
+          "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=153",
+          "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=159"
+        ],
+        "evidence": "1913 edition and US copyright status corroborated by UCLA-contributed Internet Archive catalog. Repeated prayer located in secondary transcription. Original scan leaves not inspected."
+      },
+      "textKind": "New, shortened editorial adaptation of the historical 1913 repeated prayer, followed by the traditional invocation; not a verbatim edition or ecclesiastically approved new text.",
+      "prayers": [
+        {
+          "source": "Dominican Manual pp. 375–376, adapted",
+          "text": {
+            "en": "Lord Jesus, in your Sacred Heart you reveal the depth of your love. Teach us to receive this gift with gratitude. We adore you with all the saints and angels, and place our needs before you, trusting in your mercy.\n\nPrepare our hearts to receive your grace. Remember especially those who have turned away from you. Through your suffering and death, draw us to repentance and conversion. Hear the intentions of this novena according to your holy will.\n\nMake us gentle and humble as you are, so that we may find peace in you now and rest with you forever. Amen.",
+            "es": "Señor Jesús, en tu Sagrado Corazón nos revelas la profundidad de tu amor. Enséñanos a recibir este don con gratitud. Te adoramos con todos los santos y los ángeles, y ponemos nuestras necesidades ante ti, confiando en tu misericordia.\n\nPrepara nuestros corazones para recibir tu gracia. Acuérdate especialmente de quienes se han alejado de ti. Por tu pasión y muerte, llévanos al arrepentimiento y a la conversión. Escucha las intenciones de esta novena según tu santa voluntad.\n\nHaznos mansos y humildes como tú, para que encontremos en ti la paz ahora y el descanso eterno. Amén."
+          }
+        },
+        {
+          "source": "Raccolta no. 160",
+          "text": {
+            "en": "Jesus, gentle and humble of heart, make my heart like yours.",
+            "es": "Jesús, manso y humilde de corazón, haz que mi corazón sea como el tuyo."
+          }
+        }
+      ],
+      "gates": {
+        "historicalText": "historical edition and transcription located; scan pending",
+        "rights": "1913 edition US public domain; source-country authorship review pending; new editorial adaptation",
+        "bilingual": "complete draft",
+        "pastoral": "pending",
+        "publication": "blocked"
+      }
+    }
+  ]
+}

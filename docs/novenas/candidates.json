@@ -35,8 +35,11 @@
       },
       "review": [
         "Check exact scan against the Latin source and review both renderings.",
-        "Label as a simple daily devotional form using a traditional invocation, not the nine distinct prayers of the Seven Gifts novena."
-      ]
+        "Label as a simple daily devotional form using a traditional invocation, not the nine distinct prayers of the Seven Gifts novena.",
+        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication."
+      ],
+      "draft_file": "bilingual-drafts.json",
+      "draft_revision": "draft-2"
     },
     {
       "id": "sacred-heart",
@@ -50,10 +53,12 @@
       "source": {
         "title": "The Raccolta, 1910 edition",
         "edition": "London: Burns & Oates; New York, Chicago, Cincinnati: Benziger Bros., 1910",
-        "locator": "p. 133, no. 152; no. 160, short invocation",
+        "locator": "p. 133, no. 152; p. 139, no. 160",
         "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=153",
         "archive": "https://archive.org/details/theraccoltaorcol00unknuoft",
-        "additional_candidate": "https://manualistpress.com/novenas/novena-for-the-feast-of-the-sacred-heart-dominican-manual-1913/"
+        "additional_candidate": "https://manualistpress.com/novenas/novena-for-the-feast-of-the-sacred-heart-dominican-manual-1913/",
+        "invocation_url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=159",
+        "additional_archive": "https://archive.org/details/dominicanmanuals00dubl"
       },
       "rights": {
         "us": "Historical edition published 1910; public domain in the US.",
@@ -71,8 +76,11 @@
       },
       "review": [
         "Verify the printed invocation and review both renderings.",
-        "Consider the fuller 1913 Dominican Manual form before selecting the launch edition; do not present this simple form as that full text."
-      ]
+        "Consider the fuller 1913 Dominican Manual form before selecting the launch edition; do not present this simple form as that full text.",
+        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication."
+      ],
+      "draft_file": "bilingual-drafts.json",
+      "draft_revision": "draft-2"
     },
     {
       "id": "st-joseph",
@@ -89,7 +97,7 @@
         "locator": "pp. 603–607 (section begins at p. 603; verify ending)",
         "url": "https://archive.org/details/TheCatholicPrayerBookAndManual",
         "catalog": "https://openlibrary.org/books/OL25895951M/The_Catholic_Prayer_Book_And_Manual_Of_Meditations",
-        "transcription": "https://en.wikisource.org/wiki/The_Catholic_Prayer_Book_and_Manual_of_Meditations/Novena_of_St._Joseph"
+        "transcription": "https://en.wikisource.org/w/index.php?title=The_Catholic_Prayer_Book_and_Manual_of_Meditations/Novena_of_St._Joseph&oldid=12570850"
       },
       "rights": {
         "us": "1883 edition public domain in US.",
@@ -99,7 +107,19 @@
       },
       "review": [
         "Compare all nine days and recurring prayer instructions against scans.",
-        "Verify the exact edition and rights; no modern adaptation assumed cleared."
+        "Verify the exact edition and rights; no modern adaptation assumed cleared.",
+        "All nine numbered prayers present in transcription; each day also requires three Our Fathers and three Hail Marys. Source scan comparison remains outstanding."
+      ],
+      "day_topics": [
+        "Interior spiritual life and purity",
+        "Acceptance of God's providence",
+        "Faithfulness in one's state of life",
+        "Perseverance and charity during trials",
+        "Gratitude and Eucharistic devotion",
+        "Freedom from sin and repentance",
+        "Conversion and imitation of Joseph's virtues",
+        "Intercession at death and perseverance",
+        "Thanksgiving and imitation of the Holy Family"
       ]
     },
     {
@@ -127,7 +147,9 @@
       },
       "review": [
         "Inspect original title, copyright and prayer pages; distinguish this Chicago edition from other 1929 editions.",
-        "Review devotional language, recurring prayers and translation; do not claim guaranteed outcomes."
+        "Review devotional language, recurring prayers and translation; do not claim guaranteed outcomes.",
+        "Secondary transcription of First Form includes opening invocation, responsive petitions, principal prayer, three repetitions of Our Father/Hail Mary/Glory Be, closing invocation. Private-use arrangement must distinguish communal responses and preserve meaning; historical promise of devotion requires pastoral review.",
+        "Original Internet Archive item inaccessible in this research session; do not mark scan verified."
       ]
     },
     {
