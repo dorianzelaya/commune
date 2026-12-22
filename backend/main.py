@@ -12,6 +12,7 @@ from routers.saints_feasts_routes import router as saints_feasts_router
 from routers.prayer_days_routes import router as prayer_days_router
 from routers.daily_routine_routes import router as daily_routine_router
 from routers.prayer_intentions_routes import router as prayer_intentions_router
+from routers.my_saints_routes import router as my_saints_router
 
 
 Base.metadata.create_all(bind=engine)
@@ -50,6 +51,7 @@ app.include_router(user_router)
 app.include_router(prayer_days_router)
 app.include_router(daily_routine_router)
 app.include_router(prayer_intentions_router)
+app.include_router(my_saints_router)
 app.include_router(saints_feasts_router)
 
 

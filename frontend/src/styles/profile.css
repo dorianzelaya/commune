@@ -546,3 +546,24 @@
 .is-dragged .routine-drag-grip { cursor:grabbing; }
 .routine-position-picker { padding:4px 0 12px; }
 @media(prefers-reduced-motion:reduce) { .routine-order-item.is-reordering { transition:none; } }
+
+/* Private saint collection, using the existing gold section headings and surfaces. */
+.sf-my-saints-actions { display:grid; gap:8px; margin:16px 0 22px; }
+.sf-my-saints-actions > button { display:flex; align-items:center; justify-content:center; gap:8px; width:100%; }
+.sf-my-saints-actions button[aria-pressed=true] { background:var(--glass-card); }
+.sf-my-saints-actions button:disabled,.my-saints-page button:disabled { opacity:.5; cursor:default; }
+.my-saints-browse { display:flex; align-items:center; justify-content:space-between; text-decoration:none; }
+.my-saints-group { margin-top:20px; }
+.my-saint-row { padding:14px; }
+.my-saint-row + .my-saint-row { border-top:1px solid var(--cream-border); }
+.my-saint-link { display:flex; align-items:center; justify-content:space-between; gap:8px; color:var(--brown-dark); text-decoration:none; }
+.my-saint-link strong { display:block; font:500 18px/1.4 var(--font-serif); }
+.my-saint-link small { display:block; color:var(--brown-light); font:400 12px/1.4 var(--font-ui); }
+.my-saint-link svg { flex-shrink:0; color:var(--gold); }
+.my-saint-art { margin-top:10px; }
+.my-saint-art .sf-artwork { margin:0; }
+.my-saint-art .sf-artwork img { max-height:125px; width:auto; max-width:100%; margin:0 auto; }
+.my-saint-art .sf-artwork figcaption { justify-content:center; text-align:center; }
+.my-saint-controls { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+.my-saint-controls .routine-link { font-size:12px; flex:1 1 auto; }
+.my-saints-page :is(button,a):focus-visible,.sf-my-saints-actions button:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }

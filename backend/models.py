@@ -169,3 +169,12 @@ class PrayerIntention(Base):
     answered = Column(Boolean, nullable=False, default=False)
     revision = Column(Integer, nullable=False, default=0)
     created_at = Column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+
+class SavedSaint(Base):
+    """Private devotional preference, independent of published saint content."""
+    __tablename__ = "saved_saints"
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    record_type = Column(String(12), primary_key=True)
+    record_id = Column(String(120), primary_key=True)
+    patron = Column(Boolean, nullable=False, default=False)

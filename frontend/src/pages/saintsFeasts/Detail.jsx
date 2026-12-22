@@ -1,4 +1,5 @@
 import { BookOpen, ChevronDown, ChevronRight, Cross } from 'lucide-react'
+import SaintSaveActions from '../../components/SaintSaveActions'
 import { Link } from 'react-router-dom'
 import { profileCalendarHref, profileObservance, profileIsSaint, profileParagraphs } from '../../utils/saintsProfile'
 import { BIBLE_BOOKS, getBookBySlug } from '../../data/bible'
@@ -180,6 +181,7 @@ export function CelebrationDetail({ data, day, href, returnTo }) {
   return (
     <article className="sf-detail sf-celebration-profile">
       <ProfileFrontispiece data={data} dates={dates} observance={observance} rank={rank} href={href} />
+      <SaintSaveActions data={data} type="celebration" />
       {secondaryCelebration && (
         <section className="sf-profile-identity-note" aria-label={t('saints.celebrationArticle')}>
           <p className="sf-section-label">{t('saints.celebrationArticle')}</p>
@@ -241,6 +243,7 @@ export function IdentityDetail({ data, href }) {
   const hasLinks = data.celebrations.length || data.member_of.length || data.group_member_count || data.patronages.length || data.id === JESUS
   return (
     <article className="sf-detail">
+      <SaintSaveActions data={data} type="identity" />
       {!hasLinks && (
         <div className="sf-feedback">
           <p>{t('saints.notFound')}</p>

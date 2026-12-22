@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useLocation } from 'react-router-dom'
 import { savedVerseNumbers } from '../utils/savedVerses'
 import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
@@ -7,6 +7,7 @@ import PrayerStreak from '../components/PrayerStreak'
 import DailyRoutine from '../components/DailyRoutine'
 import PrayerIntentions from '../components/PrayerIntentions'
 import PrayerActivity from '../components/PrayerActivity'
+import MySaints from '../components/MySaints'
 import BIBLE_BOOKS from '../data/bible'
 import { authFetch } from '../api'
 import { findPrayer, normalizeSavedList } from '../data/prayerIndex'
@@ -95,6 +96,7 @@ const VIEW_META = {
   main:          { eyebrow: 'walk.eyebrow', title: 'home.tile.dailyWalk' },
   intentions:    { eyebrow: 'home.tile.dailyWalk', title: 'intentions.title' },
   activity:      { eyebrow: 'home.tile.dailyWalk', title: 'activity.title' },
+  saints:        { eyebrow: 'home.tile.dailyWalk', title: 'mySaints.title' },
   journal:       { eyebrow: 'home.tile.dailyWalk',       title: 'profile.journal' },
   'reading-plan':{ eyebrow: 'home.tile.dailyWalk',       title: 'profile.readingPlan' },
   saved:         { eyebrow: 'home.tile.dailyWalk',       title: 'profile.myPrayers' },
@@ -108,6 +110,7 @@ function WalkIcon({ name }) {
     book: 'M12 5C9 3 5 3 2 4v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-3-1-7-1-10 1ZM12 5v15',
     heart: 'M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 0 0-7.4 7.4L12 21l8.8-8a5.2 5.2 0 0 0 0-7.4Z',
     bookmark: 'M6 3h12v18l-6-4-6 4V3Z',
+    saints: 'M12 2v5M9.5 4.5h5M4 22V12l8-5 8 5v10H4ZM10 22v-6h4v6',
     chevron: 'm9 6 6 6-6 6',
   }
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={paths[name]} /></svg>
@@ -116,10 +119,12 @@ function WalkIcon({ name }) {
 function DailyWalk() {
   const { t, lang } = useLang()
   const navigate = useNavigate()
+  const location = useLocation()
   const [savedIds, setSavedIds] = useState(getSavedIds)
   const [savedVerses, setSavedVerses] = useState(getSavedVerses)
   const [readChapters, setReadChapters] = useState(getReadChapters)
   const [view, setView] = useState('main')
+  const saintsView = new URLSearchParams(location.search).get('view') === 'saints'
   // The id, not the object: holding the object would pin it to the
   // language it was opened in.
   const [selectedPrayerId, setSelectedPrayerId] = useState(null)
@@ -210,14 +215,16 @@ function DailyWalk() {
     .map(id => findPrayer(id, lang))
     .filter(Boolean)
 
-  const activeView = selectedPrayer ? 'prayer-detail' : view
+  const activeView = saintsView ? 'saints' : selectedPrayer ? 'prayer-detail' : view
   const meta = VIEW_META[activeView] || VIEW_META.main
   const headerTitle = activeView === 'prayer-detail'
     ? selectedPrayer?.name
     : (meta.title ? t(meta.title) : null)
 
   function handleBack() {
-    if (selectedPrayer) {
+    if (saintsView) {
+      navigate('/daily-walk', { replace: true })
+    } else if (selectedPrayer) {
       setSelectedPrayerId(null)
     } else if (view !== 'main') {
       setView('main')
@@ -254,6 +261,7 @@ function DailyWalk() {
 
         {activeView === 'intentions' && <PrayerIntentions />}
         {activeView === 'activity' && <PrayerActivity />}
+        {activeView === 'saints' && <MySaints />}
 
         {/* ---------- Prayer detail ---------- */}
         {activeView === 'prayer-detail' && (
@@ -425,8 +433,9 @@ function DailyWalk() {
                 { view: 'reading-plan', icon: 'book', title: 'profile.readingPlan', subtitle: 'walk.readingDescription' },
                 { view: 'saved', icon: 'heart', title: 'profile.myPrayers', subtitle: 'walk.prayersDescription', count: savedPrayers.length },
                 { view: 'verses', icon: 'bookmark', title: 'profile.myVerses', subtitle: 'walk.versesDescription', count: savedVerses.length },
+                { view: 'saints', icon: 'saints', title: 'mySaints.title', subtitle: 'mySaints.subtitle' },
               ].map(item => (
-                <button key={item.view} className="home-row" onClick={() => setView(item.view)}>
+                <button key={item.view} className="home-row" onClick={() => item.view === 'saints' ? navigate('/daily-walk?view=saints') : setView(item.view)}>
                   <span className="home-row-icon"><WalkIcon name={item.icon} /></span>
                   <span className="home-row-text">
                     <span className="home-row-name">{t(item.title)}</span>
