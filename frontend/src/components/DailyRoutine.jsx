@@ -4,27 +4,50 @@ import { useAuth } from '../context/AuthContext'
 import { getLocalDateKey } from '../utils/dateKey.js'
 import { prayerAccount } from '../utils/prayerHistoryCore.js'
 import { routineRequest,peekRoutine,ROUTINE_CHANGED_EVENT } from '../utils/dailyRoutineApi'
-import { PRESETS,MAX_PRACTICES,MAX_LABEL,practiceLabel,movePractice,progress } from '../utils/dailyRoutine.js'
+import { PRESETS,MAX_PRACTICES,MAX_LABEL,practiceLabel,movePractice,progress,scheduleOf,validSchedule,weekdayOf,scheduledPractices,optionalPractices } from '../utils/dailyRoutine.js'
 
 function Check({checked}) {
   return <span className={'routine-check'+(checked?' is-checked':'')} aria-hidden="true">
     {checked && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12 4 4L19 6"/></svg>}
   </span>
 }
+function ScheduleEditor({practice,day,t,lang,disabled,onChange}) {
+  const schedule=scheduleOf(practice)
+  const weekday=(i,style)=>new Date('2024-01-0'+(i+1)+'T12:00:00Z').toLocaleDateString(lang,{weekday:style,timeZone:'UTC'})
+  return <div className="routine-schedule-editor">
+    <label className="routine-schedule-label">
+      {t('routine.frequency')}
+      <select value={schedule.frequency} disabled={disabled} onChange={e=>{
+        const frequency=e.target.value
+        onChange({frequency,days:frequency==='weekly'?[weekdayOf(day)]:[]})
+      }}>
+        {['daily','weekly','flexible'].map(f=><option key={f} value={f}>{t('routine.frequency.'+f)}</option>)}
+      </select>
+    </label>
+    {schedule.frequency==='weekly' && <>
+      <div className="routine-weekdays" role="group" aria-label={t('routine.chooseDays')}>
+        {Array.from({length:7},(_,i)=><button key={i} type="button" aria-label={weekday(i,'long')} aria-pressed={schedule.days.includes(i)} disabled={disabled} onClick={()=>onChange({frequency:'weekly',days:schedule.days.includes(i)?schedule.days.filter(d=>d!==i):[...schedule.days,i].sort((a,b)=>a-b)})}>{weekday(i,'short')}</button>)}
+      </div>
+      {!schedule.days.length && <p className="routine-muted" role="alert">{t('routine.chooseDays')}</p>}
+    </>}
+  </div>
+}
 function RoutineCard({account}) {
-  const {t}=useLang()
+  const {t,lang}=useLang()
   const [day,setDay]=useState(getLocalDateKey)
   const [snapshot,setSnapshot]=useState(()=>peekRoutine(account,getLocalDateKey())?.data ?? null)
   const [online,setOnline]=useState(()=>navigator.onLine!==false)
   const [busy,setBusy]=useState(false)
   const [error,setError]=useState(()=>!snapshot && navigator.onLine!==false ? 'routine.loadError' : null)
   const [draft,setDraft]=useState(null)
+  const [scheduleOpen,setScheduleOpen]=useState(null)
   const [revision,setRevision]=useState(0)
   const [custom,setCustom]=useState('')
   const [inputError,setInputError]=useState(null)
   const request=useRef(null)
   const editing=useRef(false)
   const current=snapshot?.date===day?snapshot:null
+  const supportsSchedules=current?.schedule_version===1
 
   function cancelRead() {
     if(request.current?.kind==='read') {
@@ -92,12 +115,13 @@ function RoutineCard({account}) {
     cancelRead()
     editing.current=true
     setDraft(current.practices.map(p=>({...p})))
+    setScheduleOpen(null)
     setRevision(current.revision)
     setCustom('');setInputError(null);setError(null)
   }
   function cancelEdit() {
     editing.current=false
-    setDraft(null);setCustom('');setInputError(null);setError(null)
+    setDraft(null);setScheduleOpen(null);setCustom('');setInputError(null);setError(null)
     void load()
   }
   function togglePreset(id) {
@@ -115,6 +139,7 @@ function RoutineCard({account}) {
   }
   async function mutate(payload,completion) {
     if(busy || !online || !account || request.current?.kind==='write') return
+    if(!completion && payload.practices.some(p=>!validSchedule(scheduleOf(p)))) return
     cancelRead()
     const date=getLocalDateKey()
     if(completion && date!==day) {setDay(date);void load();return}
@@ -125,7 +150,7 @@ function RoutineCard({account}) {
       const data=await routineRequest(account,date,{payload,completion,signal:task.controller.signal})
       if(request.current!==task) return
       setSnapshot(data);setDay(getLocalDateKey())
-      if(!completion) {editing.current=false;setDraft(null);setCustom('');setInputError(null)}
+      if(!completion) {editing.current=false;setDraft(null);setScheduleOpen(null);setCustom('');setInputError(null)}
     } catch(e) {
       if(request.current===task) setError(e.message==='conflict'?'routine.conflict':'routine.saveError')
     } finally {
@@ -133,7 +158,21 @@ function RoutineCard({account}) {
     }
   }
   const {total,done,percent}=progress(current)
+  const scheduled=scheduledPractices(current)
+  const optional=optionalPractices(current)
   const disabled=busy||!online
+  const invalidDraft=draft?.some(p=>!validSchedule(scheduleOf(p)))
+  const scheduleSummary=p=>{
+    const s=scheduleOf(p)
+    if(s.frequency!=='weekly') return t('routine.frequency.'+s.frequency)
+    return s.days.length?s.days.map(i=>new Date('2024-01-0'+(i+1)+'T12:00:00Z').toLocaleDateString(lang,{weekday:'short',timeZone:'UTC'})).join(', '):t('routine.chooseDays')
+  }
+  function renderPractice(p) {
+    const checked=current.completed.includes(p.id)
+    return <button type="button" key={p.id} className="routine-row" role="checkbox" aria-checked={checked} disabled={disabled} onClick={()=>void mutate({practice_id:p.id,completed:!checked},true)}>
+      <Check checked={checked}/><span>{practiceLabel(p,t)}</span>
+    </button>
+  }
   return <>
     <h2 className="profile-section-label">{t('routine.title')}</h2>
     <section className="profile-section routine-card" aria-label={t('routine.title')} aria-busy={busy}>
@@ -162,19 +201,25 @@ function RoutineCard({account}) {
         {inputError && <p role="alert" className="routine-muted">{t(inputError)}</p>}
         <h4>{t('routine.order')}</h4>
         <p className="routine-muted">{t('routine.selected',{n:draft.length,max:MAX_PRACTICES})}</p>
-        {draft.map((p,i)=><div className="routine-order-row" key={p.id}>
-          <span>{practiceLabel(p,t)}</span>
-          <div className="routine-order-controls">
-            <button type="button" disabled={busy||i===0} aria-label={t('routine.up',{name:practiceLabel(p,t)})} onClick={()=>setDraft(old=>movePractice(old,p.id,-1))}>↑</button>
-            <button type="button" disabled={busy||i===draft.length-1} aria-label={t('routine.down',{name:practiceLabel(p,t)})} onClick={()=>setDraft(old=>movePractice(old,p.id,1))}>↓</button>
-            <button type="button" disabled={busy} aria-label={t('routine.remove',{name:practiceLabel(p,t)})} onClick={()=>setDraft(old=>old.filter(x=>x.id!==p.id))}>×</button>
+        {draft.map((p,i)=><div className="routine-order-item" key={p.id}>
+          <div className="routine-order-row">
+            <div className="routine-order-name">
+              <span>{practiceLabel(p,t)}</span>
+              {supportsSchedules && <button type="button" className="routine-schedule-toggle" disabled={busy} aria-expanded={scheduleOpen===p.id} aria-label={t('routine.editSchedule',{name:practiceLabel(p,t)})} onClick={()=>setScheduleOpen(old=>old===p.id?null:p.id)}>{scheduleSummary(p)} <span aria-hidden="true">⌄</span></button>}
+            </div>
+            <div className="routine-order-controls">
+              <button type="button" disabled={busy||i===0} aria-label={t('routine.up',{name:practiceLabel(p,t)})} onClick={()=>setDraft(old=>movePractice(old,p.id,-1))}>↑</button>
+              <button type="button" disabled={busy||i===draft.length-1} aria-label={t('routine.down',{name:practiceLabel(p,t)})} onClick={()=>setDraft(old=>movePractice(old,p.id,1))}>↓</button>
+              <button type="button" disabled={busy} aria-label={t('routine.remove',{name:practiceLabel(p,t)})} onClick={()=>setDraft(old=>old.filter(x=>x.id!==p.id))}>×</button>
+            </div>
           </div>
+          {supportsSchedules && scheduleOpen===p.id && <ScheduleEditor practice={p} day={day} t={t} lang={lang} disabled={busy} onChange={schedule=>setDraft(old=>old.map(x=>x.id===p.id?{...x,schedule}:x))}/>}
         </div>)}
         <div className="routine-editor-actions">
           <button type="button" className="routine-small" disabled={busy} onClick={cancelEdit}>{t('routine.cancel')}</button>
-          <button type="button" className="routine-primary" disabled={disabled||error==='routine.conflict'||!!custom.trim()} onClick={()=>void mutate({revision,practices:draft},false)}>{t(busy?'routine.saving':'routine.save')}</button>
+          <button type="button" className="routine-primary" disabled={disabled||error==='routine.conflict'||!!custom.trim()||invalidDraft} onClick={()=>void mutate({revision,practices:draft},false)}>{t(busy?'routine.saving':'routine.save')}</button>
         </div>
-      </div> : !current ? (!error && <p className="routine-note">{t(busy?'common.loading':'routine.unavailable')}</p>) : total===0 ?
+      </div> : !current ? (!error && <p className="routine-note">{t(busy?'common.loading':'routine.unavailable')}</p>) : current.practices.length===0 ?
         <div className="routine-empty">
           <h3>{t('routine.emptyTitle')}</h3><p className="routine-muted">{t('routine.emptyDescription')}</p>
           <button type="button" className="routine-primary" disabled={disabled} onClick={beginEdit}>{t('routine.create')}</button>
@@ -182,18 +227,16 @@ function RoutineCard({account}) {
           <div className="routine-summary">
             <h3>{t('routine.today')}</h3>
             <button type="button" className="routine-link" disabled={disabled} onClick={beginEdit}>{t('routine.edit')}</button>
-            <p className="routine-muted">{t('routine.progress',{done,total})}</p>
-            <div className="routine-progress" role="progressbar" aria-label={t('routine.title')} aria-valuenow={done} aria-valuemax={total} aria-valuemin={0}><span style={{width:percent+'%'}}/></div>
+            <p className="routine-muted">{total?t('routine.progress',{done,total}):t('routine.noneScheduled')}</p>
+            {total>0 && <div className="routine-progress" role="progressbar" aria-label={t('routine.title')} aria-valuenow={done} aria-valuemax={total} aria-valuemin={0}><span style={{width:percent+'%'}}/></div>}
           </div>
-          <div className="routine-list">
-            {current.practices.map(p=>{
-              const checked=current.completed.includes(p.id)
-              return <button type="button" key={p.id} className="routine-row" role="checkbox" aria-checked={checked} disabled={disabled} onClick={()=>void mutate({practice_id:p.id,completed:!checked},true)}>
-                <Check checked={checked}/><span>{practiceLabel(p,t)}</span>
-              </button>
-            })}
-          </div>
-          {done===total && <p className="routine-complete" role="status">{t('routine.complete')}</p>}
+          {scheduled.length>0 && <div className="routine-list">{scheduled.map(renderPractice)}</div>}
+          {total>0 && done===total && <p className="routine-complete" role="status">{t('routine.complete')}</p>}
+          {optional.length>0 && <div className="routine-optional">
+            <h4 className="profile-section-label">{t('routine.optional')}</h4>
+            <p className="routine-muted">{t('routine.optionalNote')}</p>
+            {optional.map(renderPractice)}
+          </div>}
         </>}
     </section>
   </>

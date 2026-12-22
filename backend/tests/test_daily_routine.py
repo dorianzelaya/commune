@@ -62,6 +62,24 @@ class RoutineTest(unittest.TestCase):
             self.assertEqual(row.custom_label, "Pray for family")
             self.assertEqual(db.query(models.PrayerDay).filter_by(user_id=int(ids[0])).count(), 0)
         self.assertEqual(get().json()["revision"], 2)
+        self.assertEqual(get().json()["schedule_version"], 1)
+        self.assertTrue(all(p["schedule"] == {"frequency":"daily","days":[]} for p in get().json()["practices"]))
+        for schedule in [{"frequency":"weekly","days":[]},{"frequency":"weekly","days":[7]},
+                         {"frequency":"weekly","days":[1,1]},{"frequency":"weekly","days":["1"]},
+                         {"frequency":"daily","days":[0]},{"frequency":"flexible","days":[0]}]:
+            self.assertEqual(edit(2,[{"id":"rosary","schedule":schedule}]).status_code,422)
+        off = (today.weekday()+1)%7
+        weekly = {"frequency":"weekly","days":[off]}
+        optional = {"frequency":"flexible","days":[]}
+        self.assertEqual(edit(2,[{"id":"rosary","schedule":weekly},{"id":"scripture","schedule":optional}]).status_code,200)
+        self.assertEqual(mark("rosary").status_code,409)
+        self.assertEqual(mark("scripture").status_code,200)
+        # A legacy client omitting schedules cannot overwrite them.
+        self.assertEqual(edit(3,[{"id":"scripture"},{"id":"rosary"}]).status_code,200)
+        self.assertEqual([p["schedule"] for p in get().json()["practices"]],[optional,weekly])
+        self.assertEqual(edit(4,[{"id":"rosary","schedule":{"frequency":"weekly","days":[today.weekday()]}},{"id":"scripture","schedule":optional}]).status_code,200)
+        self.assertEqual(mark("rosary").status_code,200)
+        self.assertEqual(set(get().json()["completed"]),{"rosary","scripture",custom["id"]})
         self.assertEqual(get(day={"day":"9999-01-01"}).status_code, 422)
 
 if __name__ == "__main__":

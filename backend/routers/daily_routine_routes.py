@@ -1,8 +1,9 @@
-"""Daily checklist only. No scheduling, reminders or prayer streak side effects."""
+"""Account-scoped routine and civil-weekday schedules; no reminders or streak side effects."""
 from datetime import date, datetime, timedelta, timezone
 from uuid import UUID
+from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException, Response
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StrictInt
 from sqlalchemy import update, delete
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.dialects.sqlite import insert as sqlite_insert
@@ -15,9 +16,14 @@ router = APIRouter(prefix="/auth/daily-routine", tags=["daily-routine"])
 PRESETS = frozenset(["morning-prayer","evening-prayer","scripture","mass-readings","rosary","divine-mercy","examination","charity","mass","adoration","spiritual-reading","angelus","hours"])
 MAX_PRACTICES = 30
 
+class Schedule(BaseModel):
+    frequency: Literal["daily", "weekly", "flexible"] = "daily"
+    days: list[StrictInt] = Field(default_factory=list, max_length=7)
+
 class Practice(BaseModel):
     id: str = Field(min_length=1, max_length=48)
     label: str | None = Field(default=None, max_length=120)
+    schedule: Schedule | None = None
 
 class RoutineEdit(BaseModel):
     account_id: str
@@ -40,16 +46,36 @@ def validate_day(value):
         raise HTTPException(422, "Invalid routine date")
     return value
 
-def validate_practices(practices):
+def canonical_schedule(schedule):
+    frequency = schedule.frequency
+    days = schedule.days
+    if (any(day < 0 or day > 6 for day in days) or len(set(days)) != len(days)
+            or (frequency == "weekly" and not days)
+            or (frequency != "weekly" and days)):
+        raise HTTPException(422, "Invalid practice schedule")
+    return {"frequency": frequency, "days": sorted(days)}
+
+def stored_schedule(practice):
+    # Legacy rows have no schedule; they were all daily.
+    return practice.get("schedule") or {"frequency": "daily", "days": []}
+
+def available_on(practice, day):
+    schedule = stored_schedule(practice)
+    return schedule["frequency"] != "weekly" or date.fromisoformat(day).weekday() in schedule["days"]
+
+def validate_practices(practices, existing=()):
+    previous = {p["id"]: p for p in existing}
     ids, labels, result = set(), set(), []
     for item in practices:
         if item.id in ids:
             raise HTTPException(422, "Duplicate practice")
         ids.add(item.id)
+        # Older clients that omit a schedule must not silently reset one.
+        schedule = canonical_schedule(item.schedule) if item.schedule is not None else stored_schedule(previous.get(item.id, {}))
         if item.id in PRESETS:
             if item.label is not None:
                 raise HTTPException(422, "Preset labels are localized by the app")
-            result.append({"id": item.id, "label": None})
+            result.append({"id": item.id, "label": None, "schedule": schedule})
             continue
         try:
             if not item.id.startswith("custom-"):
@@ -63,7 +89,7 @@ def validate_practices(practices):
         if not label or any(ord(c) < 32 for c in label) or label.casefold() in labels:
             raise HTTPException(422, "Invalid or duplicate custom practice")
         labels.add(label.casefold())
-        result.append({"id": item.id, "label": label})
+        result.append({"id": item.id, "label": label, "schedule": schedule})
     return result
 
 def insert_for(db, model):
@@ -85,7 +111,9 @@ def snapshot(db, uid, day):
         user_id=uid, date=day
     ).all()
     return {"account_id": str(uid), "date": day, "revision": row.revision if row else 0,
-            "practices": row.practices if row else [], "completed": sorted(x[0] for x in completed)}
+            "schedule_version": 1,
+            "practices": [{**p, "schedule": stored_schedule(p)} for p in row.practices] if row else [],
+            "completed": sorted(x[0] for x in completed)}
 
 def guard(response, user, account_id=None):
     response.headers["Cache-Control"] = "private, no-store"
@@ -103,8 +131,9 @@ def edit_routine(day: str, payload: RoutineEdit, response: Response,
                  user: models.User = Depends(get_current_user), db: Session = Depends(get_db)):
     guard(response, user, payload.account_id)
     day = validate_day(day)
-    practices = validate_practices(payload.practices)
     ensure_row(db, user.id)
+    row = db.get(models.DailyRoutine, user.id)
+    practices = validate_practices(payload.practices, row.practices)
     # Compare-and-swap protects against stale editors on other devices.
     result = db.execute(update(models.DailyRoutine).where(
         models.DailyRoutine.user_id == user.id,
@@ -132,6 +161,9 @@ def edit_completion(day: str, payload: CompletionEdit, response: Response,
     if practice is None:
         db.rollback()
         raise HTTPException(409, "Practice no longer in routine")
+    if payload.completed and not available_on(practice, day):
+        db.rollback()
+        raise HTTPException(409, "Practice is not scheduled for this day")
     if payload.completed:
         db.execute(insert_for(db, models.RoutineCompletion).values(
             user_id=user.id, date=day, practice_id=practice["id"], custom_label=practice["label"]

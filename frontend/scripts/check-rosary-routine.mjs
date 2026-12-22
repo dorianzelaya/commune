@@ -47,3 +47,13 @@ assert.ok(api.includes('const day = getLocalDateKey()'))
 assert.ok(routine.includes('ROUTINE_CHANGED_EVENT,onRoutineChanged'))
 for(const key of ["routine.rosarySaving","routine.rosaryCompleted","routine.rosaryUnavailable"]) assert.equal(strings.split("'"+key+"':").length-1,2,key)
 console.log('Rosary routine completion: selected, absent, already completed, offline, failed, account change and bilingual integration passed.')
+
+response={practices:[{...rosary,schedule:{frequency:'weekly',days:[1]}}],completed:[]}
+calls=[]
+assert.equal(await run(),'not-selected')
+assert.equal(calls.length,1)
+response={practices:[{...rosary,schedule:{frequency:'flexible',days:[]}}],completed:[]}
+calls=[]
+assert.equal(await run(),'completed')
+assert.equal(calls.length,2)
+console.log('Rosary honors weekly and optional schedules.')
