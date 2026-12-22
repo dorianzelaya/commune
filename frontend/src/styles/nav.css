@@ -52,7 +52,31 @@
   top: 7px;
   bottom: 7px;
   left: 0;
+  pointer-events: none;
+}
+
+/* Translation belongs to the outer wrapper. Scaling the material inside
+   it cannot multiply the horizontal travel (especially on the last tab). */
+.nav-indicator-material {
+  position: absolute;
+  inset: 0;
   border-radius: 24px;
+  transform: scale(1);
+  transform-origin: center;
+  pointer-events: none;
+  transition: transform 0.32s cubic-bezier(0.22, 0.9, 0.35, 1.12);
+}
+.nav-indicator-material::before,
+.nav-indicator-material::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  transition: opacity 0.24s ease;
+}
+/* Exact original resting pill. */
+.nav-indicator-material::before {
   background: linear-gradient(
     160deg,
     rgba(255, 255, 255, 0.9),
@@ -61,7 +85,25 @@
   box-shadow:
     inset 0 1px 2px rgba(255, 255, 255, 0.9),
     0 4px 12px rgba(var(--page-overlay-rgb), 0.5);
-  pointer-events: none;
+  opacity: 1;
+}
+/* Held material: a clear center, curved specular highlights, bright
+   polished rim and transmitted background. No opaque white fill. */
+.nav-indicator-material::after {
+  opacity: 0;
+  background:
+    radial-gradient(ellipse at 24% 0%, rgba(255,255,255,.46), transparent 43%),
+    radial-gradient(ellipse at 90% 96%, rgba(255,255,255,.25), transparent 39%),
+    linear-gradient(155deg, rgba(255,255,255,.15), rgba(255,255,255,.025) 48%, rgba(255,255,255,.09));
+  -webkit-backdrop-filter: blur(5px) saturate(1.65);
+  backdrop-filter: blur(5px) saturate(1.65);
+  border: 0.5px solid rgba(255,255,255,.48);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255,255,255,.88),
+    inset 1px 0 2px rgba(255,255,255,.36),
+    inset -1px -1.5px 2px rgba(255,255,255,.42),
+    inset 0 -5px 10px rgba(var(--page-overlay-rgb),.18),
+    0 8px 20px rgba(var(--page-overlay-rgb),.42);
 }
 
 .nav-indicator.animate {
@@ -131,41 +173,27 @@ html[data-android] .navbar {
   right: calc(16px + env(safe-area-inset-right, 0px));
 }
 
-/* Keep the original resting glass material. Lift only the selection
-   lens on contact; its scale is independent of horizontal translation. */
+/* Gesture behavior: the outer position is damped in JS while the inner
+   material independently lifts and crossfades into transparent glass. */
 .nav-item { touch-action: pan-y; }
 .nav-item.active { cursor: grab; }
 .navbar.is-dragging .nav-item { cursor: grabbing; transition: none; }
-.nav-indicator {
-  scale: 1;
-  translate: 0 0;
-  transform-origin: center;
+.navbar.is-held .nav-indicator-material {
+  transform: translateY(-5px) scale(1.38, 1.34);
+  border-radius: 30px;
 }
-.nav-indicator.animate {
-  transition:
-    transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1),
-    width 0.55s cubic-bezier(0.34, 1.56, 0.64, 1),
-    opacity 0.2s ease,
-    scale 0.28s cubic-bezier(0.22, 1.45, 0.48, 1),
-    translate 0.28s cubic-bezier(0.22, 1.45, 0.48, 1),
-    box-shadow 0.22s ease;
+.navbar.is-held .nav-indicator-material::before { opacity: 0; }
+.navbar.is-held .nav-indicator-material::after { opacity: 1; }
+.navbar.is-held .nav-item.active {
+  color: var(--brown-dark);
+  text-shadow: 0 1px 3px rgba(var(--page-overlay-rgb),.55);
 }
-.navbar.is-held .nav-indicator {
-  scale: 1.38 1.34;
-  translate: 0 -5px;
-  box-shadow:
-    inset 0 1px 2px rgba(255, 255, 255, 0.9),
-    0 8px 20px rgba(var(--page-overlay-rgb), 0.62),
-    0 0 0 0.5px rgba(255, 255, 255, 0.38);
+.navbar.is-held .nav-item.active .nav-icon {
+  filter: drop-shadow(0 1px 2px rgba(var(--page-overlay-rgb),.45));
 }
-.navbar.is-dragging .nav-indicator {
-  transition:
-    scale 0.22s cubic-bezier(0.22, 1.45, 0.48, 1),
-    translate 0.22s cubic-bezier(0.22, 1.45, 0.48, 1),
-    box-shadow 0.18s ease,
-    opacity 0.12s ease;
-}
+.navbar.is-dragging .nav-indicator { transition: none; }
 .nav-item:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; border-radius: 24px; }
 @media (prefers-reduced-motion: reduce) {
-  .nav-indicator.animate, .navbar.is-dragging .nav-indicator, .nav-item, .nav-icon { transition: none; }
+  .nav-indicator.animate, .navbar.is-dragging .nav-indicator, .nav-item, .nav-icon,
+  .nav-indicator-material, .nav-indicator-material::before, .nav-indicator-material::after { transition: none; }
 }

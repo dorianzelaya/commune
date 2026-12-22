@@ -21,3 +21,12 @@ export function indicatorAt(tabs,center) {
   }
   return {index,left:x-width/2,width}
 }
+
+// Time-based damping, independent of display refresh rate. No multiplier
+// on finger distance: the destination remains exactly the intended tab.
+export const DRAG_RESPONSE_MS = 95
+export function smoothDragCenter(current,target,elapsed) {
+  if(Math.abs(target-current)<0.25) return target
+  const alpha=1-Math.exp(-Math.max(0,elapsed)/DRAG_RESPONSE_MS)
+  return current+(target-current)*alpha
+}

@@ -1,7 +1,7 @@
 import { useNavigate, useLocation } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { gestureIntent, indicatorAt, tabCenter } from '../utils/navIndicatorDrag.js'
+import { gestureIntent, indicatorAt, tabCenter, smoothDragCenter } from '../utils/navIndicatorDrag.js'
 
 const ICONS = {
   Home: (
@@ -72,6 +72,7 @@ function NavBar() {
     if(!g) return
     gesture.current=null
     if(g.holdTimer!=null) window.clearTimeout(g.holdTimer)
+    if(g.frame!=null) window.cancelAnimationFrame(g.frame)
     if(cancelled || g.mode!=='tap') suppressedClick.current={index:g.index,until:Date.now()+800}
     if(g.handle.hasPointerCapture?.(g.pointerId)) {
       try {g.handle.releasePointerCapture(g.pointerId)} catch { /* already released */ }
@@ -113,6 +114,7 @@ function NavBar() {
       const g=gesture.current
       gesture.current=null
       if(g?.holdTimer!=null) window.clearTimeout(g.holdTimer)
+      if(g?.frame!=null) window.cancelAnimationFrame(g.frame)
       if(g?.handle.hasPointerCapture?.(g.pointerId)) {
         try {g.handle.releasePointerCapture(g.pointerId)} catch { /* unmounted */ }
       }
@@ -126,7 +128,10 @@ function NavBar() {
     if(measured.length!==tabs.length || measured.some(tab=>!tab || !tab.width)) return
     const handle=event.currentTarget
     try {handle.setPointerCapture(event.pointerId)} catch {return}
-    const g={pointerId:event.pointerId,handle,index,tabs:measured,startX:event.clientX,startY:event.clientY,mode:'tap',center:tabCenter(measured[index]),holdTimer:null}
+    const g={pointerId:event.pointerId,handle,index,tabs:measured,startX:event.clientX,startY:event.clientY,mode:'tap',center:tabCenter(measured[index]),holdTimer:null,frame:null,lastTime:null}
+    g.visualCenter=g.center
+    g.targetCenter=g.center
+    g.reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches
     gesture.current=g
     function lift() {
       g.holdTimer=null
@@ -138,6 +143,15 @@ function NavBar() {
     if(index===activeIndex) lift()
     else g.holdTimer=window.setTimeout(lift,120)
   }
+  function animateDrag(g,time) {
+    if(gesture.current!==g || g.mode!=='drag') return
+    const elapsed=g.lastTime===null?16.67:Math.min(64,time-g.lastTime)
+    g.lastTime=time
+    g.visualCenter=smoothDragCenter(g.visualCenter,g.targetCenter,elapsed)
+    setDragPreview({...indicatorAt(g.tabs,g.visualCenter),moving:true})
+    if(g.visualCenter===g.targetCenter) {g.frame=null;g.lastTime=null}
+    else g.frame=window.requestAnimationFrame(next=>animateDrag(g,next))
+  }
   function moveDrag(event) {
     const g=gesture.current
     if(!g || g.pointerId!==event.pointerId || g.mode==='cancel') return
@@ -146,9 +160,16 @@ function NavBar() {
     if(g.mode==='cancel') {releaseGesture(true);return}
     if(g.mode!=='drag') return
     if(g.holdTimer!=null) {window.clearTimeout(g.holdTimer);g.holdTimer=null}
-    // Horizontal position follows the finger directly; lens expansion
-    // animates independently, so the glass never lags behind the drag.
-    setDragPreview({...indicatorAt(g.tabs,g.center+dx),moving:true})
+    // Clamp the target before damping, so dragging beyond an edge never
+    // creates a long dead zone when the finger reverses direction.
+    const target=indicatorAt(g.tabs,g.center+dx)
+    g.targetCenter=tabCenter(target)
+    if(g.reducedMotion) {
+      g.visualCenter=g.targetCenter
+      setDragPreview({...target,moving:true})
+    } else if(g.frame===null) {
+      g.frame=window.requestAnimationFrame(time=>animateDrag(g,time))
+    }
   }
   function endDrag(event) {
     const g=gesture.current
@@ -210,7 +231,9 @@ function NavBar() {
         className={`nav-indicator ${ready ? 'animate' : ''}`}
         style={dragPreview ? styleFor(dragPreview) : indicatorStyle}
         aria-hidden="true"
-      />
+      >
+        <div className="nav-indicator-material" />
+      </div>
       <div className="nav-sheen" aria-hidden="true" />
       {tabs.map((tab, i) => {
         const isActive = pathname === tab.path
