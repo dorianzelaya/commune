@@ -3,7 +3,7 @@ import { useLang } from '../i18n/LanguageContext'
 import { useAuth } from '../context/AuthContext'
 import { getLocalDateKey } from '../utils/dateKey.js'
 import { prayerAccount } from '../utils/prayerHistoryCore.js'
-import { routineRequest,peekRoutine } from '../utils/dailyRoutineApi'
+import { routineRequest,peekRoutine,ROUTINE_CHANGED_EVENT } from '../utils/dailyRoutineApi'
 import { PRESETS,MAX_PRACTICES,MAX_LABEL,practiceLabel,movePractice,progress } from '../utils/dailyRoutine.js'
 
 function Check({checked}) {
@@ -61,6 +61,17 @@ function RoutineCard({account}) {
     // Revalidate older snapshots silently; never replace the card with Loading.
     const cached=peekRoutine(account,getLocalDateKey())
     if(cached && Date.now()-cached.loadedAt>=30000) void load({quiet:true})
+    function onRoutineChanged(event) {
+      if (event.detail?.account !== account || event.detail?.day !== getLocalDateKey()) return
+      // The Rosary may finish syncing while Daily Walk is already open.
+      // Do not interrupt a user's own editor or in-flight manual write.
+      if (editing.current || request.current?.kind === 'write') return
+      cancelRead()
+      const cached = peekRoutine(account,getLocalDateKey())
+      if (cached) setSnapshot(cached.data)
+      void load({quiet:true})
+    }
+    window.addEventListener(ROUTINE_CHANGED_EVENT,onRoutineChanged)
     const timer=window.setInterval(refresh,30000)
     const clock=window.setInterval(()=>setDay(getLocalDateKey()),1000)
     for(const event of ['online','offline','focus']) window.addEventListener(event,refresh)
@@ -69,6 +80,7 @@ function RoutineCard({account}) {
       window.clearInterval(timer);window.clearInterval(clock)
       for(const event of ['online','offline','focus']) window.removeEventListener(event,refresh)
       document.removeEventListener('visibilitychange',refresh)
+      window.removeEventListener(ROUTINE_CHANGED_EVENT,onRoutineChanged)
       request.current?.controller.abort();request.current=null
     }
   },[account])

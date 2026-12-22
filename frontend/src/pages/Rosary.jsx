@@ -1,8 +1,9 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
 import RosaryDiagram from '../components/RosaryDiagram'
 import { recordPrayerToday } from '../utils/prayerHistoryStore'
+import { recordRosaryRoutineCompletion } from '../utils/dailyRoutineApi'
 import { getTodaysMysteries, buildRosarySteps } from '../data/rosary'
 import { getMysteries, getRosaryPrayers, setLabelKey } from '../data/rosaryIndex'
 
@@ -89,6 +90,8 @@ function Rosary() {
   const [currentStep, setCurrentStep] = useState(0)
   const [finished, setFinished] = useState(false)
   const [prayerSaveFailed, setPrayerSaveFailed] = useState(false)
+  const [routineResult, setRoutineResult] = useState(null)
+  const finishAttempt = useRef(null)
   const [showGuide, setShowGuide] = useState(false)
   const [showDiagram, setShowDiagram] = useState(false)
 
@@ -102,6 +105,8 @@ function Rosary() {
     setCurrentStep(Math.min(Math.max(atStep, 0), rosarySteps.length - 1))
     setFinished(false)
     setPrayerSaveFailed(false)
+    setRoutineResult(null)
+    finishAttempt.current = null
 
     mysterySet.mysteries.forEach(mystery => {
       if (mystery.image) {
@@ -115,10 +120,18 @@ function Rosary() {
     if (currentStep < steps.length - 1) {
       setCurrentStep(currentStep + 1)
     } else {
-      // Completed, so there is nothing left to resume.
+      // Completed, so there is nothing left to resume. The same explicit
+      // finish records prayer and checks the selected Rosary practice.
+      if (finishAttempt.current) return
+      const attempt = {}
+      finishAttempt.current = attempt
       clearSaved()
       setPrayerSaveFailed(!recordPrayerToday())
       setFinished(true)
+      setRoutineResult('saving')
+      void recordRosaryRoutineCompletion().catch(() => 'unavailable').then(result => {
+        if (finishAttempt.current === attempt) setRoutineResult(result)
+      })
     }
   }
 
@@ -126,6 +139,8 @@ function Rosary() {
   // partway through is the normal case, so Exit should not throw the rosary
   // away.
   function exitToMenu() {
+    finishAttempt.current = null
+    setRoutineResult(null)
     setSelectedMystery(null)
     setSteps([])
     setCurrentStep(0)
@@ -456,6 +471,9 @@ function Rosary() {
             </p>
             <p className="rosary-finished-sub">{t('rosary.closing')}</p>
             {prayerSaveFailed && <p role="alert" className="walk-streak-note">{t('walk.rosarySaveError')}</p>}
+            {routineResult === 'saving' && <p role="status" className="walk-streak-note">{t('routine.rosarySaving')}</p>}
+            {routineResult === 'completed' && <p role="status" className="walk-streak-note">{t('routine.rosaryCompleted')}</p>}
+            {routineResult === 'unavailable' && <p role="status" className="walk-streak-note">{t('routine.rosaryUnavailable')}</p>}
             <button className="rosary-restart-btn" onClick={startOver}>{t('rosary.back')}</button>
           </div>
         </div>

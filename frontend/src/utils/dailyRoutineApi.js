@@ -2,6 +2,8 @@ import API_URL from '../config'
 import { prayerAccount } from './prayerHistoryCore.js'
 import { validSnapshot } from './dailyRoutine.js'
 import { createRoutineCache } from './dailyRoutineCache.js'
+import { getLocalDateKey } from './dateKey.js'
+import { completeRosaryPractice } from './rosaryRoutine.js'
 
 const cache=createRoutineCache()
 export const clearRoutineCache=()=>cache.clear()
@@ -39,4 +41,14 @@ export async function routineRequest(account,day,{payload,completion=false,signa
     clearTimeout(timeout)
     signal?.removeEventListener('abort',abort)
   }
+}
+
+export const ROUTINE_CHANGED_EVENT = 'daily-routine:changed'
+export async function recordRosaryRoutineCompletion() {
+  const account = prayerAccount(localStorage.getItem('token'))
+  const day = getLocalDateKey()
+  const isCurrent = () => prayerAccount(localStorage.getItem('token')) === account
+  const result = await completeRosaryPractice({ account, day, request: routineRequest, isCurrent, online: () => navigator.onLine !== false })
+  if (isCurrent() && result === 'completed') window.dispatchEvent(new CustomEvent(ROUTINE_CHANGED_EVENT, { detail: { account, day } }))
+  return result
 }
