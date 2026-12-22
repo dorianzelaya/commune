@@ -5,7 +5,7 @@ import { prayerStats } from '../utils/prayerHistory.js'
 import { PRAYER_HISTORY_EVENT, readPrayerHistory, recordPrayerToday, syncPrayerHistory } from '../utils/prayerHistoryStore'
 import AsciiFlame from './AsciiFlame'
 
-export default function PrayerStreak() {
+export default function PrayerStreak({ onViewHistory }) {
   const { t, lang } = useLang()
   const [history, setHistory] = useState(readPrayerHistory)
   const [today, setToday] = useState(getLocalDateKey)
@@ -65,6 +65,7 @@ export default function PrayerStreak() {
           {error && <p role="alert" className="walk-streak-note">{t('walk.prayerSaveError')}</p>}
           {history.pending.length > 0 && <p role="status" className="walk-streak-note">{t('walk.pendingPrayerSync')}</p>}
           {!history.hasCache && <p className="walk-streak-note">{t('walk.historyNotLoaded')}</p>}
+          <button type="button" className="walk-streak-history" onClick={onViewHistory}>{t('activity.viewHistory')}<span aria-hidden="true">›</span></button>
         </div>
       </div>
     </>

@@ -490,3 +490,32 @@
 .intentions-item-actions .routine-link { padding:4px 8px; }
 .intentions-page button:disabled { opacity:.5; cursor:default; }
 .intentions-page button:focus-visible,.intentions-page textarea:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+
+/* Read-only prayer history: one compact link on the streak card, with
+   the calendar on its own screen. All colors follow existing theme tokens. */
+.walk-streak-history { display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; min-height:44px; padding:10px 0 0; border:0; background:none; color:var(--gold); font:500 13px/1.4 var(--font-ui); text-align:left; cursor:pointer; }
+.walk-streak-history span { font-size:22px; line-height:1; }
+.walk-activity-card { padding:14px; }
+.walk-activity-nav { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; align-items:center; gap:4px; }
+.walk-activity-nav h2 { margin:0; text-align:center; font:500 19px/1.3 var(--font-serif); color:var(--brown-dark); }
+.walk-activity-nav button { display:grid; place-items:center; width:44px; height:44px; padding:0; border:0; background:none; color:var(--gold); cursor:pointer; }
+.walk-activity-nav button:disabled { opacity:.28; cursor:default; }
+.walk-activity-nav svg { width:20px; height:20px; }
+.walk-activity-summary { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:center; gap:6px; margin:12px 0 18px; color:var(--brown-light); font:400 13px/1.4 var(--font-ui); }
+.walk-activity-summary strong { color:var(--gold); font:500 26px/1.2 var(--font-serif); font-variant-numeric:tabular-nums; }
+.walk-activity-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:5px; }
+.walk-activity-weekday { text-align:center; color:var(--brown-light); font:500 10px/1.4 var(--font-ui); padding-bottom:5px; }
+.walk-activity-day { aspect-ratio:1; min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; border:1px solid var(--cream-border); border-radius:7px; color:var(--brown-mid); font:500 12px/1 var(--font-ui); font-variant-numeric:tabular-nums; }
+.walk-activity-day.is-recorded { background:var(--gold); color:var(--page-deep); border-color:var(--gold); }
+.walk-activity-day.is-today { outline:1px solid var(--gold); outline-offset:2px; }
+.walk-activity-day.is-future { border-color:transparent; color:var(--brown-light); opacity:.45; }
+.walk-activity-day.is-unknown { border-style:dotted; color:var(--brown-light); }
+.walk-activity-day.is-pending { border:2px dashed var(--page-deep); }
+.walk-activity-day svg { width:11px; height:11px; }
+.walk-activity-legend { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:6px; margin-top:16px; color:var(--brown-light); font:400 11px/1.5 var(--font-ui); }
+.walk-activity-key { width:16px; height:16px; display:grid; place-items:center; border-radius:4px; background:var(--gold); color:var(--page-deep); }
+.walk-activity-key.is-today { margin-left:8px; background:none; border:1px solid var(--gold); }
+.walk-activity-note { margin:12px 0 0; color:var(--brown-light); font:400 12px/1.5 var(--font-ui); }
+.walk-activity-current { display:block; margin:10px auto 0; }
+.walk-activity-footnote { margin:16px 0 0; color:var(--brown-light); font:400 12px/1.6 var(--font-ui); }
+.walk-activity button:focus-visible,.walk-streak-history:focus-visible { outline:2px solid var(--gold); outline-offset:2px; border-radius:4px; }

@@ -6,6 +6,7 @@ import { useState, useEffect } from 'react'
 import PrayerStreak from '../components/PrayerStreak'
 import DailyRoutine from '../components/DailyRoutine'
 import PrayerIntentions from '../components/PrayerIntentions'
+import PrayerActivity from '../components/PrayerActivity'
 import BIBLE_BOOKS from '../data/bible'
 import { authFetch } from '../api'
 import { findPrayer, normalizeSavedList } from '../data/prayerIndex'
@@ -93,6 +94,7 @@ function BackButton({ onClick, t }) {
 const VIEW_META = {
   main:          { eyebrow: 'walk.eyebrow', title: 'home.tile.dailyWalk' },
   intentions:    { eyebrow: 'home.tile.dailyWalk', title: 'intentions.title' },
+  activity:      { eyebrow: 'home.tile.dailyWalk', title: 'activity.title' },
   journal:       { eyebrow: 'home.tile.dailyWalk',       title: 'profile.journal' },
   'reading-plan':{ eyebrow: 'home.tile.dailyWalk',       title: 'profile.readingPlan' },
   saved:         { eyebrow: 'home.tile.dailyWalk',       title: 'profile.myPrayers' },
@@ -251,6 +253,7 @@ function DailyWalk() {
       <div className="page-content">
 
         {activeView === 'intentions' && <PrayerIntentions />}
+        {activeView === 'activity' && <PrayerActivity />}
 
         {/* ---------- Prayer detail ---------- */}
         {activeView === 'prayer-detail' && (
@@ -412,7 +415,7 @@ function DailyWalk() {
 
         {activeView === 'main' && (
           <div className="daily-walk-main">
-            <PrayerStreak />
+            <PrayerStreak onViewHistory={() => setView('activity')} />
             <DailyRoutine />
             <h2 className="profile-section-label">{t('walk.personalSpace')}</h2>
             <div className="home-panel">
