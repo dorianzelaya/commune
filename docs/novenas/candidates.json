@@ -36,7 +36,8 @@
       "review": [
         "Check exact scan against the Latin source and review both renderings.",
         "Label as a simple daily devotional form using a traditional invocation, not the nine distinct prayers of the Seven Gifts novena.",
-        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication."
+        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication.",
+        "The 1883 Moran volume also contains a dedicated historical novena: Holy Ghost pp. 589–597; Sacred Heart starts p. 609. Consider full traditional alternatives before final release."
       ],
       "draft_file": "bilingual-drafts.json",
       "draft_revision": "draft-2"
@@ -77,7 +78,8 @@
       "review": [
         "Verify the printed invocation and review both renderings.",
         "Consider the fuller 1913 Dominican Manual form before selecting the launch edition; do not present this simple form as that full text.",
-        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication."
+        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication.",
+        "The 1883 Moran volume also contains a dedicated historical novena: Holy Ghost pp. 589–597; Sacred Heart starts p. 609. Consider full traditional alternatives before final release."
       ],
       "draft_file": "bilingual-drafts.json",
       "draft_revision": "draft-2"
@@ -88,27 +90,30 @@
         "en": "Novena to Saint Joseph",
         "es": "Novena a san José"
       },
-      "status": "source-located",
+      "status": "draft",
       "days": 9,
       "form": "distinct-daily",
       "source": {
         "title": "The Catholic Prayer Book and Manual of Meditations",
         "edition": "Patrick Francis Moran, Dublin: Browne and Nolan, 1883",
-        "locator": "pp. 603–607 (section begins at p. 603; verify ending)",
+        "locator": "pp. 603–608",
         "url": "https://archive.org/details/TheCatholicPrayerBookAndManual",
         "catalog": "https://openlibrary.org/books/OL25895951M/The_Catholic_Prayer_Book_And_Manual_Of_Meditations",
-        "transcription": "https://en.wikisource.org/w/index.php?title=The_Catholic_Prayer_Book_and_Manual_of_Meditations/Novena_of_St._Joseph&oldid=12570850"
+        "transcription": "https://en.wikisource.org/w/index.php?title=The_Catholic_Prayer_Book_and_Manual_of_Meditations/Novena_of_St._Joseph&oldid=12570850",
+        "additional_transcription": "https://manualistpress.com/novenas/novena-st-joseph/",
+        "catalog_rights": "https://archive.org/details/TheCatholicPrayerBookAndManual"
       },
       "rights": {
         "us": "1883 edition public domain in US.",
-        "source_country": "Historical Irish publication; confirm authorship of specific prayers and any translation before release.",
+        "source_country": "Compiler died 1911; historical edition and archive Public Domain Mark corroborated. Individual prayer authorship and exact scan review still pending.",
         "translation": "No Spanish edition selected; locate historical translation or prepare and review a new one.",
         "status": "pending-review"
       },
       "review": [
         "Compare all nine days and recurring prayer instructions against scans.",
         "Verify the exact edition and rights; no modern adaptation assumed cleared.",
-        "All nine numbered prayers present in transcription; each day also requires three Our Fathers and three Hail Marys. Source scan comparison remains outstanding."
+        "All nine numbered prayers present in transcription; each day also requires three Our Fathers and three Hail Marys. Source scan comparison remains outstanding.",
+        "A complete concise editorial devotional form is available for bilingual review; this is not the full historical translation, which remains outstanding."
       ],
       "day_topics": [
         "Interior spiritual life and purity",
@@ -120,7 +125,9 @@
         "Conversion and imitation of Joseph's virtues",
         "Intercession at death and perseverance",
         "Thanksgiving and imitation of the Holy Family"
-      ]
+      ],
+      "draft_file": "bilingual-drafts.json",
+      "draft_revision": "editorial-draft-1"
     },
     {
       "id": "st-jude",
@@ -128,7 +135,7 @@
         "en": "Novena to Saint Jude",
         "es": "Novena a san Judas Tadeo"
       },
-      "status": "source-located",
+      "status": "draft",
       "days": 9,
       "form": "repeated-daily",
       "source": {
@@ -149,8 +156,11 @@
         "Inspect original title, copyright and prayer pages; distinguish this Chicago edition from other 1929 editions.",
         "Review devotional language, recurring prayers and translation; do not claim guaranteed outcomes.",
         "Secondary transcription of First Form includes opening invocation, responsive petitions, principal prayer, three repetitions of Our Father/Hail Mary/Glory Be, closing invocation. Private-use arrangement must distinguish communal responses and preserve meaning; historical promise of devotion requires pastoral review.",
-        "Original Internet Archive item inaccessible in this research session; do not mark scan verified."
-      ]
+        "Original Internet Archive item inaccessible in this research session; do not mark scan verified.",
+        "A complete concise editorial devotional form is available for bilingual review; this is not the full historical translation, which remains outstanding."
+      ],
+      "draft_file": "bilingual-drafts.json",
+      "draft_revision": "editorial-draft-1"
     },
     {
       "id": "divine-mercy",

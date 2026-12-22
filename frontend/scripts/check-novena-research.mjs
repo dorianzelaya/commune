@@ -14,12 +14,12 @@ for(const entry of catalog.entries) {
   assert.ok(entry.review.length)
   assert.notEqual(entry.rights.status,'cleared')
   if(entry.status==='draft') {
-    assert.equal(entry.form,'repeated-daily')
-    assert.ok(entry.daily.en && entry.daily.es && entry.instructions.en && entry.instructions.es)
+    if(entry.daily) assert.ok(entry.daily.en && entry.daily.es && entry.instructions.en && entry.instructions.es)
+    else assert.ok(entry.draft_file && entry.draft_revision)
   } else assert.equal(entry.daily,undefined)
 }
 const mercy=catalog.entries.find(x=>x.id==='divine-mercy')
 assert.equal(mercy.status,'rights-held')
 assert.equal(mercy.rights.status,'permission-required')
 assert.ok(mercy.source.permissions)
-console.log('Five research candidates; two bilingual drafts; no unreviewed text approved for publication.')
+console.log('Five research candidates; four editorial drafts; no unreviewed text approved for publication.')

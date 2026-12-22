@@ -120,6 +120,253 @@
         "pastoral": "pending",
         "publication": "blocked"
       }
+    },
+    {
+      "id": "st-joseph",
+      "revision": "editorial-draft-1",
+      "status": "editorial-review",
+      "form": "distinct-daily",
+      "duration": 9,
+      "title": {
+        "en": "Novena to Saint Joseph",
+        "es": "Novena a san José"
+      },
+      "description": {
+        "en": "Nine days of prayer asking for Saint Joseph's intercession and reflecting on his virtues.",
+        "es": "Nueve días de oración para pedir la intercesión de san José y meditar sobre sus virtudes."
+      },
+      "instruction": {
+        "en": "Pray the prayer for the current day, then pray three Our Fathers and three Hail Marys.",
+        "es": "Reza la oración del día correspondiente y después tres padrenuestros y tres avemarías."
+      },
+      "source": {
+        "edition": "Patrick Francis Moran (compiler), The Catholic Prayer Book and Manual of Meditations, Dublin: Browne & Nolan, 1883",
+        "locators": [
+          "pp. 603–608; printed page 608 begins the next novena"
+        ],
+        "urls": [
+          "https://archive.org/details/TheCatholicPrayerBookAndManual",
+          "https://en.wikisource.org/w/index.php?title=The_Catholic_Prayer_Book_and_Manual_of_Meditations/Novena_of_St._Joseph&oldid=12570850",
+          "https://manualistpress.com/novenas/novena-st-joseph/"
+        ],
+        "evidence": "Archive catalog confirms edition, compiler dates 1830–1911 and Public Domain Mark. Complete historical sequence available in two secondary transcriptions. Original scan not inspected."
+      },
+      "textKind": "New concise editorial prayers organized by the historical nine-day themes. Not a full translation or verbatim historical text. Do not attribute the new wording to Moran or imply historical imprimatur applies to it.",
+      "days": [
+        {
+          "day": 1,
+          "theme": {
+            "en": "Interior life",
+            "es": "Vida interior"
+          },
+          "prayer": {
+            "en": "Saint Joseph, faithful guardian of Jesus and Mary, pray that I may grow in holiness and purity of heart. Help me turn from passing vanities toward the things of God. Amen.",
+            "es": "San José, fiel custodio de Jesús y María, ruega para que crezca en santidad y pureza de corazón. Ayúdame a apartarme de las vanidades pasajeras y buscar las cosas de Dios. Amén."
+          }
+        },
+        {
+          "day": 2,
+          "theme": {
+            "en": "Trust in God",
+            "es": "Confianza en Dios"
+          },
+          "prayer": {
+            "en": "Heavenly Father, through the intercession of Saint Joseph, teach me to trust your providence. May even my smallest duties become acts of love offered to you. Amen.",
+            "es": "Padre celestial, por intercesión de san José, enséñame a confiar en tu providencia. Que hasta mis deberes más pequeños sean actos de amor ofrecidos a ti. Amén."
+          }
+        },
+        {
+          "day": 3,
+          "theme": {
+            "en": "Faithfulness",
+            "es": "Fidelidad"
+          },
+          "prayer": {
+            "en": "Lord, grant me the grace to serve you faithfully in the circumstances of my life. Through the prayers of Mary and Joseph, help me bear fruit in humility, charity and chastity. Amen.",
+            "es": "Señor, concédeme la gracia de servirte fielmente en las circunstancias de mi vida. Por las oraciones de María y José, ayúdame a dar frutos de humildad, caridad y castidad. Amén."
+          }
+        },
+        {
+          "day": 4,
+          "theme": {
+            "en": "Perseverance",
+            "es": "Perseverancia"
+          },
+          "prayer": {
+            "en": "Holy Spirit, sustain me in trials and teach me compassion for those who suffer. Through Saint Joseph's intercession, give me patience and the strength to persevere in doing good. Amen.",
+            "es": "Espíritu Santo, sostenme en las pruebas y enséñame a tener compasión de quienes sufren. Por intercesión de san José, dame paciencia y fuerza para perseverar en el bien. Amén."
+          }
+        },
+        {
+          "day": 5,
+          "theme": {
+            "en": "Gratitude",
+            "es": "Gratitud"
+          },
+          "prayer": {
+            "en": "Jesus, forgive my ingratitude and awaken my love for you. May Saint Joseph's reverence for your presence inspire me to approach the Eucharist with faith, adoration and thanksgiving. Amen.",
+            "es": "Jesús, perdona mi ingratitud y despierta mi amor por ti. Que la reverencia de san José ante tu presencia me inspire a acercarme a la Eucaristía con fe, adoración y gratitud. Amén."
+          }
+        },
+        {
+          "day": 6,
+          "theme": {
+            "en": "Repentance",
+            "es": "Arrepentimiento"
+          },
+          "prayer": {
+            "en": "Merciful Jesus, free me from sin and give me courage to amend my life. Through Saint Joseph's prayers, let my sorrow arise from love for you and lead me to true conversion. Amen.",
+            "es": "Jesús misericordioso, líbrame del pecado y dame valor para enmendar mi vida. Por las oraciones de san José, que mi arrepentimiento nazca del amor a ti y me lleve a una verdadera conversión. Amén."
+          }
+        },
+        {
+          "day": 7,
+          "theme": {
+            "en": "Following Christ",
+            "es": "Seguir a Cristo"
+          },
+          "prayer": {
+            "en": "Lord Jesus, kindle your love in my heart. With Saint Joseph as my example, help me reject evil, choose what is good and dedicate my remaining days to your service. Amen.",
+            "es": "Señor Jesús, enciende tu amor en mi corazón. Con san José como ejemplo, ayúdame a rechazar el mal, elegir el bien y dedicar los días de mi vida a tu servicio. Amén."
+          }
+        },
+        {
+          "day": 8,
+          "theme": {
+            "en": "A holy death",
+            "es": "Una muerte santa"
+          },
+          "prayer": {
+            "en": "Saint Joseph, pray for me now and at the hour of my death. May the mercy of the Holy Trinity grant me forgiveness, perseverance and the grace to die in friendship with God. Amen.",
+            "es": "San José, ruega por mí ahora y en la hora de mi muerte. Que la misericordia de la Santísima Trinidad me conceda el perdón, la perseverancia y la gracia de morir en amistad con Dios. Amén."
+          }
+        },
+        {
+          "day": 9,
+          "theme": {
+            "en": "The Holy Family",
+            "es": "La Sagrada Familia"
+          },
+          "prayer": {
+            "en": "God, I thank you for the example of Saint Joseph and the Holy Family. Through his intercession, help me imitate their virtues and live and die in the love of Jesus and Mary. Amen.",
+            "es": "Dios mío, te doy gracias por el ejemplo de san José y de la Sagrada Familia. Por su intercesión, ayúdame a imitar sus virtudes y a vivir y morir en el amor de Jesús y María. Amén."
+          }
+        }
+      ],
+      "afterDaily": [
+        {
+          "prayerId": "our-father",
+          "count": 3
+        },
+        {
+          "prayerId": "hail-mary",
+          "count": 3
+        }
+      ],
+      "gates": {
+        "historicalText": "historical form located; original scan comparison pending",
+        "rights": "new editorial text; exact historical edition and source-country review pending",
+        "bilingual": "complete editorial draft",
+        "pastoral": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "st-jude",
+      "revision": "editorial-draft-1",
+      "status": "editorial-review",
+      "form": "repeated-daily",
+      "duration": 9,
+      "title": {
+        "en": "Novena to Saint Jude",
+        "es": "Novena a san Judas Tadeo"
+      },
+      "description": {
+        "en": "A devotion seeking Saint Jude's intercession in difficult circumstances, trusting in God's mercy.",
+        "es": "Una devoción para pedir la intercesión de san Judas Tadeo en circunstancias difíciles, confiando en la misericordia de Dios."
+      },
+      "instruction": {
+        "en": "Make the Sign of the Cross, present your intention, and pray the prayers below each day for nine days. Conclude with the traditional prayers indicated.",
+        "es": "Haz la señal de la cruz, presenta tu intención y reza las oraciones siguientes cada día durante nueve días. Concluye con las oraciones tradicionales indicadas."
+      },
+      "source": {
+        "edition": "Life of St. Jude Thaddeus, Chicago: Shrine of St. Jude Thaddeus, Dominican Fathers, 1929, First Form",
+        "locators": [
+          "pp. 19–21; reported scan leaves 20–22"
+        ],
+        "urls": [
+          "https://archive.org/details/lifeofstjudethad00marc",
+          "https://manualistpress.com/novenas/novena-to-st-jude-thaddeus-chicago-1929/"
+        ],
+        "evidence": "Secondary transcription identifies the imprint, copyright year and historical approval. Original archive item not accessible; scan not inspected."
+      },
+      "textKind": "New private devotional form inspired by the historical structure, not a translation or reproduction of the 1929 First Form. No promise of a favor or obligation to publicize the devotion.",
+      "beforeDaily": [
+        {
+          "prayerId": "sign-of-cross",
+          "count": 1
+        }
+      ],
+      "prayers": [
+        {
+          "source": "New editorial opening",
+          "text": {
+            "en": "Saint Jude, apostle of Jesus Christ, I thank God for the grace given to you. Pray for me in my need, that I may remain faithful to Christ and trust his mercy even when I cannot see a way forward. Amen.",
+            "es": "San Judas Tadeo, apóstol de Jesucristo, doy gracias a Dios por la gracia que te concedió. Ruega por mí en mi necesidad, para que permanezca fiel a Cristo y confíe en su misericordia aun cuando no vea una salida. Amén."
+          }
+        },
+        {
+          "source": "New editorial petitions",
+          "text": {
+            "en": "Pray that I may repent sincerely, receive the sacraments worthily, and persevere in faith, hope and charity. Bring my intention before the Lord, and ask that his will be done in my life. May I glorify God in every circumstance. Amen.",
+            "es": "Ruega para que me arrepienta sinceramente, reciba dignamente los sacramentos y persevere en la fe, la esperanza y la caridad. Presenta mi intención ante el Señor y pide que se cumpla su voluntad en mi vida. Que yo glorifique a Dios en toda circunstancia. Amén."
+          }
+        }
+      ],
+      "afterDaily": [
+        {
+          "prayerId": "our-father",
+          "count": 3
+        },
+        {
+          "prayerId": "hail-mary",
+          "count": 3
+        },
+        {
+          "prayerId": "glory-be",
+          "count": 3
+        }
+      ],
+      "closing": {
+        "en": "Saint Jude, pray for us and for all who seek your intercession. Amen.",
+        "es": "San Judas Tadeo, ruega por nosotros y por todos los que solicitan tu intercesión. Amén."
+      },
+      "gates": {
+        "historicalText": "historical form located; original scan comparison pending",
+        "rights": "new editorial text; exact historical edition and source-country review pending",
+        "bilingual": "complete editorial draft",
+        "pastoral": "pending",
+        "publication": "blocked"
+      }
     }
-  ]
+  ],
+  "commonPrayers": {
+    "our-father": {
+      "en": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+      "es": "Padre nuestro, que estás en el cielo, santificado sea tu nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación y líbranos del mal. Amén."
+    },
+    "hail-mary": {
+      "en": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+      "es": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+    },
+    "glory-be": {
+      "en": "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+      "es": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+    },
+    "sign-of-cross": {
+      "en": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+      "es": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+    }
+  },
+  "commonPrayersNote": "Traditional devotional formulas; draft text to be checked against a historical source and existing Commune versions. Not asserted to be a current official liturgical translation."
 }
