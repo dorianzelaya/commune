@@ -590,21 +590,18 @@
 .my-saints-browse > span { flex:1; min-width:0; }
 .my-saints-browse strong { font:600 18px/1.3 var(--font-serif); }
 .my-saints-browse small { font:400 12px/1.4 var(--font-ui); }
-.my-saint-controls [aria-disabled=true] { cursor:default; }
 .my-saints-group { margin-top:20px; }
-.my-saint-row { padding:14px; }
+.my-saint-row { padding:0; }
 .my-saint-row + .my-saint-row { border-top:1px solid var(--cream-border); }
-.my-saint-link { display:flex; align-items:center; justify-content:space-between; gap:8px; color:var(--brown-dark); text-decoration:none; }
-.my-saint-link strong { display:block; font:500 18px/1.4 var(--font-serif); }
-.my-saint-link small { display:block; color:var(--brown-light); font:400 12px/1.4 var(--font-ui); }
-.my-saint-link svg { flex-shrink:0; color:var(--gold); }
-.my-saint-art { margin-top:10px; }
-.my-saint-art .sf-artwork { margin:0; }
-.my-saint-art .sf-artwork img { max-height:125px; width:auto; max-width:100%; margin:0 auto; }
-.my-saint-art .sf-artwork figcaption { justify-content:center; text-align:center; }
-.my-saint-controls { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
-.my-saint-controls .routine-link { font-size:12px; flex:1 1 auto; }
+.my-saint-link { display:flex; align-items:center; gap:12px; min-height:80px; padding:8px 12px; color:var(--brown-dark); text-decoration:none; }
+.my-saint-link:active { background:var(--glass-card-strong); }
+.my-saint-thumb { display:grid; place-items:center; flex:0 0 52px; width:52px; height:64px; border-radius:6px; overflow:hidden; background:var(--glass-card); color:var(--gold); }
+.my-saint-thumb img { display:block; width:100%; height:100%; object-fit:contain; }
+.my-saint-name { flex:1; min-width:0; overflow-wrap:anywhere; }
+.my-saint-name strong { display:block; font:500 16px/1.35 var(--font-serif); }
+.my-saint-name small { display:block; margin-top:3px; color:var(--brown-light); font:400 12px/1.35 var(--font-ui); }
+.my-saint-chevron { flex-shrink:0; color:var(--gold); }
+.my-saint-credit-link { display:block; width:max-content; max-width:100%; margin:0 12px 6px 76px; padding:4px 0; color:var(--gold); font:400 11px/1.3 var(--font-ui); }
+.my-saint-unavailable { padding:12px; }
 .my-saints-page :is(button,a):focus-visible,.sf-my-saints-actions button:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
 
-/* Saved artwork reserves its space before the image finishes loading. */
-.my-saint-art .sf-artwork img { height:125px; width:100%; object-fit:contain; }
