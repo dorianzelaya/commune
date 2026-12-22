@@ -39,3 +39,21 @@ export function toggleSaintPreference(current, membership) {
   const patron=hasSaintMembership(current,'patron') !== (membership==='patron')
   return favorite && patron?'both':favorite?'favorite':patron?'patron':'none'
 }
+
+// Reconcile only the targeted record, retaining its approved metadata.
+// The original snapshot also lets a server response restore a row that
+// was optimistically removed from the list.
+export function applySaintPreference(value,query,options,preference) {
+  if(query.id!==undefined) return preference
+  if(!Array.isArray(value)) return value
+  return value.flatMap(row=>row.id===options.id&&row.type===options.type
+    ? preference==='none'?[]:[{...row,preference}]:[row])
+}
+export function optimisticSaintPreference(value,query,options) {
+  const current=query.id!==undefined?value:
+    value?.find(row=>row.id===options.id&&row.type===options.type)?.preference
+  if(!validPreference(current)) return value
+  const next=hasSaintMembership(current,options.membership)===options.selected
+    ? current:toggleSaintPreference(current,options.membership)
+  return applySaintPreference(value,query,options,next)
+}

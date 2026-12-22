@@ -8,11 +8,11 @@ import { useMySaints } from '../utils/useMySaints.js'
 
 function Actions({account,type,id}) {
   const {t}=useLang()
-  const {value,busy,error,online,run}=useMySaints(account,{type,id})
+  const {value,busy,saving,error,online,run}=useMySaints(account,{type,id})
   const [pending,setPending]=useState(null)
   const unavailable=!online||value===null
   async function change(membership) {
-    if(unavailable||busy||pending) return
+    if(unavailable||saving||pending) return
     setPending(membership)
     try { await run({membership,selected:!hasSaintMembership(value,membership)}) }
     finally { setPending(null) }
@@ -20,7 +20,7 @@ function Actions({account,type,id}) {
   function action(membership,Icon,addKey,removeKey) {
     const selected=hasSaintMembership(value,membership)
     return <button type="button" className="routine-small sf-saint-action"
-      aria-pressed={selected} aria-disabled={unavailable||busy||!!pending}
+      aria-pressed={selected} aria-disabled={unavailable||saving||!!pending}
       aria-busy={pending===membership} disabled={unavailable}
       onClick={()=>void change(membership)}>
       <Icon size={17} fill={selected?'currentColor':'none'} aria-hidden="true"/>

@@ -2,21 +2,46 @@ import API_URL from '../config'
 import { prayerAccount } from './prayerHistoryCore.js'
 import { validRecordId,validPreference,validSavedList } from './mySaints.js'
 import { createMySaintsCache } from './mySaintsCache.js'
+import { createSaintWriteQueue } from './saintWriteQueue.js'
 
 const listCache=createMySaintsCache()
+const writes=createSaintWriteQueue()
 const profileKey=()=>localStorage.getItem('saints_calendar_profile')==='us_ascension_thursday'?'us_ascension_thursday':'us_ascension_sunday'
 const cacheKey=(account,lang)=>JSON.stringify([localStorage.getItem('token'),account,lang,profileKey()])
 export function clearMySaintsCache(){listCache.clear()}
 export function peekMySaints(account,lang='en') {
   if(!account || prayerAccount(localStorage.getItem('token'))!==account) return null
+  if(writes.pending(localStorage.getItem('token'))) return null
   return listCache.peek(cacheKey(account,lang))
 }
-export function prefetchMySaints(account,lang='en') {
-  if(!account || prayerAccount(localStorage.getItem('token'))!==account || navigator.onLine===false) return Promise.resolve(null)
+export async function prefetchMySaints(account,lang='en') {
+  const token=localStorage.getItem('token')
+  if(!account || prayerAccount(token)!==account || navigator.onLine===false) return null
+  await writes.settled(token)
+  if(localStorage.getItem('token')!==token) return null
   return listCache.load(cacheKey(account,lang),()=>mySaintsRequest(account,{lang})).catch(()=>null)
 }
 
-export async function mySaintsRequest(account,{type,id,membership,selected,lang='en',signal}={}) {
+export async function mySaintsRequest(account,options={}) {
+  const token=localStorage.getItem('token')
+  if(!account || prayerAccount(token)!==account) throw Error('session')
+  if(options.membership!==undefined || options.selected!==undefined) {
+    clearMySaintsCache()
+    // Once submitted, a write is not owned by the page that started it.
+    // The transport still has its own bounded timeout and session checks.
+    return writes.enqueue(token,async()=>{
+      try {
+        if(localStorage.getItem('token')!==token) throw Error('session')
+        return await requestSaints(account,{...options,signal:undefined})
+      } finally {clearMySaintsCache()}
+    })
+  }
+  await writes.settled(token)
+  if(localStorage.getItem('token')!==token) throw Error('session')
+  return requestSaints(account,options)
+}
+
+async function requestSaints(account,{type,id,membership,selected,lang='en',signal}={}) {
   const token=localStorage.getItem('token')
   if(!account || prayerAccount(token)!==account) throw Error('session')
   const single=id!==undefined

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ChevronRight } from 'lucide-react'
+import { ChevronRight,BookOpen } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useLang } from '../i18n/LanguageContext'
 import { prayerAccount } from '../utils/prayerHistoryCore.js'
@@ -11,13 +11,11 @@ import { Artwork } from '../pages/saintsFeasts/Detail'
 
 function SavedList({account,lang}) {
   const {t}=useLang()
-  const {value,busy,error,online,run,setValue}=useMySaints(account,{lang})
+  const {value,busy,saving,error,online,run}=useMySaints(account,{lang})
   const {patrons,favorites}=splitSaints(value||[],lang)
   function change(row,membership,selected) {
-    void run({type:row.type,id:row.id,membership,selected},result=>{
-      setValue(old=>old?.flatMap(item=>item.id===row.id&&item.type===row.type?
-        result==='none'?[]:[{...item,preference:result}]:[item]))
-    })
+    if(saving||!online) return
+    void run({type:row.type,id:row.id,membership,selected})
   }
   function section(items,key,membership) {
     const other=membership==='patron'?'favorite':'patron'
@@ -37,17 +35,21 @@ function SavedList({account,lang}) {
               {artwork.contextual && <p className="routine-muted">{artwork.caption}</p>}
             </div>}
             <div className="my-saint-controls">
-              {row.available && !hasSaintMembership(row.preference,other) && <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,other,true)}>{t(other==='patron'?'mySaints.makePatron':'mySaints.addFavorite')}</button>}
-              <button type="button" className="routine-link" disabled={busy||!online} onClick={()=>change(row,membership,false)}>{t(membership==='patron'?'mySaints.removePatron':'mySaints.removeFavorite')}</button>
+              {row.available && !hasSaintMembership(row.preference,other) && <button type="button" className="routine-link" aria-disabled={saving||!online} disabled={!online} onClick={()=>change(row,other,true)}>{t(other==='patron'?'mySaints.makePatron':'mySaints.addFavorite')}</button>}
+              <button type="button" className="routine-link" aria-disabled={saving||!online} disabled={!online} onClick={()=>change(row,membership,false)}>{t(membership==='patron'?'mySaints.removePatron':'mySaints.removeFavorite')}</button>
             </div>
           </article>
         })}
       </div>}
     </section>
   }
-  return <div className="my-saints-page" aria-busy={busy}>
+  return <div className="my-saints-page">
     <p className="intentions-intro">{t('mySaints.intro')}</p>
-    <Link className="routine-small my-saints-browse" to="/saints-feasts/directory" state={{saintsBack:true}}>{t('mySaints.browse')}<ChevronRight size={16} aria-hidden="true"/></Link>
+    <Link className="sf-editorial-link my-saints-browse" to="/saints-feasts/directory" state={{saintsBack:true}}>
+      <div className="my-saints-browse-icon"><BookOpen size={24} aria-hidden="true"/></div>
+      <span><strong>{t('mySaints.browse')}</strong><small>{t('mySaints.browseDescription')}</small></span>
+      <ChevronRight size={19} className="sf-editorial-chevron" aria-hidden="true"/>
+    </Link>
     {!online && <p className="routine-note" role="status">{t('mySaints.offline')}</p>}
     {error && <div className="routine-error" role="alert"><p>{t(error)}</p><button type="button" className="routine-link" disabled={busy||!online} onClick={()=>void run()}>{t('routine.retry')}</button></div>}
     {value===null?(!error&&online&&<p className="routine-note" role="status">{t('common.loading')}</p>):<>
