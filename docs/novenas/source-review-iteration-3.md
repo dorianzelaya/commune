@@ -1,3 +1,5 @@
+> **Superseded:** The AI-written devotional drafts described below were withdrawn under the owner's source-only religious content policy. This report is historical evidence only, not an approval or a source of prayer text. See [current checkpoint](source-only-checkpoint.md).
+
 # Source and editorial review — iteration 3
 
 - Confirmed the 1883 Moran volume's catalog, publisher, compiler dates (1830–1911), and Public Domain Mark at https://archive.org/details/TheCatholicPrayerBookAndManual. National Digital Library of India corroborates the 1883 Dublin imprint: https://ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/thecatholicprayerbookandmanual.

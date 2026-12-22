@@ -30,6 +30,10 @@ Sources: current project instructions; December 9 continuation conversation exce
 
 ## 1. Current resume point (read first)
 
+### Latest override — December 21, 2026: source-only religious content
+
+Verified owner decision: no AI-generated religious content or translations anywhere in Commune. The novena research drafts at base `8b567ca0cd46bc38eb04091230141cae0519c502` are withdrawn; current inventory contains source leads only. See [mandatory policy](docs/religious-content-integrity.md) and [novena checkpoint](docs/novenas/source-only-checkpoint.md). Existing content audit required; no claim of app-wide verification. Next: exact historical source acquisition, matching published bilingual forms and rights review before implementation. Structural inventory checks executed in the connector's JS runtime; no production content or database changes. Earlier resume details below are historical where superseded.
+
 The December release is active per the user's earlier local Codex verification. Railway deployed the startup and typography fixes, recorded in section 12. On December 12, the user approved the editorial redesign and refinements for code rollout. Calendar publication and production data changes still require separate approval.
 
 | Item | Verified status |

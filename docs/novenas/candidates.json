@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "publication": "research-only",
-  "review_date": "2026-12-21",
+  "content_policy": "source-text-only",
   "entries": [
     {
       "id": "holy-spirit",
@@ -9,9 +9,8 @@
         "en": "Novena to the Holy Spirit",
         "es": "Novena al Espíritu Santo"
       },
-      "status": "draft",
       "days": 9,
-      "form": "repeated-daily",
+      "status": "source-located",
       "source": {
         "title": "The Raccolta, 1910 edition",
         "edition": "London: Burns & Oates; New York, Chicago, Cincinnati: Benziger Bros., 1910",
@@ -21,26 +20,42 @@
       },
       "rights": {
         "us": "Historical edition published 1910; public domain in the US.",
-        "source_country": "Underlying traditional invocation predates the edition; exact 1910 English revision authorship not established. Draft uses new renderings of the historical Latin invocation.",
-        "translation": "New editorial English and Spanish renderings; not official liturgical translations.",
+        "source_country": "Historical 1910 edition; translator/revision rights and exact text pending. No new renderings permitted.",
+        "translation": "Only existing published translations or independently sourced historical forms; no AI translation. Exact edition pairing and rights pending.",
         "status": "pending-review"
       },
-      "daily": {
-        "en": "Come, Holy Spirit, fill the hearts of your faithful, and kindle within them the fire of your love.",
-        "es": "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor."
-      },
-      "instructions": {
-        "en": "Each day, bring your intention before God, pray the invocation, and spend a little time in silent prayer.",
-        "es": "Cada día, presenta tu intención ante Dios, reza la invocación y dedica un momento a la oración en silencio."
+      "spanish_sources": [
+        {
+          "title": "Novena para honrar al Espíritu Santo",
+          "author": "Enrique de Ossó, Pbro.",
+          "edition": "Posthumous work, dated 14 January 1896 in dedication; c. 1903 edition identified by archive filename",
+          "url": "https://www.stjteresianas.org/sites/default/files/content/file/2021/02/04/131/novena-al-espritu-santo-c-1903.pdf",
+          "corroboration": "https://enriquedeosso.info/wp-content/uploads/2025/02/52NovenaEspirituSanto1903.pdf",
+          "evidence": "Indexed text includes author signature, first day, recurring prayer and Latin hymn references. Original edition pages and modern transcription terms not yet compared.",
+          "rights": "Underlying historical text likely public domain; verify original imprint and exact modern transcription rights. No modern editorial material copied.",
+          "pairing": "Different work from the 1910 English Raccolta; do not present as its translation."
+        },
+        {
+          "title": "Novena al Espiritu Santo: precedida de la encíclica Divinum",
+          "author": "Manuel María Royo, S.I.",
+          "edition": "Habana, Tipografía de Los Niños Huerfanos, 1898",
+          "url": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/en/bib/record.do?control=BDCM20213422543",
+          "evidence": "Catalog of Universidad Pontificia Comillas holding, call number 2304 74; no digital object associated.",
+          "rights": "Historical publication; author and exact edition rights to verify.",
+          "pairing": "Independent alternative; physical access required."
+        }
+      ],
+      "release": {
+        "approved": false,
+        "english": "not-ingested",
+        "spanish": "not-ingested",
+        "matching_form": "unverified"
       },
       "review": [
-        "Check exact scan against the Latin source and review both renderings.",
-        "Label as a simple daily devotional form using a traditional invocation, not the nine distinct prayers of the Seven Gifts novena.",
-        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication.",
-        "The 1883 Moran volume also contains a dedicated historical novena: Holy Ghost pp. 589–597; Sacred Heart starts p. 609. Consider full traditional alternatives before final release."
-      ],
-      "draft_file": "bilingual-drafts.json",
-      "draft_revision": "draft-2"
+        "Inspect exact source pages and complete prayer sequence, including all recurring prayers.",
+        "Verify existing human-authored English and Spanish editions and rights; do not invent a translation or adaptation.",
+        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available."
+      ]
     },
     {
       "id": "sacred-heart",
@@ -48,9 +63,8 @@
         "en": "Novena to the Sacred Heart of Jesus",
         "es": "Novena al Sagrado Corazón de Jesús"
       },
-      "status": "draft",
       "days": 9,
-      "form": "repeated-daily",
+      "status": "source-located",
       "source": {
         "title": "The Raccolta, 1910 edition",
         "edition": "London: Burns & Oates; New York, Chicago, Cincinnati: Benziger Bros., 1910",
@@ -63,26 +77,42 @@
       },
       "rights": {
         "us": "Historical edition published 1910; public domain in the US.",
-        "source_country": "Traditional invocation documented in the 1910 collection with earlier 1868 reference; verify exact historical edition and wording.",
-        "translation": "New editorial English and Spanish renderings of the historical invocation, not a verbatim modern publication.",
+        "source_country": "Historical 1910 and 1913 editions; exact text and source-country review pending.",
+        "translation": "Only existing published translations or independently sourced historical forms; no AI translation. Exact edition pairing and rights pending.",
         "status": "pending-review"
       },
-      "daily": {
-        "en": "Jesus, gentle and humble in heart, shape my heart to resemble yours.",
-        "es": "Jesús, manso y humilde de corazón, haz que mi corazón sea como el tuyo."
-      },
-      "instructions": {
-        "en": "Each day, bring your intention before Jesus, pray the invocation, and reflect quietly on his love and humility.",
-        "es": "Cada día, presenta tu intención ante Jesús, reza la invocación y medita en silencio sobre su amor y humildad."
+      "spanish_sources": [
+        {
+          "title": "Novena del Sagrado Corazón de Jesús",
+          "author": "Anonymous",
+          "edition": "Bogotá: J. Ayarza, 1837",
+          "url": "https://www.cervantesvirtual.com/portales/editores_editoriales_iberoamericanos/obra/novena-del-sagrado-corazon-de-jesus-1167725/",
+          "evidence": "Institutional catalog identifies original publication, Spanish language, digitization by Banco de la República and public-domain status.",
+          "rights": "Catalog marks public domain; 1837 publication predates US cutoff. Verify exact digitized edition and any modern additions before transcription.",
+          "pairing": "Independent historical Spanish form, not established as a translation of the Dominican Manual."
+        },
+        {
+          "title": "Novena al sacratisimo Corazon de Jesus: con varias practicas de piedad",
+          "author": "Juan de Loyola, S.I.",
+          "edition": "Bilbao: Santiago de Iguain, 1830",
+          "url": "https://catalogo.sanchoelsabio.eus/Record/86425/Details",
+          "digital": "https://www.euskariana.euskadi.eus/euskadibib/eu/bib/1471132.do?queryId=8116&position=1",
+          "evidence": "Catalog lists 24 pages, digital reproduction and original holding at Biblioteca del Parlamento Vasco.",
+          "rights": "Historical publication; verify digitization terms and author details.",
+          "pairing": "Independent alternative."
+        }
+      ],
+      "release": {
+        "approved": false,
+        "english": "not-ingested",
+        "spanish": "not-ingested",
+        "matching_form": "unverified"
       },
       "review": [
-        "Verify the printed invocation and review both renderings.",
-        "Consider the fuller 1913 Dominican Manual form before selecting the launch edition; do not present this simple form as that full text.",
-        "Expanded bilingual daily form in bilingual-drafts.json; still blocked from runtime publication.",
-        "The 1883 Moran volume also contains a dedicated historical novena: Holy Ghost pp. 589–597; Sacred Heart starts p. 609. Consider full traditional alternatives before final release."
-      ],
-      "draft_file": "bilingual-drafts.json",
-      "draft_revision": "draft-2"
+        "Inspect exact source pages and complete prayer sequence, including all recurring prayers.",
+        "Verify existing human-authored English and Spanish editions and rights; do not invent a translation or adaptation.",
+        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available."
+      ]
     },
     {
       "id": "st-joseph",
@@ -90,9 +120,8 @@
         "en": "Novena to Saint Joseph",
         "es": "Novena a san José"
       },
-      "status": "draft",
       "days": 9,
-      "form": "distinct-daily",
+      "status": "source-located",
       "source": {
         "title": "The Catholic Prayer Book and Manual of Meditations",
         "edition": "Patrick Francis Moran, Dublin: Browne and Nolan, 1883",
@@ -106,28 +135,40 @@
       "rights": {
         "us": "1883 edition public domain in US.",
         "source_country": "Compiler died 1911; historical edition and archive Public Domain Mark corroborated. Individual prayer authorship and exact scan review still pending.",
-        "translation": "No Spanish edition selected; locate historical translation or prepare and review a new one.",
+        "translation": "Only existing published translations or independently sourced historical forms; no AI translation. Exact edition pairing and rights pending.",
         "status": "pending-review"
       },
+      "spanish_sources": [
+        {
+          "title": "Ejercicios en honor del patriarca San José",
+          "author": "Not identified in the catalog",
+          "edition": "Librería de Font, 1856, 72 pages",
+          "url": "https://books.google.com/books/about/Ejercicios_en_honor_del_patriarca_San_Jo.html?id=EdSFtTPms4YC",
+          "evidence": "Library of Catalonia original; catalog title explicitly includes a novena and septimario. Exact novena pages not yet inspected.",
+          "rights": "1856 publication predates US cutoff; source-country and scan terms pending.",
+          "pairing": "Independent Spanish form; not the Moran translation."
+        },
+        {
+          "title": "La Devocion á San José establecida por los hechos",
+          "author": "José Antonio Patrignani",
+          "edition": "Pablo Riera, 1862",
+          "url": "https://books.google.com/books/about/La_Devocion_%C3%A1_San_Jos%C3%A9_establecida_por.html?id=Nm4l_YBP0o8C",
+          "evidence": "Montserrat Abbey Library original; catalog indexes devotional practices. Exact novena section still to locate.",
+          "rights": "Historical publication; exact translation and source-country rights pending.",
+          "pairing": "Secondary lead only."
+        }
+      ],
+      "release": {
+        "approved": false,
+        "english": "not-ingested",
+        "spanish": "not-ingested",
+        "matching_form": "unverified"
+      },
       "review": [
-        "Compare all nine days and recurring prayer instructions against scans.",
-        "Verify the exact edition and rights; no modern adaptation assumed cleared.",
-        "All nine numbered prayers present in transcription; each day also requires three Our Fathers and three Hail Marys. Source scan comparison remains outstanding.",
-        "A complete concise editorial devotional form is available for bilingual review; this is not the full historical translation, which remains outstanding."
-      ],
-      "day_topics": [
-        "Interior spiritual life and purity",
-        "Acceptance of God's providence",
-        "Faithfulness in one's state of life",
-        "Perseverance and charity during trials",
-        "Gratitude and Eucharistic devotion",
-        "Freedom from sin and repentance",
-        "Conversion and imitation of Joseph's virtues",
-        "Intercession at death and perseverance",
-        "Thanksgiving and imitation of the Holy Family"
-      ],
-      "draft_file": "bilingual-drafts.json",
-      "draft_revision": "editorial-draft-1"
+        "Inspect exact source pages and complete prayer sequence, including all recurring prayers.",
+        "Verify existing human-authored English and Spanish editions and rights; do not invent a translation or adaptation.",
+        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available."
+      ]
     },
     {
       "id": "st-jude",
@@ -135,9 +176,8 @@
         "en": "Novena to Saint Jude",
         "es": "Novena a san Judas Tadeo"
       },
-      "status": "draft",
       "days": 9,
-      "form": "repeated-daily",
+      "status": "source-located",
       "source": {
         "title": "Life of St. Jude Thaddeus: Helper in Despaired of Cases",
         "edition": "William A. Marchant, O.P.; Chicago: Shrine of St. Jude Thaddeus, Dominican Fathers, 1929",
@@ -149,18 +189,32 @@
       "rights": {
         "us": "1929 US publication is public domain in US as of 2025.",
         "source_country": "US publication; worldwide term and any later edition or translation rights not verified.",
-        "translation": "No Spanish edition selected; review original translation or historic source.",
+        "translation": "Only existing published translations or independently sourced historical forms; no AI translation. Exact edition pairing and rights pending.",
         "status": "pending-review"
       },
-      "review": [
-        "Inspect original title, copyright and prayer pages; distinguish this Chicago edition from other 1929 editions.",
-        "Review devotional language, recurring prayers and translation; do not claim guaranteed outcomes.",
-        "Secondary transcription of First Form includes opening invocation, responsive petitions, principal prayer, three repetitions of Our Father/Hail Mary/Glory Be, closing invocation. Private-use arrangement must distinguish communal responses and preserve meaning; historical promise of devotion requires pastoral review.",
-        "Original Internet Archive item inaccessible in this research session; do not mark scan verified.",
-        "A complete concise editorial devotional form is available for bilingual review; this is not the full historical translation, which remains outstanding."
+      "spanish_sources": [
+        {
+          "title": "Novena de San Judas Tadeo a honra i gloria de Dios, se da principio el día 19 de octubre para que sea celebrada la fiesta el día 28 del mismo",
+          "author": "J. Antonio Delgadillo",
+          "edition": "Bogotá: J. A. Cualla, 1837",
+          "url": "https://www.bibliotecadigitaldebogota.gov.co/resources/2094195/",
+          "corroboration": "https://www.cervantesvirtual.com/portales/editores_editoriales_iberoamericanos/obra/novena-de-san-judas-tadeo-a-honra-i-gloria-de-dios-se-da-principio-el-dia-19-de-octubre-para-que-sea-celebrada-la-fiesta-el-dia-28-del-mismo-1167665/",
+          "evidence": "Two institutional records identify author, Spanish edition, PDF and public-domain status. Original prayer pages not yet inspected.",
+          "rights": "Catalog marks public domain; 1837 publication predates US cutoff. Exact scan and text verification pending.",
+          "pairing": "Independent Spanish novena, not a translation of the 1929 Chicago First Form."
+        }
       ],
-      "draft_file": "bilingual-drafts.json",
-      "draft_revision": "editorial-draft-1"
+      "release": {
+        "approved": false,
+        "english": "not-ingested",
+        "spanish": "not-ingested",
+        "matching_form": "unverified"
+      },
+      "review": [
+        "Inspect exact source pages and complete prayer sequence, including all recurring prayers.",
+        "Verify existing human-authored English and Spanish editions and rights; do not invent a translation or adaptation.",
+        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available."
+      ]
     },
     {
       "id": "divine-mercy",
@@ -168,9 +222,8 @@
         "en": "Divine Mercy Novena",
         "es": "Novena a la Divina Misericordia"
       },
-      "status": "rights-held",
       "days": 9,
-      "form": "distinct-daily",
+      "status": "rights-held",
       "source": {
         "title": "The Divine Mercy Novena of Chaplets",
         "edition": "Marian Fathers official devotional site",
@@ -184,10 +237,25 @@
         "translation": "No official English or Spanish text reproduced.",
         "status": "permission-required"
       },
+      "spanish_sources": [],
+      "release": {
+        "approved": false,
+        "english": "not-ingested",
+        "spanish": "not-ingested",
+        "matching_form": "unverified"
+      },
       "review": [
         "Obtain written app distribution permission for exact texts or establish a separately lawful edition.",
         "Do not use copyrighted Divine Mercy images without separate clearance."
       ]
+    }
+  ],
+  "shared_source_leads": [
+    {
+      "title": "Colección de oraciones y obras piadosas por las cuales han concedido los Sumos Pontífices santas indulgencias",
+      "edition": "Barcelona: Pablo Riera, 1860",
+      "url": "https://books.google.com/books/about/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosa.html?id=odjDwgEACAAJ",
+      "evidence": "Library of Catalonia original; Spanish/Latin prayer collection. Potential historical counterpart for Raccolta prayers; exact matching entries and full novena instructions not verified."
     }
   ]
 }

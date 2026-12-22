@@ -8,18 +8,13 @@ Status: research only, not visible in the app. No production database, route, na
 - The Spanish Come, Holy Spirit entry is shorter than the English version, and the history currently conflates the invocation with the Pentecost sequence. Do not copy these discrepancies into novenas.
 - `DailyWalk.jsx`, prayer history, guided Rosary and account-scoped routine endpoints provide useful patterns, not an existing novena tracker.
 
-## Initial source inventory
-See [candidates.json](candidates.json) for five bilingual titles, edition-level sources, two short draft daily forms, and three held/source-only entries. The 1910 Raccolta permits a variety of approved prayers for the Holy Spirit and Sacred Heart novenas (nos. 36 and 152); the draft daily forms use documented traditional invocations, with new editorial instructions. They are not transcriptions of a full historical nine-day sequence. No historic indulgence amounts are carried forward.
+## Current source inventory
 
-For St. Joseph, the 1883 Moran collection is a promising nine-day source. For St. Jude, the 1929 Chicago Dominican booklet is a promising repeated form. Divine Mercy remains held: the Marian Fathers explicitly require permission for app distribution of their texts. A link is not permission.
+The earlier AI-written drafts have been withdrawn. See [candidates.json](candidates.json) for historical edition leads and [religious content policy](../religious-content-integrity.md). No prayers are stored in this inventory. Four candidates have English and Spanish historical leads; none has a verified matching bilingual form. Divine Mercy remains held for permission.
 
 ## Publication gate
-Before exposing any novena:
-1. Inspect the exact original pages, identify edition and author/translator, transcribe and proofread all required text and repetitions.
-2. Document US and source-country rights, translation rights, and any distribution restrictions. Do not infer clearance from an imprimatur or free download.
-3. Review the complete English and Spanish text, Catholic theology, and instructions. Identify editorial translations and adaptations; do not imply ecclesiastical approval of new text.
-4. Record content revision, sources and credits; mark approved only after review. No partial language fallback. No copied modern prayers or unapproved artwork.
-5. Add a runtime catalog only after at least one complete form passes these gates. Keep this research manifest outside the application bundle.
+
+Follow the mandatory religious content integrity policy. Exact historical source pages, complete faithful transcription, existing human-authored translations, rights and explicit reviewed publication approval are required. No AI-written religious text or translations, including adaptations of authentic historical material. No partial language fallback or invented missing passages.
 
 ## Implementation sequence after content approval
 - Prayers: compact Novenas directory, details and explicit Start. Daily Walk: active novenas and Continue. No new navbar item or home tile.

@@ -1,3 +1,5 @@
+> **Superseded:** The AI-written devotional drafts described below were withdrawn under the owner's source-only religious content policy. This report is historical evidence only, not an approval or a source of prayer text. See [current checkpoint](source-only-checkpoint.md).
+
 # Novena source review — 2026-12-21
 
 ## Completed in this iteration

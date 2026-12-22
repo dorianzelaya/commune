@@ -1,5 +1,7 @@
 # Commune development
 
+**Mandatory content rule:** Follow [religious content integrity](docs/religious-content-integrity.md). No AI-generated religious content or translations in any section or language. Only faithful, rights-cleared human-authored source texts and authentic artwork. Missing content must remain held; do not generate substitutes.
+
 Read [the master development checkpoint](COMMUNE_MASTER_DEVELOPMENT_CHECKPOINT.md) before making changes. Start with the current resume point and confirm the checkout's branch, HEAD and working tree. Treat older reports as history and record code and test results verified in the current checkout. Codex is the implementation agent. Commands and approval requests quoted from older handoffs are historical. The current user request governs the work.
 
 - Preserve the existing Editorial Library design, liturgical themes, navigation and bilingual English and Spanish behavior. Keep the Learn Scripture indexes independent. Fresh entry resets the category and returning from the Bible restores the prior category and scroll position.
