@@ -71,6 +71,7 @@ function NavBar() {
     const g=gesture.current
     if(!g) return
     gesture.current=null
+    if(g.holdTimer!=null) window.clearTimeout(g.holdTimer)
     if(cancelled || g.mode!=='tap') suppressedClick.current={index:g.index,until:Date.now()+800}
     if(g.handle.hasPointerCapture?.(g.pointerId)) {
       try {g.handle.releasePointerCapture(g.pointerId)} catch { /* already released */ }
@@ -111,6 +112,7 @@ function NavBar() {
       document.removeEventListener('visibilitychange',hidden)
       const g=gesture.current
       gesture.current=null
+      if(g?.holdTimer!=null) window.clearTimeout(g.holdTimer)
       if(g?.handle.hasPointerCapture?.(g.pointerId)) {
         try {g.handle.releasePointerCapture(g.pointerId)} catch { /* unmounted */ }
       }
@@ -124,16 +126,29 @@ function NavBar() {
     if(measured.length!==tabs.length || measured.some(tab=>!tab || !tab.width)) return
     const handle=event.currentTarget
     try {handle.setPointerCapture(event.pointerId)} catch {return}
-    gesture.current={pointerId:event.pointerId,handle,index,tabs:measured,startX:event.clientX,startY:event.clientY,mode:'tap',center:tabCenter(measured[index])}
+    const g={pointerId:event.pointerId,handle,index,tabs:measured,startX:event.clientX,startY:event.clientY,mode:'tap',center:tabCenter(measured[index]),holdTimer:null}
+    gesture.current=g
+    function lift() {
+      g.holdTimer=null
+      if(gesture.current!==g || g.mode!=='tap') return
+      setDragPreview({...indicatorAt(g.tabs,g.center),moving:false})
+    }
+    // The selected glass lens lifts as soon as it is grabbed, even
+    // before the finger moves. Brief taps on other tabs stay unchanged.
+    if(index===activeIndex) lift()
+    else g.holdTimer=window.setTimeout(lift,120)
   }
   function moveDrag(event) {
     const g=gesture.current
     if(!g || g.pointerId!==event.pointerId || g.mode==='cancel') return
     const dx=event.clientX-g.startX,dy=event.clientY-g.startY
     if(g.mode==='tap') g.mode=gestureIntent(dx,dy)
+    if(g.mode==='cancel') {releaseGesture(true);return}
     if(g.mode!=='drag') return
-    // The same glass pill follows the finger, retaining the grab offset.
-    setDragPreview(indicatorAt(g.tabs,g.center+dx))
+    if(g.holdTimer!=null) {window.clearTimeout(g.holdTimer);g.holdTimer=null}
+    // Horizontal position follows the finger directly; lens expansion
+    // animates independently, so the glass never lags behind the drag.
+    setDragPreview({...indicatorAt(g.tabs,g.center+dx),moving:true})
   }
   function endDrag(event) {
     const g=gesture.current
@@ -190,7 +205,7 @@ function NavBar() {
   }
 
   return (
-    <nav ref={navRef} className={'navbar'+(dragPreview?' is-dragging':'')}>
+    <nav ref={navRef} className={'navbar'+(dragPreview?' is-held':'')+(dragPreview?.moving?' is-dragging':'')}>
       <div
         className={`nav-indicator ${ready ? 'animate' : ''}`}
         style={dragPreview ? styleFor(dragPreview) : indicatorStyle}
