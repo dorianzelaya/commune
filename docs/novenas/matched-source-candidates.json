@@ -133,7 +133,7 @@
         "locator": "no. 65, printed p. 139",
         "url": "https://en.wikisource.org/wiki/Index:Raccoltaorcolle00raccgoog.djvu",
         "corroboration": "https://en.wikisource.org/wiki/The_Path_To_Heaven/Yearly_Course_of_Devotion",
-        "evidence": "Complete 1857 text layer retrieved, PDF page 168, lines 3467–3471. Title-page text confirms 1857 authorized translation by Ambrose St John. Page screenshot and local download failed; visually unverified. Exact English wording retained separately from later versions.",
+        "evidence": "Complete 1857 text layer retrieved, PDF page 168, lines 3467–3471. Title-page text confirms 1857 authorized translation by Ambrose St John. Owner supplied printed p. 139 screenshot on December 23; full offering visually matched by AI-assisted comparison; independent human review pending. Exact English wording retained separately from later versions.",
         "direct_pdf": "https://mothersforpriests.org/wp-content/uploads/2026/10/the_raccolta_or_collection_of_indulgence.pdf#page=168"
       },
       "spanish": {
@@ -161,7 +161,7 @@
         "approved": false
       },
       "source_acquisition": {
-        "status": "both-texts-acquired-english-visual-review-pending",
+        "status": "both-texts-acquired-assisted-visual-comparison-complete",
         "record": "docs/novenas/source-texts/sacred-heart-offering/review.json"
       }
     },

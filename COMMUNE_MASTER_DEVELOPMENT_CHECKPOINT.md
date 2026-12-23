@@ -616,3 +616,7 @@ All six historical language texts obtained in research-only files; English Sacre
 ## Acquired source packet regression coverage — December 23, 2026
 
 Added permanent Node SHA-256/structure/research-hold checks for all six acquired prayer files, including failure cases for altered bytes and unauthorized approval. 73 assertions passed with the exact repository data and adapted connector JS crypto/assertion APIs; native Node execution of the new script remains pending. Both parent Railway deployments succeeded. Sacred Heart 1857 p. 139 scan remains inaccessible; no new prayer text or release changes.
+
+## December 23, 2026 — Sacred Heart original page visual comparison
+
+Owner supplied printed pp. 139–140. Entry 65 matches the stored English offering in AI-assisted visual comparison; no prayer bytes changed. All six acquired texts now have assisted visual comparisons; independent review, rights, cadence and full tests remain. See docs/novenas/sacred-heart-visual-review-2026-12-23.md. All release gates remain closed.

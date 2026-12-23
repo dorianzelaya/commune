@@ -7,12 +7,12 @@ This is a short working handoff, not a substitute for code or historical evidenc
 - GitHub repository: dorianzelaya/commune; latest inspected main change: ca955cbe9fcdc6193b86f321563a9439e39eead9 (Dec 23, 2026), acquired-source regression tests.
 - Main's master checkpoint confirms staged progress, account persistence, reader/directory and gated app integration. Do not rebuild these features.
 - Six English/Spanish historical source files are present for the three proposed launch devotions, held for research only. No prayer content or release gates may be changed without required source verification and authorization.
-- Latest commit reports 73 adapted connector-runtime assertions, not native execution. A previous native source-integrity test passed; do not conflate that with the full suite. Production deployment status in earlier notes is reported, not independently verified in this recovery.
-- Repository connector access verified. Local container could not resolve GitHub DNS; a full checkout, native tests and live production verification were not performed in this recovery.
+- Latest commit reports 73 adapted connector-runtime assertions, not native execution. A previous native source-integrity test and a narrow native acquired-source regression recheck passed; see [test scope](docs/novenas/native-acquired-source-recheck-2026-12-23.md). The full suite remains outstanding. Production deployment status in earlier notes is reported, not independently verified in this recovery.
+- Repository connector access verified. Local container could not resolve GitHub DNS; a full checkout, full native test suite and live production verification remain outstanding.
 
-## Next work, in order
+## Next work, in order (item 1 completed)
 
-1. Acquire and visually compare the English Sacred Heart offering in the 1857 Raccolta, printed p. 139 (PDF page 168). The [source acquisition checkpoint](docs/novenas/initial-source-acquisition-checkpoint.md) records the exact source and unresolved checks. Alternate facsimile catalog: https://en.wikisource.org/wiki/Index:Raccoltaorcolle00raccgoog.djvu ; its printed p. 139 links to DJVU page 167, but the page is not transcribed and direct page access failed in this recovery. Do not mark it visually verified.
+1. Completed: owner supplied the English Sacred Heart facsimile screenshot, printed p. 139 (PDF page 168). AI-assisted visual comparison matches stored text exactly. See [visual review](docs/novenas/sacred-heart-visual-review-2026-12-23.md). Independent human review remains pending.
 2. Independently review all acquired text, edition/rights evidence and proposed nine-day cadence. Keep all holds intact. The St Joseph daily form is attested; Holy Spirit repeated hymn and Sacred Heart repeated offering require form review. Never invent prayers, translations or religious facts.
 3. Run native `npm run test:novenas` and `npm run build` in frontend, and isolated backend tests per AGENTS.md. Record exact commands/results. Review mobile behavior and account synchronization in a safe environment.
 4. Only after required content and testing gates and explicit release authorization, implement any necessary reviewed promotion. No production database imports, publication, activation or configuration changes without approval.
