@@ -580,3 +580,7 @@ Three-novena launch scope. Implemented unwired pure progress logic with tests ex
 ## Novena staged account persistence
 
 Added isolated NovenaRun model and authenticated API factory with closed-by-default catalog, atomic prayer history, CAS completion and restart. API and schema not wired to production startup. Added isolated backend tests; execution pending. See docs/novenas/account-sync.md. No religious content added.
+
+## Novena staged reader and directory
+
+Added unwired bilingual reader/directory, empty approved catalog, progress strip, explicit actions and theme-token CSS. Pure reader assertions passed. Account controller and integration remain next. No production route, schema activation or religious content. See docs/novenas/staged-interface.md.
