@@ -608,3 +608,7 @@ Recorded primary Vatican evidence for historical Pentecost novena and Raccolta p
 ## St Joseph and Sacred Heart historical source acquisition
 
 Owner-provided images resolved complete St Joseph bilingual devotion and explicit daily cadence, plus Spanish short Sacred Heart offering. Research-only source files and checksums recorded. English Sacred Heart original page and independent review remain. No runtime content or release flag changes.
+
+## Initial novena source text checkpoint
+
+All six historical language texts obtained in research-only files; English Sacred Heart remains text-layer-only pending visual inspection of p. 139. Six SHA-256 and sequence checks passed; no publication or runtime changes. See docs/novenas/initial-source-acquisition-checkpoint.md.

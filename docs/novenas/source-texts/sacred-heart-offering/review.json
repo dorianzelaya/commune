@@ -1,0 +1,57 @@
+{
+  "publication": "research-only",
+  "approved": false,
+  "origin": "published-human-source",
+  "work": "Offering to the Sacred Heart",
+  "review_date": "2026-12-22",
+  "languages": {
+    "en": {
+      "language": "en",
+      "edition": "The Raccolta, authorized translation by Ambrose St. John, London: Burns and Lambert, 1857",
+      "locator": "entry 65, printed p. 139, PDF page 168 (zero-based 167)",
+      "source_url": "https://mothersforpriests.org/wp-content/uploads/2026/10/the_raccolta_or_collection_of_indulgence.pdf#page=168",
+      "source_catalog": "https://en.wikisource.org/wiki/File:Raccoltaorcolle00raccgoog.djvu",
+      "text_path": "docs/novenas/source-texts/sacred-heart-offering/en.json",
+      "sha256": "abab2c0a6c4e7fc3ca2cd74b1c24a450ec7f2dc314e1b8667e74ce00634d41a9",
+      "review_method": "Exact copy of accessible PDF text layer, lines 3467–3471; joined printed line breaks only. No visual comparison.",
+      "scan_comparison": false,
+      "rights_evidence": "1857 English publication, translator died 1875. Underlying historical translation public domain in US and UK; no scan redistribution."
+    },
+    "es": {
+      "publication": "research-only",
+      "approved": false,
+      "origin": "published-human-source",
+      "work": "Offering to the Sacred Heart",
+      "language": "es",
+      "edition": "J. M. and Agustín Ferrer, Spanish translation of the thirteenth Roman edition, Barcelona: Librería Religiosa / Pablo Riera, 1860",
+      "locator": "pp. 173–174, Dicho Ofrecimiento",
+      "source_url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+      "text_path": "docs/novenas/source-texts/sacred-heart-offering/es.json",
+      "sha256": "d208c5fd53d165469c40550d3eb3dd5f06144a8e701beed488b8d920d004d564",
+      "source_image_sha256": {
+        "173": "0006a7c6f687d64f0be59b9c744fa00ff03b00c27c36b221c0c466a85967ade7",
+        "174": "5a7bce81badb2f69d4ab5c7d7bfcce112dc19d234e931c1bfc30ac77662b5cf3"
+      },
+      "review_method": "AI-assisted visual transcription of supplied page images; independent review pending",
+      "notes": "Complete short offering only, not the next three-prayer exercise. Pius VII dates June 9 1807 and September 26 1817 match 1857 English entry 65 p. 139. English historical transcription corroborates identity, original English page not yet compared. Daily use attested; particular nine-day form requires separate review. Does not replace Liguori nine meditations automatically.",
+      "scan_comparison": "AI-assisted visual inspection complete; independent review pending"
+    }
+  },
+  "comparison": {
+    "same_work": true,
+    "matching_structure": true,
+    "notes": "Entry 65 cites Pius VII rescripts of June 9, 1807 and September 26, 1817, identical to Spanish pp. 173–174. Both contain the same offering. The English text layer differs from later English editions; no merging or modernization. The source includes the placeholder (N. N.); retain it. No appended Amen."
+  },
+  "cadence": {
+    "status": "historical basis located; specific form review pending",
+    "source": "The Raccolta, 1910, no. 152, p. 133",
+    "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=153",
+    "note": "Historical rule permits prayers approved by competent ecclesiastical authority. Entry 65 is a genuine daily offering, not a separately printed nine-day sequence. Do not describe it as Liguori's novena or claim current historical indulgences."
+  },
+  "remaining": [
+    "Visually compare English p. 139",
+    "Independent review of both languages and exact source rights",
+    "Approve repeated offering format",
+    "Owner release approval"
+  ]
+}
