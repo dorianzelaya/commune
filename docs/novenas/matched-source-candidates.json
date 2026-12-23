@@ -22,9 +22,19 @@
           "catalog": "https://catalogue.nli.ie/Record/vtls000446776/HoldingsILS",
           "facsimile": "https://commons.wikimedia.org/wiki/File:Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns,_with_others_from_various_sources_(IA_LyraCatholica1849).pdf",
           "preface": "https://en.wikisource.org/wiki/The_Raccolta_(1857)/Translator%27s_Preface",
-          "evidence": "St John's preface explicitly credits Caswall's Lyra Catholica for the hymns. Julian's Dictionary of Hymnology (1892) distinguishes this particular translation from Caswall's other Veni Creator at p. 103, and locates it at p. 291. The 1873 edition's indexed text corroborates the distinctive opening. National Library of Ireland confirms translator and life dates. Exact printed prayer pages remain to be inspected. Retrieved complete section from the 1849 PDF text layer, lines 5766–5793. OCR omits a word in stanza 2 and differs from Caswall's 1873 revision (which adds 'gifts' in stanza 3). Original images of all three pages failed to load. Do not combine the editions or reconstruct omitted words.",
+          "evidence": "Owner-supplied 1849 facsimile inspected locally: title page and printed pp. 291–293, PDF pages 329–331. All seven stanzas visually checked. The printed p. 292 explicitly includes both 'gift' and 'gifts', absent from OCR; earlier inference about the 1873 revision adding gifts is withdrawn. See source-texts/holy-spirit-veni-creator.",
           "rights": "Caswall died 1878; the 1849 and 1857 editions are historical public-domain works in the UK and US. Wikimedia catalog identifies the 1849 facsimile as public domain. No text admitted to runtime.",
-          "direct_pdf": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns%2C_with_others_from_various_sources_%28IA_LyraCatholica1849%29.pdf"
+          "direct_pdf": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns%2C_with_others_from_various_sources_%28IA_LyraCatholica1849%29.pdf",
+          "visual_review": {
+            "title_page": "inspected",
+            "printed_pages": [
+              291,
+              292,
+              293
+            ],
+            "complete": true,
+            "review_kind": "AI-assisted comparison; independent human review pending"
+          }
         }
       },
       "spanish": {
@@ -45,12 +55,16 @@
           "rights": "Commons catalog marks the historical facsimile public domain in US and country of origin. Catalog metadata says 1795 while PDF text layer and other institutional edition records identify 1796; retain discrepancy for bibliography review.",
           "visual_review": {
             "title_page": "inspected",
-            "printed_120": "not inspected: screenshot retrieval failed",
+            "printed_120": "inspected",
             "printed_121": "inspected",
-            "confirmed_reading": "carrera",
-            "complete": false
+            "confirmed_readings": [
+              "auyenta",
+              "carrera"
+            ],
+            "complete": true,
+            "review_kind": "AI-assisted comparison; independent human review pending"
           },
-          "evidence": "Full PDF text layer acquired. Printed p. 121 image confirms carrera and the final lines of the hymn. The p. 120 screenshot failed on repeat attempts; OCR alone is not sufficient to clear the complete prayer. This is a separately published translation of the same Latin hymn, not a translation of the English edition. The printed p. 121 screenshot was reacquired. Printed p. 120 still fails to render. The indexed text layer reports conflicting readings of the line about tibieza (auyenta versus aumenta); the actual print image is essential. No correction guessed."
+          "evidence": "Owner-supplied facsimile inspected locally: title page and printed pp. 120–121 (PDF 144–145). All seven stanzas visually checked. Printed readings auyenta, carrera, uncion, corazon, guia and final Espiritu retained; not silently modernized. Publication-year catalog discrepancy 1795/1796 retained in bibliography. Same underlying Latin hymn, independent Spanish translation."
         }
       },
       "novena_rule": {
@@ -70,6 +84,13 @@
         "rights_cleared": false,
         "sequence_reviewed": false,
         "approved": false
+      },
+      "source_acquisition": {
+        "status": "complete-hymn-transcriptions-research-only",
+        "selected_english": "1849 Lyra Catholica",
+        "selected_spanish": "Poesías, University of Seville facsimile",
+        "record": "docs/novenas/source-texts/holy-spirit-veni-creator/review.json",
+        "note": "Both texts obtained. Existing gate flags remain false at novena-edition level: independent review, cadence approval and explicit owner authorization still pending."
       }
     },
     {

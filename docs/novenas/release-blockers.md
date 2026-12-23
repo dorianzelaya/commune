@@ -16,3 +16,7 @@ The test completed successfully (13 assertions: valid fixture plus 12 rejected c
 Both full historical hymn sections were located in accessible text layers, but visible OCR discrepancies remain. English source is a distinct translation from printed p. 103 of the same book; the 1873 second edition has a wording difference, so do not mix editions. The Spanish p. 121 was visually inspected again; p. 120 and the three English page images were inaccessible after repeated screenshot attempts. Local DNS and the separate download attempt failed. The original PDF files or exported page images supplied by the owner would resolve the immediate visual inspection blocker. No modern copyrighted text, generated prayer, or OCR approximation was admitted into the app.
 
 Confirm the historical daily novena instruction separately before release; Veni Creator is an authentic hymn, not by itself a published nine-day sequence. St Joseph and Sacred Heart remain held. No more speculative candidate expansion needed. 
+
+## Update: supplied PDFs
+
+Owner supplied the two requested files; all five hymn pages now inspected. See holy-spirit-source-acquired.md and source-texts/holy-spirit-veni-creator/review.json. Independent review and release approval, St Joseph/Sacred Heart acquisition and integration tests remain.

@@ -596,3 +596,7 @@ Both parent Railway deployments succeeded. Fixed stale confirmations and inconsi
 ## Novena source acquisition and actual Node verification
 
 Both previous deployments succeeded. Actual Node v22.16.0 source-integrity test passed with two exact Git blob matches; backend auth/database dependencies and original page access remain blocked locally. Identified precise PDF page ranges and edition discrepancies for Holy Spirit. See docs/novenas/release-blockers.md. No runtime prayer text or release activation.
+
+## Holy Spirit historical source acquisition complete
+
+Owner-provided original facsimiles allowed inspection of every hymn page in Caswall 1849 and González eighteenth-century editions. Seven stanzas per language copied from source with exact hashes, research-only. No generated devotional content, no runtime import. Remaining independent review, daily-form approval and other novena texts/test gates. See docs/novenas/holy-spirit-source-acquired.md.

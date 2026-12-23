@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication": "research-only",
+  "approved": false,
+  "work": "Veni Creator Spiritus",
+  "origin": "published-human-source",
+  "review_method": "AI-assisted faithful transcription from owner-supplied original printed facsimiles; no new prayer wording or translation",
+  "review_date": "2026-12-22",
+  "languages": {
+    "en": {
+      "text_path": "docs/novenas/source-texts/holy-spirit-veni-creator/en.json",
+      "sha256": "e1265d49b6429e38a2fcef74ce45ff02645324f3df9feb7ff8e660703e0abc0a",
+      "git_blob": "9e7bceebe5e1d3447ba8d69d457323c0a26ac763",
+      "source_pdf_sha256": "c8f7b620f69a376613e1e8956b41c4047485aee0ab3d5726be60b666305238f9",
+      "stanzas": 7,
+      "lines": 28,
+      "scan_comparison": "AI-assisted line-by-line visual comparison complete; independent human review pending",
+      "translator": "Edward Caswall (1814–1878)",
+      "edition": "Lyra Catholica, London: James Burns, 1849",
+      "locator": "printed pp. 291–293; PDF 329–331",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns,_with_others_from_various_sources_(IA_LyraCatholica1849).pdf",
+      "rights_evidence": "Historical 1849 translation, translator died 1878. Public domain in US and UK; no Google scan pages redistributed."
+    },
+    "es": {
+      "text_path": "docs/novenas/source-texts/holy-spirit-veni-creator/es.json",
+      "sha256": "1e455260feaac7b115ef81b7bcbc506a8a53a7aaccdf1e9b7bd5541e3218c526",
+      "git_blob": "1ec9a9ab02a6b72d1a99715a331553db5586234a",
+      "source_pdf_sha256": "9760dc4811ce8921095ed53039d84caa962f3a0e25c593fe6e2dbc4968bf2d9e",
+      "stanzas": 7,
+      "lines": 28,
+      "scan_comparison": "AI-assisted line-by-line visual comparison complete; independent human review pending",
+      "translator": "Fray Diego González (1732–1794)",
+      "edition": "Poesías del M. F. Diego Gonzalez, Madrid: Viuda e Hijo de Marín, 1795/1796 catalog discrepancy",
+      "locator": "printed pp. 120–121; PDF 144–145",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poesias_del_M.F._Diego_Gonzalez_del_Orden_de_S._Agustin_(IA_AMont04514).pdf",
+      "rights_evidence": "Historical eighteenth-century translation, translator died 1794. Public domain in US and Spain. Commons identifies facsimile as public domain; no scan pages redistributed."
+    }
+  },
+  "comparison": {
+    "same_underlying_hymn": true,
+    "stanzas_match": true,
+    "human_review": "pending",
+    "notes": "Independent translations of the Latin hymn, not translations of each other. Seven four-line stanzas including final doxology. No added Amen. Normalize typographic whitespace around punctuation, English small-cap opening to initial cap, verse indent to newline. Preserve historical spelling and accents."
+  },
+  "cadence": {
+    "status": "historically supported; release review pending",
+    "source": "Raccolta 1910, p. 30 nos. 36–37",
+    "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
+    "notes": "Indexed text permits approved Holy Spirit prayers and for Pentecost any prayers to the Holy Ghost. Proposed repetition of the existing hymn for nine days; not a historical nine-distinct-day novena or the Seven Gifts novena. No obsolete indulgence amounts published."
+  }
+}

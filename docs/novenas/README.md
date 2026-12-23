@@ -31,3 +31,7 @@ See [matched-source review](matched-source-review-2026-12-22.md) and run `node f
 ## Parallel implementation
 
 The initial launch is limited to Holy Spirit, St Joseph and Sacred Heart. Isolated engineering can proceed without publishing any religious content. See [launch implementation checkpoint](launch-implementation-checkpoint.md).
+
+## First complete historical prayer pair
+
+See [Holy Spirit source acquisition](holy-spirit-source-acquired.md). Complete scan-compared historical hymns stored in research only; publication remains closed.
