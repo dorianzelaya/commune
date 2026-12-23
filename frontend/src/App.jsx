@@ -21,6 +21,8 @@ import SaintsFeasts from './pages/SaintsFeasts'
 import { SAINTS_PATH, prefetchSaintsToday, prefetchSaintsMonth } from './saintsFeasts'
 import ExaminationOfConscience from './pages/ExaminationOfConscience'
 import Prayers from './pages/Prayers'
+import NovenaEntry from './components/NovenaEntry'
+import {NOVENAS_ENABLED} from './data/novenaRelease.js'
 import Bible from './pages/Bible'
 import Learn from './pages/Learn'
 import Profile from './pages/Profile'
@@ -73,6 +75,7 @@ function AnimatedRoutes() {
         <Route path="/prayers" element={
           <ProtectedRoute><PageTransition><Prayers /></PageTransition></ProtectedRoute>
         } />
+        {NOVENAS_ENABLED ? <Route path="/novenas" element={<ProtectedRoute><PageTransition><NovenaEntry /></PageTransition></ProtectedRoute>} /> : <Route path="/novenas" element={<Navigate to="/prayers" replace />} />}
         <Route path="/learn" element={
           <ProtectedRoute><PageTransition><Learn /></PageTransition></ProtectedRoute>
         } />

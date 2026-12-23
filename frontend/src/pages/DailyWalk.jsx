@@ -5,6 +5,8 @@ import { bookName } from '../data/bibleIndex'
 import { useState, useEffect, useRef, useLayoutEffect } from 'react'
 import PrayerStreak from '../components/PrayerStreak'
 import DailyRoutine from '../components/DailyRoutine'
+import DailyWalkNovenas from '../components/DailyWalkNovenas'
+import {NOVENAS_ENABLED} from '../data/novenaRelease.js'
 import PrayerIntentions from '../components/PrayerIntentions'
 import PrayerActivity from '../components/PrayerActivity'
 import MySaints from '../components/MySaints'
@@ -457,6 +459,7 @@ function DailyWalk() {
           <div className="daily-walk-main">
             <PrayerStreak onViewHistory={() => setView('activity')} />
             <DailyRoutine />
+            {NOVENAS_ENABLED && account && <DailyWalkNovenas key={account} account={account}/>}
             <h2 className="profile-section-label">{t('walk.personalSpace')}</h2>
             <div className="home-panel">
               {[

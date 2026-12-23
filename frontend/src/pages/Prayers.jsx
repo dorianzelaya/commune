@@ -2,6 +2,8 @@ import { useState, useEffect, useRef, useLayoutEffect } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { useLang } from '../i18n/LanguageContext'
 import BackButton from '../components/BackButton'
+import {NOVENAS_ENABLED} from '../data/novenaRelease.js'
+import {novenaLabel} from '../i18n/novenaLabels.js'
 import { getPrayers, categoryLabelKey, normalizeSavedList } from '../data/prayerIndex'
 
 // Saves are a list of { id }. Older installs hold full snapshots keyed on
@@ -272,6 +274,7 @@ function Prayers() {
           </section>
         )}
 
+        {NOVENAS_ENABLED && <section className="prayers-section"><h2 className="prayers-section-head"><span className="prayers-section-label">{novenaLabel(lang,'title')}</span><span className="prayers-section-rule" aria-hidden="true"/></h2><div className="prayers-panel"><button type="button" className="prayers-row" onClick={()=>navigate('/novenas')}><span className="prayers-row-text"><span className="prayers-row-name">{novenaLabel(lang,'title')}</span><span className="prayers-row-sub">{novenaLabel(lang,'nine')}</span></span><span className="prayers-row-chevron"><Chevron/></span></button></div></section>}
         {sections.map(sec => (
           <section className="prayers-section" key={sec.key}>
             <h2 className="prayers-section-head">

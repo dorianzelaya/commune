@@ -6,6 +6,11 @@ from routers import readings_routes
 from routers import struggle_routes
 from routers.bible_routes import router as bible_router
 import models
+from novena_release import novenas_enabled, APPROVED_NOVENA_EDITIONS
+
+# Conditional import registers the model before create_all only on release.
+if novenas_enabled():
+    from routers.novena_routes import make_router as make_novena_router
 from saved_saints_migration import ensure_saved_saint_favorite
 from routers.journal_routes import router as journal_router
 from routers.user_routes import router as user_router
@@ -55,6 +60,8 @@ app.include_router(daily_routine_router)
 app.include_router(prayer_intentions_router)
 app.include_router(my_saints_router)
 app.include_router(saints_feasts_router)
+if novenas_enabled():
+    app.include_router(make_novena_router(APPROVED_NOVENA_EDITIONS))
 
 
 @app.get("/")

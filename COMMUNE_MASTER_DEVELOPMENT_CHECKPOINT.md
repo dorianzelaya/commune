@@ -584,3 +584,7 @@ Added isolated NovenaRun model and authenticated API factory with closed-by-defa
 ## Novena staged reader and directory
 
 Added unwired bilingual reader/directory, empty approved catalog, progress strip, explicit actions and theme-token CSS. Pure reader assertions passed. Account controller and integration remain next. No production route, schema activation or religious content. See docs/novenas/staged-interface.md.
+
+## Novena staged app integration
+
+Account-keyed API controller and gated Prayers/Daily Walk entry points implemented. Closed catalogs and authorization. Pure gate/snapshot assertions passed. Actual build, database and device tests plus authentic content approval remain. See docs/novenas/staged-integration.md.
