@@ -1,6 +1,6 @@
 import {useLayoutEffect,useRef,useState} from 'react'
 import {APPROVED_NOVENAS} from '../data/novenaCatalog.js'
-import {findEdition,latestEditions,readerState} from '../utils/novenaView.js'
+import {findEdition,latestEditions,readerState,makeNovenaConfirmation,currentNovenaConfirmation} from '../utils/novenaView.js'
 import {novenaLabel} from '../i18n/novenaLabels.js'
 import '../styles/novenas.css'
 
@@ -31,6 +31,8 @@ export default function NovenaLibrary({lang='en',catalog=APPROVED_NOVENAS,snapsh
   const edition=run?findEdition(catalog,run.catalogId,run.catalogRevision):selection&&!selection.runId?findEdition(catalog,selection.id,selection.revision):null
   const reader=edition?readerState(edition,run,today,lang):null
   const p=reader?.progress
+  const confirmation=currentNovenaConfirmation(confirm,run,today)
+  useLayoutEffect(()=>{if(confirm&&!confirmation)setConfirm(null)},[confirm,confirmation])
   const screen=selection?(selection.runId?'run:'+selection.runId:'edition:'+selection.id+':'+selection.revision):'directory'
   const scrollKey=screen+(reader?':day:'+reader.day:'')
   useLayoutEffect(()=>{if(scroll.current)scroll.current.scrollTop=screen==='directory'?directoryScroll.current:0},[scrollKey,screen])
@@ -50,11 +52,12 @@ export default function NovenaLibrary({lang='en',catalog=APPROVED_NOVENAS,snapsh
     finally{pending.current=false;if(g===generation.current)setLocalBusy(false)}
   }
   function confirmAction(){
-    if(!run)return
-    if(confirm==='restart')void act(onRestart,[run,today],true)
-    if(confirm==='stop')void act(onAbandon,[run])
-    if(confirm==='gap'&&p?.canComplete&&p.missed)void act(onComplete,[run,today,p.nextDay,true])
+    if(!run||!confirmation)return
+    if(confirmation==='restart')void act(onRestart,[run,today],true)
+    if(confirmation==='stop')void act(onAbandon,[run])
+    if(confirmation==='gap'&&p?.canComplete&&p.missed)void act(onComplete,[run,today,p.nextDay,true])
   }
+  const ask=kind=>setConfirm(makeNovenaConfirmation(kind,run,today))
   const rows=items=>items.map(r=>{
     const e=findEdition(catalog,r.catalogId,r.catalogRevision)
     return <Row key={r.id} title={e?.languages[lang]?.title??t('unavailable')} sub={r.status==='completed'?t('completed'):r.status==='abandoned'?t('abandoned'):t('recorded',{count:r.completedDates.length})} onClick={()=>open({runId:r.id})}/>
@@ -81,13 +84,13 @@ export default function NovenaLibrary({lang='en',catalog=APPROVED_NOVENAS,snapsh
         <div className="novena-actions" aria-busy={busy||localBusy}>
           {!run&&<button type="button" className="routine-primary" disabled={blocked} onClick={()=>void act(onStart,[edition,today],true)}>{localBusy?t('busy'):t('start')}</button>}
           {p?.state==='ready'&&<button type="button" className="routine-primary" disabled={blocked} onClick={()=>void act(onComplete,[run,today,p.nextDay,false])}>{localBusy?t('busy'):t('mark')}</button>}
-          {p?.state==='missed-days'&&<><p className="novena-meta">{t('missed')}</p><button type="button" className="routine-primary" disabled={blocked} onClick={()=>setConfirm('gap')}>{t('gap')}</button></>}
+          {p?.state==='missed-days'&&<><p className="novena-meta">{t('missed')}</p><button type="button" className="routine-primary" disabled={blocked} onClick={()=>ask('gap')}>{t('gap')}</button></>}
           {p?.state==='done-today'&&<div role="status"><p>{t('saved')}</p><p className="novena-meta">{t('tomorrow')}</p></div>}
           {p?.state==='completed'&&<p role="status">{t('completed')}</p>}
           {p?.state==='abandoned'&&<p role="status">{t('abandoned')}</p>}
           {p?.state==='date-before-progress'&&<p role="status">{t('date')}</p>}
-          {run?.status==='active'&&<div className="novena-secondary"><button type="button" className="routine-small" disabled={blocked} onClick={()=>setConfirm('restart')}>{t('restart')}</button><button type="button" className="routine-link" disabled={blocked} onClick={()=>setConfirm('stop')}>{t('stop')}</button></div>}
-          {confirm&&run?.status==='active'&&<div className="novena-notice" role="group" aria-label={t('confirm')}><p>{t(confirm==='restart'?'restartConfirm':confirm==='stop'?'stopConfirm':'missed')}</p><div className="novena-secondary"><button type="button" className="routine-small" onClick={()=>setConfirm(null)}>{t('cancel')}</button><button type="button" className="routine-primary" disabled={blocked} onClick={confirmAction}>{t('confirm')}</button></div></div>}
+          {run?.status==='active'&&<div className="novena-secondary"><button type="button" className="routine-small" disabled={blocked||p?.state==='date-before-progress'} onClick={()=>ask('restart')}>{t('restart')}</button><button type="button" className="routine-link" disabled={blocked} onClick={()=>ask('stop')}>{t('stop')}</button></div>}
+          {confirmation&&run?.status==='active'&&<div className="novena-notice" role="group" aria-label={t('confirm')}><p>{t(confirmation==='restart'?'restartConfirm':confirmation==='stop'?'stopConfirm':'missed')}</p><div className="novena-secondary"><button type="button" className="routine-small" onClick={()=>setConfirm(null)}>{t('cancel')}</button><button type="button" className="routine-primary" disabled={blocked} onClick={confirmAction}>{t('confirm')}</button></div></div>}
         </div>
         <section className="prayer-about"><h2 className="learn-head"><span className="learn-head-name">{t('source')}</span><span className="learn-head-rule" aria-hidden="true"/></h2><a className="novena-source" href={reader.sourceUrl} target="_blank" rel="noopener noreferrer">{reader.sourceLabel}</a></section>
       </>}

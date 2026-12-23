@@ -31,3 +31,7 @@ assert.equal(next.active[0].id,id2)
 assert.equal(next.recent[0].id,id)
 assert.deepEqual(next.recent[0].completedDates,['2026-12-22'])
 assert.throws(()=>mergeConfirmedRuns(after,account,[fresh]),/response/)
+
+assert.throws(()=>mergeConfirmedRuns(base,account,[{...done,revision:0}]),/stale/)
+assert.throws(()=>mergeConfirmedRuns(next,account,[{...old,status:'active',revision:old.revision+1}]),/stale/)
+assert.throws(()=>mergeConfirmedRuns(after,account,[{...done,status:'abandoned'}]),/stale/)

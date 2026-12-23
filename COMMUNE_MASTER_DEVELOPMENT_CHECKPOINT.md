@@ -588,3 +588,7 @@ Added unwired bilingual reader/directory, empty approved catalog, progress strip
 ## Novena staged app integration
 
 Account-keyed API controller and gated Prayers/Daily Walk entry points implemented. Closed catalogs and authorization. Pure gate/snapshot assertions passed. Actual build, database and device tests plus authentic content approval remain. See docs/novenas/staged-integration.md.
+
+## Novena regression review
+
+Both parent Railway deployments succeeded. Fixed stale confirmations and inconsistent run snapshot acceptance. 216 assertions passed in connector runtime; added npm run test:novenas. Full Node crypto, backend and mobile tests remain outstanding. Gate remains closed; source clearance remains the primary content blocker. See docs/novenas/regression-checkpoint.md.

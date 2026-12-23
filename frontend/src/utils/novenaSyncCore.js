@@ -15,7 +15,9 @@ export function mergeConfirmedRuns(snapshot,account,updates){
   for(const r of updates){
     const old=[...active,...recent].find(x=>x.id===r.id)
     if(old&&(old.revision>r.revision||old.catalogId!==r.catalogId||old.catalogRevision!==r.catalogRevision||
-      old.startDate!==r.startDate||old.restartedFrom!==r.restartedFrom||!old.completedDates.every((d,i)=>r.completedDates[i]===d)))throw Error('stale-response')
+      old.startDate!==r.startDate||old.restartedFrom!==r.restartedFrom||!old.completedDates.every((d,i)=>r.completedDates[i]===d)||
+      (old.revision===r.revision&&(old.status!==r.status||old.completedDates.length!==r.completedDates.length))||
+      (old.status!=='active'&&(old.status!==r.status||old.completedDates.length!==r.completedDates.length))))throw Error('stale-response')
     for(const list of [active,recent]){const i=list.findIndex(x=>x.id===r.id);if(i!==-1)list.splice(i,1)}
     ;(r.status==='active'?active:recent).unshift(r)
   }

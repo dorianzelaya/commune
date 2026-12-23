@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:novenas": "node scripts/check-novena-research.mjs && node scripts/check-novena-matched-sources.mjs && node scripts/check-novena-source-integrity.mjs && node scripts/check-novena-progress.mjs && node scripts/check-novena-view.mjs && node scripts/check-novena-sync.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.42.2",

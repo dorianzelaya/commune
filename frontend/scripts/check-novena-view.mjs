@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import {APPROVED_NOVENAS} from '../src/data/novenaCatalog.js'
-import {validEdition,findEdition,latestEditions,readerState} from '../src/utils/novenaView.js'
+import {validEdition,findEdition,latestEditions,readerState,makeNovenaConfirmation,currentNovenaConfirmation} from '../src/utils/novenaView.js'
 import {startRun,completeDay} from '../src/utils/novenaProgress.js'
 import {novenaLabel} from '../src/i18n/novenaLabels.js'
 assert.deepEqual(APPROVED_NOVENAS,[])
@@ -25,3 +25,13 @@ assert.equal(novenaLabel('es','day',{day:2}),'Día 2 de 9')
 const repeated={...e,form:'repeated-daily',languages:{en:{...e.languages.en,days:[['TEST en']]},es:{...e.languages.es,days:[['TEST es']]}}}
 assert.equal(readerState(repeated,next,'2026-12-23','es').blocks[0],'TEST es')
 console.log('Staged catalog and reader selection tests passed.')
+
+const confirmation=makeNovenaConfirmation('gap',next,'2026-12-24')
+assert.equal(currentNovenaConfirmation(confirmation,next,'2026-12-24'),'gap')
+assert.equal(currentNovenaConfirmation(confirmation,next,'2026-12-25'),null)
+assert.equal(currentNovenaConfirmation(confirmation,{...next,revision:2},'2026-12-24'),null)
+assert.equal(currentNovenaConfirmation(confirmation,{...next,id:'other'},'2026-12-24'),null)
+assert.equal(makeNovenaConfirmation('gap',next,'2026-12-23'),null)
+assert.equal(makeNovenaConfirmation('restart',next,'2026-12-21'),null)
+assert.equal(makeNovenaConfirmation('stop',{...next,status:'abandoned'},'2026-12-24'),null)
+assert.equal(currentNovenaConfirmation(makeNovenaConfirmation('stop',next,'2026-12-24'),next,'2026-12-24'),'stop')

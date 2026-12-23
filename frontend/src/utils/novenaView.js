@@ -26,3 +26,18 @@ export function readerState(e,run,today,lang){
   const l=e.languages[lang]
   return {day,title:l.title,blocks:l.days[e.form==='repeated-daily'?0:day-1],sourceLabel:l.sourceLabel,sourceUrl:l.sourceUrl,progress}
 }
+
+/** Confirmation is scoped to the exact civil date and server revision
+ * the user saw. Never carry an earlier confirmation into another day. */
+export function makeNovenaConfirmation(kind,run,today){
+  if(!validRun(run)||run.status!=='active'||!['restart','stop','gap'].includes(kind))return null
+  const p=progressFor(run,today)
+  if(kind==='gap'&&p.state!=='missed-days')return null
+  if(kind==='restart'&&p.state==='date-before-progress')return null
+  return {kind,id:run.id,revision:run.revision,date:today}
+}
+export function currentNovenaConfirmation(confirmation,run,today){
+  if(!confirmation)return null
+  const expected=makeNovenaConfirmation(confirmation.kind,run,today)
+  return expected&&expected.id===confirmation.id&&expected.revision===confirmation.revision&&expected.date===confirmation.date?expected.kind:null
+}
