@@ -612,3 +612,7 @@ Owner-provided images resolved complete St Joseph bilingual devotion and explici
 ## Initial novena source text checkpoint
 
 All six historical language texts obtained in research-only files; English Sacred Heart remains text-layer-only pending visual inspection of p. 139. Six SHA-256 and sequence checks passed; no publication or runtime changes. See docs/novenas/initial-source-acquisition-checkpoint.md.
+
+## Acquired source packet regression coverage — December 23, 2026
+
+Added permanent Node SHA-256/structure/research-hold checks for all six acquired prayer files, including failure cases for altered bytes and unauthorized approval. 73 assertions passed with the exact repository data and adapted connector JS crypto/assertion APIs; native Node execution of the new script remains pending. Both parent Railway deployments succeeded. Sacred Heart 1857 p. 139 scan remains inaccessible; no new prayer text or release changes.
