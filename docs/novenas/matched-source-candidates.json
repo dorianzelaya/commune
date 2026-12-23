@@ -14,7 +14,17 @@
         "locator": "no. 14, printed pp. 26 onward",
         "url": "https://en.wikisource.org/wiki/The_Raccolta_(1857)/The_Hymn,_\"Veni_Creator_Spiritus\",_and_the_Sequence,_\"Veni_Sancte_piritus\"",
         "scan_index": "https://en.wikisource.org/wiki/Index:Raccoltaorcolle00raccgoog.djvu",
-        "evidence": "Complete historical translation is accessible on Wikisource under the TRANSLATION heading; original page comparison remains pending. Edition is marked incomplete on Wikisource."
+        "evidence": "Complete historical translation is accessible on Wikisource under the TRANSLATION heading; original page comparison remains pending. Edition is marked incomplete on Wikisource.",
+        "translator": "Edward Caswall (1814–1878); Ambrose St John is the Raccolta translator/compiler of this edition, not the hymn translator",
+        "original_translation": {
+          "edition": "Lyra Catholica, London: J. Burns, 1849",
+          "locator": "p. 291; later Hymns and Poems, 1873, p. 133",
+          "catalog": "https://catalogue.nli.ie/Record/vtls000446776/HoldingsILS",
+          "facsimile": "https://commons.wikimedia.org/wiki/File:Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns,_with_others_from_various_sources_(IA_LyraCatholica1849).pdf",
+          "preface": "https://en.wikisource.org/wiki/The_Raccolta_(1857)/Translator%27s_Preface",
+          "evidence": "St John's preface explicitly credits Caswall's Lyra Catholica for the hymns. Julian's Dictionary of Hymnology (1892) distinguishes this particular translation from Caswall's other Veni Creator at p. 103, and locates it at p. 291. The 1873 edition's indexed text corroborates the distinctive opening. National Library of Ireland confirms translator and life dates. Exact printed prayer pages remain to be inspected.",
+          "rights": "Caswall died 1878; the 1849 and 1857 editions are historical public-domain works in the UK and US. Wikimedia catalog identifies the 1849 facsimile as public domain. No text admitted to runtime."
+        }
       },
       "spanish": {
         "edition": "J. M. and Agustín Ferrer, Spanish translation of the thirteenth Roman edition, Barcelona: Librería Religiosa / Pablo Riera, 1860",

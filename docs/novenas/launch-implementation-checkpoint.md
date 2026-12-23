@@ -1,0 +1,9 @@
+# Launch implementation checkpoint — December 22, 2026
+
+Initial scope: Holy Spirit, St Joseph, Sacred Heart. St Jude and Divine Mercy are deferred rather than blocking implementation. No source-only gate relaxed.
+
+Implemented the isolated nine-day progress core in frontend/src/utils/novenaProgress.js. It has no route, network, storage, prayer text, or application imports. It uses strict civil dates, immutable ordered completion dates, one completion per day, explicit gap confirmation, idempotent duplicate requests, revision conflict detection, preserved restart history and nine-day completion. All tests in check-novena-progress.mjs were executed using the same module and assertions in the connector JavaScript runtime. Node execution and browser integration are not yet verified.
+
+Next engineering stage: server-authoritative equivalent with account scope, approved catalog revision lookup, bounded device dates, transactional compare-and-swap persistence and restart; then an unwired reader and directory with UI labels only. No database schema activation, runtime exposure or deployment until approved content and owner authorization. Use synthetic nonreligious fixtures for engineering tests only.
+
+Content advancement: identified Edward Caswall as the author of the English Veni Creator translation printed in the 1857 Raccolta, rather than attributing the hymn to Ambrose St John. St John's own preface credits Caswall's hymns; Julian's Dictionary of Hymnology identifies the exact 1849 Lyra Catholica p. 291 form and distinguishes it from Caswall's other translation on p. 103. National Library of Ireland confirms Caswall (1814–1878) and the 1849 imprint. See matched-source-candidates.json for the historical facsimile and locator. Exact printed page comparison and Spanish review remain held. No prayer wording copied or authored.

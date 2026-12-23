@@ -27,3 +27,7 @@ Follow the mandatory religious content integrity policy. Exact historical source
 Run `node frontend/scripts/check-novena-research.mjs` to validate the initial research inventory. This is a structural check, not rights or pastoral approval.
 
 See [matched-source review](matched-source-review-2026-12-22.md) and run `node frontend/scripts/check-novena-matched-sources.mjs` for the held pairing inventory.
+
+## Parallel implementation
+
+The initial launch is limited to Holy Spirit, St Joseph and Sacred Heart. Isolated engineering can proceed without publishing any religious content. See [launch implementation checkpoint](launch-implementation-checkpoint.md).

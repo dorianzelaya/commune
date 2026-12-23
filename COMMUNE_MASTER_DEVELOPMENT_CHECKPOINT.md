@@ -572,3 +572,7 @@ Added Liguori's 1859/1887 Sacred Heart historical edition pair, St. Joseph Memor
 ## December 22, 2026 — Historical source acquisition
 
 Reconciled previous unconfirmed push; obtained direct 1796 Spanish hymn facsimile, visually inspected title and printed p. 121, resolved carrera transcription discrepancy. Printed p. 120 unavailable via screenshot; English original comparison pending. Restored St Joseph daily form source lead. Inventory assertions passed in connector JS runtime; no publication or runtime changes. See docs/novenas/source-acquisition-2026-12-22.md.
+
+## December 22, 2026 — Novena launch scope and progress core
+
+Three-novena launch scope. Implemented unwired pure progress logic with tests executed in connector JavaScript runtime. Corrected historical hymn translator attribution with primary preface and bibliographic evidence. No prayer content, API, UI exposure, database or deployment changes. See docs/novenas/launch-implementation-checkpoint.md.
