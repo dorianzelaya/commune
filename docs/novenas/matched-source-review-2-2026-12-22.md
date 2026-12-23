@@ -1,0 +1,13 @@
+# Novena source review 2 — December 22, 2026
+
+## Additional matched candidates
+- Sacred Heart: Alphonsus Liguori, 1859 Spanish and 1887 English. Visually verified the Spanish 1859 title page using a screenshot of a partial digitization; the title explicitly identifies the nine Sacred Heart meditations. The Spanish censorship text identifies translator D. N.*** and 1858 approvals. Two ADABI catalogs and Google Books corroborate the edition. The PDF available to this session ends before the Sacred Heart section, so no complete visual verification. English edition title and contents identify the nine meditations and page 235 start. Prioritize this genuine novena instead of making a new form out of historical invocations.
+- St. Joseph: 1888 St. Omer/Ward prayer book and 1875 Mach Spanish Memorare. The historical English novena's nine Hail Marys plus Memorare are documented by a secondary religious society transcription. Matching historical Spanish prayer is present in OCR, but not yet verified against its pages or shown to prescribe the same whole novena. The 1893 institutional scan is incomplete and its reproduction terms restrictive.
+- St. Jude: Ascension's published English daily form and Spanish localized counterpart correspond, but no human translation credit is established and the publisher requires permission for reproducing whole pieces. Do not treat this as a cleared translation or the 1929 First Form. The 1929 archive still cannot be opened. One secondary site describes a weekly Thursday/Sunday schedule while elsewhere presenting daily instructions. Manualist Press uses the First Form daily in its calendar but does not quote a primary-source cadence rule. Keep the original schedule unresolved until the actual historical instructions can be read.
+
+## Rejections and limitations
+A recent mixed Portuguese/Spanish Sacred Heart document on Scribd is unsuitable and must not be used. A Spanish OCR reproduction is not proof of correct transcription. None of the modern publisher translations may be assumed human-authored because a religious organization hosts them.
+
+All three new candidates are metadata only and remain held. No existing generated prayer text restored. No prayer text, runtime changes, release approval, or database changes. The source intake validator in this commit is a research-stage tool for checking exact file bytes and review metadata; it is not an authenticity determination or a publication authorization.
+
+Next: obtain the missing printed pages, exact existing human-authored translations, and rights evidence; compare complete sequences. Prioritize the Liguori Sacred Heart form. If the missing source cannot be accessed, a human-provided scan of the named edition may resolve the blocker. 

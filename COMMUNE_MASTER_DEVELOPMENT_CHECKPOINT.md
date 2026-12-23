@@ -564,3 +564,7 @@ User reported delayed Calendar opening. Warm the approved current-month snapshot
 ## December 22, 2026 — Novena matching historical sources
 
 Recorded two historical bilingual prayer pairings and one modern parallel diocesan booklet as held candidates. See docs/novenas/matched-source-review-2026-12-22.md. Structural pairing check passed in connector JS runtime. No exact scan or rights clearance claimed; no runtime changes.
+
+## December 22, 2026 — Further novena source review
+
+Added Liguori's 1859/1887 Sacred Heart historical edition pair, St. Joseph Memorare historical pairing and a permission-held Ascension St. Jude daily form. Identified unresolved historical St. Jude cadence discrepancy. Added research-only hash/sequence intake validator and synthetic test script; no runtime content or database changes. See docs/novenas/matched-source-review-2-2026-12-22.md. No exact complete bilingual text cleared.

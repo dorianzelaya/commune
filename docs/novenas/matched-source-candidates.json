@@ -114,6 +114,122 @@
         "sequence_reviewed": false,
         "approved": false
       }
+    },
+    {
+      "id": "sacred-heart-liguori-meditations",
+      "candidate": "sacred-heart",
+      "form": "distinct-daily",
+      "days": 9,
+      "match": "Nine meditations on the Sacred Heart by Alphonsus Liguori, 1859 Spanish and 1887 English; same underlying work indicated by first meditation and edition tables of contents, full comparison pending.",
+      "english": {
+        "edition": "The Complete Ascetical Works, vol. VI, The Holy Eucharist, edited by Eugene Grimm, Benziger Brothers, 1887",
+        "locator": "Printed pp. 235–255, nine meditations with prayers; notice p. 229; optional affections pp. 256–257 to review.",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Ascetical_Works_of_St._Alphonsus/Volume_6",
+        "scan_index": "https://commons.wikimedia.org/wiki/File:Complete_ascetical_works_of_St_Alphonsus_v6.djvu",
+        "evidence": "1887 title and contents retrieved; edition scan catalog identified, prayer pages not visually checked."
+      },
+      "spanish": {
+        "edition": "Meditaciones para todos los días de Adviento ... añadida con las nueve Meditaciones del Sagrado Corazón de Jesús, Barcelona, Librería Religiosa / Pablo Riera, 1859",
+        "locator": "Google Books contents indicate appendices from p. 203; exact nine meditation range to confirm. Censura dated 28 October 1858 identifies translator as D. N.***; approval dated 30 October 1858.",
+        "url": "https://books.google.com/books?id=VApxriWZpyMC",
+        "catalogs": [
+          "https://buscador.adabi.org.mx/vufind/Record/1104972",
+          "https://www.adabi.org.mx/vufind/Record/1084304"
+        ],
+        "alternate_transcription": "https://es.scribd.com/document/367851827/Meditaciones-de-adviento-y-Navidad",
+        "evidence": "Original 1859 title page visually inspected via PDF screenshot of a Google-digitized partial copy. Its accessible text ends in Christmas material before the Sacred Heart section. Separate OCR lead contains first meditation but is not a reliable proofread source. Two ADABI holdings independently confirm publication."
+      },
+      "novena_rule": {
+        "edition": "1887 English edition",
+        "locator": "Table of contents, Novena to the Sacred Heart",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Ascetical_Works_of_St._Alphonsus/Volume_6",
+        "note": "Prefer a complete historical nine-meditation form over constructing a shorter daily form; verify all nine paired texts and associated prayer blocks."
+      },
+      "rights": {
+        "us": "1859 and 1887 published versions predate 1931.",
+        "source_country": "Author died 1787. Historical Spanish translation credited by initials; verify edition and applicable anonymous-work term; English editor and translation review required.",
+        "digital": "Do not redistribute Google scan or rely on Scribd OCR; obtain lawful original page access and compare exact text."
+      },
+      "gates": {
+        "scan_verified": false,
+        "rights_cleared": false,
+        "sequence_reviewed": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "st-joseph-memorare-st-omer",
+      "candidate": "st-joseph",
+      "form": "repeated-daily",
+      "days": 9,
+      "match": "Memorare to St. Joseph, historical English and Spanish forms; English novena uses nine Hail Marys followed by Memorare. Exact Spanish matching novena instruction still requires historical evidence.",
+      "english": {
+        "edition": "St. Alphonsus' Prayer-Book, compiled by Rev. St. Omer, translated by G. M. Ward, Benziger Brothers, 1888",
+        "locator": "Novena to St. Joseph, exact printed page pending",
+        "url": "https://commons.wikimedia.org/wiki/File:St._Alphonsus%27_prayer-book_(IA_stalphonsuspraye00ligu).pdf",
+        "corroboration": "https://societyofthemostholyredeemer.org/miscellaneous-prayers-to-st-joseph/",
+        "evidence": "Library of Congress scan catalog and 1888 copyright/title page corroborated by Wikisource. Religious society transcription explicitly prescribes nine Hail Marys and the Memorare; exact original page not checked."
+      },
+      "spanish": {
+        "edition": "José Mach, S.J., Id a José, 1875",
+        "locator": "Printed pp. 60–61, Memorare de san José",
+        "url": "https://es.scribd.com/document/492627722/08-MACH-J-Id-a-Jose-Devocionario-Del-Patriarca-San-Jose-1875",
+        "corroboration": "https://digilib.ust.edu.ph/digital/collection/libritos/id/2483/",
+        "evidence": "Historical OCR gives corresponding Memorare and 26 June 1863 rescript. Institutional catalog for 1893 fifth edition confirms author and title, but its digitization is incomplete and restricts reproduction. The religious society's modern Spanish counterpart is an additional lead, not a verified human translation: https://societyofthemostholyredeemer.org/es/miscellaneous-prayers-to-st-joseph/."
+      },
+      "novena_rule": {
+        "edition": "St. Alphonsus' Prayer-Book, 1888",
+        "locator": "Novena to St. Joseph, exact page pending",
+        "url": "https://societyofthemostholyredeemer.org/miscellaneous-prayers-to-st-joseph/",
+        "note": "Nine Hail Marys then Memorare, per secondary transcription. Verify historical instructions in both languages and source the common prayer separately."
+      },
+      "rights": {
+        "us": "1888 and 1875 editions predate 1931.",
+        "source_country": "Exact edition and translator rights need review. Do not conflate the Spanish text of Mach with a later translation of Ward.",
+        "digital": "Wikimedia Commons marks Library of Congress 1888 scan public domain; Spanish institutional scan explicitly restricts commercial reproduction. Modern religious-society translation authorship/rights unverified."
+      },
+      "gates": {
+        "scan_verified": false,
+        "rights_cleared": false,
+        "sequence_reviewed": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "st-jude-ascension-daily",
+      "candidate": "st-jude",
+      "form": "repeated-daily",
+      "days": 9,
+      "match": "Corresponding short English and Spanish publisher pages, expressly nine consecutive daily repetitions, not the complete 1929 First Form.",
+      "english": {
+        "edition": "Ascension, current published web version, date and adapter not identified",
+        "locator": "Novena Prayer to St. Jude Thaddeus and closing response",
+        "url": "https://ascensionpress.com/pages/novena-to-st-jude",
+        "evidence": "Complete daily form and repetition instruction directly retrieved; text differs from Marchant 1929, with a shorter structure."
+      },
+      "spanish": {
+        "edition": "Ascension Spanish localized page, translator and date not identified",
+        "locator": "Daily prayer and closing response",
+        "url": "https://ascensionpress.com/es/pages/novena-to-st-jude",
+        "evidence": "Search index contains corresponding Spanish wording and daily instruction; direct page open failed. Human translation not established."
+      },
+      "novena_rule": {
+        "edition": "Ascension current English web page",
+        "locator": "Opening instruction",
+        "url": "https://ascensionpress.com/pages/novena-to-st-jude",
+        "note": "Expressly once daily for nine days. No additional recurring prayers specified on this page. Do not append the 1929 form's prayers."
+      },
+      "rights": {
+        "us": "Modern publisher version; no public domain finding for exact wording.",
+        "source_country": "Human authorship, translator and exact underlying edition need confirmation.",
+        "digital": "https://ascensionpress.com/pages/permissions-and-licensing requires permission for more than half a work even if below 200 words and for completed pieces. Request written app-use clearance; not yet requested or granted."
+      },
+      "gates": {
+        "scan_verified": false,
+        "rights_cleared": false,
+        "sequence_reviewed": false,
+        "approved": false
+      }
     }
   ]
 }
