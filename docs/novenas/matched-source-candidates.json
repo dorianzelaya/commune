@@ -18,12 +18,13 @@
         "translator": "Edward Caswall (1814–1878); Ambrose St John is the Raccolta translator/compiler of this edition, not the hymn translator",
         "original_translation": {
           "edition": "Lyra Catholica, London: J. Burns, 1849",
-          "locator": "p. 291; later Hymns and Poems, 1873, p. 133",
+          "locator": "Printed pp. 291–293, PDF pages 329–331 (zero-based 328–330), seven stanzas, not the separate version on printed pp. 103–104.",
           "catalog": "https://catalogue.nli.ie/Record/vtls000446776/HoldingsILS",
           "facsimile": "https://commons.wikimedia.org/wiki/File:Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns,_with_others_from_various_sources_(IA_LyraCatholica1849).pdf",
           "preface": "https://en.wikisource.org/wiki/The_Raccolta_(1857)/Translator%27s_Preface",
-          "evidence": "St John's preface explicitly credits Caswall's Lyra Catholica for the hymns. Julian's Dictionary of Hymnology (1892) distinguishes this particular translation from Caswall's other Veni Creator at p. 103, and locates it at p. 291. The 1873 edition's indexed text corroborates the distinctive opening. National Library of Ireland confirms translator and life dates. Exact printed prayer pages remain to be inspected.",
-          "rights": "Caswall died 1878; the 1849 and 1857 editions are historical public-domain works in the UK and US. Wikimedia catalog identifies the 1849 facsimile as public domain. No text admitted to runtime."
+          "evidence": "St John's preface explicitly credits Caswall's Lyra Catholica for the hymns. Julian's Dictionary of Hymnology (1892) distinguishes this particular translation from Caswall's other Veni Creator at p. 103, and locates it at p. 291. The 1873 edition's indexed text corroborates the distinctive opening. National Library of Ireland confirms translator and life dates. Exact printed prayer pages remain to be inspected. Retrieved complete section from the 1849 PDF text layer, lines 5766–5793. OCR omits a word in stanza 2 and differs from Caswall's 1873 revision (which adds 'gifts' in stanza 3). Original images of all three pages failed to load. Do not combine the editions or reconstruct omitted words.",
+          "rights": "Caswall died 1878; the 1849 and 1857 editions are historical public-domain works in the UK and US. Wikimedia catalog identifies the 1849 facsimile as public domain. No text admitted to runtime.",
+          "direct_pdf": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns%2C_with_others_from_various_sources_%28IA_LyraCatholica1849%29.pdf"
         }
       },
       "spanish": {
@@ -49,7 +50,7 @@
             "confirmed_reading": "carrera",
             "complete": false
           },
-          "evidence": "Full PDF text layer acquired. Printed p. 121 image confirms carrera and the final lines of the hymn. The p. 120 screenshot failed on repeat attempts; OCR alone is not sufficient to clear the complete prayer. This is a separately published translation of the same Latin hymn, not a translation of the English edition."
+          "evidence": "Full PDF text layer acquired. Printed p. 121 image confirms carrera and the final lines of the hymn. The p. 120 screenshot failed on repeat attempts; OCR alone is not sufficient to clear the complete prayer. This is a separately published translation of the same Latin hymn, not a translation of the English edition. The printed p. 121 screenshot was reacquired. Printed p. 120 still fails to render. The indexed text layer reports conflicting readings of the line about tibieza (auyenta versus aumenta); the actual print image is essential. No correction guessed."
         }
       },
       "novena_rule": {

@@ -592,3 +592,7 @@ Account-keyed API controller and gated Prayers/Daily Walk entry points implement
 ## Novena regression review
 
 Both parent Railway deployments succeeded. Fixed stale confirmations and inconsistent run snapshot acceptance. 216 assertions passed in connector runtime; added npm run test:novenas. Full Node crypto, backend and mobile tests remain outstanding. Gate remains closed; source clearance remains the primary content blocker. See docs/novenas/regression-checkpoint.md.
+
+## Novena source acquisition and actual Node verification
+
+Both previous deployments succeeded. Actual Node v22.16.0 source-integrity test passed with two exact Git blob matches; backend auth/database dependencies and original page access remain blocked locally. Identified precise PDF page ranges and edition discrepancies for Holy Spirit. See docs/novenas/release-blockers.md. No runtime prayer text or release activation.
