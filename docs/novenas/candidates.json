@@ -178,10 +178,12 @@
       "review": [
         "Inspect exact source pages and complete prayer sequence, including all recurring prayers.",
         "Verify existing human-authored English and Spanish editions and rights; do not invent a translation or adaptation.",
-        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available."
+        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available.",
+        "Seven Sorrows and Seven Joys daily novena use independently corroborated in 1857 and 1910 English transcriptions. Spanish original pages still require reacquisition and full comparison."
       ],
       "pairing_candidates": [
-        "st-joseph-memorare-st-omer"
+        "st-joseph-memorare-st-omer",
+        "st-joseph-seven-sorrows-joys-raccolta"
       ]
     },
     {

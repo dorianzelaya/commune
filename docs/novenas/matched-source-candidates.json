@@ -14,20 +14,40 @@
         "locator": "no. 14, printed pp. 26 onward",
         "url": "https://en.wikisource.org/wiki/The_Raccolta_(1857)/The_Hymn,_\"Veni_Creator_Spiritus\",_and_the_Sequence,_\"Veni_Sancte_piritus\"",
         "scan_index": "https://en.wikisource.org/wiki/Index:Raccoltaorcolle00raccgoog.djvu",
-        "evidence": "Published English hymn and Latin source transcribed on Wikisource."
+        "evidence": "Complete historical translation is accessible on Wikisource under the TRANSLATION heading; original page comparison remains pending. Edition is marked incomplete on Wikisource."
       },
       "spanish": {
         "edition": "J. M. and Agustín Ferrer, Spanish translation of the thirteenth Roman edition, Barcelona: Librería Religiosa / Pablo Riera, 1860",
         "locator": "printed pp. 47–49; Spanish hymn starts p. 48",
         "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
         "ocr": "https://archive.org/stream/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosas%20con%20indulegncias_djvu.txt",
-        "evidence": "Title page and complete seven-stanza historical Spanish rendering located in archive OCR; OCR errors visible, e.g. Yen for Ven."
+        "evidence": "Title page and complete seven-stanza historical Spanish rendering located in archive OCR; OCR errors visible, e.g. Yen for Ven.",
+        "alternative": {
+          "translator": "Fray Diego González (1732–1794)",
+          "edition": "Poesías, Madrid: Viuda e Hijo de Marín, 1796",
+          "locator": "Printed pp. 120–121; PDF pages 144–145 (zero-based 143–144)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Poesias_del_M.F._Diego_Gonzalez_del_Orden_de_S._Agustin_(IA_AMont04514).pdf",
+          "catalog": "https://commons.wikimedia.org/wiki/File:Poesias_del_M.F._Diego_Gonzalez_del_Orden_de_S._Agustin_(IA_AMont04514).pdf",
+          "institution": "Biblioteca de la Universidad de Sevilla, shelfmark A Mont 04/5/14",
+          "transcription": "https://www.cervantesvirtual.com/obra-visor/poesias--22/html/fef9925a-82b1-11df-acc7-002185ce6064_2.html",
+          "author_evidence": "https://letra.unileon.es/?autorz=diego-tadeo-gonzalez-avila",
+          "rights": "Commons catalog marks the historical facsimile public domain in US and country of origin. Catalog metadata says 1795 while PDF text layer and other institutional edition records identify 1796; retain discrepancy for bibliography review.",
+          "visual_review": {
+            "title_page": "inspected",
+            "printed_120": "not inspected: screenshot retrieval failed",
+            "printed_121": "inspected",
+            "confirmed_reading": "carrera",
+            "complete": false
+          },
+          "evidence": "Full PDF text layer acquired. Printed p. 121 image confirms carrera and the final lines of the hymn. The p. 120 screenshot failed on repeat attempts; OCR alone is not sufficient to clear the complete prayer. This is a separately published translation of the same Latin hymn, not a translation of the English edition."
+        }
       },
       "novena_rule": {
         "edition": "Raccolta 1910",
         "locator": "p. 30, nos. 36–37",
         "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
-        "note": "Historical rule allows approved Holy Spirit prayers. This is a proposed use of the traditional hymn, not the distinct Seven Gifts novena."
+        "note": "Historical rule allows approved Holy Spirit prayers. This is a proposed use of the traditional hymn, not the distinct Seven Gifts novena.",
+        "corroboration": "https://paperzz.com/doc/8009512/the-raccolta-or-collection-of-indulgenced-prayers-and"
       },
       "rights": {
         "us": "1857 and 1860 translations predate 1931",
@@ -223,6 +243,44 @@
         "us": "Modern publisher version; no public domain finding for exact wording.",
         "source_country": "Human authorship, translator and exact underlying edition need confirmation.",
         "digital": "https://ascensionpress.com/pages/permissions-and-licensing requires permission for more than half a work even if below 200 words and for completed pieces. Request written app-use clearance; not yet requested or granted."
+      },
+      "gates": {
+        "scan_verified": false,
+        "rights_cleared": false,
+        "sequence_reviewed": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "st-joseph-seven-sorrows-joys-raccolta",
+      "candidate": "st-joseph",
+      "form": "repeated-daily",
+      "days": 9,
+      "match": "Historical Seven Sorrows and Seven Joys devotion; English historical sources expressly document daily use during novenas. Prior research reported matching Spanish 1860 entry; current direct archive retrieval failed. Spanish EWTN independently publishes a novena with seven corresponding petitions, but its exact edition and rights are not cleared.",
+      "english": {
+        "edition": "The Raccolta, Ambrose St John, London: Burns and Lambert, 1857; 1910 edition corroboration",
+        "locator": "1857 no. 115; 1910 no. 300",
+        "url": "https://liturgialatina.org/raccolta/joseph.htm",
+        "corroboration": "https://manualistpress.com/devotions/300-seven-sorrows-and-seven-joys-p0293-1/",
+        "evidence": "Indexed 1857 transcription and accessible 1910 transcription explicitly distinguish daily novena use from seven consecutive Sundays. The 1857 secondary text assigns an 1819 rescript to Pius VIII, a discrepancy requiring primary-source comparison."
+      },
+      "spanish": {
+        "edition": "Colección de oraciones y obras piadosas, Barcelona: Pablo Riera, 1860; EWTN Spanish form as corroborating lead only",
+        "locator": "Previously reported printed pp. 318–324; exact original pages not reacquired this session",
+        "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+        "corroboration": "https://www.ewtn.com/es/catolicismo/devociones/san-jose-novena-de-los-siete-dolores-y-gozos-15214",
+        "evidence": "Prior session reported historical Spanish OCR and complete sequence. Current archive direct open failed. EWTN search result explicitly titles its form as the Seven Sorrows and Joys novena and shows the first petitions and recurring prayers. Do not assume EWTN's version is the same edition or licensed."
+      },
+      "novena_rule": {
+        "edition": "1857 and 1910 Raccolta",
+        "locator": "No. 115 and no. 300 respectively",
+        "url": "https://manualistpress.com/devotions/300-seven-sorrows-and-seven-joys-p0293-1/",
+        "note": "Daily use of the whole devotional exercise during novenas documented, distinct from the seven-Sundays practice. Full prayer and repetition comparison pending. Historical indulgence amounts and obsolete feast schedule are not current guidance."
+      },
+      "rights": {
+        "us": "Underlying 1857, 1860 and 1910 editions are US public domain; EWTN edition not cleared.",
+        "source_country": "Exact Spanish translator and edition review pending.",
+        "digital": "No original Spanish scan retrieved this session; no modern text or scans redistributed."
       },
       "gates": {
         "scan_verified": false,

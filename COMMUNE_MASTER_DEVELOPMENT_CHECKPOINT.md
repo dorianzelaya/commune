@@ -568,3 +568,7 @@ Recorded two historical bilingual prayer pairings and one modern parallel dioces
 ## December 22, 2026 — Further novena source review
 
 Added Liguori's 1859/1887 Sacred Heart historical edition pair, St. Joseph Memorare historical pairing and a permission-held Ascension St. Jude daily form. Identified unresolved historical St. Jude cadence discrepancy. Added research-only hash/sequence intake validator and synthetic test script; no runtime content or database changes. See docs/novenas/matched-source-review-2-2026-12-22.md. No exact complete bilingual text cleared.
+
+## December 22, 2026 — Historical source acquisition
+
+Reconciled previous unconfirmed push; obtained direct 1796 Spanish hymn facsimile, visually inspected title and printed p. 121, resolved carrera transcription discrepancy. Printed p. 120 unavailable via screenshot; English original comparison pending. Restored St Joseph daily form source lead. Inventory assertions passed in connector JS runtime; no publication or runtime changes. See docs/novenas/source-acquisition-2026-12-22.md.
