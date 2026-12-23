@@ -140,7 +140,7 @@
         "locator": "printed pp. 173–174, Dicho Ofrecimiento",
         "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
         "ocr": "https://archive.org/stream/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosas%20con%20indulegncias_djvu.txt",
-        "evidence": "Full corresponding offering and rescript references found in archive OCR. Different historical Spanish printing at printed p. 425 corroborates prayer identity: https://amadoresdecristo.org/LIBROS/Devocionario01.pdf#page=123"
+        "evidence": "Owner-supplied images pp. 173–174 inspected; complete short offering transcribed into research-only JSON."
       },
       "novena_rule": {
         "edition": "Raccolta 1910",
@@ -158,6 +158,10 @@
         "rights_cleared": false,
         "sequence_reviewed": false,
         "approved": false
+      },
+      "source_acquisition": {
+        "status": "spanish-complete-english-scan-pending",
+        "record": "docs/novenas/source-texts/sacred-heart-offering/review-es.json"
       }
     },
     {
@@ -329,6 +333,12 @@
           "locator": "1857, printed pp. 270–274, no. 115; Oxford University copy",
           "alternate": "https://archive.org/details/theraccoltaorcol00unknuoft",
           "alternate_locator": "1910, printed pp. 274–277, no. 300; includes daily novena instruction"
+        },
+        "selected_edition": {
+          "edition": "The Raccolta, 1910, Burns & Oates / Benziger Bros.",
+          "locator": "no. 300, printed pp. 274–277",
+          "url": "https://archive.org/details/theraccoltaorcol00unknuoft",
+          "visual_review": "Owner-supplied printed pages 274–277 inspected, all seven prayers and closing sequence acquired."
         }
       },
       "spanish": {
@@ -342,7 +352,7 @@
           "download": "https://archive.org/download/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosas%20con%20indulegncias.pdf",
           "alternate": "https://books.google.com/books?id=47YaoZV0OR4C&printsec=frontcover",
           "locator": "1860, printed pp. 318–324; also pp. 173–174 for Sacred Heart Offering candidate",
-          "status": "Archive listing and PDF link verified; direct PDF retrieval failed. Google Books alternate full-view edition located, exact pages not inspected."
+          "status": "Owner-supplied images of printed pp. 318–324 inspected; all seven prayers and Latin conclusion acquired."
         }
       },
       "novena_rule": {
@@ -361,6 +371,11 @@
         "rights_cleared": false,
         "sequence_reviewed": false,
         "approved": false
+      },
+      "source_acquisition": {
+        "status": "complete-bilingual-devotion-research-only",
+        "record": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/review.json",
+        "note": "Daily novena cadence directly confirmed in both editions. Independent human review, source-country rights review and release approval pending."
       }
     }
   ]

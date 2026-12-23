@@ -1,0 +1,18 @@
+{
+  "publication": "research-only",
+  "approved": false,
+  "origin": "published-human-source",
+  "work": "Offering to the Sacred Heart",
+  "language": "es",
+  "edition": "J. M. and Agustín Ferrer, Spanish translation of the thirteenth Roman edition, Barcelona: Librería Religiosa / Pablo Riera, 1860",
+  "locator": "pp. 173–174, Dicho Ofrecimiento",
+  "source_url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+  "text_path": "docs/novenas/source-texts/sacred-heart-offering/es.json",
+  "sha256": "d208c5fd53d165469c40550d3eb3dd5f06144a8e701beed488b8d920d004d564",
+  "source_image_sha256": {
+    "173": "0006a7c6f687d64f0be59b9c744fa00ff03b00c27c36b221c0c466a85967ade7",
+    "174": "5a7bce81badb2f69d4ab5c7d7bfcce112dc19d234e931c1bfc30ac77662b5cf3"
+  },
+  "review_method": "AI-assisted visual transcription of supplied page images; independent review pending",
+  "notes": "Complete short offering only, not the next three-prayer exercise. Pius VII dates June 9 1807 and September 26 1817 match 1857 English entry 65 p. 139. English historical transcription corroborates identity, original English page not yet compared. Daily use attested; particular nine-day form requires separate review. Does not replace Liguori nine meditations automatically."
+}

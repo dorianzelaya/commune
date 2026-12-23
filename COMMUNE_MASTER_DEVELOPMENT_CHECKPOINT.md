@@ -604,3 +604,7 @@ Owner-provided original facsimiles allowed inspection of every hymn page in Casw
 ## Novena cadence evidence and next source acquisition
 
 Recorded primary Vatican evidence for historical Pentecost novena and Raccolta prayer-form rule, plus exact St Joseph scan locations and alternate Spanish Google Books listing. No prayer text or release gate changes. See docs/novenas/cadence-and-next-acquisition.md.
+
+## St Joseph and Sacred Heart historical source acquisition
+
+Owner-provided images resolved complete St Joseph bilingual devotion and explicit daily cadence, plus Spanish short Sacred Heart offering. Research-only source files and checksums recorded. English Sacred Heart original page and independent review remain. No runtime content or release flag changes.

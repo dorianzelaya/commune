@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "publication": "research-only",
+  "approved": false,
+  "origin": "published-human-source",
+  "work": "Seven Sorrows and Seven Joys of St Joseph",
+  "review_method": "AI-assisted visual transcription of owner-supplied screenshots; independent human review pending",
+  "review_date": "2026-12-22",
+  "languages": {
+    "en": {
+      "text_path": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/en.json",
+      "sha256": "9ab946a62881875dd6ee54642114c348e23be6e8e3cab69e66615c75f288d63f",
+      "source_image_sha256": {
+        "274–275": "b8a437f9ef56dfeab4f33fbed23894ffd092e6b79563b45535e89cab1b8432f8",
+        "276–277": "b714dd2a7e7c65206ba8c2d261cf0fa71e94d92dc3680f92a98196ab692ac5a9"
+      },
+      "blocks": 10,
+      "petition_count": 7,
+      "edition": "The Raccolta, 1910, Burns & Oates / Benziger Bros.",
+      "translator": "Ambrose St John; posthumous 1910 edition",
+      "locator": "no. 300, printed pp. 274–277",
+      "source_url": "https://archive.org/details/theraccoltaorcol00unknuoft",
+      "rights_evidence": "1910 historical publication, US public domain; translator died 1875. Exact edition catalog corroborated by Wikimedia."
+    },
+    "es": {
+      "text_path": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/es.json",
+      "sha256": "99caed2d8415d6dd1c3c31eccb7aacc3e0cfeb31f133da731de31fe245e21244",
+      "source_image_sha256": {
+        "318": "0d2755348a7dcbe582d74ab99bec75efa158de0e61811b430d923b9c5ea8f74f",
+        "319": "0356bfc19b2ceda69739fe7f9d191f8e0719fe6c16021c917e4392e6a9a8628f",
+        "320": "8a7c26fecb7784f52f7d1639b8dcc04e27d687111338d54e5690394d7064349e",
+        "321": "68eca33653c95071eeebbede7bf8b6541188e6f698f0e3a50803f3dce1f990ee",
+        "322": "3c9e1d01dd50092e74df60650982b89efcdccb316022aae7e22c37b79d410bc1",
+        "323": "e564b0eb5f20d9a65a3d6140311b40563570f39fb56461ae5b6ef1e9bb600c43",
+        "324": "97c9450a4fb3f0dd5ee62ed02ad7276b66453f361f107d28887a12afe8a28489"
+      },
+      "blocks": 10,
+      "petition_count": 7,
+      "edition": "Colección de oraciones y obras piadosas, Barcelona, Pablo Riera, 1860",
+      "translator": "J. M. and Agustín Ferrer (catalog attribution, title page not included in supplied screenshots)",
+      "locator": "printed pp. 318–324; prayer pp. 320–324",
+      "source_url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+      "rights_evidence": "1860 historical publication, US public domain; source-country review remains pending. No scans redistributed."
+    }
+  },
+  "comparison": {
+    "same_devotion": true,
+    "matching_sequence": true,
+    "notes": "Seven petitions, each with Pater/Ave/Gloria rubric, then antiphon, versicle/response and collect. Spanish edition concludes in Latin, exactly as printed; do not fabricate Spanish translation. Printed English small caps normalized to title/initial case, typography and line-break hyphenation normalized, Roman numerals retained. Spanish historical spelling preserved; apparent dot after Oh in II retained pending independent review. The English edition differs slightly in wording from 1857; no mixture."
+  },
+  "cadence": {
+    "status": "explicitly attested in both supplied historical editions",
+    "en": "no. 300 ii, p. 274; no. 301 p. 277 also allows approved prayers",
+    "es": "p. 318, daily in the two novenas before the feasts",
+    "note": "Repeat whole sequence each of nine days; not one sorrow per day, not seven Sundays. Do not reproduce obsolete indulgence amounts or Patronage feast schedule as current. Recurring prayer texts referenced by rubrics only; use existing independently verified prayer texts if expanded later."
+  },
+  "remaining": [
+    "Independent human verification",
+    "Source-country rights review",
+    "Approval and runtime intake"
+  ]
+}
