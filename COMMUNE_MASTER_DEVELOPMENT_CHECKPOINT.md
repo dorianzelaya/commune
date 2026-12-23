@@ -576,3 +576,7 @@ Reconciled previous unconfirmed push; obtained direct 1796 Spanish hymn facsimil
 ## December 22, 2026 — Novena launch scope and progress core
 
 Three-novena launch scope. Implemented unwired pure progress logic with tests executed in connector JavaScript runtime. Corrected historical hymn translator attribution with primary preface and bibliographic evidence. No prayer content, API, UI exposure, database or deployment changes. See docs/novenas/launch-implementation-checkpoint.md.
+
+## Novena staged account persistence
+
+Added isolated NovenaRun model and authenticated API factory with closed-by-default catalog, atomic prayer history, CAS completion and restart. API and schema not wired to production startup. Added isolated backend tests; execution pending. See docs/novenas/account-sync.md. No religious content added.
