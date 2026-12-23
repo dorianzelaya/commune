@@ -560,3 +560,7 @@ User reported flicker navigating from directory to saints, feasts and celebratio
 ## December 12, 2026 — Saints calendar preloading
 
 User reported delayed Calendar opening. Warm the approved current-month snapshot from the authenticated app shell and Saints landing, cache up to eight month responses for five minutes using canonical month/language/calendar-profile keys, and prefetch adjacent months after the selected month is ready. Calendar links including dated profile links use matching cache keys. Reuse in-flight requests and render grid, colors, season and selected-day observances together; cold visits use one loading state. Preserve existing date controls, calendar settings, release invalidation and API approval gates. No persistent editorial cache. Automated checks and build required; actual device latency remains to be verified.
+
+## December 22, 2026 — Novena matching historical sources
+
+Recorded two historical bilingual prayer pairings and one modern parallel diocesan booklet as held candidates. See docs/novenas/matched-source-review-2026-12-22.md. Structural pairing check passed in connector JS runtime. No exact scan or rights clearance claimed; no runtime changes.

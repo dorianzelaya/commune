@@ -25,3 +25,5 @@ Follow the mandatory religious content integrity policy. Exact historical source
 - Verify account isolation, duplicate requests, midnight/time zone changes, missed days, restart, completion, language switch, cold navigation and mobile rendering before launch.
 
 Run `node frontend/scripts/check-novena-research.mjs` to validate the initial research inventory. This is a structural check, not rights or pastoral approval.
+
+See [matched-source review](matched-source-review-2026-12-22.md) and run `node frontend/scripts/check-novena-matched-sources.mjs` for the held pairing inventory.

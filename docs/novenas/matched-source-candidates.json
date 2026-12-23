@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "publication": "research-only",
+  "checked": "2026-12-22",
+  "entries": [
+    {
+      "id": "holy-spirit-veni-creator",
+      "candidate": "holy-spirit",
+      "form": "repeated-daily",
+      "days": 9,
+      "match": "same underlying Latin hymn, Veni Creator Spiritus",
+      "english": {
+        "edition": "Ambrose St. John, authorized translation, London: Burns and Lambert, 1857",
+        "locator": "no. 14, printed pp. 26 onward",
+        "url": "https://en.wikisource.org/wiki/The_Raccolta_(1857)/The_Hymn,_\"Veni_Creator_Spiritus\",_and_the_Sequence,_\"Veni_Sancte_piritus\"",
+        "scan_index": "https://en.wikisource.org/wiki/Index:Raccoltaorcolle00raccgoog.djvu",
+        "evidence": "Published English hymn and Latin source transcribed on Wikisource."
+      },
+      "spanish": {
+        "edition": "J. M. and Agustín Ferrer, Spanish translation of the thirteenth Roman edition, Barcelona: Librería Religiosa / Pablo Riera, 1860",
+        "locator": "printed pp. 47–49; Spanish hymn starts p. 48",
+        "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+        "ocr": "https://archive.org/stream/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosas%20con%20indulegncias_djvu.txt",
+        "evidence": "Title page and complete seven-stanza historical Spanish rendering located in archive OCR; OCR errors visible, e.g. Yen for Ven."
+      },
+      "novena_rule": {
+        "edition": "Raccolta 1910",
+        "locator": "p. 30, nos. 36–37",
+        "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
+        "note": "Historical rule allows approved Holy Spirit prayers. This is a proposed use of the traditional hymn, not the distinct Seven Gifts novena."
+      },
+      "rights": {
+        "us": "1857 and 1860 translations predate 1931",
+        "source_country": "English translation marked public domain worldwide by Wikisource; Spanish translators' identity/date and any source-copy restrictions still to review.",
+        "digital": "Spanish scan contains Google's noncommercial-use request for files; do not redistribute those files. Verify independent source or lawful faithful transcription before release."
+      },
+      "gates": {
+        "scan_verified": false,
+        "rights_cleared": false,
+        "sequence_reviewed": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "sacred-heart-offering",
+      "candidate": "sacred-heart",
+      "form": "repeated-daily",
+      "days": 9,
+      "match": "Offering to the Sacred Heart associated with Pius VII rescripts of 1807 and 1817",
+      "english": {
+        "edition": "Ambrose St. John, authorized translation, London: Burns and Lambert, 1857",
+        "locator": "no. 65, printed p. 139",
+        "url": "https://en.wikisource.org/wiki/Index:Raccoltaorcolle00raccgoog.djvu",
+        "corroboration": "https://en.wikisource.org/wiki/The_Path_To_Heaven/Yearly_Course_of_Devotion",
+        "evidence": "1857 index locates Offering; independent historical English transcription in The Path to Heaven has corresponding prayer. Exact 1857 prayer page still to inspect."
+      },
+      "spanish": {
+        "edition": "J. M. and Agustín Ferrer, Spanish translation of the thirteenth Roman edition, Barcelona: Librería Religiosa / Pablo Riera, 1860",
+        "locator": "printed pp. 173–174, Dicho Ofrecimiento",
+        "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+        "ocr": "https://archive.org/stream/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosas%20con%20indulegncias_djvu.txt",
+        "evidence": "Full corresponding offering and rescript references found in archive OCR. Different historical Spanish printing at printed p. 425 corroborates prayer identity: https://amadoresdecristo.org/LIBROS/Devocionario01.pdf#page=123"
+      },
+      "novena_rule": {
+        "edition": "Raccolta 1910",
+        "locator": "p. 133, no. 152",
+        "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=153",
+        "note": "Historical rule allows approved prayers; this short offering is a proposed daily form, not a reproduction of the Dominican Manual novena."
+      },
+      "rights": {
+        "us": "1857 and 1860 editions predate 1931",
+        "source_country": "English translation public domain per Wikisource; Spanish translator and source-country review pending.",
+        "digital": "Same Google scan request as Holy Spirit. No modern digital edition or scan licensed for redistribution by this review."
+      },
+      "gates": {
+        "scan_verified": false,
+        "rights_cleared": false,
+        "sequence_reviewed": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "holy-spirit-seven-gifts-milwaukee",
+      "candidate": "holy-spirit",
+      "form": "distinct-daily",
+      "days": 9,
+      "match": "Parallel English and Spanish in a single diocesan booklet",
+      "english": {
+        "edition": "Archdiocese of Milwaukee, Novena of Seven Gifts, 2021",
+        "locator": "7-page booklet, daily prayers and shared prayers",
+        "url": "https://www.archmil.org/ArchMil/Resources/INTCUL/Hispanic-Ministry/Espiritu-Santo/HolySpirit-7Gifts.pdf",
+        "evidence": "PDF text layer directly retrieved; parallel daily structure and shared prayer instructions."
+      },
+      "spanish": {
+        "edition": "Arquidiócesis de Milwaukee, Novena de los Siete Dones, 2021",
+        "locator": "same booklet",
+        "url": "https://www.archmil.org/ArchMil/Resources/INTCUL/Hispanic-Ministry/Espiritu-Santo/HolySpirit-7Gifts.pdf",
+        "evidence": "Published Spanish alongside English, but translator not credited in reviewed text; awkward translation needs source assessment."
+      },
+      "novena_rule": {
+        "edition": "Same booklet",
+        "locator": "p. 2",
+        "url": "https://www.archmil.org/ArchMil/Resources/INTCUL/Hispanic-Ministry/Espiritu-Santo/HolySpirit-7Gifts.pdf",
+        "note": "Daily prayer, Our Father, Hail Mary, seven Glory Bes, consecration and prayer for seven gifts."
+      },
+      "rights": {
+        "us": "Historical English form attributed to Holy Ghost Fathers 1912; exact 2021 revision not cleared.",
+        "source_country": "Modern Spanish translation rights and human authorship not established.",
+        "digital": "No redistribution permission found. Ask rights holder; public PDF is not permission."
+      },
+      "gates": {
+        "scan_verified": false,
+        "rights_cleared": false,
+        "sequence_reviewed": false,
+        "approved": false
+      }
+    }
+  ]
+}

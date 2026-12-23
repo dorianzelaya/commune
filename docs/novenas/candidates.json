@@ -54,7 +54,12 @@
       "review": [
         "Inspect exact source pages and complete prayer sequence, including all recurring prayers.",
         "Verify existing human-authored English and Spanish editions and rights; do not invent a translation or adaptation.",
-        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available."
+        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available.",
+        "See matched-source-candidates.json for corresponding historical prayer forms or parallel published edition. These are not approved or ingested."
+      ],
+      "pairing_candidates": [
+        "holy-spirit-veni-creator",
+        "holy-spirit-seven-gifts-milwaukee"
       ]
     },
     {
@@ -111,7 +116,11 @@
       "review": [
         "Inspect exact source pages and complete prayer sequence, including all recurring prayers.",
         "Verify existing human-authored English and Spanish editions and rights; do not invent a translation or adaptation.",
-        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available."
+        "If editions differ, retain separate form IDs and never silently change a user's prayer sequence on language switch. No release until an acceptable bilingual form is available.",
+        "See matched-source-candidates.json for corresponding historical prayer forms or parallel published edition. These are not approved or ingested."
+      ],
+      "pairing_candidates": [
+        "sacred-heart-offering"
       ]
     },
     {
@@ -256,6 +265,12 @@
       "edition": "Barcelona: Pablo Riera, 1860",
       "url": "https://books.google.com/books/about/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosa.html?id=odjDwgEACAAJ",
       "evidence": "Library of Catalonia original; Spanish/Latin prayer collection. Potential historical counterpart for Raccolta prayers; exact matching entries and full novena instructions not verified."
+    },
+    {
+      "title": "1857 English and 1860 Spanish Raccolta",
+      "edition": "Ambrose St. John, authorized translation, London: Burns and Lambert, 1857; J. M. and Agustín Ferrer, Spanish translation of the thirteenth Roman edition, Barcelona: Librería Religiosa / Pablo Riera, 1860",
+      "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+      "evidence": "Archive title-page OCR identifies Spanish translator and 1855 Roman base edition; English dedication identifies thirteenth Roman edition. See matched-source-candidates.json."
     }
   ]
 }
