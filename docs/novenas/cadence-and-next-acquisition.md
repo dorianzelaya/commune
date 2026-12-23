@@ -1,0 +1,7 @@
+# Novena source review — cadence and next acquisition
+
+The Holy Spirit historical cadence now has a primary papal source in both Vatican languages: Leo XIII, Divinum illud munus, May 9, 1897 (English §13, Spanish §16). The 1910 Raccolta p. 30 nos. 36–37 provides the historical prayer-form rule. Benedict XVI's Pentecost vigil homily on June 3, 2006 identifies Veni Creator Spiritus as the Church's Pentecostal hymn. These sources support the proposed repeated traditional hymn form, not a claim that the particular two historical vernacular translations constitute a separately published novena or possess a newly verified ecclesiastical approval. Full review and explicit owner release remain pending. No historical indulgence amounts in UI.
+
+St Joseph next acquisition: 1857 Raccolta no. 115 pp. 270–274 (Oxford copy on Wikisource; scan index confirms boundaries), or 1910 no. 300 pp. 274–277 (Toronto Internet Archive copy). Spanish 1860 Ferrer collection pp. 318–324. The original archive listing and PDF download link are accessible but direct PDF retrieval failed; a second Google Books full-view edition was located (47YaoZV0OR4C). The same Spanish volume also contains the shorter Sacred Heart Offering candidate pp. 173–174; this does not replace the distinct Liguori nine-meditation candidate without review. Exact pages must be acquired before transcription.
+
+No prayer wording changed. No release flags changed. No production activation.

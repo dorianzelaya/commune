@@ -72,7 +72,36 @@
         "locator": "p. 30, nos. 36–37",
         "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
         "note": "Historical rule allows approved Holy Spirit prayers. This is a proposed use of the traditional hymn, not the distinct Seven Gifts novena.",
-        "corroboration": "https://paperzz.com/doc/8009512/the-raccolta-or-collection-of-indulgenced-prayers-and"
+        "corroboration": "https://paperzz.com/doc/8009512/the-raccolta-or-collection-of-indulgenced-prayers-and",
+        "additional_evidence": {
+          "primary": {
+            "author": "Leo XIII",
+            "document": "Divinum illud munus",
+            "date": "1897-05-09",
+            "english": {
+              "locator": "section 13",
+              "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html"
+            },
+            "spanish": {
+              "locator": "section 16",
+              "url": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html"
+            },
+            "finding": "Annual novena preceding Pentecost and private observance under the stated conditions."
+          },
+          "historical_rule": {
+            "edition": "The Raccolta, 1910",
+            "locator": "printed p. 30, nos. 36–37",
+            "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
+            "finding": "No. 36 allows approved prayer forms at any time; no. 37 allows any prayers to the Holy Ghost for the Pentecost novena. Historical indulgence amounts not current guidance."
+          },
+          "hymn_evidence": {
+            "author": "Benedict XVI",
+            "date": "2006-06-03",
+            "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2006/documents/hf_ben-xvi_hom_20060603_veglia-pentecoste.html",
+            "finding": "Identifies Veni Creator Spiritus as the Church's Pentecostal hymn."
+          },
+          "conclusion": "Historical basis supports a repeated traditional hymn form. Does not establish specific vernacular edition ecclesiastical approval, nor a pre-existing nine-part novena. Independent review and owner release authorization remain pending."
+        }
       },
       "rights": {
         "us": "1857 and 1860 translations predate 1931",
@@ -294,14 +323,27 @@
         "locator": "1857 no. 115; 1910 no. 300",
         "url": "https://liturgialatina.org/raccolta/joseph.htm",
         "corroboration": "https://manualistpress.com/devotions/300-seven-sorrows-and-seven-joys-p0293-1/",
-        "evidence": "Indexed 1857 transcription and accessible 1910 transcription explicitly distinguish daily novena use from seven consecutive Sundays. The 1857 secondary text assigns an 1819 rescript to Pius VIII, a discrepancy requiring primary-source comparison."
+        "evidence": "Indexed 1857 transcription and accessible 1910 transcription explicitly distinguish daily novena use from seven consecutive Sundays. The 1857 secondary text assigns an 1819 rescript to Pius VIII, a discrepancy requiring primary-source comparison.",
+        "facsimile": {
+          "url": "https://en.wikisource.org/wiki/File:Raccoltaorcolle00raccgoog.djvu",
+          "locator": "1857, printed pp. 270–274, no. 115; Oxford University copy",
+          "alternate": "https://archive.org/details/theraccoltaorcol00unknuoft",
+          "alternate_locator": "1910, printed pp. 274–277, no. 300; includes daily novena instruction"
+        }
       },
       "spanish": {
         "edition": "Colección de oraciones y obras piadosas, Barcelona: Pablo Riera, 1860; EWTN Spanish form as corroborating lead only",
         "locator": "Previously reported printed pp. 318–324; exact original pages not reacquired this session",
         "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
         "corroboration": "https://www.ewtn.com/es/catolicismo/devociones/san-jose-novena-de-los-siete-dolores-y-gozos-15214",
-        "evidence": "Prior session reported historical Spanish OCR and complete sequence. Current archive direct open failed. EWTN search result explicitly titles its form as the Seven Sorrows and Joys novena and shows the first petitions and recurring prayers. Do not assume EWTN's version is the same edition or licensed."
+        "evidence": "Prior session reported historical Spanish OCR and complete sequence. Current archive direct open failed. EWTN search result explicitly titles its form as the Seven Sorrows and Joys novena and shows the first petitions and recurring prayers. Do not assume EWTN's version is the same edition or licensed.",
+        "facsimile": {
+          "url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+          "download": "https://archive.org/download/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias/Colecc%C3%AC%C3%B3n_de_oraciones_y_obras_piadosas%20con%20indulegncias.pdf",
+          "alternate": "https://books.google.com/books?id=47YaoZV0OR4C&printsec=frontcover",
+          "locator": "1860, printed pp. 318–324; also pp. 173–174 for Sacred Heart Offering candidate",
+          "status": "Archive listing and PDF link verified; direct PDF retrieval failed. Google Books alternate full-view edition located, exact pages not inspected."
+        }
       },
       "novena_rule": {
         "edition": "1857 and 1910 Raccolta",

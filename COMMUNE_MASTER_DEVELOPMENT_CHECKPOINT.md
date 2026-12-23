@@ -600,3 +600,7 @@ Both previous deployments succeeded. Actual Node v22.16.0 source-integrity test 
 ## Holy Spirit historical source acquisition complete
 
 Owner-provided original facsimiles allowed inspection of every hymn page in Caswall 1849 and González eighteenth-century editions. Seven stanzas per language copied from source with exact hashes, research-only. No generated devotional content, no runtime import. Remaining independent review, daily-form approval and other novena texts/test gates. See docs/novenas/holy-spirit-source-acquired.md.
+
+## Novena cadence evidence and next source acquisition
+
+Recorded primary Vatican evidence for historical Pentecost novena and Raccolta prayer-form rule, plus exact St Joseph scan locations and alternate Spanish Google Books listing. No prayer text or release gate changes. See docs/novenas/cadence-and-next-acquisition.md.

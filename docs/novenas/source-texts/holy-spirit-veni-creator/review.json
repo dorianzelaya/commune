@@ -46,6 +46,35 @@
     "status": "historically supported; release review pending",
     "source": "Raccolta 1910, p. 30 nos. 36–37",
     "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
-    "notes": "Indexed text permits approved Holy Spirit prayers and for Pentecost any prayers to the Holy Ghost. Proposed repetition of the existing hymn for nine days; not a historical nine-distinct-day novena or the Seven Gifts novena. No obsolete indulgence amounts published."
+    "notes": "Indexed text permits approved Holy Spirit prayers and for Pentecost any prayers to the Holy Ghost. Proposed repetition of the existing hymn for nine days; not a historical nine-distinct-day novena or the Seven Gifts novena. No obsolete indulgence amounts published.",
+    "additional_evidence": {
+      "primary": {
+        "author": "Leo XIII",
+        "document": "Divinum illud munus",
+        "date": "1897-05-09",
+        "english": {
+          "locator": "section 13",
+          "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html"
+        },
+        "spanish": {
+          "locator": "section 16",
+          "url": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html"
+        },
+        "finding": "Annual novena preceding Pentecost and private observance under the stated conditions."
+      },
+      "historical_rule": {
+        "edition": "The Raccolta, 1910",
+        "locator": "printed p. 30, nos. 36–37",
+        "url": "https://www.crusaders-for-christ.com/uploads/8/9/4/8/8948848/raccolta_1910.pdf#page=50",
+        "finding": "No. 36 allows approved prayer forms at any time; no. 37 allows any prayers to the Holy Ghost for the Pentecost novena. Historical indulgence amounts not current guidance."
+      },
+      "hymn_evidence": {
+        "author": "Benedict XVI",
+        "date": "2006-06-03",
+        "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2006/documents/hf_ben-xvi_hom_20060603_veglia-pentecoste.html",
+        "finding": "Identifies Veni Creator Spiritus as the Church's Pentecostal hymn."
+      },
+      "conclusion": "Historical basis supports a repeated traditional hymn form. Does not establish specific vernacular edition ecclesiastical approval, nor a pre-existing nine-part novena. Independent review and owner release authorization remain pending."
+    }
   }
 }
