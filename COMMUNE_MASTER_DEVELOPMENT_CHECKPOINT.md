@@ -652,3 +652,7 @@ Extended novena CI to run 12 existing frontend checks (Daily Walk, routine, Rosa
 ## Existing-feature regression failure and correction
 
 Run 51903103760 at 9fb4a7d217222a7b3e39a86241071575f8a77f6b passed all backend jobs (including broader regressions) and the novena frontend suite, but failed grouped existing frontend regression step; subsequent build/browser skipped. Connector cannot read job logs or annotations. Direct inspection confirms check-daily-walk.mjs and check-section-headings.mjs assert the obsolete exact string <PrayerStreak /> while DailyWalk renders the existing onViewHistory callback. Both scripts and DailyWalk have identical blobs on main and the failing branch, so the first script necessarily fails independently of novena changes. Update both assertions to require the actual history callback; split grouped checks into named steps for precise future diagnosis. No runtime or religious content changes. Rerun pending.
+
+## Existing-feature regressions passed
+
+Corrected GitHub Actions run 51903399344 at 10c1a8c2362d72d0918e0e510f591659699dd116 completed successfully, including all 12 additional frontend scripts, normal closed-build Daily Walk/Rosary browser acceptance, novena fixture acceptance, and all selected SQLite/PostgreSQL regressions and lifecycle tests. No runtime or release changes. Next: review screenshot artifact and independent content/rights/form clearance; physical iPhone acceptance remains.
