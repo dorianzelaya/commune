@@ -25,20 +25,30 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: npm run test:novenas
-      - name: Existing prayer and My Saints regression tests
-        run: |
-          node scripts/check-daily-walk.mjs
-          node scripts/check-daily-routine.mjs
-          node scripts/check-daily-routine-cache.mjs
-          node scripts/check-routine-reorder.mjs
-          node scripts/check-rosary-routine.mjs
-          node scripts/check-prayer-history.mjs
-          node scripts/check-prayer-history-store.mjs
-          node scripts/check-prayer-activity.mjs
-          node scripts/check-my-saints.mjs
-          node scripts/check-my-saints-cache.mjs
-          node scripts/check-my-saints-optimistic.mjs
-          node scripts/check-section-headings.mjs
+      - name: Regression — check-daily-walk.mjs
+        run: node scripts/check-daily-walk.mjs
+      - name: Regression — check-daily-routine.mjs
+        run: node scripts/check-daily-routine.mjs
+      - name: Regression — check-daily-routine-cache.mjs
+        run: node scripts/check-daily-routine-cache.mjs
+      - name: Regression — check-routine-reorder.mjs
+        run: node scripts/check-routine-reorder.mjs
+      - name: Regression — check-rosary-routine.mjs
+        run: node scripts/check-rosary-routine.mjs
+      - name: Regression — check-prayer-history.mjs
+        run: node scripts/check-prayer-history.mjs
+      - name: Regression — check-prayer-history-store.mjs
+        run: node scripts/check-prayer-history-store.mjs
+      - name: Regression — check-prayer-activity.mjs
+        run: node scripts/check-prayer-activity.mjs
+      - name: Regression — check-my-saints.mjs
+        run: node scripts/check-my-saints.mjs
+      - name: Regression — check-my-saints-cache.mjs
+        run: node scripts/check-my-saints-cache.mjs
+      - name: Regression — check-my-saints-optimistic.mjs
+        run: node scripts/check-my-saints-optimistic.mjs
+      - name: Regression — check-section-headings.mjs
+        run: node scripts/check-section-headings.mjs
       - name: Build against isolated test API
         run: npm run build
         env:

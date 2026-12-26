@@ -12,7 +12,7 @@ assert.ok(!home.includes("key: 'bible', path:"))
 assert.ok(nav.includes("path: '/bible'"))
 assert.ok(app.includes('path="/daily-walk"'))
 const streak = read('components/PrayerStreak.jsx')
-assert.ok(walk.includes('<PrayerStreak />'))
+assert.match(walk, /<PrayerStreak\s+onViewHistory=\{\(\) => setView\('activity'\)\}\s*\/>/)
 assert.doesNotMatch(streak, /prayer_streak|legacyStreak|legacyCount/)
 assert.ok(!walk.includes('updateStreak'))
 for (const key of ['saved_prayers','saved_verses','bible_read_chapters']) {
