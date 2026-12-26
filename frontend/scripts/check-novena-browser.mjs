@@ -10,7 +10,7 @@ const today=date(0), yesterday=date(-1), earlier=date(-2)
 const accounts=new Map(), errors=[]
 let requests=0,writes=0,failNext=false
 const gate=process.argv[2]
-assert.ok(['closed','fixture'].includes(gate))
+assert.ok(['closed','fixture','research'].includes(gate))
 const snapshot=id=>{if(!accounts.has(id))accounts.set(id,{account_id:id,active:[],recent:[]});return accounts.get(id)}
 const run=(id,startDate,completedDates=[])=>({id,catalogId:'fixture',catalogRevision:'v1',startDate,completedDates,status:'active',revision:completedDates.length,restartedFrom:null})
 await mkdir('test-artifacts/novenas',{recursive:true})
@@ -80,6 +80,45 @@ try{
    assert.equal(await page.getByText('Novenas',{exact:true}).count(),0)
    assert.equal(requests,0)
    await ctx.close()
+ }else if(gate==='research'){
+   const {languages}=await import('./prepare-novena-research-preview.mjs')
+   await mkdir('test-artifacts/novena-research',{recursive:true})
+   for(const lang of ['en','es']){
+     const {ctx,page}=await session(lang==='en'?'1':'2',lang)
+     await page.goto(base+'/novenas')
+     await page.locator('.novena-row').first().waitFor()
+     for(const width of [320,390]){
+       await page.setViewportSize({width,height:844})
+       await page.screenshot({path:'test-artifacts/novena-research/'+lang+'-'+width+'-directory.png'})
+     }
+     await open(page)
+     assert.equal(await page.locator('h1').innerText(),languages[lang].title)
+     assert.deepEqual(await page.locator('.novena-text').allTextContents(),languages[lang].days[0])
+     const source=page.locator('.novena-source')
+     assert.equal(await source.getAttribute('href'),languages[lang].sourceUrl)
+     assert.equal(await source.getAttribute('target'),'_blank')
+     const start=btn(page,lang==='en'?'Start novena':'Iniciar novena')
+     for(const width of [320,390]){
+       await page.setViewportSize({width,height:844})
+       for(const theme of ['crimson','blue','green','violet','white','red','rose']){
+         await page.evaluate(theme=>{document.documentElement.dataset.color=theme;document.querySelector('.novena-page').scrollTop=0},theme)
+         await fit(page)
+         assert.ok(await page.locator('.novena-page').evaluate(el=>el.scrollWidth<=el.clientWidth+1),'reader horizontal overflow')
+         await page.screenshot({path:'test-artifacts/novena-research/'+lang+'-'+width+'-'+theme+'-top.png'})
+         await source.scrollIntoViewIfNeeded()
+         assert.ok(await source.isVisible())
+         const bounds=await source.boundingBox()
+         assert.ok(bounds&&bounds.y>=0&&bounds.y+bounds.height<=844,'source cannot be scrolled into viewport')
+         await page.screenshot({path:'test-artifacts/novena-research/'+lang+'-'+width+'-'+theme+'-end.png'})
+       }
+     }
+     await start.click()
+     await btn(page,lang==='en'?'Mark day complete':'Marcar día como completado').click()
+     await count(page,1)
+     await page.reload();await open(page);await count(page,1)
+     assert.deepEqual(await page.locator('.novena-text').allTextContents(),languages[lang].days[0])
+     await ctx.close()
+   }
  }else{
    const a=await session('1')
    const p=a.page
