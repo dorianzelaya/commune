@@ -96,6 +96,8 @@ try{
      assert.deepEqual(await page.locator('.novena-text').allTextContents(),languages[lang].days[0])
      const source=page.locator('.novena-source')
      assert.equal(await source.getAttribute('href'),languages[lang].sourceUrl)
+     assert.equal(await source.innerText(),languages[lang].sourceLabel)
+     if(lang==='es')assert.doesNotMatch(await source.innerText(),/printed pp\.|prayer pp\./)
      assert.equal(await source.getAttribute('target'),'_blank')
      const start=btn(page,lang==='en'?'Start novena':'Iniciar novena')
      for(const width of [320,390]){

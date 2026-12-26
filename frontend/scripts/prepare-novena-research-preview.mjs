@@ -27,7 +27,7 @@ for(const lang of ['en','es']){
  assert.equal(data.sequence.length,1)
  assert.equal(data.sequence[0].day,1)
  assert.equal(data.sequence[0].blocks.length,10)
- languages[lang]={title:l.proposed_title,sourceLabel:l.source_edition+' · '+l.locator,sourceUrl:l.source_url,days:[data.sequence[0].blocks]}
+ languages[lang]={title:l.proposed_title,sourceLabel:l.source_edition+' · '+(l.display_locator??l.locator),sourceUrl:l.source_url,days:[data.sequence[0].blocks]}
 }
 if(process.argv[2]==='emit-test-fixture'){
  assert.equal(process.env.COMMUNE_RESEARCH_PREVIEW,'1')
