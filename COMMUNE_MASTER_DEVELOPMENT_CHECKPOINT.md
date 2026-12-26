@@ -668,3 +668,7 @@ Inspected all 24 PNGs in uploaded CI archive (15 Novena reader, nine Daily Walk)
 ## First-release intake proposal (research only)
 
 Proposed St Joseph alone for initial release, with exact existing source paths, recorded SHA-256 values, verified repository blob identities, ten-block repeated-daily structure and unresolved review decisions in docs/novenas/proposed-first-release.json. Both language files structurally inspected; no fresh hash recalculation, independent review or rights clearance claimed. All approval flags false, front/back catalogs empty. Holy Spirit and Sacred Heart held. Next requires reviewer evidence and owner decision, not additional preparatory engineering. No prayer text or runtime changes.
+
+## St Joseph Spanish source corroboration
+
+Additional searchable 1860 title-page and pp. 318–324 evidence corroborates translator attribution, nine-day devotional use and all seven petitions with Latin closing; historical punctuation in petition II also appears in OCR. No scan or rights clearance inferred. See docs/novenas/st-joseph-spanish-corroboration.md. Independent review and owner authorization are now the next required decisions; do not add unrelated preparatory work. No content or release changes.

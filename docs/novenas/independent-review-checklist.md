@@ -10,6 +10,8 @@ Status: all items pending human review. This is a handoff, not clearance, theolo
 
 Additional [bibliographic and rights research](bibliographic-rights-followup.md) supports the historical editions without granting approval.
 
+[Additional St Joseph Spanish source corroboration](st-joseph-spanish-corroboration.md) is available; OCR evidence does not replace facsimile review.
+
 For each packet:
 - [ ] Compare entire English and Spanish text with exact printed sources, including punctuation, rubrics and sequence; record reviewer, date, discrepancies and hashes of final reviewed files.
 - [ ] Verify edition identity, translator credits and applicable rights in the source country and US; no scan redistribution assumed.
