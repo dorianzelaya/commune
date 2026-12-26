@@ -692,3 +692,7 @@ Owner approved documented AI-assisted verification, historical copyright assessm
 ## Authentic library expansion — December 25, 2026
 
 Owner requests all planned novenas and broader authentic library. Main e2007cb3003bf2e112cfbb7e6c0f517bfe23487a verified; both combined service status checks success. No device verification. New research branch records concrete sources, including ten-meditation Liguori Holy Ghost contents discrepancy, paired modern USCCB alternative requiring rights, St Jude independent Spanish form, and Divine Mercy written-permission requirement. See docs/novenas/library-expansion-intake-2026-12-25.md. No new prayer text, runtime or production changes.
+
+## Expansion batch 01 — two prospective editions
+
+Direct historical text rechecked: 1910 Raccolta archive transcription nos. 36–37, p. 30 (any prayers to Holy Ghost for Pentecost); no. 152, p. 133 (approved prayers for Sacred Heart); Leo XIII Divinum illud munus §13. Added research-only exact-hash candidate manifest and CI script exercising both bilingual source copies, every day and a three-entry prospective catalog. No source wording, production runtime or approval changes. Specific release authorization remains pending; separately printed long novenas and other planned candidates still incomplete.

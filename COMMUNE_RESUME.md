@@ -37,3 +37,7 @@ Owner explicitly approved the documented AI-assisted source verification and his
 ## Current continuation: authentic library expansion
 
 Main is e2007cb3003bf2e112cfbb7e6c0f517bfe23487a; both release CI runs 51906588201 and 51906592842 passed and both combined service status checks report success. Physical iPhone verification not done. Owner wants the other four originally planned devotions and a broader authentic library. See docs/novenas/library-expansion-intake-2026-12-25.md for newly checked sources and acquisition blockers. No new publication approved in this turn. Next: complete original-page or licensed bilingual acquisition, not redesign or duplicate tests.
+
+## Batch 01 — prospective Holy Spirit and Sacred Heart editions
+
+Prepared two exact-source bilingual repeated-daily candidate entries using the historical open-form novena rules in Raccolta 1910 nos. 36–37 and 152. This is a documented choice of traditional existing prayers, not an invented prayer or claim of a separately printed fixed novena. See docs/novenas/expansion-batch-01.json. Four existing source blobs unchanged; test checks actual SHA-256 and nine-day reader behavior in both languages. No new approval or production catalog changes. Longer printed forms remain separate acquisition goals. CI pending; specific owner release authorization and Spanish rights uncertainty remain. Other candidates not completed.

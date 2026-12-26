@@ -25,6 +25,8 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: npm run test:novenas
+      - name: Expansion candidate exact-source and nine-day check
+        run: node scripts/check-novena-expansion.mjs
       - name: Regression — check-daily-walk.mjs
         run: node scripts/check-daily-walk.mjs
       - name: Regression — check-daily-routine.mjs

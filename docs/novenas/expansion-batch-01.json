@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "publication": "research-only",
+  "approved": false,
+  "entries": [
+    {
+      "id": "holy-spirit-veni-creator",
+      "revision": "caswall-1849-gonzalez-1796-v1",
+      "form": "repeated-daily",
+      "duration_days": 9,
+      "approved": false,
+      "origin": "published-human-source",
+      "work": "Veni Creator Spiritus",
+      "review_record": "docs/novenas/source-texts/holy-spirit-veni-creator/review.json",
+      "cadence_evidence": "The Raccolta 1910, no. 37, p. 30, permits any prayers to the Holy Ghost in the Pentecost novena; no. 36 permits ecclesiastically approved prayers. Leo XIII, Divinum illud munus, §13, 1897, decrees the annual novena.",
+      "cadence_url": "https://archive.org/stream/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+      "rights_evidence": "Historical translations by Caswall (d. 1878) and González (d. 1794); US and source-country copyright terms expired. No modern edition or scan redistributed.",
+      "limitations": "A traditional hymn used as a daily prayer in the historically authorized open-form Pentecost novena. Not a claim that either translation is a separately printed nine-day sequence.",
+      "languages": {
+        "en": {
+          "text_path": "docs/novenas/source-texts/holy-spirit-veni-creator/en.json",
+          "sha256": "e1265d49b6429e38a2fcef74ce45ff02645324f3df9feb7ff8e660703e0abc0a",
+          "git_blob": "9e7bceebe5e1d3447ba8d69d457323c0a26ac763",
+          "title": "Holy Spirit — Veni Creator Spiritus",
+          "sourceLabel": "Edward Caswall, Lyra Catholica (1849), pp. 291–293",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns,_with_others_from_various_sources_(IA_LyraCatholica1849).pdf",
+          "blocks": 7
+        },
+        "es": {
+          "text_path": "docs/novenas/source-texts/holy-spirit-veni-creator/es.json",
+          "sha256": "1e455260feaac7b115ef81b7bcbc506a8a53a7aaccdf1e9b7bd5541e3218c526",
+          "git_blob": "1ec9a9ab02a6b72d1a99715a331553db5586234a",
+          "title": "Espíritu Santo — Veni Creator Spiritus",
+          "sourceLabel": "Fray Diego González, Poesías (1795/1796), págs. 120–121",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poesias_del_M.F._Diego_Gonzalez_del_Orden_de_S._Agustin_(IA_AMont04514).pdf",
+          "blocks": 7
+        }
+      }
+    },
+    {
+      "id": "sacred-heart-offering",
+      "revision": "raccolta-1857-en-1860-es-v1",
+      "form": "repeated-daily",
+      "duration_days": 9,
+      "approved": false,
+      "origin": "published-human-source",
+      "work": "Offering to the Sacred Heart",
+      "review_record": "docs/novenas/source-texts/sacred-heart-offering/review.json",
+      "cadence_evidence": "The Raccolta 1910, no. 152, p. 133, permits prayers approved by competent ecclesiastical authority for the Sacred Heart novena. The offering is published in 1857 Raccolta no. 65 and 1860 Spanish pp. 173–174 with the same historical papal rescript dates (1807 and 1817).",
+      "cadence_url": "https://archive.org/stream/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+      "rights_evidence": "US public domain; English translator Ambrose St John died 1875. Spanish 1860 edition has strong historical public-domain evidence, exact translator death dates unresolved; same territorial uncertainty as St Joseph but specific authorization pending.",
+      "limitations": "Historically approved daily offering chosen for the historically permitted open-form novena, not the Liguori or Borgo nine-meditation work. Preserve N. N. and do not add Amen. No obsolete indulgence claims.",
+      "languages": {
+        "en": {
+          "text_path": "docs/novenas/source-texts/sacred-heart-offering/en.json",
+          "sha256": "abab2c0a6c4e7fc3ca2cd74b1c24a450ec7f2dc314e1b8667e74ce00634d41a9",
+          "git_blob": "217e154c741fbec8b5b8aea540b5396f4e747fc0",
+          "title": "Sacred Heart of Jesus — Offering",
+          "sourceLabel": "The Raccolta (1857), no. 65, p. 139",
+          "sourceUrl": "https://mothersforpriests.org/wp-content/uploads/2026/10/the_raccolta_or_collection_of_indulgence.pdf#page=168",
+          "blocks": 1
+        },
+        "es": {
+          "text_path": "docs/novenas/source-texts/sacred-heart-offering/es.json",
+          "sha256": "d208c5fd53d165469c40550d3eb3dd5f06144a8e701beed488b8d920d004d564",
+          "git_blob": "de95d5e7c8e3e5e075f483b9412f274951faeb84",
+          "title": "Sagrado Corazón de Jesús — Ofrecimiento",
+          "sourceLabel": "Colección de oraciones y obras piadosas (1860), págs. 173–174",
+          "sourceUrl": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+          "blocks": 1
+        }
+      }
+    }
+  ]
+}
