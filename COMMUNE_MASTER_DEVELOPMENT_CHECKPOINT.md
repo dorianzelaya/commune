@@ -632,3 +632,7 @@ Verified GitHub Actions run 51901964488 at 5cbf36b5769affaf3be34e77363ba51e9b263
 ## Novena browser acceptance harness
 
 Added isolated Chromium acceptance for closed route and synthetic TEST-only fixture using actual staged App, reader and sync hook. CI temporary catalog/release changes are restored; test build removed; no deployment. Covers mock account API, offline/conflict, reload, second session, language, gap/restart/stop and seven-theme progress-strip checks. Execution pending. No religious content or production gate changes.
+
+## December 25, 2026 — Novena browser acceptance passed
+
+GitHub Actions run 51902303170 at 6581e6e8c073e8cf3822bd65b0d14a3128f77900 completed successfully. Closed and synthetic fixture browser tests passed; SQLite/PostgreSQL tests passed again. Artifact exists but not visually inspected. Initial schema/account lifecycle inspection recorded; next schema lifecycle tests and visual review. See docs/novenas/browser-verification-2026-12-25.md. No production changes.
