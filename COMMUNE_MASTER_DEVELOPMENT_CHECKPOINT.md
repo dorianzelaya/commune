@@ -664,3 +664,7 @@ University of León LETRA bibliography corroborates 1796 for the University of S
 ## December 25, 2026 — Owner-supplied browser screenshot review
 
 Inspected all 24 PNGs in uploaded CI archive (15 Novena reader, nine Daily Walk). Captured reader layouts fit both widths and all seven themes, no blocking visual issue; Spanish captured labels fit. Source below viewport at 320px, long historical titles and other UI states not visually certified. Daily Routine error in supporting images is from deliberate mock 404. See docs/novenas/visual-review-2026-12-25.md. Real device and content clearance remain. No runtime or production changes.
+
+## First-release intake proposal (research only)
+
+Proposed St Joseph alone for initial release, with exact existing source paths, recorded SHA-256 values, verified repository blob identities, ten-block repeated-daily structure and unresolved review decisions in docs/novenas/proposed-first-release.json. Both language files structurally inspected; no fresh hash recalculation, independent review or rights clearance claimed. All approval flags false, front/back catalogs empty. Holy Spirit and Sacred Heart held. Next requires reviewer evidence and owner decision, not additional preparatory engineering. No prayer text or runtime changes.

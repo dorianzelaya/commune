@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "publication": "research-only",
+  "approved": false,
+  "id": "st-joseph-seven-sorrows-joys-raccolta",
+  "proposed_revision": "raccolta-1910-en-1860-es-v1",
+  "form": "repeated-daily",
+  "duration_days": 9,
+  "source_checkpoint": "b1539657fc16901eb15a18ed45c53ca826844274",
+  "review_record": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/review.json",
+  "languages": {
+    "en": {
+      "text_path": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/en.json",
+      "expected_sha256": "9ab946a62881875dd6ee54642114c348e23be6e8e3cab69e66615c75f288d63f",
+      "git_blob": "e61a58b0de2de0bbebf5ae20a222ed7265776465",
+      "blocks": 10,
+      "source_edition": "The Raccolta, 1910, Burns & Oates / Benziger Bros.",
+      "locator": "no. 300, printed pp. 274–277",
+      "source_url": "https://archive.org/details/theraccoltaorcol00unknuoft",
+      "proposed_title": "Seven Sorrows and Seven Joys of St Joseph"
+    },
+    "es": {
+      "text_path": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/es.json",
+      "expected_sha256": "99caed2d8415d6dd1c3c31eccb7aacc3e0cfeb31f133da731de31fe245e21244",
+      "git_blob": "e1e3d0e2bcbb903a803f7f8957159ea15dac4a7e",
+      "blocks": 10,
+      "source_edition": "Colección de oraciones y obras piadosas, Barcelona, Pablo Riera, 1860",
+      "locator": "printed pp. 318–324; prayer pp. 320–324",
+      "source_url": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+      "proposed_title": "Siete dolores y gozos de san José"
+    }
+  },
+  "gates": {
+    "scan_verified": false,
+    "rights_cleared": false,
+    "sequence_reviewed": false,
+    "approved": false
+  },
+  "review_decisions": {
+    "common_prayers": "Retain exact printed Pater/Ave/Gloria and Padre nuestro/Ave Maria/Gloria rubrics; do not expand until separately verified texts and presentation are approved.",
+    "spanish_conclusion": "Retain original Latin ending, disclose it in the edition review; do not translate.",
+    "historical_punctuation": "Retain the apparent dot after Oh in Spanish petition II until a reviewer compares the printed page.",
+    "cadence": "Repeat the full seven-petition and closing sequence each day, nine days; do not divide the seven petitions across days.",
+    "other_candidates": "Holy Spirit and Sacred Heart remain research-only and excluded from proposed first release."
+  }
+}
