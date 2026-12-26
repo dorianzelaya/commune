@@ -1,0 +1,64 @@
+name: Novena verification
+on:
+  push:
+    branches: ['docs/context-recovery-20261223']
+  pull_request:
+    paths:
+      - 'frontend/**'
+      - 'backend/**'
+      - 'docs/novenas/**'
+      - '.github/workflows/novena-verification.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run test:novenas
+      - name: Build against isolated test API
+        run: npm run build
+        env:
+          VITE_API_URL: http://127.0.0.1:4173/test-api
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: prayer_test
+          POSTGRES_PASSWORD: prayer_test
+          POSTGRES_DB: prayer_test
+        ports:
+          - 55432:5432
+        options: >-
+          --health-cmd "pg_isready -U prayer_test -d prayer_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      DATABASE_URL: sqlite://
+      JWT_SECRET: test-only-novena-secret
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: SQLite novena integration
+        run: PYTHONPATH=. python tests/test_novena_routes.py
+      - name: PostgreSQL novena integration
+        run: PRAYER_TEST_POSTGRES=1 PYTHONPATH=. python tests/test_novena_routes.py
