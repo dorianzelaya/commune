@@ -680,3 +680,7 @@ Verified both CI runs 51905447377 and 51905451347 at 385ad2b66fb6669ae701e1b64de
 ## Actual-text visual review — December 25, 2026
 
 Owner supplied artifact ZIP; inspected all 60 new actual historical text captures. No blocking visual defects; directory and reader titles wrap, progress fits, source and start action clear navigation at end. Fixed English locator labels in Spanish preview metadata only, added browser assertion. Original source locator, both prayer bytes and runtime gates unchanged. CI pending. See docs/novenas/actual-text-visual-review-2026-12-25.md. No further design work indicated; content/rights acceptance and authorization, physical iPhone remain.
+
+## Final editorial decision point
+
+Final localization correction passed both CI runs 51905821651 and 51905816583. U.S. public domain basis for both published editions is documented with Copyright Office and Cornell guidance; UK and Spanish terms separately reviewed, exact Spanish translator death dates still unknown. See docs/novenas/st-joseph-final-editorial-assessment.md. Owner decision on review method and territorial rights assessment required; no gate changes or production activation.
