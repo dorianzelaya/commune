@@ -16,7 +16,7 @@ December 25: [release review and isolated verification workflow](docs/novenas/re
 
 1. Completed: owner supplied the English Sacred Heart facsimile screenshot, printed p. 139 (PDF page 168). AI-assisted visual comparison matches stored text exactly. See [visual review](docs/novenas/sacred-heart-visual-review-2026-12-23.md). Independent human review remains pending.
 2. Independently review all acquired text, edition/rights evidence and proposed nine-day cadence. Keep all holds intact. The St Joseph daily form is attested; Holy Spirit repeated hymn and Sacred Heart repeated offering require form review. Never invent prayers, translations or religious facts.
-3. Novena-specific native frontend tests/build and isolated backend route tests passed. Next implement isolated browser acceptance harness and review mobile behavior, account synchronization, guarded migration and relevant broader regression tests. Real device testing remains outstanding.
+3. Novena-specific native frontend tests/build and isolated backend route tests passed. Browser acceptance harness implemented in CI; verify actual run results, fix failures and review guarded migration and relevant broader regression tests. Real device testing remains outstanding.
 4. Only after required content and testing gates and explicit release authorization, implement any necessary reviewed promotion. No production database imports, publication, activation or configuration changes without approval.
 
 ## Session protocol

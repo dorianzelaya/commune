@@ -628,3 +628,7 @@ Recorded distinctions between historical St Joseph daily novena and proposed rep
 ## December 25, 2026 — Native novena verification passed
 
 Verified GitHub Actions run 51901964488 at 5cbf36b5769affaf3be34e77363ba51e9b26321b: frontend native novena suite/build and isolated SQLite/PostgreSQL novena integration jobs passed. See docs/novenas/native-integration-verification-2026-12-25.md for exact scope and next browser acceptance task. No release approval, production changes or device verification.
+
+## Novena browser acceptance harness
+
+Added isolated Chromium acceptance for closed route and synthetic TEST-only fixture using actual staged App, reader and sync hook. CI temporary catalog/release changes are restored; test build removed; no deployment. Covers mock account API, offline/conflict, reload, second session, language, gap/restart/stop and seven-theme progress-strip checks. Execution pending. No religious content or production gate changes.

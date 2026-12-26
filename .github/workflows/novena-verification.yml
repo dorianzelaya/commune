@@ -29,6 +29,57 @@ jobs:
         run: npm run build
         env:
           VITE_API_URL: http://127.0.0.1:4173/test-api
+      - name: Install isolated browser driver
+        run: npm install --prefix "$RUNNER_TEMP/commune-browser" --no-audit --no-fund playwright-core@1.51.1
+      - name: Locate hosted Chrome
+        run: |
+          chrome="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)"
+          "$chrome" --version
+          echo "COMMUNE_CHROME=$chrome" >> "$GITHUB_ENV"
+          echo "COMMUNE_PLAYWRIGHT=$RUNNER_TEMP/commune-browser/node_modules/playwright-core" >> "$GITHUB_ENV"
+      - name: Browser acceptance (closed and synthetic fixture builds)
+        env:
+          VITE_API_URL: http://127.0.0.1:4173/test-api
+        run: |
+          set -eu
+          catalog=src/data/novenaCatalog.js
+          release=src/data/novenaRelease.js
+          cp "$catalog" "$RUNNER_TEMP/novenaCatalog.js"
+          cp "$release" "$RUNNER_TEMP/novenaRelease.js"
+          server=
+          stop_server() { if [ -n "$server" ]; then kill "$server" 2>/dev/null || true; wait "$server" 2>/dev/null || true; server=; fi; }
+          cleanup() { stop_server; cp "$RUNNER_TEMP/novenaCatalog.js" "$catalog"; cp "$RUNNER_TEMP/novenaRelease.js" "$release"; rm -rf dist; }
+          trap cleanup EXIT
+          serve() {
+            node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4173 --strictPort > "$RUNNER_TEMP/novena-preview.log" 2>&1 &
+            server=$!
+            for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/novenas >/dev/null; then return; fi; sleep 1; done
+            cat "$RUNNER_TEMP/novena-preview.log"; return 1
+          }
+          serve
+          node scripts/check-novena-browser.mjs closed
+          stop_server
+          # Temporary synthetic non-religious catalog; never committed or deployed.
+          grep -q 'NOVENA_RELEASE_AUTHORIZED=false' "$release"
+          grep -Fq 'Object.freeze([])' "$catalog"
+          cat > "$catalog" <<'FIXTURE'
+          const lang=name=>({title:'TEST '+name,sourceLabel:'TEST SOURCE',sourceUrl:'https://example.invalid',days:[['TEST '+name+' '+('test '.repeat(60))]]})
+          export const APPROVED_NOVENAS=Object.freeze([{id:'fixture',revision:'v1',approved:true,form:'repeated-daily',languages:{en:lang('EN'),es:lang('ES')}}])
+          FIXTURE
+          sed -i 's/NOVENA_RELEASE_AUTHORIZED=false/NOVENA_RELEASE_AUTHORIZED=true/' "$release"
+          npm run build
+          serve
+          node scripts/check-novena-browser.mjs fixture
+          cleanup
+          trap - EXIT
+          git diff --exit-code -- "$catalog" "$release"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: novena-browser-screenshots
+          path: frontend/test-artifacts/novenas
+          if-no-files-found: ignore
+          retention-days: 7
   backend:
     runs-on: ubuntu-latest
     timeout-minutes: 15
