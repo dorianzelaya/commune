@@ -688,3 +688,7 @@ Final localization correction passed both CI runs 51905821651 and 51905816583. U
 ## Owner-authorized St Joseph release candidate — December 25, 2026
 
 Owner approved documented AI-assisted verification, historical copyright assessment including residual territorial uncertainty, and release of unchanged St Joseph texts. Recorded exact approval and source hashes separately; preserved research evidence. Runtime catalog copied from pinned English and Spanish source blobs; frontend/backend gates enabled for the single matching ID/revision on the recovery branch. Updated exact-source, release-browser and database lifecycle tests to exercise real edition IDs, while retaining isolated disablement and synthetic checks. CI pending; no main merge or production activation yet. No additional religious material or wording changes. Physical iPhone acceptance pending.
+
+## Authentic library expansion — December 25, 2026
+
+Owner requests all planned novenas and broader authentic library. Main e2007cb3003bf2e112cfbb7e6c0f517bfe23487a verified; both combined service status checks success. No device verification. New research branch records concrete sources, including ten-meditation Liguori Holy Ghost contents discrepancy, paired modern USCCB alternative requiring rights, St Jude independent Spanish form, and Divine Mercy written-permission requirement. See docs/novenas/library-expansion-intake-2026-12-25.md. No new prayer text, runtime or production changes.

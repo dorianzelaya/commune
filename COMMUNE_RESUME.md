@@ -33,3 +33,7 @@ All planned automated and captured visual checks have passed. The [final editori
 ## Owner-authorized St Joseph release
 
 Owner explicitly approved the documented AI-assisted source verification and historical rights assessment, including remaining territorial uncertainty, and authorized production release on December 25, 2026. See docs/novenas/st-joseph-release-authorization.json for the exact statement and pinned source hashes. This supersedes earlier decision holds for this edition only; research records are preserved as historical snapshots. Release branch integrates only this bilingual edition and enables matching frontend/backend IDs. No production deployment until the new release-specific CI passes. Physical iPhone verification remains pending. Other novenas remain held; no AI-generated religious content is permitted.
+
+## Current continuation: authentic library expansion
+
+Main is e2007cb3003bf2e112cfbb7e6c0f517bfe23487a; both release CI runs 51906588201 and 51906592842 passed and both combined service status checks report success. Physical iPhone verification not done. Owner wants the other four originally planned devotions and a broader authentic library. See docs/novenas/library-expansion-intake-2026-12-25.md for newly checked sources and acquisition blockers. No new publication approved in this turn. Next: complete original-page or licensed bilingual acquisition, not redesign or duplicate tests.
