@@ -1,7 +1,7 @@
 name: Novena verification
 on:
   push:
-    branches: ['docs/context-recovery-20261223']
+    branches: ['docs/context-recovery-20261223', 'docs/novena-library-expansion-20261225']
   pull_request:
     paths:
       - 'frontend/**'
