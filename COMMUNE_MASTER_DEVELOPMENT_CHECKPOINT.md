@@ -636,3 +636,7 @@ Added isolated Chromium acceptance for closed route and synthetic TEST-only fixt
 ## December 25, 2026 — Novena browser acceptance passed
 
 GitHub Actions run 51902303170 at 6581e6e8c073e8cf3822bd65b0d14a3128f77900 completed successfully. Closed and synthetic fixture browser tests passed; SQLite/PostgreSQL tests passed again. Artifact exists but not visually inspected. Initial schema/account lifecycle inspection recorded; next schema lifecycle tests and visual review. See docs/novenas/browser-verification-2026-12-25.md. No production changes.
+
+## December 25, 2026 — Novena database lifecycle verification prepared
+
+Added backend/tests/verify_novena_lifecycle.py and SQLite/PostgreSQL CI steps. Separate startup processes exercise a preexisting account database, gated fixture activation, repeated startup, disable preserving progress and database-level cascade. PostgreSQL uses a unique disposable schema on loopback; SQLite uses a temporary file with explicit foreign-key enforcement for cascade. No production settings, data, schema or release flags changed. Actual execution pending. No account-deletion endpoint added.

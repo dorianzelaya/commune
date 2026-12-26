@@ -113,3 +113,7 @@ jobs:
         run: PYTHONPATH=. python tests/test_novena_routes.py
       - name: PostgreSQL novena integration
         run: PRAYER_TEST_POSTGRES=1 PYTHONPATH=. python tests/test_novena_routes.py
+      - name: SQLite novena database lifecycle
+        run: PYTHONPATH=. python tests/verify_novena_lifecycle.py
+      - name: PostgreSQL novena database lifecycle
+        run: PRAYER_TEST_POSTGRES=1 PYTHONPATH=. python tests/verify_novena_lifecycle.py
