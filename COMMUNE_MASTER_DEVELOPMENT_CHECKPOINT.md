@@ -672,3 +672,7 @@ Proposed St Joseph alone for initial release, with exact existing source paths, 
 ## St Joseph Spanish source corroboration
 
 Additional searchable 1860 title-page and pp. 318–324 evidence corroborates translator attribution, nine-day devotional use and all seven petitions with Latin closing; historical punctuation in petition II also appears in OCR. No scan or rights clearance inferred. See docs/novenas/st-joseph-spanish-corroboration.md. Independent review and owner authorization are now the next required decisions; do not add unrelated preparatory work. No content or release changes.
+
+## Actual St Joseph historical-text browser acceptance — December 25, 2026
+
+Verified both CI runs 51905447377 and 51905451347 at 385ad2b66fb6669ae701e1b64deb7d0874138874 completed successfully, all frontend and backend steps. The new disposable research-only fixture verifies source SHA-256, exact DOM prayer text, both languages, 320/390px widths, seven themes, scrolling to source, mocked start/completion/reload. Existing regressions and SQLite/PostgreSQL lifecycle remain green. Actual-text screenshots artifact 17894922854 (14,654,746 bytes, not expired when inspected) from run 51905447377 has not been visually reviewed. No new source clearance or physical-device acceptance claimed. Both checked-in runtime gates false and catalogs empty, no deployment. Next: inspect actual-text captures and resolve editorial/rights clearance and explicit owner release approval; no additional engineering unless defects found.
