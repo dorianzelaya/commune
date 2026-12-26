@@ -29,3 +29,7 @@ December 25: [release review and isolated verification workflow](docs/novenas/re
 ## Final decision point
 
 All planned automated and captured visual checks have passed. The [final editorial and rights assessment](docs/novenas/st-joseph-final-editorial-assessment.md) recommends accepting the pinned historical texts on the documented AI-assisted evidence, subject to explicit owner acceptance of that method and outstanding territorial rights uncertainty. Do not mislabel this as independent human review or universal legal clearance. Do not activate or publish without explicit authorization. No more duplicate preparatory checks unless a specific defect or new evidence arises.
+
+## Owner-authorized St Joseph release
+
+Owner explicitly approved the documented AI-assisted source verification and historical rights assessment, including remaining territorial uncertainty, and authorized production release on December 25, 2026. See docs/novenas/st-joseph-release-authorization.json for the exact statement and pinned source hashes. This supersedes earlier decision holds for this edition only; research records are preserved as historical snapshots. Release branch integrates only this bilingual edition and enables matching frontend/backend IDs. No production deployment until the new release-specific CI passes. Physical iPhone verification remains pending. Other novenas remain held; no AI-generated religious content is permitted.

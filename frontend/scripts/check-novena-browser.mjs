@@ -10,9 +10,11 @@ const today=date(0), yesterday=date(-1), earlier=date(-2)
 const accounts=new Map(), errors=[]
 let requests=0,writes=0,failNext=false
 const gate=process.argv[2]
-assert.ok(['closed','fixture','research'].includes(gate))
+assert.ok(['closed','fixture','research','release'].includes(gate))
+const catalogId=gate==='release'?'st-joseph-seven-sorrows-joys-raccolta':'fixture'
+const catalogRevision=gate==='release'?'raccolta-1910-en-1860-es-v1':'v1'
 const snapshot=id=>{if(!accounts.has(id))accounts.set(id,{account_id:id,active:[],recent:[]});return accounts.get(id)}
-const run=(id,startDate,completedDates=[])=>({id,catalogId:'fixture',catalogRevision:'v1',startDate,completedDates,status:'active',revision:completedDates.length,restartedFrom:null})
+const run=(id,startDate,completedDates=[])=>({id,catalogId,catalogRevision,startDate,completedDates,status:'active',revision:completedDates.length,restartedFrom:null})
 await mkdir('test-artifacts/novenas',{recursive:true})
 async function session(id,lang='en'){
  const ctx=await browser.newContext({viewport:{width:390,height:844},timezoneId:'UTC',locale:lang,reducedMotion:'reduce',serviceWorkers:'block'})
@@ -37,7 +39,7 @@ async function session(id,lang='en'){
    assert.equal(p.account_id,id)
    if(failNext){failNext=false;return reply({detail:'Test conflict'},409)}
    if(path==='/auth/novenas'&&method==='POST'){
-     assert.equal(p.catalog_id,'fixture');assert.equal(p.catalog_revision,'v1');assert.equal(p.date,today)
+     assert.equal(p.catalog_id,catalogId);assert.equal(p.catalog_revision,catalogRevision);assert.equal(p.date,today)
      const next=run(p.id,p.date);s.active.push(next);return reply(next)
    }
    const [, , ,rid,action]=path.split('/')
@@ -80,13 +82,14 @@ try{
    assert.equal(await page.getByText('Novenas',{exact:true}).count(),0)
    assert.equal(requests,0)
    await ctx.close()
- }else if(gate==='research'){
+ }else if(gate==='research'||gate==='release'){
    const {languages}=await import('./prepare-novena-research-preview.mjs')
    await mkdir('test-artifacts/novena-research',{recursive:true})
    for(const lang of ['en','es']){
      const {ctx,page}=await session(lang==='en'?'1':'2',lang)
      await page.goto(base+'/novenas')
      await page.locator('.novena-row').first().waitFor()
+     assert.equal(await page.locator('.novena-row').count(),1)
      for(const width of [320,390]){
        await page.setViewportSize({width,height:844})
        await page.screenshot({path:'test-artifacts/novena-research/'+lang+'-'+width+'-directory.png'})

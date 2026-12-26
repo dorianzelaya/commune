@@ -1,0 +1,22 @@
+{
+  "approved": true,
+  "id": "st-joseph-seven-sorrows-joys-raccolta",
+  "revision": "raccolta-1910-en-1860-es-v1",
+  "owner_approved_at": "2026-12-25",
+  "owner_authorization": "I approve the documented AI-assisted source verification and historical copyright assessment, including the remaining territorial uncertainty. Proceed with integrating and releasing St. Joseph’s Novena using the unchanged historical texts.",
+  "review_method": "documented AI-assisted source comparison accepted by owner; not independent human verification",
+  "rights_assessment": "US public domain historical editions; owner accepts residual Spanish territorial uncertainty; not a worldwide legal opinion",
+  "source_record": "docs/novenas/proposed-first-release.json",
+  "languages": {
+    "en": {
+      "text_path": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/en.json",
+      "sha256": "9ab946a62881875dd6ee54642114c348e23be6e8e3cab69e66615c75f288d63f",
+      "git_blob": "e61a58b0de2de0bbebf5ae20a222ed7265776465"
+    },
+    "es": {
+      "text_path": "docs/novenas/source-texts/st-joseph-seven-sorrows-joys-raccolta/es.json",
+      "sha256": "99caed2d8415d6dd1c3c31eccb7aacc3e0cfeb31f133da731de31fe245e21244",
+      "git_blob": "e1e3d0e2bcbb903a803f7f8957159ea15dac4a7e"
+    }
+  }
+}

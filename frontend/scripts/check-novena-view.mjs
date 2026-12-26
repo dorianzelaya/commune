@@ -3,7 +3,21 @@ import {APPROVED_NOVENAS} from '../src/data/novenaCatalog.js'
 import {validEdition,findEdition,latestEditions,readerState,makeNovenaConfirmation,currentNovenaConfirmation} from '../src/utils/novenaView.js'
 import {startRun,completeDay} from '../src/utils/novenaProgress.js'
 import {novenaLabel} from '../src/i18n/novenaLabels.js'
-assert.deepEqual(APPROVED_NOVENAS,[])
+// Match the owner-authorized edition against the pinned source bytes, not a draft.
+import {languages} from './prepare-novena-research-preview.mjs'
+import {readFileSync} from 'node:fs'
+const authorization=JSON.parse(readFileSync(new URL('../../docs/novenas/st-joseph-release-authorization.json',import.meta.url),'utf8'))
+const proposal=JSON.parse(readFileSync(new URL('../../docs/novenas/proposed-first-release.json',import.meta.url),'utf8'))
+assert.equal(authorization.approved,true)
+assert.equal(authorization.id,proposal.id)
+assert.equal(authorization.revision,proposal.proposed_revision)
+for(const lang of ['en','es']){
+ assert.equal(authorization.languages[lang].sha256,proposal.languages[lang].expected_sha256)
+ assert.equal(authorization.languages[lang].text_path,proposal.languages[lang].text_path)
+ assert.equal(authorization.languages[lang].git_blob,proposal.languages[lang].git_blob)
+}
+assert.deepEqual(APPROVED_NOVENAS,[{id:authorization.id,revision:authorization.revision,approved:true,form:'repeated-daily',languages}])
+assert.ok(validEdition(APPROVED_NOVENAS[0]))
 const lang=name=>({title:'TEST '+name,sourceLabel:'TEST',sourceUrl:'https://example.invalid',days:Array.from({length:9},(_,i)=>['TEST '+name+' '+(i+1)])})
 const e={id:'fixture',revision:'v1',approved:true,form:'distinct-daily',languages:{en:lang('en'),es:lang('es')}}
 assert.ok(validEdition(e))

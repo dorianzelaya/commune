@@ -684,3 +684,7 @@ Owner supplied artifact ZIP; inspected all 60 new actual historical text capture
 ## Final editorial decision point
 
 Final localization correction passed both CI runs 51905821651 and 51905816583. U.S. public domain basis for both published editions is documented with Copyright Office and Cornell guidance; UK and Spanish terms separately reviewed, exact Spanish translator death dates still unknown. See docs/novenas/st-joseph-final-editorial-assessment.md. Owner decision on review method and territorial rights assessment required; no gate changes or production activation.
+
+## Owner-authorized St Joseph release candidate — December 25, 2026
+
+Owner approved documented AI-assisted verification, historical copyright assessment including residual territorial uncertainty, and release of unchanged St Joseph texts. Recorded exact approval and source hashes separately; preserved research evidence. Runtime catalog copied from pinned English and Spanish source blobs; frontend/backend gates enabled for the single matching ID/revision on the recovery branch. Updated exact-source, release-browser and database lifecycle tests to exercise real edition IDs, while retaining isolated disablement and synthetic checks. CI pending; no main merge or production activation yet. No additional religious material or wording changes. Physical iPhone acceptance pending.

@@ -40,13 +40,15 @@ def child(phase):
             assert conn.scalar(text("select current_schema()")) == url.query["options"].split("=")[1]
 
     import novena_release
-    assert novena_release.NOVENA_RELEASE_AUTHORIZED is False
-    assert novena_release.APPROVED_NOVENA_EDITIONS == ()
+    assert novena_release.NOVENA_RELEASE_AUTHORIZED is True
+    assert novena_release.APPROVED_NOVENA_EDITIONS == (("st-joseph-seven-sorrows-joys-raccolta", "raccolta-1910-en-1860-es-v1"),)
+    catalog_id, catalog_revision = novena_release.APPROVED_NOVENA_EDITIONS[0]
     enabled = phase in ("enable", "reenable")
-    if enabled:
-        # In-memory fixture only. No source files or production flags changed.
-        novena_release.NOVENA_RELEASE_AUTHORIZED = True
-        novena_release.APPROVED_NOVENA_EDITIONS = (("fixture", "v1"),)
+    # Exercise actual authorized edition on startup; simulate closed gate
+    # in isolated subprocesses only, without modifying checked-in files.
+    if not enabled:
+        novena_release.NOVENA_RELEASE_AUTHORIZED = False
+        novena_release.APPROVED_NOVENA_EDITIONS = ()
     assert novena_release.novenas_enabled() == enabled
     from main import app
     from database import engine, SessionLocal
@@ -96,8 +98,8 @@ def child(phase):
             for uid, rid in RUNS.items():
                 headers = {"Authorization": "Bearer " + create_access_token({"sub": str(uid)})}
                 response = client.post("/auth/novenas", headers=headers, json={
-                    "account_id": str(uid), "id": rid, "catalog_id": "fixture",
-                    "catalog_revision": "v1", "date": today})
+                    "account_id": str(uid), "id": rid, "catalog_id": catalog_id,
+                    "catalog_revision": catalog_revision, "date": today})
                 assert response.status_code == 200, response.text
                 response = client.put(f"/auth/novenas/{rid}/completion", headers=headers, json={
                     "account_id": str(uid), "date": today, "day": 1, "revision": 0})
@@ -112,6 +114,7 @@ def child(phase):
                 rows = response.json()["active"]
                 assert len(rows) == 1 and rows[0]["id"] == rid
                 assert len(rows[0]["completedDates"]) == 1 and rows[0]["revision"] == 1
+                assert (rows[0]["catalogId"], rows[0]["catalogRevision"]) == (catalog_id, catalog_revision)
         else:
             assert "novena_models" not in sys.modules
             with engine.connect() as conn:

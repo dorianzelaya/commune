@@ -1,6 +1,6 @@
-"""Closed release gate; authorization and reviewed editions both required."""
-NOVENA_RELEASE_AUTHORIZED = False
-APPROVED_NOVENA_EDITIONS = ()
+"""Release gate; authorization and reviewed editions both required."""
+NOVENA_RELEASE_AUTHORIZED = True
+APPROVED_NOVENA_EDITIONS = (("st-joseph-seven-sorrows-joys-raccolta", "raccolta-1910-en-1860-es-v1"),)
 
 def novenas_enabled():
     return (NOVENA_RELEASE_AUTHORIZED is True and bool(APPROVED_NOVENA_EDITIONS)

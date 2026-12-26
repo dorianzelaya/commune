@@ -61,7 +61,7 @@ jobs:
           "$chrome" --version
           echo "COMMUNE_CHROME=$chrome" >> "$GITHUB_ENV"
           echo "COMMUNE_PLAYWRIGHT=$RUNNER_TEMP/commune-browser/node_modules/playwright-core" >> "$GITHUB_ENV"
-      - name: Browser acceptance (closed and synthetic fixture builds)
+      - name: Browser acceptance (release, closed and synthetic fixture builds)
         env:
           VITE_API_URL: http://127.0.0.1:4173/test-api
         run: |
@@ -80,6 +80,14 @@ jobs:
             for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/novenas >/dev/null; then return; fi; sleep 1; done
             cat "$RUNNER_TEMP/novena-preview.log"; return 1
           }
+          # Test the actual checked-in release with real edition IDs first.
+          serve
+          node scripts/check-novena-browser.mjs release
+          stop_server
+          # Test disablement and regression behavior in a disposable checkout.
+          sed -i 's/NOVENA_RELEASE_AUTHORIZED=true/NOVENA_RELEASE_AUTHORIZED=false/' "$release"
+          printf 'export const APPROVED_NOVENAS=Object.freeze([])\n' > "$catalog"
+          npm run build
           serve
           node scripts/check-novena-browser.mjs closed
           node scripts/check-prayer-history-browser.mjs
@@ -95,12 +103,6 @@ jobs:
           npm run build
           serve
           node scripts/check-novena-browser.mjs fixture
-          stop_server
-          # Research-only preview; checked-in runtime gates remain closed.
-          COMMUNE_RESEARCH_PREVIEW=1 node scripts/prepare-novena-research-preview.mjs emit-test-fixture > "$catalog"
-          npm run build
-          serve
-          node scripts/check-novena-browser.mjs research
           cleanup
           trap - EXIT
           git diff --exit-code -- "$catalog" "$release"
