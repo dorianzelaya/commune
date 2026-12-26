@@ -620,3 +620,7 @@ Added permanent Node SHA-256/structure/research-hold checks for all six acquired
 ## December 23, 2026 — Sacred Heart original page visual comparison
 
 Owner supplied printed pp. 139–140. Entry 65 matches the stored English offering in AI-assisted visual comparison; no prayer bytes changed. All six acquired texts now have assisted visual comparisons; independent review, rights, cadence and full tests remain. See docs/novenas/sacred-heart-visual-review-2026-12-23.md. All release gates remain closed.
+
+## December 25, 2026 — Novena cadence and isolated verification preparation
+
+Recorded distinctions between historical St Joseph daily novena and proposed repeated Holy Spirit/Sacred Heart forms. Added isolated GitHub Actions frontend and SQLite/PostgreSQL novena verification workflow; no run result verified yet. Local checkout remains blocked by DNS. See docs/novenas/release-review-2026-12-25.md. No prayer or release changes.
