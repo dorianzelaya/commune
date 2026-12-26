@@ -13,3 +13,7 @@ Based on the existing historical source records, not a fresh independent human r
 Created .github/workflows/novena-verification.yml at 024d8c5af9d21ae9be0ad7d971d887c2ade9db0c. It runs the full existing frontend novena test command and Vite build with a loopback API URL, plus isolated SQLite and PostgreSQL novena integration tests using disposable credentials. No production secrets, migration or deployment steps. Local git ls-remote failed DNS; Node v22.16.0 available, but full local checkout unavailable. GitHub Actions run query initially returned zero runs; no hosted result verified yet. Browser/mobile verification and full application regression remain separate.
 
 Next: inspect actual Actions run and resolve failures, then complete independent source/cadence/rights review and device testing. No production activation or approval flags changed.
+
+## Follow-up — verified native CI result
+
+Frontend and backend jobs in run 51901964488 passed. See [verification and remaining acceptance](native-integration-verification-2026-12-25.md). This supersedes the earlier pending CI status.

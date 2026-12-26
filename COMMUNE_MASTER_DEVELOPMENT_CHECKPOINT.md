@@ -624,3 +624,7 @@ Owner supplied printed pp. 139–140. Entry 65 matches the stored English offeri
 ## December 25, 2026 — Novena cadence and isolated verification preparation
 
 Recorded distinctions between historical St Joseph daily novena and proposed repeated Holy Spirit/Sacred Heart forms. Added isolated GitHub Actions frontend and SQLite/PostgreSQL novena verification workflow; no run result verified yet. Local checkout remains blocked by DNS. See docs/novenas/release-review-2026-12-25.md. No prayer or release changes.
+
+## December 25, 2026 — Native novena verification passed
+
+Verified GitHub Actions run 51901964488 at 5cbf36b5769affaf3be34e77363ba51e9b26321b: frontend native novena suite/build and isolated SQLite/PostgreSQL novena integration jobs passed. See docs/novenas/native-integration-verification-2026-12-25.md for exact scope and next browser acceptance task. No release approval, production changes or device verification.
