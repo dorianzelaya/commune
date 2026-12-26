@@ -25,6 +25,20 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: npm run test:novenas
+      - name: Existing prayer and My Saints regression tests
+        run: |
+          node scripts/check-daily-walk.mjs
+          node scripts/check-daily-routine.mjs
+          node scripts/check-daily-routine-cache.mjs
+          node scripts/check-routine-reorder.mjs
+          node scripts/check-rosary-routine.mjs
+          node scripts/check-prayer-history.mjs
+          node scripts/check-prayer-history-store.mjs
+          node scripts/check-prayer-activity.mjs
+          node scripts/check-my-saints.mjs
+          node scripts/check-my-saints-cache.mjs
+          node scripts/check-my-saints-optimistic.mjs
+          node scripts/check-section-headings.mjs
       - name: Build against isolated test API
         run: npm run build
         env:
@@ -58,6 +72,7 @@ jobs:
           }
           serve
           node scripts/check-novena-browser.mjs closed
+          node scripts/check-prayer-history-browser.mjs
           stop_server
           # Temporary synthetic non-religious catalog; never committed or deployed.
           grep -q 'NOVENA_RELEASE_AUTHORIZED=false' "$release"
@@ -77,7 +92,9 @@ jobs:
         if: always()
         with:
           name: novena-browser-screenshots
-          path: frontend/test-artifacts/novenas
+          path: |
+            frontend/test-artifacts/novenas
+            frontend/test-artifacts/daily-walk
           if-no-files-found: ignore
           retention-days: 7
   backend:
@@ -117,3 +134,17 @@ jobs:
         run: PYTHONPATH=. python tests/verify_novena_lifecycle.py
       - name: PostgreSQL novena database lifecycle
         run: PRAYER_TEST_POSTGRES=1 PYTHONPATH=. python tests/verify_novena_lifecycle.py
+      - name: Existing feature SQLite regressions
+        run: |
+          PYTHONPATH=. python tests/test_prayer_days.py
+          PYTHONPATH=. python tests/test_daily_routine.py
+          PYTHONPATH=. python tests/test_prayer_intentions.py
+          PYTHONPATH=. python tests/test_my_saints.py
+          PYTHONPATH=. python tests/test_saved_saints_migration.py
+      - name: Existing feature PostgreSQL regressions
+        env:
+          PRAYER_TEST_POSTGRES: '1'
+        run: |
+          PYTHONPATH=. python tests/test_prayer_days.py
+          PYTHONPATH=. python tests/test_daily_routine.py
+          PYTHONPATH=. python tests/test_prayer_intentions.py

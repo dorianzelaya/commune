@@ -644,3 +644,7 @@ Added backend/tests/verify_novena_lifecycle.py and SQLite/PostgreSQL CI steps. S
 ## December 25, 2026 — Novena database lifecycle passed
 
 Both lifecycle steps and all frontend/backend jobs passed in GitHub Actions run 51902773947 at 5b4b8a04fba6d4a0d084e7628c57fad7a8ce3498. Existing fixture account records and novena progress preserved through actual startup and disablement; cascade tested in disposable databases. See docs/novenas/lifecycle-verification-2026-12-25.md and independent-review-checklist.md. Broader regressions, visual/device and independent content review remain. No production changes.
+
+## Existing-feature regression verification prepared
+
+Extended novena CI to run 12 existing frontend checks (Daily Walk, routine, Rosary, prayer history/activity, My Saints and section headings), existing prayer history browser test on the normal closed build, SQLite prayer days/routine/intentions/My Saints/saved-saints migration, and PostgreSQL prayer days/routine/intentions. These are existing isolated test scripts; no feature code or religious content changes. Results pending; investigate failures before release.
