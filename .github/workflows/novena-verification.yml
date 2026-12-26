@@ -95,6 +95,12 @@ jobs:
           npm run build
           serve
           node scripts/check-novena-browser.mjs fixture
+          stop_server
+          # Research-only preview; checked-in runtime gates remain closed.
+          COMMUNE_RESEARCH_PREVIEW=1 node scripts/prepare-novena-research-preview.mjs emit-test-fixture > "$catalog"
+          npm run build
+          serve
+          node scripts/check-novena-browser.mjs research
           cleanup
           trap - EXIT
           git diff --exit-code -- "$catalog" "$release"
@@ -104,6 +110,7 @@ jobs:
           name: novena-browser-screenshots
           path: |
             frontend/test-artifacts/novenas
+            frontend/test-artifacts/novena-research
             frontend/test-artifacts/daily-walk
           if-no-files-found: ignore
           retention-days: 7
