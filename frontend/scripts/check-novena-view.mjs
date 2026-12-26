@@ -16,7 +16,8 @@ for(const lang of ['en','es']){
  assert.equal(authorization.languages[lang].text_path,proposal.languages[lang].text_path)
  assert.equal(authorization.languages[lang].git_blob,proposal.languages[lang].git_blob)
 }
-assert.deepEqual(APPROVED_NOVENAS,[{id:authorization.id,revision:authorization.revision,approved:true,form:'repeated-daily',languages}])
+assert.deepEqual(APPROVED_NOVENAS[0],{id:authorization.id,revision:authorization.revision,approved:true,form:'repeated-daily',languages})
+assert.equal(APPROVED_NOVENAS.length,3)
 assert.ok(validEdition(APPROVED_NOVENAS[0]))
 const lang=name=>({title:'TEST '+name,sourceLabel:'TEST',sourceUrl:'https://example.invalid',days:Array.from({length:9},(_,i)=>['TEST '+name+' '+(i+1)])})
 const e={id:'fixture',revision:'v1',approved:true,form:'distinct-daily',languages:{en:lang('en'),es:lang('es')}}

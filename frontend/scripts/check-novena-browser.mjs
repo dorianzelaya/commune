@@ -13,8 +13,9 @@ const gate=process.argv[2]
 assert.ok(['closed','fixture','research','release'].includes(gate))
 const catalogId=gate==='release'?'st-joseph-seven-sorrows-joys-raccolta':'fixture'
 const catalogRevision=gate==='release'?'raccolta-1910-en-1860-es-v1':'v1'
+const releaseEditions=gate==='release'?(await import('../src/data/novenaCatalog.js')).APPROVED_NOVENAS:[]
 const snapshot=id=>{if(!accounts.has(id))accounts.set(id,{account_id:id,active:[],recent:[]});return accounts.get(id)}
-const run=(id,startDate,completedDates=[])=>({id,catalogId,catalogRevision,startDate,completedDates,status:'active',revision:completedDates.length,restartedFrom:null})
+const run=(id,startDate,completedDates=[],cid=catalogId,rev=catalogRevision)=>({id,catalogId:cid,catalogRevision:rev,startDate,completedDates,status:'active',revision:completedDates.length,restartedFrom:null})
 await mkdir('test-artifacts/novenas',{recursive:true})
 async function session(id,lang='en'){
  const ctx=await browser.newContext({viewport:{width:390,height:844},timezoneId:'UTC',locale:lang,reducedMotion:'reduce',serviceWorkers:'block'})
@@ -39,8 +40,8 @@ async function session(id,lang='en'){
    assert.equal(p.account_id,id)
    if(failNext){failNext=false;return reply({detail:'Test conflict'},409)}
    if(path==='/auth/novenas'&&method==='POST'){
-     assert.equal(p.catalog_id,catalogId);assert.equal(p.catalog_revision,catalogRevision);assert.equal(p.date,today)
-     const next=run(p.id,p.date);s.active.push(next);return reply(next)
+     assert.ok(gate==='release'?releaseEditions.some(e=>e.id===p.catalog_id&&e.revision===p.catalog_revision):p.catalog_id===catalogId&&p.catalog_revision===catalogRevision);assert.equal(p.date,today)
+     const next=run(p.id,p.date,[],p.catalog_id,p.catalog_revision);s.active.push(next);return reply(next)
    }
    const [, , ,rid,action]=path.split('/')
    const r=s.active.find(x=>x.id===rid)
@@ -55,7 +56,7 @@ async function session(id,lang='en'){
    if(action==='abandon'||action==='restart'){
      r.status='abandoned';r.revision++;s.active=s.active.filter(x=>x.id!==rid);s.recent.unshift(r)
      if(action==='abandon')return reply(r)
-     const next={...run(p.id,p.date),restartedFrom:rid};s.active.push(next)
+     const next={...run(p.id,p.date,[],r.catalogId,r.catalogRevision),restartedFrom:rid};s.active.push(next)
      return reply({previous:r,next})
    }
    return reply({detail:'Unknown mock mutation'},404)
@@ -83,18 +84,24 @@ try{
    assert.equal(requests,0)
    await ctx.close()
  }else if(gate==='research'||gate==='release'){
-   const {languages}=await import('./prepare-novena-research-preview.mjs')
+   const {languages:researchLanguages}=await import('./prepare-novena-research-preview.mjs')
+   const editions=gate==='release'?releaseEditions:[{id:'fixture',revision:'v1',languages:researchLanguages}]
+   assert.equal(editions.length,gate==='release'?3:1)
    await mkdir('test-artifacts/novena-research',{recursive:true})
-   for(const lang of ['en','es']){
-     const {ctx,page}=await session(lang==='en'?'1':'2',lang)
+   for(const [index,edition] of editions.entries())for(const lang of ['en','es']){
+     const languages=edition.languages
+     const account=String(10+index*2+(lang==='es'?1:0))
+     const prefix='test-artifacts/novena-research/'+edition.id+'-'+lang
+     const {ctx,page}=await session(account,lang)
      await page.goto(base+'/novenas')
      await page.locator('.novena-row').first().waitFor()
-     assert.equal(await page.locator('.novena-row').count(),1)
+     assert.equal(await page.locator('.novena-row').count(),editions.length)
      for(const width of [320,390]){
        await page.setViewportSize({width,height:844})
-       await page.screenshot({path:'test-artifacts/novena-research/'+lang+'-'+width+'-directory.png'})
+       await page.screenshot({path:prefix+'-'+width+'-directory.png'})
      }
-     await open(page)
+     await page.getByText(languages[lang].title,{exact:true}).first().click()
+     await page.locator('.novena-text').first().waitFor()
      assert.equal(await page.locator('h1').innerText(),languages[lang].title)
      assert.deepEqual(await page.locator('.novena-text').allTextContents(),languages[lang].days[0])
      const source=page.locator('.novena-source')
@@ -120,7 +127,9 @@ try{
      await start.click()
      await btn(page,lang==='en'?'Mark day complete':'Marcar día como completado').click()
      await count(page,1)
-     await page.reload();await open(page);await count(page,1)
+     assert.equal(snapshot(account).active[0].catalogId,edition.id)
+     assert.equal(snapshot(account).active[0].catalogRevision,edition.revision)
+     await page.reload();await page.getByText(languages[lang].title,{exact:true}).first().click();await count(page,1)
      assert.deepEqual(await page.locator('.novena-text').allTextContents(),languages[lang].days[0])
      await ctx.close()
    }

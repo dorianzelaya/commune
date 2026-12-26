@@ -41,8 +41,12 @@ def child(phase):
 
     import novena_release
     assert novena_release.NOVENA_RELEASE_AUTHORIZED is True
-    assert novena_release.APPROVED_NOVENA_EDITIONS == (("st-joseph-seven-sorrows-joys-raccolta", "raccolta-1910-en-1860-es-v1"),)
-    catalog_id, catalog_revision = novena_release.APPROVED_NOVENA_EDITIONS[0]
+    assert novena_release.APPROVED_NOVENA_EDITIONS == (("st-joseph-seven-sorrows-joys-raccolta", "raccolta-1910-en-1860-es-v1"), ("holy-spirit-veni-creator", "caswall-1849-gonzalez-1796-v1"), ("sacred-heart-offering", "raccolta-1857-en-1860-es-v1"))
+    editions = novena_release.APPROVED_NOVENA_EDITIONS
+
+    def edition_runs(uid):
+        return [(RUNS[uid] if i == 0 else f'00000000-0000-4000-8000-{uid:08d}{i:04d}', cid, rev)
+                for i, (cid, rev) in enumerate(editions)]
     enabled = phase in ("enable", "reenable")
     # Exercise actual authorized edition on startup; simulate closed gate
     # in isolated subprocesses only, without modifying checked-in files.
@@ -95,31 +99,31 @@ def child(phase):
         if phase == "enable":
             from datetime import datetime, timezone
             today = datetime.now(timezone.utc).date().isoformat()
-            for uid, rid in RUNS.items():
+            for uid in RUNS:
                 headers = {"Authorization": "Bearer " + create_access_token({"sub": str(uid)})}
-                response = client.post("/auth/novenas", headers=headers, json={
-                    "account_id": str(uid), "id": rid, "catalog_id": catalog_id,
-                    "catalog_revision": catalog_revision, "date": today})
-                assert response.status_code == 200, response.text
-                response = client.put(f"/auth/novenas/{rid}/completion", headers=headers, json={
-                    "account_id": str(uid), "date": today, "day": 1, "revision": 0})
-                assert response.status_code == 200, response.text
+                for rid, catalog_id, catalog_revision in edition_runs(uid):
+                    response = client.post("/auth/novenas", headers=headers, json={
+                        "account_id": str(uid), "id": rid, "catalog_id": catalog_id,
+                        "catalog_revision": catalog_revision, "date": today})
+                    assert response.status_code == 200, response.text
+                    response = client.put(f"/auth/novenas/{rid}/completion", headers=headers, json={
+                        "account_id": str(uid), "date": today, "day": 1, "revision": 0})
+                    assert response.status_code == 200, response.text
             # Completion may add a distinct prayer-day entry; existing records still intact.
             check_existing(RUNS)
         elif phase == "reenable":
-            for uid, rid in RUNS.items():
+            for uid in RUNS:
                 headers = {"Authorization": "Bearer " + create_access_token({"sub": str(uid)})}
                 response = client.get("/auth/novenas", headers=headers)
                 assert response.status_code == 200, response.text
                 rows = response.json()["active"]
-                assert len(rows) == 1 and rows[0]["id"] == rid
-                assert len(rows[0]["completedDates"]) == 1 and rows[0]["revision"] == 1
-                assert (rows[0]["catalogId"], rows[0]["catalogRevision"]) == (catalog_id, catalog_revision)
+                assert {(r["id"],r["catalogId"],r["catalogRevision"]) for r in rows} == set(edition_runs(uid))
+                assert all(len(r["completedDates"]) == 1 and r["revision"] == 1 for r in rows)
         else:
             assert "novena_models" not in sys.modules
             with engine.connect() as conn:
                 rows = conn.execute(text("SELECT user_id, id, revision FROM novena_runs")).all()
-                assert set(rows) == {(uid, rid, 1) for uid, rid in RUNS.items()}
+                assert set(rows) == {(uid, rid, 1) for uid in RUNS for rid, _, _ in edition_runs(uid)}
             if phase == "cascade":
                 # A database-level test, not a product account-deletion endpoint.
                 # SQLite requires explicit FK enforcement per connection.
@@ -131,7 +135,7 @@ def child(phase):
                     with conn.begin():
                         conn.execute(text("DELETE FROM users WHERE id=:uid"), {"uid": 101})
                         rows = conn.execute(text("SELECT user_id, id, revision FROM novena_runs")).all()
-                        assert rows == [(102, RUNS[102], 1)]
+                        assert set(rows) == {(102, rid, 1) for rid, _, _ in edition_runs(102)}
                 check_existing([102])
     engine.dispose()
 

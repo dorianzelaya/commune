@@ -1,5 +1,5 @@
-// Owner-approved historical source text; copied verbatim from pinned research files.
-// See docs/novenas/st-joseph-release-authorization.json. Never compose devotional text.
+// Owner-approved historical source copies; no generated devotional text.
+// See docs/novenas/st-joseph-release-authorization.json and expansion-batch-01-authorization.json.
 export const APPROVED_NOVENAS=Object.freeze([
   {
     "id": "st-joseph-seven-sorrows-joys-raccolta",
@@ -42,6 +42,74 @@ export const APPROVED_NOVENAS=Object.freeze([
             "Antiph. Ipse Jesus erat incipiens quasi annorum triginta, ut putabatur filius Joseph.",
             "℣. Ora pro nobis Sancte Joseph.\n℟. Ut digni efficiamur promissionibus Christi.",
             "Oremus.\n\nDeus, qui ineffabili providentia Beatum Joseph sanctissimae Genitricis tuae Sponsum eligere dignatus es: praesta quaesumus; ut quem protectorem veneramur in terris, intercessorem habere mereamur in coelis. Qui vivis, et regnas in saecula saeculorum. ℟. Amen."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "holy-spirit-veni-creator",
+    "revision": "caswall-1849-gonzalez-1796-v1",
+    "approved": true,
+    "form": "repeated-daily",
+    "languages": {
+      "en": {
+        "title": "Holy Spirit — Veni Creator Spiritus",
+        "sourceLabel": "Edward Caswall, Lyra Catholica (1849), pp. 291–293",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyra_Catholica_-_containing_all_the_breviary_and_missal_hymns,_with_others_from_various_sources_(IA_LyraCatholica1849).pdf",
+        "days": [
+          [
+            "Come, O Creator Spirit!\nVisit this soul of thine;\nThis heart of thy creating\nFill Thou with grace divine.",
+            "Who Paraclete art call’d!\nThe gift of God above!\nPure Unction! holy Fire!\nAnd Fount of life and love!",
+            "Finger of God’s right hand!\nThe Father’s promise true!\nWho sevenfold gifts bestowest!\nWho dost the tongue endow!",
+            "Pour love into our hearts;\nOur senses touch with light;\nMake strong our human frailty\nWith thy supernal might.",
+            "Cast far our deadly Foe;\nThy peace in us fulfil;\nSo, Thee before us leading,\nMay we escape each ill.",
+            "The Father, and the Son,\nThrough Thee may we receive;\nIn Thee, from Both proceeding,\nThrough endless time believe.",
+            "Praise to the Father be;\nPraise to the Son who rose;\nAnd praise to Thee, blest Spirit!\nWhile age on ages flows."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Espíritu Santo — Veni Creator Spiritus",
+        "sourceLabel": "Fray Diego González, Poesías (1795/1796), págs. 120–121",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poesias_del_M.F._Diego_Gonzalez_del_Orden_de_S._Agustin_(IA_AMont04514).pdf",
+        "days": [
+          [
+            "Ven Criador Espíritu amoroso,\nVen y visita el alma, que á tí clama,\nY con tu soberana gracia inflama\nLos pechos que criaste poderoso.",
+            "Tú que Abogado fiel eres llamado,\nDel Altísimo dón, perenne fuente\nDe vida eterna, caridad ferviente,\nEspiritual uncion, fuego sagrado:",
+            "Tú te infundes al alma en siete Dones:\nFiel promesa del Padre Soberano:\nTú eres el dedo de su diestra mano:\nTú nos dictas palabras y razones.",
+            "Ilustra con tu luz nuestros sentidos:\nDel corazon auyenta la tibieza:\nHaznos vencer la corporal flaqueza,\nCon tu eterna virtud fortalecidos.",
+            "Por tí nuestro enemigo desterrado,\nGozemos de paz santa duradera:\nY siendo nuestra guia en la carrera,\nTodo daño evitemos, y pecado.",
+            "Por tí al eterno Padre conozcamos,\nY al Hijo soberano omnipotente,\nY á tí Espíritu de ambos procedente\nCon viva fé y amor siempre creamos.",
+            "Toda gloria sea dada al Padre eterno,\nY al Hijo de la muerte victorioso,\nY al soberano Espiritu amoroso\nAhora, y siempre y por siglo sempiterno."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sacred-heart-offering",
+    "revision": "raccolta-1857-en-1860-es-v1",
+    "approved": true,
+    "form": "repeated-daily",
+    "languages": {
+      "en": {
+        "title": "Sacred Heart of Jesus — Offering",
+        "sourceLabel": "The Raccolta (1857), no. 65, p. 139",
+        "sourceUrl": "https://mothersforpriests.org/wp-content/uploads/2026/10/the_raccolta_or_collection_of_indulgence.pdf#page=168",
+        "days": [
+          [
+            "My loving Jesus, I (N. N.) give Thee my heart; and I consecrate myself wholly to Thee out of the grateful love I bear Thee, and as a reparation for all my unfaithfulness to grace; and with Thine aid I purpose never to sin again."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Sagrado Corazón de Jesús — Ofrecimiento",
+        "sourceLabel": "Colección de oraciones y obras piadosas (1860), págs. 173–174",
+        "sourceUrl": "https://archive.org/details/coleccion-de-oraciones-y-obras-piadosas-con-indulegncias",
+        "days": [
+          [
+            "¡Oh amable Jesús mio! yo N. N., con el objeto de mostraros mi agradecimiento, y para reparar mis infidelidades, os doy mi corazon, y me consagro enteramente á Vos, y con vuestro auxilio me propongo no volver mas á pecar."
           ]
         ]
       }
