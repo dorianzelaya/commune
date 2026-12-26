@@ -4,9 +4,11 @@ Status: all items pending human review. This is a handoff, not clearance, theolo
 
 | Devotion | English edition and pages | Spanish edition and pages | Format |
 |---|---|---|---|
-| [Veni Creator Spiritus](source-texts/holy-spirit-veni-creator/review.json) | Caswall, Lyra Catholica, 1849, pp. 291–293 | González, Poesías, pp. 120–121; 1795/1796 edition discrepancy remains | Proposed repeated hymn; not a printed nine-day sequence |
+| [Veni Creator Spiritus](source-texts/holy-spirit-veni-creator/review.json) | Caswall, Lyra Catholica, 1849, pp. 291–293 | González, Poesías, pp. 120–121; 1796 supported by University of León research; catalog lists 1795, confirm copy identity | Proposed repeated hymn; not a printed nine-day sequence |
 | [Seven Sorrows and Seven Joys of St Joseph](source-texts/st-joseph-seven-sorrows-joys-raccolta/review.json) | Raccolta, 1910, no. 300 pp. 274–277 | Ferrer collection, 1860, pp. 318–324 | Daily repetition attested in both historical editions |
 | [Offering to the Sacred Heart](source-texts/sacred-heart-offering/review.json) | Raccolta, 1857, no. 65 p. 139 | Ferrer collection, 1860, pp. 173–174 | Daily offering; proposed nine-day repetition not separately printed |
+
+Additional [bibliographic and rights research](bibliographic-rights-followup.md) supports the historical editions without granting approval.
 
 For each packet:
 - [ ] Compare entire English and Spanish text with exact printed sources, including punctuation, rubrics and sequence; record reviewer, date, discrepancies and hashes of final reviewed files.

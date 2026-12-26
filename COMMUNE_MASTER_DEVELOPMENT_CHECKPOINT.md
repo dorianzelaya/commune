@@ -656,3 +656,7 @@ Run 51903103760 at 9fb4a7d217222a7b3e39a86241071575f8a77f6b passed all backend j
 ## Existing-feature regressions passed
 
 Corrected GitHub Actions run 51903399344 at 10c1a8c2362d72d0918e0e510f591659699dd116 completed successfully, including all 12 additional frontend scripts, normal closed-build Daily Walk/Rosary browser acceptance, novena fixture acceptance, and all selected SQLite/PostgreSQL regressions and lifecycle tests. No runtime or release changes. Next: review screenshot artifact and independent content/rights/form clearance; physical iPhone acceptance remains.
+
+## Final content research follow-up
+
+University of León LETRA bibliography corroborates 1796 for the University of Seville González copy cataloged as 1795. Added historical rights evidence and Vatican Directory §155 cadence caution. No prayer changes or clearance claims. See docs/novenas/bibliographic-rights-followup.md. Independent review, visual artifact inspection, installed device acceptance and release authorization remain.
