@@ -16,3 +16,7 @@ https://github.com/dorianzelaya/commune/actions/runs/51902303170
 - Before release, test idempotent schema creation against a preexisting database, foreign-key cascade in isolated PostgreSQL, and rollback/disable behavior. Do not drop progress tables on disable or run production migrations without explicit authorization.
 
 Next: schema lifecycle regression coverage and screenshot review (download artifact through GitHub or owner-provided images if needed), independent content/rights and form review, installed iPhone acceptance. No religious content, runtime flags, or production changed.
+
+## Follow-up: owner-supplied artifact
+
+The later successful run 51903399344 screenshot ZIP was supplied and all 24 PNGs were visually inspected. See [visual review](visual-review-2026-12-25.md) for exact scope and limitations. This supersedes the earlier inability to inspect screenshot captures; no real-device acceptance is claimed.

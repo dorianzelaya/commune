@@ -660,3 +660,7 @@ Corrected GitHub Actions run 51903399344 at 10c1a8c2362d72d0918e0e510f591659699d
 ## Final content research follow-up
 
 University of León LETRA bibliography corroborates 1796 for the University of Seville González copy cataloged as 1795. Added historical rights evidence and Vatican Directory §155 cadence caution. No prayer changes or clearance claims. See docs/novenas/bibliographic-rights-followup.md. Independent review, visual artifact inspection, installed device acceptance and release authorization remain.
+
+## December 25, 2026 — Owner-supplied browser screenshot review
+
+Inspected all 24 PNGs in uploaded CI archive (15 Novena reader, nine Daily Walk). Captured reader layouts fit both widths and all seven themes, no blocking visual issue; Spanish captured labels fit. Source below viewport at 320px, long historical titles and other UI states not visually certified. Daily Routine error in supporting images is from deliberate mock 404. See docs/novenas/visual-review-2026-12-25.md. Real device and content clearance remain. No runtime or production changes.
