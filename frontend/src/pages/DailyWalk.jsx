@@ -248,8 +248,9 @@ function DailyWalk() {
   const activeView = saintsView ? 'saints' : selectedPrayer ? 'prayer-detail' : view
   const screenKey = activeView === 'prayer-detail' ? 'prayer:' + selectedPrayerId : activeView
   useLayoutEffect(() => {
-    if (scrollRef.current) scrollRef.current.scrollTop = 0
-  }, [screenKey])
+    const restored=activeView==='main'&&location.state?.novenaExpanded===true?location.state?.walkScrollTop:0
+    if(scrollRef.current)scrollRef.current.scrollTop=Number.isFinite(restored)?Math.max(0,restored):0
+  }, [screenKey,location.key])
   const meta = VIEW_META[activeView] || VIEW_META.main
   const headerTitle = activeView === 'prayer-detail'
     ? selectedPrayer?.name
