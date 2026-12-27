@@ -13,18 +13,25 @@
 .novena-notice {padding:12px;border:1px solid var(--cream-border);border-radius:10px;display:grid;gap:10px;margin-bottom:12px;color:var(--brown-dark);}
 .novena-source {color:var(--gold);font:400 13px/1.5 var(--font-ui);overflow-wrap:anywhere;}
 
-/* Daily Walk: a flat editorial section, never a nested card or accordion. */
-.walk-novena-section {margin:22px 0 20px;min-width:0;}
-.walk-novena-section .prayers-section-head {margin-bottom:6px;}
-.walk-novena-list {border-bottom:1px solid var(--cream-border);}
-.walk-novena-row {display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:13px 2px;min-height:44px;background:transparent;border:0;border-top:1px solid var(--cream-border);text-align:left;cursor:pointer;appearance:none;-webkit-appearance:none;color:var(--brown-dark);}
+/* Daily Walk: one category accordion; flat catalog rows and inline reader. */
+.walk-novena-section {margin:20px 0;min-width:0;}
+.walk-novena-list {border-top:1px solid var(--cream-border);padding:0 16px;background:rgba(0,0,0,.07);}
+.walk-novena-item+.walk-novena-item {border-top:1px solid var(--cream-border);}
+.walk-novena-row {display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:14px 0;min-height:44px;background:transparent;border:0;text-align:left;cursor:pointer;appearance:none;-webkit-appearance:none;color:var(--brown-dark);}
 .walk-novena-row:active {background:var(--glass-card);}
-.walk-novena-row:focus-visible {outline:2px solid var(--gold);outline-offset:-2px;}
-.walk-novena-content {display:flex;flex:1;flex-direction:column;min-width:0;gap:3px;}
+.walk-novena-row:focus-visible,.walk-novena-toggle:focus-visible {outline:2px solid var(--gold);outline-offset:-2px;}
+.walk-novena-row:disabled {cursor:default;}
+.walk-novena-content {display:flex;flex:1;flex-direction:column;min-width:0;gap:4px;}
 .walk-novena-name {font:600 17px/1.35 var(--font-serif);overflow-wrap:anywhere;}
 .walk-novena-sub {font:400 12px/1.45 var(--font-ui);color:var(--brown-light);}
-.walk-novena-track {display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;max-width:220px;width:100%;margin-top:6px;}
+.walk-novena-track {display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;max-width:220px;width:100%;margin-top:4px;}
 .walk-novena-track span {height:4px;background:var(--cream-border);border-radius:2px;}
 .walk-novena-track span.is-recorded {background:var(--gold);}
-.walk-novena-browse.has-active .walk-novena-name {font:500 13px/1.4 var(--font-ui);color:var(--gold);}
-.walk-novena-status {padding:8px 2px;margin:0;font:400 12px/1.5 var(--font-ui);color:var(--brown-light);}
+.walk-novena-disclosure svg {transform:rotate(90deg);}
+.walk-novena-row[aria-expanded=true] .walk-novena-disclosure svg {transform:rotate(-90deg);}
+.walk-novena-reader {border-top:1px solid var(--cream-border);padding:16px 0 20px;min-width:0;color:var(--brown-dark);}
+.walk-novena-reader .novena-text {white-space:pre-wrap;margin:0 0 18px;text-align:start;overflow-wrap:anywhere;font:400 16px/1.7 var(--font-serif);}
+.walk-novena-reader .prayer-about {margin-top:18px;}
+.walk-novena-status {padding:8px 0;margin:0;font:400 12px/1.5 var(--font-ui);color:var(--brown-light);}
+.walk-novena-history {border-top:1px solid var(--cream-border);padding:12px 0;color:var(--brown-light);font:400 13px/1.5 var(--font-ui);}
+.walk-novena-history summary {cursor:pointer;}

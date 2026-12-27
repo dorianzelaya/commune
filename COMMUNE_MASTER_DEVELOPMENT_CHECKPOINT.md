@@ -716,3 +716,7 @@ Owner rejected the accordion appearance and approved a flat editorial section. B
 ## Compact Daily Walk novena layout — browser test correction
 
 Run 52076339889 at a77ce33fa06878242f93ae1e6c58d76512b4fb79 passed backend, frontend build and non-browser checks but failed browser acceptance. Raw job logs and annotations are unavailable through the connector; inspected the test and found a deterministic selector mismatch: .walk-novena-name now matches the Browse row too, while the assertion expects only active titles. Scoped the selector to .walk-novena-preview and asserted Browse label and two nine-segment tracks separately. No production or religious content changes. Rerun required before merge.
+
+## Daily Walk — complete inline novena library
+
+Latest owner direction supersedes the unpublished compact browse-only candidate. All approved novenas appear together under one Daily Walk accordion, each with its own confirmed progress under its title; no Browse link or route change. Selecting a row reveals its prayer, source and existing start/complete/restart/stop controls inline. Reuses NovenaLibrary's existing action and confirmation state machine and account-scoped sync, preserving standalone Prayers entry and legacy links. Latest stopped/completed progress remains visible; older records available in a compact history disclosure. No catalog, source, backend, publication or persistence changes. Tests updated to exercise inline flow in both languages, narrow layout, empty/active/recent progress and reload. CI required before production merge.
