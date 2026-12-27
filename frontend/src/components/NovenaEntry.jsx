@@ -10,7 +10,7 @@ import {APPROVED_NOVENAS} from '../data/novenaCatalog.js'
 function AccountLibrary({account,initialRunId,initialEdition,returnTo}){
   const {lang}=useLang(),navigate=useNavigate()
   const sync=useNovenaSync(account)
-  return <NovenaLibrary {...sync} lang={lang} initialRunId={initialRunId} initialEdition={initialEdition} directBack={returnTo==='/daily-walk'&&!!(initialRunId||initialEdition)} onBack={()=>navigate(returnTo,returnTo==='/daily-walk'?{state:{novenaExpanded:true}}:undefined)}/>
+  return <NovenaLibrary {...sync} lang={lang} initialRunId={initialRunId} initialEdition={initialEdition} directBack={returnTo==='/daily-walk'&&!!(initialRunId||initialEdition)} onBack={()=>navigate(returnTo)}/>
 }
 export default function NovenaEntry(){
   const {token}=useAuth(),location=useLocation(),account=prayerAccount(token)

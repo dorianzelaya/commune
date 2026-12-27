@@ -1,5 +1,4 @@
-import {useId,useState} from 'react'
-import {useLocation,useNavigate} from 'react-router-dom'
+import {useNavigate} from 'react-router-dom'
 import {useLang} from '../i18n/LanguageContext'
 import {useNovenaSync} from '../utils/useNovenaSync.js'
 import {APPROVED_NOVENAS} from '../data/novenaCatalog.js'
@@ -11,34 +10,34 @@ function Chevron(){
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
 }
 export default function DailyWalkNovenas({account}){
-  const {lang}=useLang(),navigate=useNavigate(),location=useLocation()
+  const {lang}=useLang(),navigate=useNavigate()
   const {snapshot,error,online}=useNovenaSync(account)
-  const [expanded,setExpanded]=useState(()=>location.state?.novenaExpanded===true)
-  const panelId=useId()
   const t=(k,v)=>novenaLabel(lang,k,v)
   const active=snapshot?.active??[]
-  // Daily Walk is personal progress, not a second copy of the library.
-  // Every active run stays visible; unstarted and historical entries belong in Browse all.
-  const preview=active.map(r=>({key:r.id,title:findEdition(APPROVED_NOVENAS,r.catalogId,r.catalogRevision)?.languages[lang]?.title??t('unavailable'),sub:t('recorded',{count:r.completedDates.length}),query:{run:r.id}}))
-  const go=(query={})=>navigate('/novenas?'+new URLSearchParams({from:'walk',...query}).toString())
-  return <section className="prayers-section walk-novena-section" aria-label={t('title')}>
-    <div className="prayers-panel">
-      <div className={'prayers-group'+(expanded?' is-open':'')}>
-        <button type="button" className="prayers-row walk-novena-toggle" aria-expanded={expanded} aria-controls={panelId} onClick={()=>setExpanded(v=>!v)}>
-          <span className="prayers-row-text"><span className="prayers-row-name">{t('title')}</span>{snapshot&&<span className="prayers-row-sub">{active.length?t('activeCount',{count:active.length}):t('noneActive')}</span>}</span>
-          <span className="prayers-row-chevron prayers-row-toggle" aria-hidden="true"><Chevron/></span>
+  const go=(id)=>navigate('/novenas?'+new URLSearchParams(id?{from:'walk',run:id}:{from:'walk'}).toString())
+  return <section className="walk-novena-section" aria-label={t('title')}>
+    <h2 className="prayers-section-head"><span className="prayers-section-label">{t('title')}</span><span className="prayers-section-rule" aria-hidden="true"/></h2>
+    <div className="walk-novena-list">
+      {(!snapshot||error||!online)&&<p className="walk-novena-status" role="status">{t(!online?'offline':error?'loadProgressError':'loading')}</p>}
+      {active.map(r=>{
+        const title=findEdition(APPROVED_NOVENAS,r.catalogId,r.catalogRevision)?.languages[lang]?.title??t('unavailable')
+        const count=r.completedDates.length
+        return <button key={r.id} type="button" className="walk-novena-row walk-novena-preview" onClick={()=>go(r.id)}>
+          <span className="walk-novena-content">
+            <span className="walk-novena-name">{title}</span>
+            <span className="walk-novena-sub">{t('recorded',{count})}</span>
+            <span className="walk-novena-track" aria-hidden="true">{Array.from({length:9},(_,i)=><span key={i} className={i<count?'is-recorded':''}/>)}</span>
+          </span>
+          <span className="prayers-row-chevron" aria-hidden="true"><Chevron/></span>
         </button>
-        <div id={panelId} hidden={!expanded}>
-          {expanded&&<div className="prayers-sublist">
-            {(!snapshot||error||!online)&&<p className="walk-novena-status" role="status">{t(!online?'offline':error?'loadProgressError':'loading')}</p>}
-            {preview.map(row=><button key={row.key} type="button" className="prayers-subrow walk-novena-preview" onClick={()=>go(row.query)}>
-              <span className="prayers-subrow-name"><span className="walk-novena-name">{row.title}</span><span className="prayers-row-sub">{row.sub}</span></span>
-              <span className="prayers-subrow-chevron"><Chevron/></span>
-            </button>)}
-            <button type="button" className="prayers-subrow walk-novena-browse" onClick={()=>go()}><span className="prayers-subrow-name">{t('browseAll')}</span><span className="prayers-subrow-chevron"><Chevron/></span></button>
-          </div>}
-        </div>
-      </div>
+      })}
+      <button type="button" className={'walk-novena-row walk-novena-browse'+(active.length?' has-active':'')} onClick={()=>go()}>
+        <span className="walk-novena-content">
+          <span className="walk-novena-name">{t(active.length?'browseAll':'browse')}</span>
+          {!active.length&&<span className="walk-novena-sub">{t('beginDevotion')}</span>}
+        </span>
+        <span className="prayers-row-chevron" aria-hidden="true"><Chevron/></span>
+      </button>
     </div>
   </section>
 }
