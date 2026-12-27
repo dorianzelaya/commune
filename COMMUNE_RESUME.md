@@ -65,3 +65,7 @@ Run 52076339889 at a77ce33fa06878242f93ae1e6c58d76512b4fb79 passed backend, fron
 ## Daily Walk — complete inline novena library
 
 Latest owner direction supersedes the unpublished compact browse-only candidate. All approved novenas appear together under one Daily Walk accordion, each with its own confirmed progress under its title; no Browse link or route change. Selecting a row reveals its prayer, source and existing start/complete/restart/stop controls inline. Reuses NovenaLibrary's existing action and confirmation state machine and account-scoped sync, preserving standalone Prayers entry and legacy links. Latest stopped/completed progress remains visible; older records available in a compact history disclosure. No catalog, source, backend, publication or persistence changes. Tests updated to exercise inline flow in both languages, narrow layout, empty/active/recent progress and reload. CI required before production merge.
+
+## Inline novena build correction
+
+Run 52078939842 failed at frontend build; backend and preceding frontend checks passed, browser acceptance skipped. Reproduced missing JSX closing brace in Start again conditional using TypeScript's JSX parser on a byte-identical copy of NovenaLibrary.jsx (original blob 6b2a25303f7cef6076c79ca5da7ea7658b094dda). Corrected source has zero parser diagnostics (blob bf43d519a2d8b68d2d7776563c23a01b164f12f0). No prayer, UI design or data changes. Full build and browser CI required before merge.
