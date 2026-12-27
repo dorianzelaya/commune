@@ -69,3 +69,7 @@ Latest owner direction supersedes the unpublished compact browse-only candidate.
 ## Inline novena build correction
 
 Run 52078939842 failed at frontend build; backend and preceding frontend checks passed, browser acceptance skipped. Reproduced missing JSX closing brace in Start again conditional using TypeScript's JSX parser on a byte-identical copy of NovenaLibrary.jsx (original blob 6b2a25303f7cef6076c79ca5da7ea7658b094dda). Corrected source has zero parser diagnostics (blob bf43d519a2d8b68d2d7776563c23a01b164f12f0). No prayer, UI design or data changes. Full build and browser CI required before merge.
+
+## Daily Walk — compact accordion, prayer reader outside the list
+
+Owner's iPhone screenshot confirms 009cf48e0158d47e0a74ee8d5c6478553d978061 deployed; run 52079341431 and both Railway services succeeded. Owner rejected full prayer text in dropdown. Kept one accordion listing all approved titles and confirmed progress. Individual rows now open a native modal reading view, not a route or expanded text block; close restores the same list and scroll. Uses existing shared reader state, source texts and controls; no catalog, backend, saved progress or religious text changes. Prior stopped/completed progress stays visible until a new run is actually confirmed. Updated browser acceptance for modal isolation, close/Escape, progress, reload and both languages. CI pending.

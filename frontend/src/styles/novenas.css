@@ -13,7 +13,7 @@
 .novena-notice {padding:12px;border:1px solid var(--cream-border);border-radius:10px;display:grid;gap:10px;margin-bottom:12px;color:var(--brown-dark);}
 .novena-source {color:var(--gold);font:400 13px/1.5 var(--font-ui);overflow-wrap:anywhere;}
 
-/* Daily Walk: one category accordion; flat catalog rows and inline reader. */
+/* Daily Walk: one category accordion; compact catalog rows and separate modal reader. */
 .walk-novena-section {margin:20px 0;min-width:0;}
 .walk-novena-list {border-top:1px solid var(--cream-border);padding:0 16px;background:rgba(0,0,0,.07);}
 .walk-novena-item+.walk-novena-item {border-top:1px solid var(--cream-border);}
@@ -27,9 +27,15 @@
 .walk-novena-track {display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;max-width:220px;width:100%;margin-top:4px;}
 .walk-novena-track span {height:4px;background:var(--cream-border);border-radius:2px;}
 .walk-novena-track span.is-recorded {background:var(--gold);}
-.walk-novena-disclosure svg {transform:rotate(90deg);}
-.walk-novena-row[aria-expanded=true] .walk-novena-disclosure svg {transform:rotate(-90deg);}
-.walk-novena-reader {border-top:1px solid var(--cream-border);padding:16px 0 20px;min-width:0;color:var(--brown-dark);}
+.walk-novena-dialog {box-sizing:border-box;width:min(calc(100% - 24px),560px);max-width:calc(100% - 24px);max-height:calc(100% - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));padding:0;margin:auto;border:1px solid var(--cream-border);border-radius:16px;background:var(--page-deep);color:var(--brown-dark);overflow:hidden;}
+.walk-novena-dialog[open] {display:flex;flex-direction:column;}
+.walk-novena-dialog::backdrop {background:rgba(0,0,0,.64);}
+.walk-novena-dialog-header {display:flex;align-items:flex-start;gap:12px;flex-shrink:0;padding:18px 20px;border-bottom:1px solid var(--cream-border);}
+.walk-novena-dialog-header h2 {margin:0;flex:1;min-width:0;font:600 21px/1.3 var(--font-serif);overflow-wrap:anywhere;}
+.walk-novena-close {flex-shrink:0;min-width:44px;min-height:44px;margin:-8px -8px -8px 0;border:0;background:transparent;color:var(--brown-light);font:400 28px/1 var(--font-ui);cursor:pointer;}
+.walk-novena-close:focus-visible {outline:2px solid var(--gold);outline-offset:-2px;}
+.walk-novena-reader {padding:20px;min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;color:var(--brown-dark);}
+.walk-novena-reader .novena-progress {margin-bottom:18px;}
 .walk-novena-reader .novena-text {white-space:pre-wrap;margin:0 0 18px;text-align:start;overflow-wrap:anywhere;font:400 16px/1.7 var(--font-serif);}
 .walk-novena-reader .prayer-about {margin-top:18px;}
 .walk-novena-status {padding:8px 0;margin:0;font:400 12px/1.5 var(--font-ui);color:var(--brown-light);}
