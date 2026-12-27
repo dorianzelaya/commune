@@ -18,9 +18,9 @@ function Progress({count,t}){
 // local date, action callbacks, and keys this component by account.
 // Successful start/restart callbacks return the confirmed new run;
 // parent commits its snapshot before resolving. Never fake completion.
-export default function NovenaLibrary({lang='en',catalog=APPROVED_NOVENAS,snapshot=null,today,busy=false,error=false,online=true,onBack,onRefresh,onStart,onComplete,onRestart,onAbandon,initialRunId=null}){
+export default function NovenaLibrary({lang='en',catalog=APPROVED_NOVENAS,snapshot=null,today,busy=false,error=false,online=true,onBack,onRefresh,onStart,onComplete,onRestart,onAbandon,initialRunId=null,initialEdition=null,directBack=false}){
   const t=(key,vars)=>novenaLabel(lang,key,vars)
-  const [selection,setSelection]=useState(()=>initialRunId?{runId:initialRunId}:null)
+  const [selection,setSelection]=useState(()=>initialRunId?{runId:initialRunId}:initialEdition)
   const [confirm,setConfirm]=useState(null)
   const [localBusy,setLocalBusy]=useState(false)
   const [localError,setLocalError]=useState(false)
@@ -39,7 +39,7 @@ export default function NovenaLibrary({lang='en',catalog=APPROVED_NOVENAS,snapsh
   // Keep reader identity tied to the selected edition and recorded day.
   const blocked=busy||localBusy||!online||!snapshot
   const open=s=>{directoryScroll.current=scroll.current?.scrollTop??0;setSelection(s);setConfirm(null)}
-  const back=()=>{if(busy||localBusy||pending.current)return;if(selection){setConfirm(null);setSelection(null)}else onBack?.()}
+  const back=()=>{if(busy||localBusy||pending.current)return;if(selection&&!directBack){setConfirm(null);setSelection(null)}else onBack?.()}
   async function act(fn,args,selectNew=false){
     if(blocked||pending.current||!fn)return
     const g=generation.current

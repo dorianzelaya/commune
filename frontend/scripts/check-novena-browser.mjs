@@ -133,6 +133,56 @@ try{
      assert.deepEqual(await page.locator('.novena-text').allTextContents(),languages[lang].days[0])
      await ctx.close()
    }
+   if(gate==='release')for(const lang of ['en','es']){
+     const account=lang==='en'?'81':'82'
+     const activeEdition=editions[2]
+     const rid='00000000-0000-4000-8000-0000000000'+account
+     snapshot(account).active.push(run(rid,yesterday,[yesterday],activeEdition.id,activeEdition.revision))
+     const {ctx,page}=await session(account,lang)
+     await page.goto(base+'/daily-walk')
+     const toggle=page.locator('.walk-novena-toggle')
+     await toggle.waitFor()
+     await page.waitForFunction(()=>document.querySelector('.walk-novena-toggle')?.textContent.match(/1 (in progress|en curso)/))
+     assert.equal(await toggle.getAttribute('aria-expanded'),'false')
+     assert.equal(await page.locator('.walk-novena-preview').count(),0)
+     await toggle.click()
+     assert.equal(await toggle.getAttribute('aria-expanded'),'true')
+     assert.ok(new URL(page.url()).pathname.endsWith('/daily-walk'))
+     assert.equal(await page.locator('.walk-novena-preview').count(),3)
+     assert.equal(await page.locator('.walk-novena-preview .walk-novena-name').first().innerText(),activeEdition.languages[lang].title)
+     await toggle.click()
+     assert.equal(await toggle.getAttribute('aria-expanded'),'false')
+     await toggle.click()
+     for(const width of [320,390]){
+       await page.setViewportSize({width,height:844})
+       assert.ok(await page.locator('.walk-novena-section').evaluate(el=>el.scrollWidth<=el.clientWidth+1))
+       await page.locator('.walk-novena-section').scrollIntoViewIfNeeded()
+       await page.screenshot({path:'test-artifacts/novenas/walk-'+lang+'-'+width+'.png'})
+     }
+     await page.locator('.walk-novena-preview').first().click()
+     await page.waitForURL('**/novenas?*')
+     assert.equal(new URL(page.url()).searchParams.get('run'),rid)
+     await page.locator('.novena-text').first().waitFor()
+     await count(page,1)
+     assert.equal(await page.locator('h1').innerText(),activeEdition.languages[lang].title)
+     await btn(page,lang==='en'?'Back':'Volver').click()
+     await page.waitForURL('**/daily-walk')
+     await toggle.waitFor()
+     assert.equal(await toggle.getAttribute('aria-expanded'),'true')
+     const unstarted=editions[0]
+     await page.locator('.walk-novena-preview').filter({hasText:unstarted.languages[lang].title}).click()
+     await page.locator('.novena-text').first().waitFor()
+     assert.equal(new URL(page.url()).searchParams.get('edition'),unstarted.id)
+     assert.equal(await page.locator('h1').innerText(),unstarted.languages[lang].title)
+     await btn(page,lang==='en'?'Start novena':'Iniciar novena').waitFor()
+     await btn(page,lang==='en'?'Back':'Volver').click()
+     await page.waitForURL('**/daily-walk')
+     await page.locator('.walk-novena-browse').click()
+     await page.locator('.novena-row').first().waitFor()
+     assert.equal(await page.locator('h1').innerText(),'Novenas')
+     assert.equal(new URL(page.url()).searchParams.get('edition'),null)
+     await ctx.close()
+   }
  }else{
    const a=await session('1')
    const p=a.page

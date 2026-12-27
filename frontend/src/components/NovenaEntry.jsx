@@ -5,13 +5,18 @@ import {prayerAccount} from '../utils/prayerHistoryCore.js'
 import {validRunId} from '../utils/novenaSyncCore.js'
 import {useNovenaSync} from '../utils/useNovenaSync.js'
 import NovenaLibrary from './NovenaLibrary'
-function AccountLibrary({account,initialRunId,returnTo}){
+import {findEdition} from '../utils/novenaView.js'
+import {APPROVED_NOVENAS} from '../data/novenaCatalog.js'
+function AccountLibrary({account,initialRunId,initialEdition,returnTo}){
   const {lang}=useLang(),navigate=useNavigate()
   const sync=useNovenaSync(account)
-  return <NovenaLibrary {...sync} lang={lang} initialRunId={initialRunId} onBack={()=>navigate(returnTo)}/>
+  return <NovenaLibrary {...sync} lang={lang} initialRunId={initialRunId} initialEdition={initialEdition} directBack={returnTo==='/daily-walk'&&!!(initialRunId||initialEdition)} onBack={()=>navigate(returnTo,returnTo==='/daily-walk'?{state:{novenaExpanded:true}}:undefined)}/>
 }
 export default function NovenaEntry(){
   const {token}=useAuth(),location=useLocation(),account=prayerAccount(token)
   const query=new URLSearchParams(location.search),id=query.get('run')
-  return <AccountLibrary key={(account||'none')+':'+(id||'')} account={account} initialRunId={validRunId(id)?id:null} returnTo={query.get('from')==='walk'?'/daily-walk':'/prayers'}/>
+  const initialRunId=validRunId(id)?id:null
+  const edition=findEdition(APPROVED_NOVENAS,query.get('edition'),query.get('revision'))
+  const initialEdition=!initialRunId&&edition?{id:edition.id,revision:edition.revision}:null
+  return <AccountLibrary key={JSON.stringify([account,initialRunId,initialEdition])} account={account} initialRunId={initialRunId} initialEdition={initialEdition} returnTo={query.get('from')==='walk'?'/daily-walk':'/prayers'}/>
 }

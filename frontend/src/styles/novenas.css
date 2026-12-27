@@ -12,3 +12,8 @@
 .novena-secondary {display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
 .novena-notice {padding:12px;border:1px solid var(--cream-border);border-radius:10px;display:grid;gap:10px;margin-bottom:12px;color:var(--brown-dark);}
 .novena-source {color:var(--gold);font:400 13px/1.5 var(--font-ui);overflow-wrap:anywhere;}
+
+/* Daily Walk uses the existing prayer-directory accordion and subrow styles. */
+.walk-novena-section .prayers-subrow-name {display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;}
+.walk-novena-section .walk-novena-browse .prayers-subrow-name {color:var(--gold);font-family:var(--font-ui);font-size:13px;font-weight:500;}
+.walk-novena-status {padding:10px 18px 10px 30px;margin:0;border-bottom:1px solid var(--cream-border);font:400 12px/1.5 var(--font-ui);color:var(--brown-light);}
