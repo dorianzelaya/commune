@@ -180,8 +180,10 @@ try{
      await page.waitForURL('**/daily-walk')
      await section.waitFor()
      await page.waitForFunction(()=>document.querySelectorAll('.walk-novena-preview').length===2)
-     assert.deepEqual(new Set(await page.locator('.walk-novena-name').allTextContents()),new Set([activeEdition.languages[lang].title,unstarted.languages[lang].title]))
+     assert.deepEqual(new Set(await page.locator('.walk-novena-preview .walk-novena-name').allTextContents()),new Set([activeEdition.languages[lang].title,unstarted.languages[lang].title]))
      assert.equal(await page.locator('.walk-novena-browse').count(),1)
+     assert.equal(await page.locator('.walk-novena-browse .walk-novena-name').innerText(),lang==='en'?'Browse all novenas':'Ver todas las novenas')
+     assert.equal(await section.locator('.walk-novena-track span').count(),18)
      await ctx.close()
    }
    if(gate==='release')for(const lang of ['en','es']){
