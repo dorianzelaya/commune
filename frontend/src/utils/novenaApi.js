@@ -1,6 +1,16 @@
 import API_URL from '../config'
 import {prayerAccount} from './prayerHistoryCore.js'
 import {validNovenaSnapshot} from './novenaSyncCore.js'
+import {createNovenaCache} from './novenaCache.js'
+import {NOVENAS_ENABLED} from '../data/novenaRelease.js'
+const cache=createNovenaCache()
+export const clearNovenaCache=()=>cache.clear()
+export const peekNovena=account=>isNovenaAccount(account)?cache.peek(account):null
+export function prefetchNovena(account,{force=false}={}){
+  if(!NOVENAS_ENABLED||!isNovenaAccount(account)||navigator.onLine===false)return Promise.resolve(null)
+  return cache.prepare(account,()=>novenaRequest(account),{force})
+}
+export const publishNovena=(ticket,account,data)=>isNovenaAccount(account)&&cache.publish(ticket,account,data)
 export function isNovenaAccount(account){
   try{return !!account&&prayerAccount(localStorage.getItem('token'))===account}catch{return false}
 }

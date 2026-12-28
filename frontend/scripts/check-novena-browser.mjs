@@ -18,6 +18,7 @@ const snapshot=id=>{if(!accounts.has(id))accounts.set(id,{account_id:id,active:[
 const run=(id,startDate,completedDates=[],cid=catalogId,rev=catalogRevision)=>({id,catalogId:cid,catalogRevision:rev,startDate,completedDates,status:'active',revision:completedDates.length,restartedFrom:null})
 await mkdir('test-artifacts/novenas',{recursive:true})
 async function session(id,lang='en'){
+ let getDelay=0,readCount=0
  const ctx=await browser.newContext({viewport:{width:390,height:844},timezoneId:'UTC',locale:lang,reducedMotion:'reduce',serviceWorkers:'block'})
  const token='header.'+Buffer.from(JSON.stringify({sub:id})).toString('base64url')+'.signature'
  await ctx.addInitScript(({token,lang})=>{localStorage.setItem('token',token);localStorage.setItem('language',lang);localStorage.setItem('theme_mode','violet')},{token,lang})
@@ -30,11 +31,12 @@ async function session(id,lang='en'){
    if(path==='/auth/me')return reply({id:Number(id),first_name:'Test',email:'test@example.invalid'})
    if(path==='/auth/state')return reply({data:{language:lang,theme_mode:'violet'}})
    if(path==='/auth/prayer-days')return reply({account_id:id,dates:[]})
+   if(path==='/auth/daily-routine'&&method==='GET')return reply({account_id:id,date:url.searchParams.get('day'),revision:0,schedule_version:1,practices:[],completed:[]})
    if(!path.startsWith('/auth/novenas'))return reply({detail:'Mock route not needed'},404)
    requests++
    assert.equal(req.headers().authorization,'Bearer '+token)
    const s=snapshot(id)
-   if(method==='GET')return reply(s)
+   if(method==='GET'){readCount++;if(getDelay)await new Promise(resolve=>setTimeout(resolve,getDelay));return reply(s)}
    writes++
    const p=req.postDataJSON()
    assert.equal(p.account_id,id)
@@ -64,11 +66,56 @@ async function session(id,lang='en'){
  const page=await ctx.newPage()
  page.setDefaultTimeout(15000)
  page.on('pageerror',error=>errors.push(error.message))
- return {ctx,page}
+ return {ctx,page,delayReads:ms=>{getDelay=ms},reads:()=>readCount}
 }
 const btn=(page,name)=>page.getByRole('button',{name,exact:true})
 async function open(page){await page.locator('.novena-row').first().click();await page.locator('.novena-text').first().waitFor()}
 async function count(page,n){await page.waitForFunction(n=>document.querySelectorAll('.novena-days .is-recorded').length===n,n)}
+// Sample every animation frame across navigation, not merely the settled UI.
+// The existing page may remain visible until route commit, but the new page
+// must never display a generic reader header or a partial accordion.
+async function traceFrames(page,path){
+ await page.evaluate(path=>{
+   const trace={path,frames:[],done:false}
+   window.__novenaTrace=trace
+   function sample(){
+     if(trace.done)return
+     if(location.pathname===path){
+       const reader=document.querySelector('.novena-page')
+       const walk=document.querySelector('.walk-novena-section')
+       trace.frames.push({launch:!!document.querySelector('.app-launch'),reader:!!reader,
+         heading:document.querySelector('.page-header h1')?.textContent??null,
+         prayer:!!reader?.querySelector('.novena-text'),
+         readerCount:reader?.querySelectorAll('.novena-days span').length??0,
+         readerRecorded:reader?.querySelectorAll('.novena-days .is-recorded').length??0,
+         walk:!!walk,expanded:walk?.querySelector('.walk-novena-toggle')?.getAttribute('aria-expanded'),
+         tracks:walk?.querySelectorAll('.walk-novena-track span').length??0,
+         recorded:walk?.querySelectorAll('.walk-novena-track .is-recorded').length??0,
+         status:!!walk?.querySelector('.walk-novena-status')})
+     }
+     requestAnimationFrame(sample)
+   }
+   requestAnimationFrame(sample)
+ },path)
+}
+async function endFrames(page){
+ // Ensure the final committed view has actually been painted.
+ return page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
+   const t=window.__novenaTrace;t.done=true;resolve(t.frames)
+ }))))
+}
+function assertReaderFrames(frames,title,recorded){
+ const shown=frames.filter(f=>f.reader)
+ assert.ok(shown.length,'reader frame was never captured')
+ assert.ok(!frames.some(f=>f.launch),'warm reader flashed loading screen')
+ for(const f of shown){assert.equal(f.heading,title);assert.equal(f.prayer,true);assert.equal(f.readerCount,9);assert.equal(f.readerRecorded,recorded)}
+}
+function assertWalkFrames(frames,editions,recorded){
+ const shown=frames.filter(f=>f.walk)
+ assert.ok(shown.length,'Daily Walk frame was never captured')
+ assert.ok(!frames.some(f=>f.launch),'warm Daily Walk flashed loading screen')
+ for(const f of shown){assert.equal(f.expanded,'true');assert.equal(f.tracks,editions*9);assert.equal(f.recorded,recorded);assert.equal(f.status,false)}
+}
 async function fit(page){
  const ok=await page.locator('.novena-days').evaluate(el=>{const box=el.getBoundingClientRect();return el.scrollWidth<=el.clientWidth+1&&[...el.children].every(c=>{const b=c.getBoundingClientRect();return b.left>=box.left-1&&b.right<=box.right+1})})
  assert.ok(ok,'nine-day strip overflows')
@@ -137,7 +184,7 @@ try{
      const account=lang==='en'?'81':'82'
      const activeEdition=editions[2],fresh=editions[0],rid='00000000-0000-4000-8000-0000000000'+account
      snapshot(account).active.push(run(rid,yesterday,[yesterday],activeEdition.id,activeEdition.revision))
-     const {ctx,page}=await session(account,lang)
+     const {ctx,page,delayReads}=await session(account,lang)
      const section=page.locator('.walk-novena-section'),toggle=section.locator('.walk-novena-toggle')
      const item=e=>section.locator('.walk-novena-item[data-catalog-id="'+e.id+'"]')
      const back=()=>btn(page,lang==='en'?'Back':'Volver').click()
@@ -162,6 +209,8 @@ try{
        await section.scrollIntoViewIfNeeded()
        await page.screenshot({path:'test-artifacts/novenas/walk-list-'+lang+'-'+width+'.png'})
      }
+     delayReads(900)
+     await traceFrames(page,'/novenas')
      await item(activeEdition).locator('.walk-novena-preview').click()
      await page.waitForURL('**/novenas?*')
      assert.equal(new URL(page.url()).searchParams.get('run'),rid)
@@ -169,24 +218,31 @@ try{
      assert.equal(await page.locator('h1').innerText(),activeEdition.languages[lang].title)
      assert.deepEqual(await page.locator('.novena-text').allTextContents(),activeEdition.languages[lang].days[0])
      assert.equal(await page.locator('.novena-source').getAttribute('href'),activeEdition.languages[lang].sourceUrl)
+     assertReaderFrames(await endFrames(page),activeEdition.languages[lang].title,1)
      await mark().click()
      await count(page,2)
+     await traceFrames(page,'/daily-walk')
      await back()
      await page.waitForURL('**/daily-walk')
      await checkList()
      await item(activeEdition).locator('.walk-novena-track .is-recorded').nth(1).waitFor()
+     assertWalkFrames(await endFrames(page),editions.length,2)
+     await traceFrames(page,'/novenas')
      await item(fresh).locator('.walk-novena-preview').click()
      await page.waitForURL('**/novenas?*')
      assert.equal(new URL(page.url()).searchParams.get('edition'),fresh.id)
      await page.locator('.novena-text').first().waitFor()
      assert.equal(await page.locator('h1').innerText(),fresh.languages[lang].title)
+     assertReaderFrames(await endFrames(page),fresh.languages[lang].title,0)
      await btn(page,lang==='en'?'Start novena':'Iniciar novena').click()
      await mark().click()
      await count(page,1)
+     await traceFrames(page,'/daily-walk')
      await back()
      await page.waitForURL('**/daily-walk')
      await checkList()
      await item(fresh).locator('.walk-novena-track .is-recorded').waitFor()
+     assertWalkFrames(await endFrames(page),editions.length,3)
      assert.equal(snapshot(account).active.length,2)
      await ctx.close()
    }
@@ -212,6 +268,20 @@ try{
      assert.match(await item.locator('.walk-novena-sub').innerText(),lang==='en'?/Stopped/:/Interrumpida/)
      assert.equal(snapshot(account).recent.length,1)
      assert.equal(snapshot(account).active.length,0)
+     await ctx.close()
+   }
+   if(gate==='release'){
+     const account='85',edition=editions[0],rid='00000000-0000-4000-8000-000000000085'
+     snapshot(account).active.push(run(rid,yesterday,[yesterday],edition.id,edition.revision))
+     const {ctx,page,delayReads}=await session(account)
+     delayReads(1400)
+     await page.goto(base+'/novenas?from=walk&run='+rid)
+     await page.locator('.app-launch').waitFor()
+     assert.equal(await page.locator('.novena-page').count(),0,'cold reader must not mount incomplete content')
+     await page.locator('.novena-text').first().waitFor()
+     assert.equal(await page.locator('h1').innerText(),edition.languages.en.title)
+     await count(page,1)
+     assert.ok(await page.locator('.novena-page').evaluate(el=>!!el.closest('.page').style.getPropertyValue('--header-h')),'header measured on first complete page')
      await ctx.close()
    }
  }else{

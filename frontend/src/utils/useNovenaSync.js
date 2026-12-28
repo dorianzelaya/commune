@@ -1,22 +1,23 @@
 import {useEffect,useRef,useState} from 'react'
 import {getLocalDateKey} from './dateKey.js'
-import {isNovenaAccount,novenaRequest} from './novenaApi.js'
+import {isNovenaAccount,novenaRequest,peekNovena,prefetchNovena,clearNovenaCache,publishNovena} from './novenaApi.js'
 import {validServerRun,mergeConfirmedRuns} from './novenaSyncCore.js'
 import {syncPrayerHistory} from './prayerHistoryStore'
 import {NOVENAS_ENABLED} from '../data/novenaRelease.js'
 // Parent must key by account. No persisted private snapshot.
 export function useNovenaSync(account){
-  const [snapshot,setSnapshot]=useState(null),[today,setToday]=useState(getLocalDateKey)
+  const [snapshot,setSnapshot]=useState(()=>peekNovena(account)?.data??null),[today,setToday]=useState(getLocalDateKey)
   const [online,setOnline]=useState(()=>navigator.onLine!==false),[busy,setBusy]=useState(false),[error,setError]=useState(false)
-  const task=useRef(null),current=useRef(null),mounted=useRef(false)
+  const task=useRef(null),current=useRef(snapshot),mounted=useRef(false)
   const enabled=NOVENAS_ENABLED&&!!account
   const alive=t=>mounted.current&&task.current===t&&isNovenaAccount(account)
   function accept(s){current.current=s;setSnapshot(s)}
-  async function refresh(quiet=false){
+  async function refresh(quiet=false,force=true){
     if(!enabled||!mounted.current||task.current||navigator.onLine===false)return
     const t={controller:new AbortController(),write:false};task.current=t
-    if(!quiet){setBusy(true);setError(false)}
-    try{const s=await novenaRequest(account,'',{signal:t.controller.signal});if(alive(t)){accept(s);setError(false)}}
+    if(!quiet&&!current.current){setBusy(true)}
+    if(!quiet)setError(false)
+    try{const s=await prefetchNovena(account,{force});if(alive(t)&&s){accept(s);setError(false)}}
     catch{if(alive(t))setError(true)}
     finally{if(task.current===t){task.current=null;if(mounted.current)setBusy(false)}}
   }
@@ -25,7 +26,7 @@ export function useNovenaSync(account){
     if(!enabled)return ()=>{mounted.current=false}
     const tick=()=>{setToday(getLocalDateKey());setOnline(navigator.onLine!==false)}
     const update=()=>{tick();if(!document.hidden)void refresh(true)}
-    void refresh()
+    void refresh(!!current.current,false)
     const clock=setInterval(tick,1000),poll=setInterval(update,30000)
     for(const event of ['online','offline','focus'])window.addEventListener(event,update)
     document.addEventListener('visibilitychange',update)
@@ -37,17 +38,20 @@ export function useNovenaSync(account){
     if(!enabled||!mounted.current||!current.current||navigator.onLine===false||!isNovenaAccount(account))throw Error('unavailable')
     if(task.current?.write)throw Error('busy')
     task.current?.controller.abort()
+    const ticket=clearNovenaCache()
     const t={controller:new AbortController(),write:true};task.current=t;setBusy(true);setError(false)
     try{
       const raw=await novenaRequest(account,path,{method,payload,signal:t.controller.signal})
       if(!alive(t))throw Error('session')
       const {updates,result}=extract(raw)
-      accept(mergeConfirmedRuns(current.current,account,updates))
+      const next=mergeConfirmedRuns(current.current,account,updates)
+      if(!publishNovena(ticket,account,next))throw Error('session')
+      accept(next)
       if(prayer)void syncPrayerHistory()
       return result
     }catch(e){
       if(alive(t)){
-        try{const s=await novenaRequest(account,'',{signal:t.controller.signal});if(alive(t)){accept(s);if(prayer)void syncPrayerHistory()}}
+        try{const s=await novenaRequest(account,'',{signal:t.controller.signal});if(alive(t)&&publishNovena(ticket,account,s)){accept(s);if(prayer)void syncPrayerHistory()}}
         catch{if(alive(t))accept(null)}
         if(alive(t))setError(true)
       }

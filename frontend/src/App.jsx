@@ -28,6 +28,7 @@ import Learn from './pages/Learn'
 import Profile from './pages/Profile'
 import DailyWalkEntry from './components/DailyWalkEntry'
 import { prefetchRoutine } from './utils/dailyRoutineApi'
+import { prefetchNovena } from './utils/novenaApi'
 import { prayerAccount } from './utils/prayerHistoryCore.js'
 
 const AUTH_ROUTES = ['/login', '/register', '/forgot-password', '/reset-password']
@@ -75,7 +76,7 @@ function AnimatedRoutes() {
         <Route path="/prayers" element={
           <ProtectedRoute><PageTransition><Prayers /></PageTransition></ProtectedRoute>
         } />
-        {NOVENAS_ENABLED ? <Route path="/novenas" element={<ProtectedRoute><PageTransition><NovenaEntry /></PageTransition></ProtectedRoute>} /> : <Route path="/novenas" element={<Navigate to="/prayers" replace />} />}
+        {NOVENAS_ENABLED ? <Route path="/novenas" element={<ProtectedRoute><NovenaEntry /></ProtectedRoute>} /> : <Route path="/novenas" element={<Navigate to="/prayers" replace />} />}
         <Route path="/learn" element={
           <ProtectedRoute><PageTransition><Learn /></PageTransition></ProtectedRoute>
         } />
@@ -124,7 +125,7 @@ function AppShell() {
   const isHome = location.pathname === '/' || location.pathname === '/home'
   useEffect(() => {
     if (!token || !isHome) return
-    const prepare = () => { if (!document.hidden) void prefetchRoutine(prayerAccount(token), getLocalDateKey()) }
+    const prepare = () => { if (!document.hidden) { const account=prayerAccount(token); void prefetchRoutine(account, getLocalDateKey()); if(NOVENAS_ENABLED)void prefetchNovena(account).catch(()=>{}) } }
     prepare()
     window.addEventListener('online', prepare)
     document.addEventListener('visibilitychange', prepare)

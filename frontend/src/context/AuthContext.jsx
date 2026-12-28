@@ -3,6 +3,7 @@ import API_URL from '../config'
 import * as syncedState from '../utils/syncedState'
 import { clearPrayerHistoryCache } from '../utils/prayerHistoryStore'
 import { clearRoutineCache } from '../utils/dailyRoutineApi'
+import { clearNovenaCache } from '../utils/novenaApi'
 import { clearMySaintsCache } from '../utils/mySaintsApi'
 
 const AuthContext = createContext(null)
@@ -54,6 +55,7 @@ export function AuthProvider({ children }) {
           // Token expired or invalid — clear it so the user is sent to login
           clearPrayerHistoryCache(saved)
           clearRoutineCache()
+          clearNovenaCache()
     clearMySaintsCache()
           localStorage.removeItem('token')
           setToken(null)
@@ -78,6 +80,7 @@ export function AuthProvider({ children }) {
 
   function login(newToken) {
     clearRoutineCache()
+    clearNovenaCache()
     clearMySaintsCache()
     localStorage.setItem('token', newToken)
     setToken(newToken)   // triggers the effect above, which fetches the user
@@ -86,6 +89,7 @@ export function AuthProvider({ children }) {
 
   function logout() {
     clearRoutineCache()
+    clearNovenaCache()
     clearMySaintsCache()
     clearPrayerHistoryCache(localStorage.getItem('token'))
     localStorage.removeItem('token')

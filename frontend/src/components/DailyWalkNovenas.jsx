@@ -12,7 +12,7 @@ function Chevron(){
 }
 export default function DailyWalkNovenas({account}){
   const {lang}=useLang(),location=useLocation(),navigate=useNavigate()
-  const {snapshot,error,online}=useNovenaSync(account)
+  const {snapshot,error,online,busy,onRefresh}=useNovenaSync(account)
   const [expanded,setExpanded]=useState(()=>location.state?.novenaExpanded===true)
   const panelId=useId()
   const t=(k,v)=>novenaLabel(lang,k,v)
@@ -33,7 +33,8 @@ export default function DailyWalkNovenas({account}){
         <div id={panelId} hidden={!expanded}>
           {expanded&&<div className="walk-novena-list">
             {(!snapshot||error||!online)&&<p className="walk-novena-status" role="status">{t(!online?'offline':error?'error':'loading')}</p>}
-            {editions.map(e=>{
+            {!snapshot&&error&&online&&<button type="button" className="routine-small" disabled={busy} onClick={onRefresh}>{t('retry')}</button>}
+            {snapshot&&editions.map(e=>{
               const r=active.find(x=>x.catalogId===e.id)??recent.find(x=>x.catalogId===e.id)
               const exact=r?findEdition(APPROVED_NOVENAS,r.catalogId,r.catalogRevision):e
               const count=r?.completedDates.length??0

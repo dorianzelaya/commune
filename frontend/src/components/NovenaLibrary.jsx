@@ -29,7 +29,7 @@ export default function NovenaLibrary({lang='en',catalog=APPROVED_NOVENAS,snapsh
   const active=snapshot?.active??[],recent=snapshot?.recent??[]
   const run=selection?.runId?[...active,...recent].find(r=>r.id===selection.runId):selection?active.find(r=>r.catalogId===selection.id):null
   const edition=run?findEdition(catalog,run.catalogId,run.catalogRevision):selection&&!selection.runId?findEdition(catalog,selection.id,selection.revision):null
-  const reader=edition?readerState(edition,run,today,lang):null
+  const reader=edition&&snapshot?readerState(edition,run,today,lang):null
   const p=reader?.progress
   const confirmation=currentNovenaConfirmation(confirm,run,today)
   useLayoutEffect(()=>{if(confirm&&!confirmation)setConfirm(null)},[confirm,confirmation])
