@@ -122,14 +122,23 @@ async function fit(page){
 }
 try{
  if(gate==='closed'){
-   const {ctx,page}=await session('1')
-   await page.goto(base+'/novenas')
-   await page.waitForURL('**/prayers')
-   await page.locator('.prayers-row').first().waitFor()
-   assert.equal(await page.locator('.novena-page').count(),0)
-   assert.equal(await page.getByText('Novenas',{exact:true}).count(),0)
-   assert.equal(requests,0)
-   await ctx.close()
+   for(const lang of ['en','es']){
+     const {ctx,page}=await session(lang==='en'?'1':'2',lang)
+     await page.goto(base+'/novenas?from=walk&run=00000000-0000-4000-8000-000000000001')
+     await page.waitForURL('**/prayers')
+     await page.locator('.prayers-row').first().waitFor()
+     assert.equal(await page.locator('.novena-page').count(),0)
+     assert.equal(await page.getByText('Novenas',{exact:true}).count(),0)
+     await page.goto(base+'/daily-walk')
+     await page.locator('.page-header h1').waitFor()
+     assert.equal(await page.locator('.walk-novena-section').count(),0)
+     assert.equal(await page.getByText('Novenas',{exact:true}).count(),0)
+     await page.goto(base+'/home')
+     await page.locator('.page').waitFor()
+     assert.equal(await page.getByText('Novenas',{exact:true}).count(),0)
+     assert.equal(requests,0,'disabled Novenas must not prefetch or make API requests')
+     await ctx.close()
+   }
  }else if(gate==='research'||gate==='release'){
    const {languages:researchLanguages}=await import('./prepare-novena-research-preview.mjs')
    const editions=gate==='release'?releaseEditions:[{id:'fixture',revision:'v1',languages:researchLanguages}]

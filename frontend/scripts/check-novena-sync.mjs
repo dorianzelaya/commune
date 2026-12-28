@@ -4,7 +4,9 @@ import {APPROVED_NOVENAS} from '../src/data/novenaCatalog.js'
 import {NOVENAS_ENABLED,releaseReady} from '../src/data/novenaRelease.js'
 import {validNovenaSnapshot,mergeConfirmedRuns} from '../src/utils/novenaSyncCore.js'
 import {startRun,completeDay,abandonRun} from '../src/utils/novenaProgress.js'
-assert.equal(NOVENAS_ENABLED,true)
+// Owner has suspended public availability; retain candidate validation.
+assert.equal(NOVENAS_ENABLED,false)
+assert.equal(releaseReady(true,APPROVED_NOVENAS),true)
 assert.equal(releaseReady(true,[]),false)
 assert.equal(releaseReady(false,APPROVED_NOVENAS),false)
 const l={title:'TEST',sourceLabel:'TEST',sourceUrl:'https://example.invalid',days:[['TEST']]}

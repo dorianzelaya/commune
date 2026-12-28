@@ -82,18 +82,20 @@ jobs:
             for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/novenas >/dev/null; then return; fi; sleep 1; done
             cat "$RUNNER_TEMP/novena-preview.log"; return 1
           }
-          # Test the actual checked-in release with real edition IDs first.
-          serve
-          node scripts/check-novena-browser.mjs release
-          stop_server
-          # Test disablement and regression behavior in a disposable checkout.
-          sed -i 's/NOVENA_RELEASE_AUTHORIZED=true/NOVENA_RELEASE_AUTHORIZED=false/' "$release"
-          printf 'export const APPROVED_NOVENAS=Object.freeze([])\n' > "$catalog"
-          npm run build
+          # Verify the actual production build is disabled with historical content retained.
+          grep -q 'NOVENA_RELEASE_AUTHORIZED=false' "$release"
           serve
           node scripts/check-novena-browser.mjs closed
           node scripts/check-prayer-history-browser.mjs
           stop_server
+          # Preserve regression coverage of the suspended implementation in an isolated build.
+          sed -i 's/NOVENA_RELEASE_AUTHORIZED=false/NOVENA_RELEASE_AUTHORIZED=true/' "$release"
+          npm run build
+          serve
+          node scripts/check-novena-browser.mjs release
+          stop_server
+          sed -i 's/NOVENA_RELEASE_AUTHORIZED=true/NOVENA_RELEASE_AUTHORIZED=false/' "$release"
+          printf 'export const APPROVED_NOVENAS=Object.freeze([])\n' > "$catalog"
           # Temporary synthetic non-religious catalog; never committed or deployed.
           grep -q 'NOVENA_RELEASE_AUTHORIZED=false' "$release"
           grep -Fq 'Object.freeze([])' "$catalog"

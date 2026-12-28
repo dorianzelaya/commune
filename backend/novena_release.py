@@ -1,5 +1,5 @@
 """Release gate; authorization and reviewed editions both required."""
-NOVENA_RELEASE_AUTHORIZED = True
+NOVENA_RELEASE_AUTHORIZED = False
 APPROVED_NOVENA_EDITIONS = (("st-joseph-seven-sorrows-joys-raccolta", "raccolta-1910-en-1860-es-v1"), ("holy-spirit-veni-creator", "caswall-1849-gonzalez-1796-v1"), ("sacred-heart-offering", "raccolta-1857-en-1860-es-v1"))
 
 def novenas_enabled():

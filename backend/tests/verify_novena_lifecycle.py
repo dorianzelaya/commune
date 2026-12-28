@@ -17,7 +17,7 @@ from sqlalchemy.engine import make_url
 from sqlalchemy.schema import CreateSchema, DropSchema
 
 PG = "postgresql://prayer_test:prayer_test@127.0.0.1:55432/prayer_test"
-PHASES = ("seed", "enable", "reenable", "disable", "cascade")
+PHASES = ("seed", "enable", "disable", "reenable", "cascade")
 DAY = "2026-12-25"
 RUNS = {101: "00000000-0000-4000-8000-000000000101",
         102: "00000000-0000-4000-8000-000000000102"}
@@ -40,7 +40,8 @@ def child(phase):
             assert conn.scalar(text("select current_schema()")) == url.query["options"].split("=")[1]
 
     import novena_release
-    assert novena_release.NOVENA_RELEASE_AUTHORIZED is True
+    assert novena_release.NOVENA_RELEASE_AUTHORIZED is False
+    assert not novena_release.novenas_enabled()
     assert novena_release.APPROVED_NOVENA_EDITIONS == (("st-joseph-seven-sorrows-joys-raccolta", "raccolta-1910-en-1860-es-v1"), ("holy-spirit-veni-creator", "caswall-1849-gonzalez-1796-v1"), ("sacred-heart-offering", "raccolta-1857-en-1860-es-v1"))
     editions = novena_release.APPROVED_NOVENA_EDITIONS
 
@@ -48,11 +49,9 @@ def child(phase):
         return [(RUNS[uid] if i == 0 else f'00000000-0000-4000-8000-{uid:08d}{i:04d}', cid, rev)
                 for i, (cid, rev) in enumerate(editions)]
     enabled = phase in ("enable", "reenable")
-    # Exercise actual authorized edition on startup; simulate closed gate
-    # in isolated subprocesses only, without modifying checked-in files.
-    if not enabled:
-        novena_release.NOVENA_RELEASE_AUTHORIZED = False
-        novena_release.APPROVED_NOVENA_EDITIONS = ()
+    # Production remains disabled; enable only within disposable test workers.
+    # Preserve the reviewed edition IDs in both states.
+    novena_release.NOVENA_RELEASE_AUTHORIZED = enabled
     assert novena_release.novenas_enabled() == enabled
     from main import app
     from database import engine, SessionLocal
