@@ -54,7 +54,34 @@ export function removeSavedVerses(savedVerses, bookSlug, chapter, verseNums) {
   return updated
 }
 
-/** "12", or "12-14" when the entry is a passage rather than one verse. */
+// Legacy entries may have verseEnd; new ones record the exact selection.
+export function savedVerseAddresses(v) {
+  const first=Number(v.verse), last=Number(v.verseEnd??v.verse)
+  const raw=Array.isArray(v.verseNums)&&v.verseNums.length?v.verseNums:
+    Number.isSafeInteger(first)&&Number.isSafeInteger(last)&&first>0&&last>=first&&last-first<=1000?
+    Array.from({length:last-first+1},(_,i)=>first+i):[]
+  return [...new Set(raw.map(Number).filter(n=>Number.isSafeInteger(n)&&n>0))].sort((a,b)=>a-b)
+}
 export function savedVerseNumbers(v) {
-  return v.verseEnd && v.verseEnd !== v.verse ? `${v.verse}-${v.verseEnd}` : `${v.verse}`
+  const nums=savedVerseAddresses(v),parts=[]
+  for(let i=0;i<nums.length;){
+    let j=i
+    while(j+1<nums.length&&nums[j+1]===nums[j]+1)j++
+    parts.push(i===j?String(nums[i]):nums[i]+'-'+nums[j]);i=j+1
+  }
+  return parts.join(', ')
+}
+export function sameSavedSelection(v,slug,chapter,nums) {
+  return v.bookSlug===slug&&Number(v.chapter)===Number(chapter)&&savedVerseAddresses(v).join(',')===nums.join(',')
+}
+export function toggleSavedSelection(list,entry) {
+  const nums=savedVerseAddresses(entry)
+  if(!nums.length)return list
+  const match=v=>sameSavedSelection(v,entry.bookSlug,entry.chapter,nums)
+  // Toggle the exact selection, not unrelated overlapping bookmarks.
+  const updated=list.some(match)?list.filter(v=>!match(v)):[
+    ...list,{...entry,verse:nums[0],verseNums:nums,id:'selection:'+verseId(entry.bookSlug,entry.chapter,nums.join(','))}
+  ]
+  localStorage.setItem(KEY,JSON.stringify(updated))
+  return updated
 }

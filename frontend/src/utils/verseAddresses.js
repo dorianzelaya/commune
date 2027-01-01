@@ -36,6 +36,7 @@
 // resolves it either way.
 import {
   isVerseSaved, toggleSavedVerse, removeSavedVerses,
+  savedVerseAddresses, sameSavedSelection, toggleSavedSelection,
 } from './savedVerses.js'
 
 /** Every shared address a block answers for. */
@@ -213,4 +214,25 @@ export const SCRIPTURE_NOTICES = [
 
 export function isScriptureNotice(text) {
   return !!text && SCRIPTURE_NOTICES.some(n => text.trim() === n)
+}
+
+export function selectedBlockAddresses(blocks) {
+  return [...new Set((blocks||[]).filter(v=>!isNoticeBlock(v)).flatMap(sharedOf)
+    .filter(n=>Number.isSafeInteger(n)&&n>0))].sort((a,b)=>a-b)
+}
+export function selectionIsSaved(list,slug,chapter,blocks) {
+  const nums=selectedBlockAddresses(blocks)
+  return nums.length>0&&list.some(v=>sameSavedSelection(v,slug,chapter,nums))
+}
+export function blockCoveredByBookmark(list,slug,chapter,block) {
+  return list.some(v=>v.bookSlug===slug&&Number(v.chapter)===Number(chapter)&&
+    sharedOf(block).some(n=>savedVerseAddresses(v).includes(n)))
+}
+export function toggleGroupedBlocks(list,blocks,meta) {
+  const chosen=(blocks||[]).filter(v=>!isNoticeBlock(v)).sort((a,b)=>sharedOf(a)[0]-sharedOf(b)[0])
+  const nums=selectedBlockAddresses(chosen)
+  if(!nums.length)return list
+  const consecutive=nums.every((n,i)=>i===0||n===nums[i-1]+1)
+  return toggleSavedSelection(list,{...meta,verse:nums[0],verseNums:nums,
+    text:chosen.map(v=>consecutive?v.text:verseLabel(v)+' '+v.text).join(' ')})
 }

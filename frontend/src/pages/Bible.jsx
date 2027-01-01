@@ -4,12 +4,12 @@ import { useLocation, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import BackButton from '../components/BackButton'
 import { authFetch } from '../api'
-import { getSavedVerses, savedVerseNumbers } from '../utils/savedVerses'
+import { getSavedVerses, savedVerseNumbers, savedVerseAddresses } from '../utils/savedVerses'
 // Shared addresses versus this Spanish edition's own verse numbers. See
 // utils/verseAddresses.js: in English every one of these is the identity,
 // which is what keeps the English reader exactly as it was.
-import { sharedOf, verseLabel, blockSaved as blockIsSaved,
-         toggleSavedBlocks, noticeRun, isNoticeBlock,
+import { sharedOf, verseLabel, blockCoveredByBookmark as blockIsSaved,
+         toggleGroupedBlocks, selectionIsSaved, noticeRun, isNoticeBlock,
          chapterIsKeepable } from '../utils/verseAddresses'
 import { copyText, shareText } from '../utils/shareText'
 import { getLocalDateKey } from '../utils/dateKey'
@@ -206,6 +206,9 @@ function Bible() {
   // offers the chapter you were actually reading.
   useEffect(() => {
     function reset() {
+      pendingVerse.current=null
+      previewSelectAt.current=null
+      setSelectedVerses([])
       setPreview(null)
       setReturnTo(null)
       setTestament(null)
@@ -343,16 +346,16 @@ function Bible() {
   // Land on the verse a reading starts at, once the chapter has rendered.
   // rAF so the enter animation has committed layout first.
   useEffect(() => {
-    if (pendingVerse.current == null || verses.length === 0) return
+    if (pendingVerse.current == null || loading || verses.length === 0) return
     const target = pendingVerse.current
-    pendingVerse.current = null
     const scroller = scrollRef.current
     const frame = requestAnimationFrame(() => {
-      if (scrollRef.current !== scroller || !scroller?.isConnected) return
-      scroller.querySelector(`[data-verses~="${target}"]`)?.scrollIntoView({ block: 'start' })
+      if (scrollRef.current !== scroller || !scroller?.isConnected || pendingVerse.current !== target) return
+      const el=scroller.querySelector(`[data-verses~="${target}"]`)
+      if (el) { el.scrollIntoView({block:'start'}); pendingVerse.current=null }
     })
     return () => cancelAnimationFrame(frame)
-  }, [verses])
+  }, [verses, loading, book, chapter])
 
   useEffect(() => {
     if (!book || !chapter) return
@@ -504,7 +507,7 @@ function Bible() {
     // The decision itself lives in utils/verseAddresses.js, so the checks
     // in scripts/check-saved-verses.mjs run the code this button runs
     // rather than a restatement of it.
-    setSavedVerses(toggleSavedBlocks(savedVerses, chosen, {
+    setSavedVerses(toggleGroupedBlocks(savedVerses, chosen, {
       bookSlug: book.slug, bookName: book.name, chapter,
     }))
     setSelectedVerses([])
@@ -553,10 +556,8 @@ function Bible() {
     // said "not saved" about the second and the button offered to save
     // something it was about to remove. Same answer as the star, and the
     // same answer the save button acts on.
-    const selectedIsSaved = selectedVerses.length > 0 &&
-      verses.filter(v => !isNoticeBlock(v) &&
-          sharedOf(v).some(n => selectedVerses.includes(n)))
-        .every(v => blockIsSaved(savedVerses, book.slug, chapter, v))
+    const selectedIsSaved = selectionIsSaved(savedVerses, book.slug, chapter,
+      verses.filter(v => !isNoticeBlock(v) && sharedOf(v).some(n => selectedVerses.includes(n))))
     const selRef = `${bookLabel(book, lang)} ${chapter}:${formatVerseList(selectedVerses)}`
 
     // Consecutive verses read as prose; a scattered selection keeps its
@@ -608,6 +609,13 @@ function Bible() {
             onClick={() => {
               if (returnTo) { navigate(returnTo); return }
               setDirection(0)
+              if (shelf === 'saved' && preview?.saved) {
+                pendingVerse.current=null
+                previewSelectAt.current=null
+                setSelectedVerses([])
+                setChapter(null); setBook(null); setTestament(null); setVerses([])
+                return
+              }
               if (fromHome.current) {
                 fromHome.current = false
                 setChapter(null)
@@ -951,7 +959,10 @@ function Bible() {
   // shows, and the history is built out of the chapters marked read.
   if (shelf) {
     const L = (en, es) => (lang === 'es' ? es : en)
-    const leave = () => { setShelf(null); setBook(null); setTestament(null) }
+    const leave = () => {
+      setShelf(null); setBook(null); setTestament(null)
+      if (preview?.saved) setPreview(null)
+    }
     // Everything below is derived from readChapters, the same store the
     // chapter grid and the reader's completion toggle write to. Nothing is
     // hardcoded: the totals come from the book list itself.
@@ -1057,10 +1068,18 @@ function Bible() {
                     className="bible-search-result"
                     onClick={() => {
                       const b = getBookBySlug(v.bookSlug)
-                      if (!b) return
-                      setTestament(BIBLE_BOOKS.OT.some(x => x.slug === b.slug) ? 'OT' : 'NT')
+                      const nums=savedVerseAddresses(v)
+                      const ch=Number(v.chapter)
+                      if (!b || !nums.length || !Number.isInteger(ch) || ch<1 || ch>b.chapters) return
+                      const testamentFor=BIBLE_BOOKS.OT.some(x=>x.slug===b.slug)?'OT':'NT'
+                      setPreview({slug:b.slug,chapter:ch,testament:testamentFor,saved:true})
+                      previewSelectAt.current=b.slug+':'+ch
+                      pendingVerse.current=nums[0]
+                      setLandedVerse(null);setLandedEnd(null)
+                      setSelectedVerses(nums)
+                      setTestament(testamentFor)
                       setBook(b)
-                      openChapter(b, v.chapter)
+                      openChapter(b,ch)
                     }}
                   >
                     <span className="bible-search-ref">{bookLabel(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</span>
