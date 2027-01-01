@@ -3,8 +3,9 @@ import {createRequire} from 'node:module'
 const require=createRequire(import.meta.url)
 const {chromium,webkit,devices}=require(process.env.COMMUNE_PLAYWRIGHT||'playwright')
 const base='http://127.0.0.1:4173'
-const mobile=process.env.COMMUNE_WEBKIT==='1'
-const browser=mobile?await webkit.launch():await chromium.launch(process.env.COMMUNE_CHROME?{executablePath:process.env.COMMUNE_CHROME}:{})
+const useWebKit=process.env.COMMUNE_WEBKIT==='1'
+const mobile=useWebKit||process.env.COMMUNE_TOUCH==='1'
+const browser=useWebKit?await webkit.launch():await chromium.launch(process.env.COMMUNE_CHROME?{executablePath:process.env.COMMUNE_CHROME}:{})
 try {
   for(const lang of process.argv[2]?[process.argv[2]]:['en','es']){
     const ctx=await browser.newContext({...mobile?devices['iPhone 13']:{viewport:{width:390,height:844}},locale:lang,reducedMotion:mobile?'no-preference':'reduce',serviceWorkers:'block'})
