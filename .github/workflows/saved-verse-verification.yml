@@ -27,7 +27,7 @@ jobs:
           VITE_API_URL: http://127.0.0.1:4173/test-api
       - name: Install isolated browser driver
         run: npm install --prefix "$RUNNER_TEMP/commune-browser" --no-audit --no-fund playwright-core@1.51.1
-      - name: Browser acceptance
+      - name: Browser acceptance (English)
         run: |
           set -eu
           export COMMUNE_CHROME="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)"
@@ -36,4 +36,14 @@ jobs:
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/bible >/dev/null; then break; fi; sleep 1; done
-          node scripts/check-grouped-saved-verses-browser.mjs
+          node scripts/check-grouped-saved-verses-browser.mjs en
+      - name: Browser acceptance (Spanish)
+        run: |
+          set -eu
+          export COMMUNE_CHROME="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)"
+          export COMMUNE_PLAYWRIGHT="$RUNNER_TEMP/commune-browser/node_modules/playwright-core"
+          node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4173 --strictPort > "$RUNNER_TEMP/bible-preview.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/bible >/dev/null; then break; fi; sleep 1; done
+          node scripts/check-grouped-saved-verses-browser.mjs es
