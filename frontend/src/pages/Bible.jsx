@@ -181,6 +181,8 @@ function Bible() {
   // arriving through router state from Seek; this is the same idea for a
   // jump that never leaves the page.
   const pendingVerse = useRef(null)
+  const chapterRequest = useRef(0)
+  const [savedEntryError, setSavedEntryError] = useState(false)
   // The verse a reading landed on. Separate from selectedVerse, which is
   // the tap-to-save selection and opens the save bar: arriving at a verse
   // is not asking to save it.
@@ -205,6 +207,9 @@ function Bible() {
   useEffect(() => {
     function reset() {
       pendingVerse.current=null
+      chapterRequest.current++
+      setLoading(false)
+      setSavedEntryError(false)
       previewSelectAt.current=null
       setSelectedVerses([])
       setPreview(null)
@@ -347,11 +352,25 @@ function Bible() {
     if (pendingVerse.current == null || loading || verses.length === 0) return
     const target = pendingVerse.current
     const scroller = scrollRef.current
-    const frame = requestAnimationFrame(() => {
+    let frame, attempts=0, aligned=0
+    // Scroll only the reader, not the enclosing app/document. A single
+    // scrollIntoView can run before a mobile WebKit scrollport is ready.
+    // Retry briefly across rendered frames; stop as soon as alignment is stable.
+    function align() {
       if (scrollRef.current !== scroller || !scroller?.isConnected || pendingVerse.current !== target) return
       const el=scroller.querySelector(`[data-verses~="${target}"]`)
-      if (el) { el.scrollIntoView({block:'start'}); pendingVerse.current=null }
-    })
+      if (el && scroller.clientHeight > 0) {
+        const inset=(parseFloat(getComputedStyle(el).scrollMarginTop)||0)+
+          (parseFloat(getComputedStyle(scroller).scrollPaddingTop)||0)
+        const delta=el.getBoundingClientRect().top-scroller.getBoundingClientRect().top-scroller.clientTop-inset
+        const top=Math.max(0,Math.min(scroller.scrollHeight-scroller.clientHeight,scroller.scrollTop+delta))
+        if (Math.abs(scroller.scrollTop-top)<2) aligned++
+        else { aligned=0; scroller.scrollTop=top }
+        if (aligned>=2) { pendingVerse.current=null; return }
+      }
+      if (++attempts<30) frame=requestAnimationFrame(align)
+    }
+    frame=requestAnimationFrame(align)
     return () => cancelAnimationFrame(frame)
   }, [verses, loading, book, chapter])
 
@@ -430,8 +449,11 @@ function Bible() {
   }
 
   async function loadChapter(bookSlug, chapterNum) {
+    const request = ++chapterRequest.current
     const cacheKey = `${lang}-${bookSlug}-${chapterNum}`
+    setError('')
     if (chapterCache[cacheKey]) {
+      setLoading(false)
       const hit = chapterCache[cacheKey]
       setVerses(hit.verses || [])
       setNotice(hit.unavailable || '')
@@ -445,6 +467,7 @@ function Bible() {
         `/bible/chapter/${bookSlug}/${chapterNum}?lang=${lang}`)
       if (!response.ok) throw new Error(t('bible.loadError'))
       const data = await response.json()
+      if (request !== chapterRequest.current) return
       setVerses(data.verses || [])
       // Spanish only, and only when the backend declines to serve: the
       // dataset in the database is not the one its resolver maps, or the
@@ -457,9 +480,9 @@ function Bible() {
         setChapterCache(prev => ({ ...prev, [cacheKey]: data }))
       }
     } catch (err) {
-      setError(err.message)
+      if (request === chapterRequest.current) setError(err.message)
     } finally {
-      setLoading(false)
+      if (request === chapterRequest.current) setLoading(false)
     }
   }
 
@@ -472,6 +495,8 @@ function Bible() {
   }
 
   function goToChapter(num, dir) {
+    pendingVerse.current=null
+    previewSelectAt.current=null
     setDirection(dir)
     setChapter(num)
     loadChapter(book.slug, num)
@@ -603,6 +628,8 @@ function Bible() {
               setDirection(0)
               if (shelf === 'saved' && preview?.saved) {
                 pendingVerse.current=null
+                chapterRequest.current++
+                setLoading(false)
                 previewSelectAt.current=null
                 setSelectedVerses([])
                 setChapter(null); setBook(null); setTestament(null); setVerses([])
@@ -952,6 +979,7 @@ function Bible() {
   if (shelf) {
     const L = (en, es) => (lang === 'es' ? es : en)
     const leave = () => {
+      setSavedEntryError(false)
       setShelf(null); setBook(null); setTestament(null)
       if (preview?.saved) setPreview(null)
     }
@@ -1049,6 +1077,9 @@ function Bible() {
           </h1>
         </div>
         <div key={'shelf:' + shelf} ref={scrollRef} className="page-content">
+          {shelf === 'saved' && savedEntryError && (
+            <p className="bible-search-empty" role="alert">{L('This saved reference could not be opened.', 'No se pudo abrir esta referencia guardada.')}</p>
+          )}
           {shelf === 'saved' ? (
             savedVerses.length === 0 ? (
               <p className="bible-search-empty">{L('Nothing saved yet. Tap a verse while reading to keep it.', 'Nada guardado todavía. Toca un versículo mientras lees para guardarlo.')}</p>
@@ -1057,12 +1088,18 @@ function Bible() {
                 {savedVerses.map(v => (
                   <button
                     key={v.id}
+                    type="button"
                     className="bible-search-result"
                     onClick={() => {
                       const b = getBookBySlug(v.bookSlug)
                       const nums=savedVerseAddresses(v)
                       const ch=Number(v.chapter)
-                      if (!b || !nums.length || !Number.isInteger(ch) || ch<1 || ch>b.chapters) return
+                      if (!b || !nums.length || !Number.isInteger(ch) || ch<1 || ch>b.chapters) {
+                        setSavedEntryError(true)
+                        return
+                      }
+                      setSavedEntryError(false)
+                      setVerses([])
                       const testamentFor=BIBLE_BOOKS.OT.some(x=>x.slug===b.slug)?'OT':'NT'
                       setPreview({slug:b.slug,chapter:ch,testament:testamentFor,saved:true})
                       previewSelectAt.current=b.slug+':'+ch
