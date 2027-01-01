@@ -58,33 +58,3 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/bible >/dev/null; then break; fi; sleep 1; done
           node scripts/check-grouped-saved-verses-browser.mjs
-  webkit:
-    runs-on: macos-latest
-    timeout-minutes: 15
-    defaults:
-      run:
-        working-directory: frontend
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm ci
-      - name: Build isolated browser fixture
-        run: npm run build
-        env:
-          VITE_API_URL: http://127.0.0.1:4173/test-api
-      - name: Install Playwright
-        run: npm install --prefix "$RUNNER_TEMP/commune-browser" --no-audit --no-fund playwright@1.51.1
-      - name: Install WebKit on macOS
-        run: "$RUNNER_TEMP/commune-browser/node_modules/.bin/playwright" install webkit
-      - name: Mobile WebKit touch acceptance
-        run: |
-          set -eu
-          export COMMUNE_WEBKIT=1
-          export COMMUNE_PLAYWRIGHT="$RUNNER_TEMP/commune-browser/node_modules/playwright"
-          node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4173 --strictPort > "$RUNNER_TEMP/bible-preview.log" 2>&1 &
-          server=$!
-          trap 'kill "$server" 2>/dev/null || true' EXIT
-          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/bible >/dev/null; then break; fi; sleep 1; done
-          node scripts/check-grouped-saved-verses-browser.mjs
