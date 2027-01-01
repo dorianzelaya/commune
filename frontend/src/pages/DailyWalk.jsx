@@ -1,5 +1,5 @@
-import { useNavigate, useLocation } from 'react-router-dom'
-import { savedVerseNumbers } from '../utils/savedVerses'
+import { Link, useNavigate, useLocation } from 'react-router-dom'
+import { savedVerseNumbers, savedBibleHash } from '../utils/savedVerses'
 import { useLang } from '../i18n/LanguageContext'
 import { bookName } from '../data/bibleIndex'
 import { useState, useEffect, useRef, useLayoutEffect } from 'react'
@@ -134,12 +134,18 @@ function DailyWalk() {
   const [savedVerses, setSavedVerses] = useState(getSavedVerses)
   const [readChapters, setReadChapters] = useState(getReadChapters)
   const [view, setView] = useState('main')
-  const saintsView = new URLSearchParams(location.search).get('view') === 'saints'
+  const requestedView = new URLSearchParams(location.search).get('view')
+  const saintsView = requestedView === 'saints'
+  const versesView = requestedView === 'verses'
   useEffect(()=>{
     if(!saintsView) void prefetchMySaints(account,lang)
     return ()=>{openingSaints.current=null}
   },[account,lang,saintsView])
   async function openPersonalView(next) {
+    if(next==='verses') {
+      navigate('/daily-walk?view=verses')
+      return
+    }
     if(next!=='saints') {
       openingSaints.current=null
       setSaintsPending(false)
@@ -245,7 +251,7 @@ function DailyWalk() {
     .map(id => findPrayer(id, lang))
     .filter(Boolean)
 
-  const activeView = saintsView ? 'saints' : selectedPrayer ? 'prayer-detail' : view
+  const activeView = saintsView ? 'saints' : versesView ? 'verses' : selectedPrayer ? 'prayer-detail' : view
   const screenKey = activeView === 'prayer-detail' ? 'prayer:' + selectedPrayerId : activeView
   useLayoutEffect(() => {
     const restored=activeView==='main'&&location.state?.novenaExpanded===true?location.state?.walkScrollTop:0
@@ -257,7 +263,7 @@ function DailyWalk() {
     : (meta.title ? t(meta.title) : null)
 
   function handleBack() {
-    if (saintsView) {
+    if (saintsView || versesView) {
       navigate('/daily-walk', { replace: true })
     } else if (selectedPrayer) {
       setSelectedPrayerId(null)
@@ -355,10 +361,15 @@ function DailyWalk() {
             <div className="prayers-items">
               {savedVerses.map(v => (
                 <div key={v.id} className="saved-verse-row">
-                  <div className="saved-verse-content">
+                  <Link className="saved-verse-content daily-walk-verse-link"
+                    to={'/bible'+savedBibleHash(v)}
+                    state={{returnTo:'/daily-walk?view=verses'}}>
                     <p className="saved-verse-text">"{v.text}"</p>
-                    <p className="saved-verse-ref">{bookName(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</p>
-                  </div>
+                    <div className="daily-walk-verse-reference">
+                      <p className="saved-verse-ref">{bookName(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</p>
+                      <svg className="bible-saved-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+                    </div>
+                  </Link>
                   <button
                     className="saved-prayer-unsave-btn"
                     onClick={() => handleUnsaveVerse(v.id)}
@@ -471,7 +482,7 @@ function DailyWalk() {
                 { view: 'verses', icon: 'bookmark', title: 'profile.myVerses', subtitle: 'walk.versesDescription', count: savedVerses.length },
                 { view: 'saints', icon: 'saints', title: 'mySaints.title', subtitle: 'mySaints.subtitle' },
               ].map(item => (
-                <button key={item.view} className="home-row" aria-busy={item.view==='saints'&&saintsPending} onClick={() => void openPersonalView(item.view)}>
+                <button key={item.view} className="home-row" data-walk-view={item.view} aria-busy={item.view==='saints'&&saintsPending} onClick={() => void openPersonalView(item.view)}>
                   <span className="home-row-icon"><WalkIcon name={item.icon} /></span>
                   <span className="home-row-text">
                     <span className="home-row-name">{t(item.title)}</span>

@@ -121,7 +121,9 @@ function Bible() {
   })
   const [preview, setPreview] = useState(() => savedRoute
     ? {...savedRoute,saved:true} : location.state?.preview || null)
-  const [returnTo, setReturnTo] = useState(() => savedRoute ? null : location.state?.returnTo || null)
+  const [returnTo, setReturnTo] = useState(() => savedRoute
+    ? location.state?.returnTo === '/daily-walk?view=verses' ? '/daily-walk?view=verses' : null
+    : location.state?.returnTo || null)
   const homeEntry=location.state?.bibleHome===true
 
   const [testament, setTestament] = useState(() => {
