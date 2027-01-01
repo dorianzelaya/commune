@@ -77,9 +77,7 @@ function getRandomVersePick() {
   return { month, index: Math.floor(Math.random() * DAILY_VERSES[month].length) }
 }
 
-// Saved verses: same shape/pattern as saved_prayers so Profile.jsx can
-// treat them consistently — a flat array in localStorage, unique by a
-// composite id (book+chapter+verse), no backend.
+// Saved bookmarks use shared verse addresses and the same local/account store.
 // "3", "3-9", "3-9, 14" — runs collapse, gaps stay visible.
 function formatVerseList(nums) {
   const sorted = [...nums].sort((a, b) => a - b)
@@ -504,9 +502,7 @@ function Bible() {
     const chosen = verses.filter(v => !isNoticeBlock(v) &&
       sharedOf(v).some(n => selectedVerses.includes(n)))
     if (chosen.length === 0) return
-    // The decision itself lives in utils/verseAddresses.js, so the checks
-    // in scripts/check-saved-verses.mjs run the code this button runs
-    // rather than a restatement of it.
+    // One bookmark per selection; the grouped-store checks exercise this helper.
     setSavedVerses(toggleGroupedBlocks(savedVerses, chosen, {
       bookSlug: book.slug, bookName: book.name, chapter,
     }))
@@ -551,11 +547,7 @@ function Bible() {
   if (chapter !== null && book !== null) {
     const alreadyRead = readChapters[book.slug]?.includes(chapter)
     const L = (en, es) => (lang === 'es' ? es : en)
-    // Per block, not per raw address: a merged block is one entry covering
-    // two addresses, so asking isVerseSaved about each of them separately
-    // said "not saved" about the second and the button offered to save
-    // something it was about to remove. Same answer as the star, and the
-    // same answer the save button acts on.
+    // The action toggles the exact group, while the stars show coverage by any bookmark.
     const selectedIsSaved = selectionIsSaved(savedVerses, book.slug, chapter,
       verses.filter(v => !isNoticeBlock(v) && sharedOf(v).some(n => selectedVerses.includes(n))))
     const selRef = `${bookLabel(book, lang)} ${chapter}:${formatVerseList(selectedVerses)}`

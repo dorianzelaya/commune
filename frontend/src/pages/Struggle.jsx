@@ -7,7 +7,7 @@ import { authFetch } from '../api'
 import BIBLE_BOOKS, { getBookBySlug } from '../data/bible'
 import { bookName, localizeRef } from '../data/bibleIndex'
 import { seekLabel } from '../data/seekLabels'
-import { getSavedVerses, isVerseSaved, toggleSavedVerse } from '../utils/savedVerses'
+import { getSavedVerses, savedVerseAddresses, sameSavedSelection, toggleSavedSelection } from '../utils/savedVerses'
 import { isScriptureNotice } from '../utils/verseAddresses'
 import { shareText } from '../utils/shareText'
 
@@ -473,7 +473,8 @@ function Struggle() {
 
   function passageIsSaved(p) {
     const loc = passageLocation(p)
-    return !!loc && isVerseSaved(savedVerses, loc.slug, loc.chapter, loc.verse)
+    return !!loc && savedVerses.some(v => sameSavedSelection(v, loc.slug, loc.chapter,
+      savedVerseAddresses({verse:loc.verse,verseEnd:loc.verseEnd})))
   }
 
   // Opens the passage in the reader. returnTo brings you back here, and
@@ -491,8 +492,8 @@ function Struggle() {
     const loc = passageLocation(p)
     if (!loc) return
     const book = getBookBySlug(loc.slug)
-    const wasSaved = isVerseSaved(savedVerses, loc.slug, loc.chapter, loc.verse)
-    setSavedVerses(toggleSavedVerse(savedVerses, {
+    const wasSaved = passageIsSaved(p)
+    setSavedVerses(toggleSavedSelection(savedVerses, {
       bookSlug: loc.slug,
       bookName: book ? book.name : loc.slug,
       chapter: loc.chapter,

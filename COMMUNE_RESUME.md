@@ -85,3 +85,5 @@ Owner requests removing Novenas for now because the available source library is 
 ## January 1 — grouped saved Bible selections (candidate)
 
 Owner requested one entry per selection and opening saved verses highlighted at the first shared address without moving Continue Reading. Candidate records exact address arrays, preserves legacy ranges and individual entries, protects distinct overlapping entries and uses existing preview guards. Back returns to saved shelf. No religious text or backend changes. Unit regressions and build pending; browser/device acceptance outstanding. Owner supplied successful 144/144 production month count audit for 2026–2028 across both languages and profiles; no calendar republication needed. Counts do not certify all contents or artwork.
+
+First candidate hosted run 53191562284 passed old saved verse checks, grouped storage checks, and production build. Extended exact-group identity to Seek (so saving the same passage there toggles the same entry) and added isolated bilingual browser acceptance; final verification pending.
