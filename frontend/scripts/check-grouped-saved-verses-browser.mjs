@@ -87,6 +87,7 @@ try {
     assert.deepEqual(await page.locator('.bible-verse.selected').evaluateAll(a=>a.map(v=>Number(v.dataset.verse))),[16,17])
     await press(page.locator('.back-button'))
     await press(page.locator('.back-button'))
+    await page.locator('.bible-continue-card').waitFor()
     assert.ok(await page.locator('.bible-continue-card').isVisible())
     assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('bible_last_read'))),last)
     // The separate Daily Walk > My Verses view must navigate as well.
@@ -115,6 +116,7 @@ try {
     assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('bible_last_read'))),last)
     await press(page.locator('.back-button'))
     await page.waitForURL('**/daily-walk?view=verses')
+    await page.waitForFunction(()=>document.querySelectorAll('.saved-verse-row').length===2)
     assert.equal(await page.locator('.saved-verse-row').count(),2)
     // A direct bookmarked URL also works on a fresh document load.
     await page.goto(base+'/bible#saved/john/3/16,17')
