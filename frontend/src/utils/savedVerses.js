@@ -85,3 +85,33 @@ export function toggleSavedSelection(list,entry) {
   localStorage.setItem(KEY,JSON.stringify(updated))
   return updated
 }
+
+// Fragment destinations are local to the browser; no saved reference is
+// sent to the server by a document navigation. Older single/range entries
+// and new nonconsecutive groups all use exactly the same shared addresses.
+export const SAVED_SHELF_HASH='#saved'
+export function isSavedBibleHash(hash) {
+  return hash===SAVED_SHELF_HASH || hash.startsWith(SAVED_SHELF_HASH+'/')
+}
+export function savedBibleHash(entry) {
+  const nums=savedVerseAddresses(entry)
+  const chapter=Number(entry.chapter)
+  if(!entry.bookSlug || !Number.isSafeInteger(chapter) || chapter<1 || !nums.length)
+    return SAVED_SHELF_HASH+'/invalid'
+  return SAVED_SHELF_HASH+'/'+encodeURIComponent(entry.bookSlug)+'/'+chapter+'/'+nums.join(',')
+}
+export function parseSavedBibleHash(hash) {
+  if(!isSavedBibleHash(hash)) return null
+  if(hash===SAVED_SHELF_HASH) return {shelf:true}
+  const match=/^#saved\/([^/]+)\/([1-9]\d*)\/([1-9]\d*(?:,[1-9]\d*)*)$/.exec(hash)
+  if(!match || match[3].length>8000) return {shelf:true,invalid:true}
+  try {
+    const chapter=Number(match[2])
+    const nums=match[3].split(',').map(Number)
+    if(!Number.isSafeInteger(chapter)||nums.some(n=>!Number.isSafeInteger(n)))
+      return {shelf:true,invalid:true}
+    return {slug:decodeURIComponent(match[1]),chapter,verseNums:[...new Set(nums)].sort((a,b)=>a-b)}
+  } catch {
+    return {shelf:true,invalid:true}
+  }
+}

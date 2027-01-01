@@ -30,13 +30,14 @@ import DailyWalkEntry from './components/DailyWalkEntry'
 import { prefetchRoutine } from './utils/dailyRoutineApi'
 import { prefetchNovena } from './utils/novenaApi'
 import { prayerAccount } from './utils/prayerHistoryCore.js'
+import { isSavedBibleHash } from './utils/savedVerses'
 
 const AUTH_ROUTES = ['/login', '/register', '/forgot-password', '/reset-password']
 const isSaintsRoute = path => path === SAINTS_PATH || path.startsWith(SAINTS_PATH + '/')
 
 function AnimatedRoutes() {
   const location = useLocation()
-  const bibleKey = location.state?.bibleKey ?? 'bible'
+  const bibleKey = isSavedBibleHash(location.hash) ? location.hash : location.state?.bibleKey ?? 'bible'
   const withinSaints = isSaintsRoute(location.pathname)
   const home = <ProtectedRoute waitForSync={false}><PageTransition><Home /></PageTransition></ProtectedRoute>
 

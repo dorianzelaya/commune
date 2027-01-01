@@ -201,7 +201,9 @@ function NavBar() {
       // broke when the reader was opened from Seek, since preview mode never
       // writes those keys. Bible.jsx knows what view it is on; NavBar does
       // not, and should not have to guess.
-      window.dispatchEvent(new CustomEvent('bible:reset'))
+      if (location.hash === '#saved' || location.hash.startsWith('#saved/')) {
+        navigate('/bible',{replace:true,state:{bibleHome:true}})
+      } else window.dispatchEvent(new CustomEvent('bible:reset'))
       return
     }
 

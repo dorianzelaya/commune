@@ -48,12 +48,20 @@ try {
     await press(page.locator('.back-button'))
     await press(page.locator('.bible-shelf-btn').first())
     console.log(lang,'opening nonconsecutive grouped entry')
-    await press(page.locator('.bible-search-result').filter({hasText:'5-6, 9'}))
+    const groupLink=page.locator('a.bible-saved-link').filter({hasText:'5-6, 9'})
+    assert.equal(await groupLink.getAttribute('href'),'/bible#saved/genesis/2/5,6,9')
+    assert.equal(await groupLink.locator('.bible-saved-chevron').count(),1)
+    // Tap the displayed text, not just the center of the enclosing card.
+    await press(groupLink.locator('.bible-search-text'))
+    await page.waitForURL('**/bible#saved/genesis/2/5,6,9')
     await page.locator('.bible-verse.selected[data-verse="5"]').waitFor()
     assert.deepEqual(await page.locator('.bible-verse.selected').evaluateAll(a=>a.map(v=>Number(v.dataset.verse))),[5,6,9])
     await press(page.locator('.back-button'))
     console.log(lang,'opening legacy range')
-    await press(page.locator('.bible-search-result').filter({hasText:'16-17'}))
+    const legacyLink=page.locator('a.bible-saved-link').filter({hasText:'16-17'})
+    assert.equal(await legacyLink.getAttribute('href'),'/bible#saved/john/3/16,17')
+    await press(legacyLink.locator('.bible-search-ref'))
+    await page.waitForURL('**/bible#saved/john/3/16,17')
     await page.locator('.bible-verse.selected[data-verse="16"]').waitFor()
     assert.deepEqual(await page.locator('.bible-verse.selected').evaluateAll(a=>a.map(v=>Number(v.dataset.verse))),[16,17])
     console.log(lang,'checking first-verse alignment')
@@ -68,9 +76,10 @@ try {
         (!header||v.getBoundingClientRect().top>=header.getBoundingClientRect().bottom-2)
     })
     assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('bible_last_read'))),last)
-    // Re-open the same chapter from the shelf after it is cached.
+    // Re-open via the real destination, independently of in-place reader state.
     await press(page.locator('.back-button'))
-    await press(page.locator('.bible-search-result').filter({hasText:'16-17'}))
+    await press(page.locator('a.bible-saved-link').filter({hasText:'16-17'}))
+    await page.waitForURL('**/bible#saved/john/3/16,17')
     await page.waitForFunction(()=>{
       const v=document.querySelector('.bible-verse.selected[data-verse="16"]'),s=v?.closest('.page-content')
       return v&&s&&s.scrollTop>0&&v.getBoundingClientRect().top>=document.querySelector('.page-header').getBoundingClientRect().bottom-2
@@ -80,7 +89,13 @@ try {
     await press(page.locator('.back-button'))
     assert.ok(await page.locator('.bible-continue-card').isVisible())
     assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('bible_last_read'))),last)
-    console.log(lang,'Continue Reading and return navigation passed')
+    // A direct bookmarked URL also works on a fresh document load.
+    await page.goto(base+'/bible#saved/john/3/16,17')
+    await page.reload()
+    await page.locator('.bible-verse.selected[data-verse="16"]').waitFor()
+    assert.deepEqual(await page.locator('.bible-verse.selected').evaluateAll(a=>a.map(v=>Number(v.dataset.verse))),[16,17])
+    assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('bible_last_read'))),last)
+    console.log(lang,'Continue Reading, direct link and return navigation passed')
     await ctx.close()
   }
   console.log('Saved verse browser: grouped save, exact highlights, first-verse scroll, Back, Continue Reading in English and Spanish')

@@ -29,3 +29,12 @@ assert.equal(list[0].text,'TEST MERGED TEST 13')
 assert.equal(savedVerseNumbers(list[0]),'11-13')
 assert.deepEqual(toggleGroupedBlocks(list,[merged,block(13)],meta),[])
 console.log('Grouped storage checks passed')
+
+const {savedBibleHash,parseSavedBibleHash}=await import('../src/utils/savedVerses.js')
+const sparse={...meta,verse:16,verseNums:[16,17,19]}
+assert.equal(savedBibleHash(sparse),'#saved/john/3/16,17,19')
+assert.deepEqual(parseSavedBibleHash(savedBibleHash(sparse)),{slug:'john',chapter:3,verseNums:[16,17,19]})
+assert.equal(savedBibleHash(old),'#saved/john/3/11,12')
+assert.deepEqual(parseSavedBibleHash('#saved'),{shelf:true})
+assert.deepEqual(parseSavedBibleHash('#saved/not-valid'),{shelf:true,invalid:true})
+assert.equal(parseSavedBibleHash('#other'),null)

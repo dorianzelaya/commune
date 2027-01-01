@@ -1,10 +1,10 @@
 import { useState, useEffect, useRef, useLayoutEffect} from 'react'
 import { useLang } from '../i18n/LanguageContext'
-import { useLocation, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import BackButton from '../components/BackButton'
 import { authFetch } from '../api'
-import { getSavedVerses, savedVerseNumbers, savedVerseAddresses } from '../utils/savedVerses'
+import { getSavedVerses, savedVerseNumbers, savedBibleHash, parseSavedBibleHash, SAVED_SHELF_HASH } from '../utils/savedVerses'
 // Shared addresses versus this Spanish edition's own verse numbers. See
 // utils/verseAddresses.js: in English every one of these is the identity,
 // which is what keeps the English reader exactly as it was.
@@ -109,19 +109,33 @@ function Bible() {
   // Bible tab clears them: once the reader has been reset to its home view,
   // the visit is no longer a preview and reading from there should persist
   // normally again.
-  const [preview, setPreview] = useState(() => location.state?.preview || null)
-  const [returnTo, setReturnTo] = useState(() => location.state?.returnTo || null)
+  // Saved entries have real browser destinations, independent of the
+  // reader's in-place state and of the persisted Continue Reading pointer.
+  const [savedRoute] = useState(() => {
+    const route=parseSavedBibleHash(location.hash)
+    if (!route || route.shelf) return route
+    const target=getBookBySlug(route.slug)
+    if (!target || route.chapter>target.chapters) return {shelf:true,invalid:true}
+    return {...route,verse:route.verseNums[0],
+      testament:BIBLE_BOOKS.OT.some(x=>x.slug===target.slug)?'OT':'NT'}
+  })
+  const [preview, setPreview] = useState(() => savedRoute
+    ? {...savedRoute,saved:true} : location.state?.preview || null)
+  const [returnTo, setReturnTo] = useState(() => savedRoute ? null : location.state?.returnTo || null)
+  const homeEntry=location.state?.bibleHome===true
 
   const [testament, setTestament] = useState(() => {
-    if (preview) return preview.testament
+    if (preview) return preview.testament ?? null
+    if (homeEntry) return null
     return localStorage.getItem('bible_testament') || null
   })
   const [book, setBook] = useState(() => {
-    const slug = preview ? preview.slug : localStorage.getItem('bible_book')
+    const slug = preview ? preview.slug : homeEntry ? null : localStorage.getItem('bible_book')
     return slug ? getBookBySlug(slug) : null
   })
   const [chapter, setChapter] = useState(() => {
-    if (preview) return preview.chapter
+    if (preview) return preview.chapter ?? null
+    if (homeEntry) return null
     const ch = localStorage.getItem('bible_chapter')
     return ch ? parseInt(ch) : null
   })
@@ -154,7 +168,7 @@ function Bible() {
   const [lastRead, setLastReadState] = useState(getLastRead)
   const [savedVerses, setSavedVerses] = useState(getSavedVerses)
   // 'saved' or 'history': the two shelves on the Bible home.
-  const [shelf, setShelf] = useState(null)
+  const [shelf, setShelf] = useState(() => savedRoute?.shelf ? 'saved' : null)
   // Transient confirmation after copy, share or save.
   const [toast, setToast] = useState('')
   // Which book is open on the reading progress page, and where that page
@@ -169,7 +183,8 @@ function Bible() {
   // preview.land means: scroll to this verse but do not select it, so the
   // save bar stays shut. Seek still selects; Learn and today's readings land.
   const [selectedVerses, setSelectedVerses] = useState(
-    () => (preview?.land || preview?.verse == null ? [] : [preview.verse]))
+    () => preview?.saved && preview?.verseNums ? preview.verseNums :
+      (preview?.land || preview?.verse == null ? [] : [preview.verse]))
   // Which chapter the arriving selection belongs to, rather than a flag an
   // effect consumes: StrictMode runs effects twice, and the second run used
   // to wipe what the first one had just kept.
@@ -180,9 +195,9 @@ function Bible() {
   // opened from this page's own list. The preview path above is for a verse
   // arriving through router state from Seek; this is the same idea for a
   // jump that never leaves the page.
-  const pendingVerse = useRef(null)
+  const pendingVerse = useRef(preview?.saved ? (preview.verse ?? null) : null)
   const chapterRequest = useRef(0)
-  const [savedEntryError, setSavedEntryError] = useState(false)
+  const [savedEntryError, setSavedEntryError] = useState(!!savedRoute?.invalid)
   // The verse a reading landed on. Separate from selectedVerse, which is
   // the tap-to-save selection and opens the save bar: arriving at a verse
   // is not asking to save it.
@@ -335,7 +350,7 @@ function Bible() {
   // usual. rAF waits for the chapter's enter animation to commit layout.
   useEffect(() => {
     if (scrolledToPreview.current) return
-    if (!preview?.verse || verses.length === 0) return
+    if (preview?.saved || !preview?.verse || verses.length === 0) return
     scrolledToPreview.current = true
     const scroller = scrollRef.current
     const frame = requestAnimationFrame(() => {
@@ -626,13 +641,8 @@ function Bible() {
             onClick={() => {
               if (returnTo) { navigate(returnTo); return }
               setDirection(0)
-              if (shelf === 'saved' && preview?.saved) {
-                pendingVerse.current=null
-                chapterRequest.current++
-                setLoading(false)
-                previewSelectAt.current=null
-                setSelectedVerses([])
-                setChapter(null); setBook(null); setTestament(null); setVerses([])
+              if (preview?.saved) {
+                navigate('/bible'+SAVED_SHELF_HASH,{replace:true})
                 return
               }
               if (fromHome.current) {
@@ -979,9 +989,9 @@ function Bible() {
   if (shelf) {
     const L = (en, es) => (lang === 'es' ? es : en)
     const leave = () => {
+      if (savedRoute) { navigate('/bible',{replace:true,state:{bibleHome:true}}); return }
       setSavedEntryError(false)
       setShelf(null); setBook(null); setTestament(null)
-      if (preview?.saved) setPreview(null)
     }
     // Everything below is derived from readChapters, the same store the
     // chapter grid and the reader's completion toggle write to. Nothing is
@@ -1086,34 +1096,19 @@ function Bible() {
             ) : (
               <div className="bible-search-results">
                 {savedVerses.map(v => (
-                  <button
-                    key={v.id}
-                    type="button"
-                    className="bible-search-result"
-                    onClick={() => {
-                      const b = getBookBySlug(v.bookSlug)
-                      const nums=savedVerseAddresses(v)
-                      const ch=Number(v.chapter)
-                      if (!b || !nums.length || !Number.isInteger(ch) || ch<1 || ch>b.chapters) {
-                        setSavedEntryError(true)
-                        return
-                      }
-                      setSavedEntryError(false)
-                      setVerses([])
-                      const testamentFor=BIBLE_BOOKS.OT.some(x=>x.slug===b.slug)?'OT':'NT'
-                      setPreview({slug:b.slug,chapter:ch,testament:testamentFor,saved:true})
-                      previewSelectAt.current=b.slug+':'+ch
-                      pendingVerse.current=nums[0]
-                      setLandedVerse(null);setLandedEnd(null)
-                      setSelectedVerses(nums)
-                      setTestament(testamentFor)
-                      setBook(b)
-                      openChapter(b,ch)
-                    }}
+                  <Link
+                    key={v.id || savedBibleHash(v)}
+                    to={'/bible'+savedBibleHash(v)}
+                    className="bible-search-result bible-saved-link"
                   >
-                    <span className="bible-search-ref">{bookLabel(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</span>
+                    <span className="bible-saved-link-head">
+                      <span className="bible-search-ref">{bookLabel(v.bookSlug, lang) || v.bookName} {v.chapter}:{savedVerseNumbers(v)}</span>
+                      <svg className="bible-saved-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M9 6l6 6-6 6" />
+                      </svg>
+                    </span>
                     <span className="bible-search-text">{v.text}</span>
-                  </button>
+                  </Link>
                 ))}
               </div>
             )
@@ -1367,7 +1362,7 @@ function Bible() {
             </div>
 
             <div className="bible-shelf-grid">
-              <button className="bible-shelf-btn" onClick={() => setShelf('saved')}>
+              <button className="bible-shelf-btn" onClick={() => navigate('/bible'+SAVED_SHELF_HASH)}>
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z" />
                 </svg>

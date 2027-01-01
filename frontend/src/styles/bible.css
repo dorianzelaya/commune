@@ -659,3 +659,23 @@
 .bible-verse.has-heading {
   scroll-margin-top: 168px;
 }
+
+/* Saved passage cards are real links. Keep the entire hit area stable
+   during a touch; do not scale the target under the user's finger. */
+.bible-search-result.bible-saved-link {
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(139, 105, 20, 0.15);
+}
+.bible-search-result.bible-saved-link:active {
+  transform: none;
+  filter: brightness(1.1);
+}
+.bible-saved-link-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+.bible-saved-chevron { flex-shrink: 0; color: var(--gold); pointer-events: none; }
